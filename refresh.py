@@ -139,6 +139,16 @@ def evaluate_event(url: str, pages: list[tuple[str, str]], existing: dict | None
     return extract_json(resp.choices[0].message.content)
 
 
+def is_due(existing: dict) -> tuple[bool, str]:
+    recheck = existing.get("attendance", {}).get("recheck_after")
+    if not recheck:
+        return False, "no recheck_after date"
+    today = datetime.date.today().isoformat()
+    if recheck <= today:
+        return True, f"due ({recheck})"
+    return False, f"not due until {recheck}"
+
+
 def process_url(url: str, force: bool = False) -> None:
     path = EVENTS_DIR / f"{slugify(url)}.json"
     existing = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
@@ -192,12 +202,56 @@ def process_url(url: str, force: bool = False) -> None:
     print(f"  Saved {path} (verdict: {record['attendance'].get('verdict')})")
 
 
+def process_batch(urls_file: str, limit: int = 10, force: bool = False) -> None:
+    lines = Path(urls_file).read_text(encoding="utf-8").splitlines()
+    urls = [line.strip() for line in lines if line.strip() and not line.strip().startswith("#")]
+
+    processed = 0
+    for url in urls:
+        if processed >= limit:
+            print(f"Reached batch limit ({limit}). Run again to process remaining URLs.")
+            break
+
+        path = EVENTS_DIR / f"{slugify(url)}.json"
+        if path.exists() and not force:
+            existing = json.loads(path.read_text(encoding="utf-8"))
+            due, reason = is_due(existing)
+            if not due:
+                print(f"Skipping {url} ({reason})")
+                continue
+
+        if processed > 0:
+            time.sleep(6)  # Pause between events for Firecrawl rate limit
+
+        try:
+            process_url(url, force=force)
+            processed += 1
+        except Exception as e:
+            print(f"Error processing {url}: {e}")
+
+    print(f"Batch complete: processed {processed} event(s).")
+
+
 def main() -> None:
     if len(sys.argv) < 2:
-        raise SystemExit("Usage: python refresh.py <event_url> [--force]")
-    url = sys.argv[1].strip()
-    force = "--force" in sys.argv[2:]
-    process_url(url, force=force)
+        raise SystemExit("Usage: python refresh.py <event_url> [--force] | --batch [urls.txt] [--limit N] [--force]")
+
+    force = "--force" in sys.argv[1:]
+
+    if sys.argv[1] == "--batch":
+        urls_file = "urls.txt"
+        limit = 10
+        args = sys.argv[2:]
+        for i, arg in enumerate(args):
+            if arg == "--limit" and i + 1 < len(args):
+                limit = int(args[i + 1])
+            elif not arg.startswith("--") and (i == 0 or args[i - 1] != "--limit"):
+                urls_file = arg
+        process_batch(urls_file, limit=limit, force=force)
+    else:
+        url = sys.argv[1].strip()
+        process_url(url, force=force)
+
     subprocess.run([sys.executable, "build_view.py"], check=True)
 
 
