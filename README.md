@@ -1,4 +1,4 @@
-# Scaleout Event Index
+# Event Index
 
 | Verdict | Event | Dates | Location | Tech Fit | Biz Fit | Recheck | Next Step |
 | --- | --- | --- | --- | --- | --- | --- | --- |
