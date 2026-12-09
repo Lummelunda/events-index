@@ -4,6 +4,8 @@
 
 **Jump to:** [January 2027](#january-2027) · [February 2027](#february-2027) · [Date TBD](#date-tbd)
 
+![Event Timeline](timeline.svg)
+
 ---
 
 ## January 2027
