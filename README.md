@@ -6,7 +6,9 @@
 
 ## From Frontline to Growth Engine
 
-**Possible** · **2027-01-14** · **conference** · **Lithuania** · **Technical fit:** Low | **Business fit:** Medium
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=d29922&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=d29922&style=flat-square)
+
+**2027-01-14** · **conference** · **Lithuania**
 
 High-level policy and business conference on strategic dual-use investment, economic resilience and security, with dedicated B2B matchmaking for dual-use sectors. It is held in Vilnius during the start of Lithuania's 2027 EU Council Presidency.
 
@@ -52,7 +54,9 @@ Confirm the B2B matchmaking participant profile (defence/space primes, uncrewed-
 
 ## International Armoured Vehicles 2027
 
-**Worth attending** · **2027-01-19 to 2027-01-21** · **conference & exhibition** · **United Kingdom** · **Technical fit:** Medium | **Business fit:** High
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=2ea44f&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=d29922&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=2ea44f&style=flat-square)
+
+**2027-01-19 to 2027-01-21** · **conference & exhibition** · **United Kingdom**
 
 27th annual International Armoured Vehicles conference and exhibition, run in partnership with the British Army, covering armoured vehicle capability, fleet modernisation, AI/autonomy and procurement. Held at Farnborough International Exhibition Centre, UK.
 
@@ -98,7 +102,9 @@ Download the full 2027 agenda and confirm whether the AI/autonomy track covers o
 
 ## Maritime Reconnaissance and Surveillance Technology
 
-**Worth attending** · **2027-01-26 to 2027-01-27** · **conference** · **United Kingdom** · **Technical fit:** Medium | **Business fit:** High
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=2ea44f&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=d29922&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=2ea44f&style=flat-square)
+
+**2027-01-26 to 2027-01-27** · **conference** · **United Kingdom**
 
 Two-day London defence conference on maritime domain awareness, uncrewed systems, space-based ISR and critical subsea infrastructure protection, aimed at naval, government and industry leaders.
 
@@ -144,7 +150,9 @@ Download the brochure/full agenda and sponsor-exhibitor list to confirm dedicate
 
 ## 2027 Digital Policing Summit
 
-**Worth considering for sponsorship** · **2027-01-27** · **summit** · **United Kingdom** · **Technical fit:** Medium | **Business fit:** High
+![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=d29922&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=2ea44f&style=flat-square)
+
+**2027-01-27** · **summit** · **United Kingdom**
 
 Cityforum's 2027 Digital Policing Summit is a one-day London event on police reform, PoliceAI, and data foundations for modern policing. It targets senior UK policing, Home Office, NPCC and industry technology stakeholders.
 
@@ -190,7 +198,9 @@ Confirm whether an exhibitor/panelist package is still available and what panel 
 
 ## AI and digitalisation for defence: AVM Ola Fashade, Cyber and Specialist Operations Command
 
-**Worth attending** · **2027-01-28** · **market briefing** · **United Kingdom** · **Technical fit:** Medium | **Business fit:** High
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=2ea44f&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=d29922&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=2ea44f&style=flat-square)
+
+**2027-01-28** · **market briefing** · **United Kingdom**
 
 A techUK market briefing in which Air Vice-Marshal Ola Fashade, Director Strategy and Military Digitalisation within Cyber and Specialist Operations Command, will outline MOD AI adoption, Taskforce RAID and the practical challenges of scaling digital technologies across defence. The session is aimed at techUK members and is listed as hybrid.
 
@@ -236,7 +246,9 @@ Confirm whether the hybrid session includes an in-person venue and networking, a
 
 ## Dark Drones 2027
 
-**Worth attending** · **2027-01-28 to 2027-01-29** · **conference** · **Norway** · **Technical fit:** High | **Business fit:** High
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=2ea44f&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=2ea44f&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=2ea44f&style=flat-square)
+
+**2027-01-28 to 2027-01-29** · **conference** · **Norway**
 
 Dark Drones is a two-day Ocean Autonomy Cluster event in Trondheim on 28–29 January 2027 examining the challenges of operating and detecting drones in demanding conditions across air, sea and underwater domains. It combines a conference, workshop and live demonstration day.
 
@@ -282,7 +294,9 @@ Confirm whether Scaleout can secure an invitation and a demo slot or 1:1 with Sk
 
 ## EDA Annual Conference 2027
 
-**Possible** · **2027-01-28** · **policy conference** · **Belgium** · **Technical fit:** Low | **Business fit:** Medium
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=d29922&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=d29922&style=flat-square)
+
+**2027-01-28** · **policy conference** · **Belgium**
 
 Annual high-level conference of the European Defence Agency, held under the 2027 theme “Delivering European Defence Readiness 2030: Readiness – Cooperation – Innovation – Investment”. It convenes EU institutions, member-state ministers, NATO, Ukraine and defence-industry leaders.
 
@@ -328,7 +342,9 @@ Check the published 2027 agenda and b2match participant list for EDA innovation/
 
 ## Försvarsentreprenörsdagen 2027
 
-**Worth attending** · **2027-01-28** · **seminar** · **Sweden** · **Technical fit:** Low | **Business fit:** Medium
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=2ea44f&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=d29922&style=flat-square)
+
+**2027-01-28** · **seminar** · **Sweden**
 
 SOFF's one-day seminar in Stockholm for defence contractors, especially SMEs, focused on procurement, cooperation and export to Swedish defence authorities. The preliminary programme includes FMV, Armed Forces and export sessions plus company pitches.
 
@@ -374,7 +390,9 @@ Confirm whether a company pitch slot is available and whether FMV/M&I, Armed For
 
 ## Home Office Digital quarterly session
 
-**Possible** · **2027-01-29** · **panel discussion** · **United Kingdom** · **Technical fit:** Low | **Business fit:** Medium
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=d29922&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=d29922&style=flat-square)
+
+**2027-01-29** · **panel discussion** · **United Kingdom**
 
 A techUK panel discussion bringing technology companies together with Home Office Digital to set out the department's digital priorities and evolving supplier-innovation and market-engagement approach. It promises practical insight from recent innovation activity and AIM trials, plus Q&A and networking.
 
@@ -420,7 +438,9 @@ Confirm the agenda/speakers and whether Home Office Digital's AI or innovation o
 
 ## Navy Tech & Seabed Defence 2027
 
-**Worth considering for sponsorship** · **2027-02-02 to 2027-02-04** · **conference & exhibition** · **Sweden** · **Technical fit:** Medium | **Business fit:** High
+![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=d29922&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=2ea44f&style=flat-square)
+
+**2027-02-02 to 2027-02-04** · **conference & exhibition** · **Sweden**
 
 Navy Tech & Seabed Defence 2027 is a three-day naval technology conference and exhibition at the Swedish Exhibition & Congress Centre in Gothenburg, Sweden, adding a dedicated Seabed Defence stream on protecting undersea infrastructure and offshore assets. It targets military, government, industry and research audiences with streams on digital transformation, cyber resilience, uncrewed/autonomous systems and next-generation naval platforms.
 
@@ -466,7 +486,9 @@ Request the sales brochure to confirm sponsorship cost/deliverables and compare 
 
 ## Digitalisation and automation of the UK border
 
-**Possible** · **TBD** · **event** · **United Kingdom** · **Technical fit:** Medium | **Business fit:** Medium
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=d29922&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=d29922&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=d29922&style=flat-square)
+
+**TBD** · **event** · **United Kingdom**
 
 A techUK event bringing together the Director General of UK Border Force to present on how technology and automation are used to keep the country safe and the border secure.
 
