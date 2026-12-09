@@ -19,7 +19,7 @@ def main():
     ))
 
     lines = [
-        "# Scaleout Event Index\n",
+        "# Event Index\n",
         "| Verdict | Event | Dates | Location | Tech Fit | Biz Fit | Recheck | Next Step |",
         "| --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
