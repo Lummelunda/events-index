@@ -1,0 +1,54 @@
+name: Evaluate Event URL
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Event URL to scrape and evaluate"
+        required: true
+        type: string
+      force:
+        description: "Force re-evaluation even if page hasn't changed"
+        required: false
+        default: false
+        type: boolean
+      model:
+        description: "Venice model ID (optional)"
+        required: false
+        default: "deepseek-v4-1-flash-uncensored"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: pip install firecrawl-py openai
+
+      - name: Scrape, evaluate, and rebuild README
+        env:
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          VENICE_INFERENCE_KEY: ${{ secrets.VENICE_INFERENCE_KEY }}
+          VENICE_MODEL: ${{ inputs.model }}
+        run: |
+          if [ "${{ inputs.force }}" = "true" ]; then
+            python refresh.py "${{ inputs.url }}" --force
+          else
+            python refresh.py "${{ inputs.url }}"
+          fi
+
+      - name: Commit updated event and README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add events/ README.md
+          git diff --staged --quiet || git commit -m "Evaluate event: ${{ inputs.url }}"
+          git push
