@@ -1,0 +1,42 @@
+import json
+from pathlib import Path
+
+VERDICT_ORDER = {
+    "Worth attending": 1,
+    "Worth considering for sponsorship": 2,
+    "Possible": 3,
+    "Unassessed": 4,
+    "Pass for now": 5,
+}
+
+def main():
+    events_dir = Path("events")
+    records = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(events_dir.glob("*.json"))]
+
+    records.sort(key=lambda r: (
+        VERDICT_ORDER.get(r["attendance"].get("verdict"), 99),
+        r["metadata"].get("start") or "9999-99-99",
+    ))
+
+    lines = [
+        "# Scaleout Event Index\n",
+        "| Verdict | Event | Dates | Location | Tech Fit | Biz Fit | Recheck | Next Step |",
+        "| --- | --- | --- | --- | --- | --- | --- | --- |",
+    ]
+
+    for r in records:
+        m, a = r["metadata"], r["attendance"]
+        dates = f"{m.get('start') or '?'} to {m.get('end') or '?'}"
+        loc = ", ".join(x for x in [m.get("city"), m.get("country")] if x) or "TBD"
+        link = f"[{m.get('name') or 'Untitled'}]({m.get('url')})"
+        lines.append(
+            f"| **{a.get('verdict') or 'Unassessed'}** | {link} | {dates} | {loc} "
+            f"| {a.get('technical_fit') or '-'} | {a.get('business_fit') or '-'} "
+            f"| {a.get('recheck_after') or '-'} | {a.get('next_step_to_verify') or '-'} |"
+        )
+
+    Path("README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"Generated README.md with {len(records)} event(s).")
+
+if __name__ == "__main__":
+    main()
