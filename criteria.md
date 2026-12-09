@@ -37,6 +37,7 @@ Return valid JSON only in a code block, with exactly two top-level keys: `"metad
 - `business_fit_evidence`: 1–2 sentences naming the strongest buyer, deployment team, OEM, or integrator, how to reach them, what a conversation could explore, and a source URL.
 - `access`: Required pass, separate sign-up, deadline, fee, invitation, eligibility, or relevant livestream.
 - `verdict`: `Worth attending` | `Worth considering for sponsorship` | `Possible` | `Pass for now` | `Unassessed`.
+- Default to `Worth attending` when an event is relevant; only use `Worth considering for sponsorship` when there is confirmed evidence of high-value speaking/demo visibility or buyer density that justifies sponsorship spend (do not pick it merely because a site advertises a sponsorship brochure).
 - `next_step_to_verify`: The single edition-specific check most likely to change the verdict (or pre-commitment gap: target audience, cost cap, sponsorship deliverables).
 - `last_checked`: Today's date (`YYYY-MM-DD`).
 - `recheck_after`: Suggested date (`YYYY-MM-DD`) to re-check based on `next_step_to_verify`, or `null`.
