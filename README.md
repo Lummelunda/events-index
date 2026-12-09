@@ -10,7 +10,7 @@
 
 ### From Frontline to Growth Engine
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=d29922&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=d29922&style=flat-square)
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-01-14** · **Lithuania**
 
@@ -21,7 +21,7 @@ High-level policy and business conference on strategic dual-use investment, econ
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-01-14 · Vilnius, Lithuania · Type: conference · Exhibition: No · Mode: attend
+2027-01-14 · Vilnius, Lithuania · Type: conference · Exhibition: No
 
 #### Technical fit — Low
 
@@ -45,7 +45,7 @@ Registration via the event's Microsoft Forms link; B2B matchmaking interest dead
 
 ### International Armoured Vehicles 2027
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=2ea44f&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=d29922&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=2ea44f&style=flat-square)
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-01-19** · **United Kingdom**
 
@@ -56,7 +56,7 @@ Registration via the event's Microsoft Forms link; B2B matchmaking interest dead
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-01-19 to 2027-01-21 · Farnborough, United Kingdom · Type: conference & exhibition · Exhibition: Yes · Mode: attend
+2027-01-19 to 2027-01-21 · Farnborough, United Kingdom · Type: conference & exhibition · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -80,7 +80,7 @@ Industry 3-day pass £2,299 + 20% VAT if paid by 18 Dec 2026, rising to £2,599 
 
 ### Maritime Reconnaissance and Surveillance Technology
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=2ea44f&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=d29922&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=2ea44f&style=flat-square)
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-01-26** · **United Kingdom**
 
@@ -91,7 +91,7 @@ Two-day London defence conference on maritime domain awareness, uncrewed systems
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-01-26 to 2027-01-27 · London, United Kingdom · Type: conference · Exhibition: Yes · Mode: attend
+2027-01-26 to 2027-01-27 · London, United Kingdom · Type: conference · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -115,7 +115,7 @@ Paid registration required; industry rate £2,498 early-bird by 18 Dec 2026 (£2
 
 ### 2027 Digital Policing Summit
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=d29922&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=2ea44f&style=flat-square)
+![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-01-27** · **United Kingdom**
 
@@ -126,7 +126,7 @@ Cityforum's 2027 Digital Policing Summit is a one-day London event on police ref
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-01-27 · London, United Kingdom · Type: summit · Exhibition: Yes · Mode: sponsor/exhibit
+2027-01-27 · London, United Kingdom · Type: summit · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -150,7 +150,7 @@ Public-sector places are complimentary by email to Rachel Wilson; limited indust
 
 ### AI and digitalisation for defence: AVM Ola Fashade, Cyber and Specialist Operations Command
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=2ea44f&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=d29922&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=2ea44f&style=flat-square)
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-01-28** · **United Kingdom**
 
@@ -161,7 +161,7 @@ A techUK market briefing in which Air Vice-Marshal Ola Fashade, Director Strateg
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-01-28 · London, United Kingdom · Type: market briefing · Exhibition: No · Mode: attend
+2027-01-28 · London, United Kingdom · Type: market briefing · Exhibition: No
 
 #### Technical fit — Medium
 
@@ -185,7 +185,7 @@ techUK member-only booking; free; hybrid format; registration via techUK member 
 
 ### Dark Drones 2027
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=2ea44f&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=2ea44f&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=2ea44f&style=flat-square)
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-01-28** · **Norway**
 
@@ -196,7 +196,7 @@ Dark Drones is a two-day Ocean Autonomy Cluster event in Trondheim on 28–29 Ja
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-01-28 to 2027-01-29 · Trondheim, Norway · Type: conference · Exhibition: No · Mode: attend
+2027-01-28 to 2027-01-29 · Trondheim, Norway · Type: conference · Exhibition: No
 
 #### Technical fit — High
 
@@ -220,7 +220,7 @@ Registration required; event is open to Ocean Autonomy Cluster members/partners 
 
 ### EDA Annual Conference 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=d29922&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=d29922&style=flat-square)
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-01-28** · **Belgium**
 
@@ -231,7 +231,7 @@ Annual high-level conference of the European Defence Agency, held under the 2027
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-01-28 · Brussels, Belgium · Type: policy conference · Exhibition: No · Mode: attend
+2027-01-28 · Brussels, Belgium · Type: policy conference · Exhibition: No
 
 #### Technical fit — Low
 
@@ -255,7 +255,7 @@ Registration required via b2match; in-person places close 18 December 2026 at 18
 
 ### Försvarsentreprenörsdagen 2027
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=2ea44f&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=d29922&style=flat-square)
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-01-28** · **Sweden**
 
@@ -266,7 +266,7 @@ SOFF's one-day seminar in Stockholm for defence contractors, especially SMEs, fo
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-01-28 · Stockholm, Sweden · Type: seminar · Exhibition: No · Mode: attend
+2027-01-28 · Stockholm, Sweden · Type: seminar · Exhibition: No
 
 #### Technical fit — Low
 
@@ -290,7 +290,7 @@ Registration required via InvitePeople; SEK 1,700 excl. VAT for SOFF members, SE
 
 ### Home Office Digital quarterly session
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=d29922&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=d29922&style=flat-square)
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-01-29** · **United Kingdom**
 
@@ -301,7 +301,7 @@ A techUK panel discussion bringing technology companies together with Home Offic
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-01-29 · London, United Kingdom · Type: panel discussion · Exhibition: No · Mode: attend
+2027-01-29 · London, United Kingdom · Type: panel discussion · Exhibition: No
 
 #### Technical fit — Low
 
@@ -327,7 +327,7 @@ techUK member-only and free; booking is via techUK membership. Public-sector att
 
 ### Navy Tech & Seabed Defence 2027
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=d29922&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=2ea44f&style=flat-square)
+![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-02-02** · **Sweden**
 
@@ -338,7 +338,7 @@ Navy Tech & Seabed Defence 2027 is a three-day naval technology conference and e
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-02-02 to 2027-02-04 · Gothenburg, Sweden · Type: conference & exhibition · Exhibition: Yes · Mode: sponsor/exhibit
+2027-02-02 to 2027-02-04 · Gothenburg, Sweden · Type: conference & exhibition · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -364,7 +364,7 @@ Industry delegate pass £2,950 + VAT; free for full-time military, non-commercia
 
 ### Digitalisation and automation of the UK border
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=d29922&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=d29922&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=d29922&style=flat-square)
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **TBD** · **United Kingdom**
 
@@ -375,7 +375,7 @@ A techUK event bringing together the Director General of UK Border Force to pres
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-TBD · United Kingdom · Type: event · Exhibition: Unknown · Mode: attend
+TBD · United Kingdom · Type: event · Exhibition: Unknown
 
 #### Technical fit — Medium
 
