@@ -1,0 +1,53 @@
+name: Batch Refresh Events
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Max events to process in this run"
+        required: false
+        default: "10"
+        type: string
+      force:
+        description: "Force re-evaluate even if not due or unchanged"
+        required: false
+        default: false
+        type: boolean
+  schedule:
+    - cron: "17 6 * * 1" # Every Monday at 06:17 UTC
+
+permissions:
+  contents: write
+
+jobs:
+  batch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Install dependencies
+        run: pip install firecrawl-py openai
+
+      - name: Run batch refresh
+        env:
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          VENICE_INFERENCE_KEY: ${{ secrets.VENICE_INFERENCE_KEY }}
+        run: |
+          LIMIT="${{ inputs.limit || '10' }}"
+          if [ "${{ inputs.force }}" = "true" ]; then
+            python refresh.py --batch urls.txt --limit "$LIMIT" --force
+          else
+            python refresh.py --batch urls.txt --limit "$LIMIT"
+          fi
+
+      - name: Commit updated events and README
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add events/ README.md
+          git diff --cached --quiet || git commit -m "Batch refresh events"
+          git push
