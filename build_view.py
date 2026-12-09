@@ -5,16 +5,16 @@ from pathlib import Path
 from urllib.parse import urlencode
 
 VERDICT_COLOR = {
-    "Worth attending": "2ea44f",
+    "Worth attending": "1a7f37",
     "Worth considering for sponsorship": "0969da",
-    "Possible": "d29922",
-    "Unassessed": "6e7781",
+    "Possible": "9a6700",
+    "Unassessed": "57606a",
     "Pass for now": "cf222e",
 }
 
 FIT_COLOR = {
-    "high": "2ea44f",
-    "medium": "d29922",
+    "high": "1a7f37",
+    "medium": "9a6700",
     "low": "cf222e",
 }
 
@@ -130,15 +130,14 @@ def main():
             biz_label = (biz_raw or "Unassessed").capitalize()
 
             badges = " ".join([
-                shield("Verdict", verdict, VERDICT_COLOR.get(verdict, "6e7781")),
-                shield("Tech", tech_label, FIT_COLOR.get((tech_raw or "").lower(), "6e7781")),
-                shield("Biz", biz_label, FIT_COLOR.get((biz_raw or "").lower(), "6e7781")),
+                shield("Verdict", verdict, VERDICT_COLOR.get(verdict, "57606a")),
+                shield("Tech", tech_label, FIT_COLOR.get((tech_raw or "").lower(), "57606a")),
+                shield("Biz", biz_label, FIT_COLOR.get((biz_raw or "").lower(), "57606a")),
             ])
 
             meta_line = (
                 f"{full_dates} · {loc} · Type: {event_type} "
-                f"· Exhibition: {format_expo(m.get('has_expo'))} "
-                f"· Mode: {a.get('participation_mode') or '-'}"
+                f"· Exhibition: {format_expo(m.get('has_expo'))}"
             )
             next_step = linkify(a.get("next_step_to_verify"))
 
