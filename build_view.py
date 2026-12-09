@@ -1,11 +1,31 @@
 import json
 from pathlib import Path
+from urllib.parse import urlencode
+
+VERDICT_COLOR = {
+    "Worth attending": "2ea44f",
+    "Worth considering for sponsorship": "0969da",
+    "Possible": "d29922",
+    "Unassessed": "6e7781",
+    "Pass for now": "cf222e",
+}
+
+FIT_COLOR = {
+    "high": "2ea44f",
+    "medium": "d29922",
+    "low": "cf222e",
+}
 
 FIT_BADGE = {
     "high": "🟢 High",
     "medium": "🟡 Medium",
     "low": "🔴 Low",
 }
+
+
+def shield(label: str, message: str, color: str, style: str = "flat-square") -> str:
+    params = urlencode({"label": label, "message": message, "color": color, "style": style})
+    return f"![{label}: {message}](https://img.shields.io/static/v1?{params})"
 
 
 def format_fit(value: str | None) -> str:
@@ -64,9 +84,16 @@ def main():
         tech_label = (tech_raw or "Unassessed").capitalize()
         biz_label = (biz_raw or "Unassessed").capitalize()
 
+        badges = " ".join([
+            shield("Verdict", verdict, VERDICT_COLOR.get(verdict, "6e7781")),
+            shield("Tech", tech_label, FIT_COLOR.get((tech_raw or "").lower(), "6e7781")),
+            shield("Biz", biz_label, FIT_COLOR.get((biz_raw or "").lower(), "6e7781")),
+        ])
+
         lines.extend([
             f"## {name}\n",
-            f"**{verdict}** · **{dates}** · **{event_type}** · **{country}** · **Technical fit:** {tech_label} | **Business fit:** {biz_label}\n",
+            f"{badges}\n",
+            f"**{dates}** · **{event_type}** · **{country}**\n",
             f"{m.get('description') or '-'}\n",
             f"[Event website]({url})\n",
             "<details>",
