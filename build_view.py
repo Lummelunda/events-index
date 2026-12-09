@@ -10,6 +10,16 @@ VERDICT_ORDER = {
 }
 
 
+def format_dates(start: str | None, end: str | None) -> str:
+    if not start and not end:
+        return "TBD"
+    if not end or start == end:
+        return start or end
+    if start and end and start[:7] == end[:7]:
+        return f"{start}–{end[8:]}"
+    return f"{start or '?'} – {end or '?'}"
+
+
 def main():
     events_dir = Path("events")
     items = []
@@ -25,19 +35,19 @@ def main():
 
     lines = [
         "# Scaleout Event Index\n",
-        "| Verdict | Event | Dates | Location | Tech Fit | Biz Fit | Recheck | Next Step |",
-        "| --- | --- | --- | --- | --- | --- | --- | --- |",
+        "| Verdict | Event | Dates | Location | Fit (T/B) | Recheck |",
+        "| --- | --- | --- | --- | --- | --- |",
     ]
 
     for _, r in items:
         m, a = r["metadata"], r["attendance"]
-        dates = f"{m.get('start') or '?'} to {m.get('end') or '?'}"
+        dates = format_dates(m.get("start"), m.get("end"))
         loc = ", ".join(x for x in [m.get("city"), m.get("country")] if x) or "TBD"
         link = f"[{m.get('name') or 'Untitled'}]({m.get('url')})"
+        fit = f"{a.get('technical_fit') or '-'} / {a.get('business_fit') or '-'}"
         lines.append(
             f"| **{a.get('verdict') or 'Unassessed'}** | {link} | {dates} | {loc} "
-            f"| {a.get('technical_fit') or '-'} | {a.get('business_fit') or '-'} "
-            f"| {a.get('recheck_after') or '-'} | {a.get('next_step_to_verify') or '-'} |"
+            f"| {fit} | {a.get('recheck_after') or '-'} |"
         )
 
     lines.append("\n## Event Details\n")
@@ -45,7 +55,7 @@ def main():
         m, a = r["metadata"], r["attendance"]
         name = m.get("name") or "Untitled"
         verdict = a.get("verdict") or "Unassessed"
-        dates = f"{m.get('start') or '?'} to {m.get('end') or '?'}"
+        dates = format_dates(m.get("start"), m.get("end"))
         loc = ", ".join(x for x in [m.get("city"), m.get("country")] if x) or "TBD"
 
         lines.extend([
