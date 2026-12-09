@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://navyleaders.com/navy-tech-seabed-defence/",
+    "name": "Navy Tech & Seabed Defence 2027",
+    "start": "2027-02-02",
+    "end": "2027-02-04",
+    "description": "Navy Tech & Seabed Defence 2027 is a three-day naval technology conference and exhibition in Gothenburg, Sweden, now incorporating a dedicated Seabed Defence programme on protecting undersea infrastructure and offshore assets. It brings together senior military leaders, programme managers, engineers, scientists and industry across digital integration, uncrewed systems and subsea security.",
+    "country": "Sweden",
+    "city": "Gothenburg",
+    "domain_tags": "naval defence, seabed defence, subsea infrastructure, uncrewed systems, autonomous systems, maritime technology, cyber resilience",
+    "type": "conference & exhibition",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://navyleaders.com/navy-tech-seabed-defence/",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The dedicated Seabed Defence programme covers protecting critical undersea infrastructure and offshore assets, with agenda themes including uncrewed/autonomous systems and digital integration; speakers include TenneT's Subsea O&M manager and Swedish Defence Research's hydroacoustics head. Source: https://navyleaders.com/navy-tech-seabed-defence/",
+    "business_fit": "high",
+    "business_fit_evidence": "Lead partners BAE Systems and Teledyne Marine, plus speakers from TenneT, Elia Group, NATO and navies, put OEMs, integrators and asset owners in one venue; the exhibition floor and networking are the route to explore edge AI for subsea inspection and multi-site model ops. Source: https://navyleaders.com/navy-tech-seabed-defence/",
+    "access": "Registration required via attend page; exhibition/sponsorship via sales brochure. No deadline or fee listed.",
+    "verdict": "Worth attending",
+    "next_step_to_verify": "Check the published 2027 agenda for concrete edge AI, autonomy and subsea data sessions, and confirm attendee mix and attendance cost before committing.",
+    "last_checked": "2026-12-09",
+    "recheck_after": "2027-01-05"
+  }
+}
