@@ -4,7 +4,6 @@ import os
 import re
 import subprocess
 import sys
-import time
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -33,10 +32,24 @@ def slugify(url: str) -> str:
     return slug[:80] or "event"
 
 
-def extract_json(text: str) -> dict:
-    match = re.search(r"```(?:json)?\s*(\{.*\})\s*```", text, re.DOTALL)
-    raw = match.group(1) if match else text.strip()
-    return json.loads(raw)
+def extract_json(text: str | None) -> dict:
+    if not text:
+        raise ValueError("Model returned empty content.")
+    # Remove any <think>...</think> blocks if present
+    cleaned = re.sub(r"<think>.*?</think>", "", text, flags=re.DOTALL).strip()
+    # Extract from fenced code block if present
+    match = re.search(r"```(?:json)?\s*(\{.*\})\s*```", cleaned, re.DOTALL)
+    if match:
+        raw = match.group(1)
+    else:
+        # Fallback: slice from first '{' to last '}'
+        start, end = cleaned.find("{"), cleaned.rfind("}")
+        raw = cleaned[start : end + 1] if start != -1 and end != -1 else cleaned
+    try:
+        return json.loads(raw)
+    except json.JSONDecodeError:
+        print("RAW MODEL RESPONSE:\n", text[:2000])
+        raise
 
 
 def evaluate_event(url: str, markdown: str, existing: dict | None) -> dict:
@@ -52,6 +65,13 @@ def evaluate_event(url: str, markdown: str, existing: dict | None) -> dict:
     resp = llm.chat.completions.create(
         model=VENICE_MODEL,
         temperature=0.1,
+        response_format={"type": "json_object"},
+        extra_body={
+            "venice_parameters": {
+                "include_venice_system_prompt": False,
+                "strip_thinking_response": True,
+            }
+        },
         messages=[
             {"role": "system", "content": CRITERIA},
             {"role": "user", "content": user_msg},
