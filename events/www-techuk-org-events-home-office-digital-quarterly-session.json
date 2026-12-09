@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://www.techuk.org/events/home-office-digital-quarterly-session",
+    "name": "Home Office Digital quarterly session",
+    "start": "2027-01-29",
+    "end": "2027-01-29",
+    "description": "A techUK panel discussion bringing technology companies together with Home Office Digital to set out the department's digital priorities and evolving supplier-innovation and market-engagement approach. It promises practical insight from recent innovation activity and AIM trials, plus Q&A and networking.",
+    "country": "United Kingdom",
+    "city": "London",
+    "domain_tags": "government digital, public sector, supplier engagement, AI trials, digital transformation",
+    "type": "panel discussion",
+    "has_expo": false
+  },
+  "attendance": {
+    "url": "https://www.techuk.org/events/home-office-digital-quarterly-session",
+    "participation_mode": "attend",
+    "technical_fit": "low",
+    "technical_fit_evidence": "The agenda and speakers are still to be confirmed; the strongest technical hook is the promised practical insight from recent innovation activity and AIM trials, framed around Home Office digital priorities and supplier innovation rather than edge, offline or federated AI. Source: https://www.techuk.org/events/home-office-digital-quarterly-session",
+    "business_fit": "medium",
+    "business_fit_evidence": "Home Office Digital is explicitly convening technology companies of all sizes for an open conversation on challenges, ideas and partnerships, with Q&A and networking; this gives a route to Home Office digital/innovation leads to discuss edge AI for border, immigration or police operations and how to partner via techUK. Source: https://www.techuk.org/events/home-office-digital-quarterly-session",
+    "access": "techUK member-only and free; booking is via techUK membership. Public-sector attendees can request an access code. Agenda and speakers are TBC.",
+    "verdict": "Possible",
+    "next_step_to_verify": "Confirm the agenda/speakers and whether Home Office Digital's AI or innovation owners, rather than only policy/comms staff, will attend; also confirm techUK member booking eligibility and any cost cap.",
+    "last_checked": "2026-12-09",
+    "recheck_after": "2027-01-08"
+  }
+}

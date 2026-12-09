@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://www.techuk.org/events/ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-and-specialist-operations-command",
+    "name": "AI and digitalisation for defence: AVM Ola Fashade, Cyber and Specialist Operations Command",
+    "start": "2027-01-28",
+    "end": "2027-01-28",
+    "description": "A techUK market briefing in which Air Vice-Marshal Ola Fashade, Director Strategy and Military Digitalisation within Cyber and Specialist Operations Command, will outline MOD AI adoption, Taskforce RAID and the practical challenges of scaling digital technologies across defence. The session is aimed at techUK members and is listed as hybrid.",
+    "country": "United Kingdom",
+    "city": "London",
+    "domain_tags": "defence, AI adoption, digitalisation, edge AI, military networks, MOD, Taskforce RAID, industry briefing",
+    "type": "market briefing",
+    "has_expo": false
+  },
+  "attendance": {
+    "url": "https://www.techuk.org/events/ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-and-specialist-operations-command",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The briefing covers MOD's evolving approach to AI adoption and the practical challenges of scaling these technologies across Frontline Commands and core defence networks, with Taskforce RAID intended to accelerate AI adoption on the frontline and across networks (https://www.techuk.org/events/ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-and-specialist-operations-command). This maps to Scaleout Edge's distributed inference, model assurance and multi-site deployment interests, though the session appears strategic rather than a technical deep dive.",
+    "business_fit": "high",
+    "business_fit_evidence": "The speaker is the MOD Director Strategy and Military Digitalisation in Cyber and Specialist Operations Command, briefing techUK members on opportunities for industry partners to support the department's digitalisation agenda (https://www.techuk.org/events/ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-and-specialist-operations-command). A conversation could explore Taskforce RAID delivery routes, scaling AI across constrained frontline sites, and routes via defence primes/integrators.",
+    "access": "techUK member-only booking; free; hybrid format; registration via techUK member booking. Exact venue and any booking deadline are not stated on the page.",
+    "verdict": "Worth attending",
+    "next_step_to_verify": "Confirm whether the hybrid session includes an in-person venue and networking, and whether non-members can attend via a member host or whether techUK membership is required.",
+    "last_checked": "2026-12-09",
+    "recheck_after": "2027-01-14"
+  }
+}

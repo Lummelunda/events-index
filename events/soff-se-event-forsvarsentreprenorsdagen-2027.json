@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://soff.se/event/forsvarsentreprenorsdagen-2027/",
+    "name": "Försvarsentreprenörsdagen 2027",
+    "start": "2027-01-28",
+    "end": "2027-01-28",
+    "description": "SOFF's one-day seminar in Stockholm for defence contractors, especially SMEs, focused on procurement, cooperation and export to Swedish defence authorities. The preliminary programme includes FMV, Armed Forces and export sessions plus company pitches.",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "domain_tags": "defence, procurement, SME, export, innovation, security",
+    "type": "seminar",
+    "has_expo": false
+  },
+  "attendance": {
+    "url": "https://soff.se/event/forsvarsentreprenorsdagen-2027/",
+    "participation_mode": "attend",
+    "technical_fit": "low",
+    "technical_fit_evidence": "The programme is dominated by procurement/market sessions—e.g. FMV's 'Vad kommer faktiskt att upphandlas?' and 'Från projekt till beställning'—with only generic 'Företagspitchar' for technology, so there is no dedicated edge-AI/federated-learning track (https://soff.se/app/uploads/2026/12/FED-2027.pdf).",
+    "business_fit": "medium",
+    "business_fit_evidence": "FMV's market/procurement sessions and the closing mingel put defence buyers and SMEs in one room; last year drew 150 representatives from nearly 100 SMEs, and registration/pitch interest is the route to reach them (https://soff.se/event/forsvarsentreprenorsdagen-2027/). A conversation could test demand for edge AI and model assurance in uncrewed systems, remote inspection and multi-site defence deployments.",
+    "access": "Registration required via InvitePeople; SEK 1,700 excl. VAT for SOFF members, SEK 3,400 excl. VAT for other companies; open to non-members; pitch interest indicated during registration, details to follow; no registration deadline listed.",
+    "verdict": "Worth attending",
+    "next_step_to_verify": "Confirm whether a company pitch slot is available and whether FMV/M&I, Armed Forces or prime integrators will attend; otherwise the value is mainly general market insight.",
+    "last_checked": "2026-12-09",
+    "recheck_after": "2027-01-08"
+  }
+}

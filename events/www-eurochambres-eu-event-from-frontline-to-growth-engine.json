@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://www.eurochambres.eu/event/from-frontline-to-growth-engine/",
+    "name": "From Frontline to Growth Engine",
+    "start": "2027-01-14",
+    "end": "2027-01-14",
+    "description": "High-level policy and business conference on strategic dual-use investment, economic resilience and security, with dedicated B2B matchmaking for dual-use sectors. It is held in Vilnius during the start of Lithuania's 2027 EU Council Presidency.",
+    "country": "Lithuania",
+    "city": "Vilnius",
+    "domain_tags": "dual-use, defence, space, security, competitiveness, EU policy, B2B matchmaking",
+    "type": "conference",
+    "has_expo": false
+  },
+  "attendance": {
+    "url": "https://www.eurochambres.eu/event/from-frontline-to-growth-engine/",
+    "participation_mode": "attend",
+    "technical_fit": "low",
+    "technical_fit_evidence": "The published programme is a high-level policy/business conference with no technical track or exhibitor list; the dual-use security/competitiveness theme and the confirmed EU Commissioner for Defence and Space speaker are relevant to edge AI in defence, space and border/uncrewed systems (https://www.eurochambres.eu/event/from-frontline-to-growth-engine/).",
+    "business_fit": "medium",
+    "business_fit_evidence": "Dedicated B2B matchmaking targets dual-use sectors and sits alongside a high-level event with the Lithuanian Prime Minister and EU Commissioner for Defence and Space, giving access to policymakers and business leaders; register interest by 16 December, with chamber confirmation and a fee for selected companies (https://www.eurochambres.eu/event/from-frontline-to-growth-engine/). A conversation could explore edge AI for border monitoring, uncrewed systems and space ground-segment work with Lithuanian/EU dual-use integrators.",
+    "access": "Registration via the event's Microsoft Forms link; B2B matchmaking interest deadline is 16 December; B2B participation is subject to confirmation by national chambers and a fee applies to selected companies.",
+    "verdict": "Possible",
+    "next_step_to_verify": "Confirm the B2B matchmaking participant profile (defence/space primes, uncrewed-systems or border-security integrators) and the fee before committing; if the attendee mix is only policy/general business, downgrade.",
+    "last_checked": "2026-12-09",
+    "recheck_after": "2026-12-15"
+  }
+}

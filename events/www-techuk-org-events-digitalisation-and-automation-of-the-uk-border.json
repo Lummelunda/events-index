@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://www.techuk.org/events/digitalisation-and-automation-of-the-uk-border",
+    "name": "Digitalisation and automation of the UK border",
+    "start": null,
+    "end": null,
+    "description": "A techUK event bringing together the Director General of UK Border Force to present on how technology and automation are used to keep the country safe and the border secure.",
+    "country": "United Kingdom",
+    "city": null,
+    "domain_tags": "border security, digitalisation, automation, public sector technology, government IT",
+    "type": "event",
+    "has_expo": null
+  },
+  "attendance": {
+    "url": "https://www.techuk.org/events/digitalisation-and-automation-of-the-uk-border",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The event centres on Border Force's use of technology and automation for border security, with the Director General presenting; this is relevant to operational AI and distributed systems but the public page gives no session-level detail on edge inference, model ops, or multi-site deployment. Source: https://www.techuk.org/events/digitalisation-and-automation-of-the-uk-border",
+    "business_fit": "medium",
+    "business_fit_evidence": "The confirmed speaker is the Director General of UK Border Force, giving direct access to a senior government owner of border technology and automation; a conversation could explore operational AI assurance, local inference at ports, and integration routes. Source: https://www.techuk.org/events/digitalisation-and-automation-of-the-uk-border",
+    "access": "Free techUK website account required to book; the page shows a sign-up/book route but no confirmed date, venue, or member/non-member ticket terms.",
+    "verdict": "Possible",
+    "next_step_to_verify": "Confirm the exact date, venue/format, and whether the session covers operational AI deployment or is a policy-level keynote.",
+    "last_checked": "2026-12-09",
+    "recheck_after": "2026-12-16"
+  }
+}
