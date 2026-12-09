@@ -1,4 +1,5 @@
 import json
+import re
 from pathlib import Path
 from urllib.parse import urlencode
 
@@ -16,22 +17,10 @@ FIT_COLOR = {
     "low": "cf222e",
 }
 
-FIT_BADGE = {
-    "high": "🟢 High",
-    "medium": "🟡 Medium",
-    "low": "🔴 Low",
-}
-
 
 def shield(label: str, message: str, color: str, style: str = "flat-square") -> str:
     params = urlencode({"label": label, "message": message, "color": color, "style": style})
     return f"![{label}: {message}](https://img.shields.io/static/v1?{params})"
-
-
-def format_fit(value: str | None) -> str:
-    if not value:
-        return "⚪ Unassessed"
-    return FIT_BADGE.get(value.lower(), value.capitalize())
 
 
 def format_dates(start: str | None, end: str | None) -> str:
@@ -48,6 +37,29 @@ def format_expo(value: object) -> str:
     if value is False:
         return "No"
     return "Unknown"
+
+
+def linkify(text: str | None) -> str:
+    if not text:
+        return "-"
+    counter = 0
+
+    def repl(match: re.Match) -> str:
+        nonlocal counter
+        if match.group("md"):
+            return match.group("md")
+        url = match.group("url")
+        trailing = ""
+        while url and url[-1] in ".,;:!?)":
+            if url[-1] == ")" and url.count("(") >= url.count(")"):
+                break
+            trailing = url[-1] + trailing
+            url = url[:-1]
+        counter += 1
+        return f"[{counter}]({url}){trailing}"
+
+    pattern = r"(?P<md>\[[^\]]+\]\(https?://[^\s)]+\))|(?P<url>https?://[^\s<>]+)"
+    return re.sub(pattern, repl, text)
 
 
 def main():
@@ -75,10 +87,11 @@ def main():
         name = m.get("name") or "Untitled"
         url = m.get("url") or "#"
         verdict = a.get("verdict") or "Unassessed"
-        dates = format_dates(m.get("start"), m.get("end"))
-        event_type = m.get("type") or "Event"
+        start_only = m.get("start") or "TBD"
+        full_dates = format_dates(m.get("start"), m.get("end"))
+        event_type = m.get("type") or "-"
         country = m.get("country") or "TBD"
-        city = m.get("city") or "TBD"
+        loc = ", ".join(x for x in [m.get("city"), m.get("country")] if x) or "TBD"
         tech_raw = a.get("technical_fit")
         biz_raw = a.get("business_fit")
         tech_label = (tech_raw or "Unassessed").capitalize()
@@ -93,36 +106,27 @@ def main():
         lines.extend([
             f"## {name}\n",
             f"{badges}\n",
-            f"**{dates}** · **{event_type}** · **{country}**\n",
-            f"{m.get('description') or '-'}\n",
+            f"**{start_only}** · **{country}**\n",
+            f"{linkify(m.get('description'))}\n",
             f"[Event website]({url})\n",
             "<details>",
             "<summary><strong>Full event details &amp; attendance assessment</strong></summary>\n",
-            "### Event details\n",
-            "| Field | Value |",
-            "| --- | --- |",
-            f"| Verdict | {verdict} |",
-            f"| Start | {m.get('start') or 'TBD'} |",
-            f"| End | {m.get('end') or 'TBD'} |",
-            f"| Country | {country} |",
-            f"| City | {city} |",
-            f"| Type | {event_type} |",
-            f"| Exhibition | {format_expo(m.get('has_expo'))} |",
-            f"| Participation mode | {a.get('participation_mode') or '-'} |\n",
-            f"### Technical fit — {format_fit(tech_raw)}\n",
-            f"{a.get('technical_fit_evidence') or '-'}\n",
-            f"### Business fit — {format_fit(biz_raw)}\n",
-            f"{a.get('business_fit_evidence') or '-'}\n",
+            f"**Dates:** {full_dates} · **Location:** {loc}  ",
+            f"**Type:** {event_type} · **Exhibition:** {format_expo(m.get('has_expo'))} · **Mode:** {a.get('participation_mode') or '-'}\n",
+            f"### Technical fit — {tech_label}\n",
+            f"{linkify(a.get('technical_fit_evidence'))}\n",
+            f"### Business fit — {biz_label}\n",
+            f"{linkify(a.get('business_fit_evidence'))}\n",
             "### Access\n",
-            f"{a.get('access') or '-'}\n",
+            f"{linkify(a.get('access'))}\n",
             "### Next step to verify\n",
-            f"{a.get('next_step_to_verify') or '-'}\n",
+            f"{linkify(a.get('next_step_to_verify'))}\n",
             "</details>\n",
             f"<sub>Last checked: {a.get('last_checked') or '-'} · Recheck after: {a.get('recheck_after') or '-'} · [JSON](events/{filename})</sub>\n",
             "---\n",
         ])
 
-    Path("README.md").write_text("\n".join(lines), encoding="utf-8")
+    Path("README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"Generated README.md with {len(items)} event(s).")
 
 
