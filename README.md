@@ -1,23 +1,23 @@
 # Scaleout Event Index
 
-| Verdict | Event | Dates | Location | Tech Fit | Biz Fit | Recheck | Next Step |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| **Worth attending** | [International Armoured Vehicles 2027](https://www.defenceiq.com/events-internationalarmouredvehicles) | 2027-01-19 to 2027-01-21 | Farnborough, United Kingdom | medium | high | 2026-12-16 | Download the full 2027 agenda and confirm whether the AI/autonomy track covers on-vehicle edge inference and model assurance, and obtain the sponsorship/SME rate; if the AI content is generic autonomy only, downgrade to Possible. |
-| **Worth attending** | [Maritime Reconnaissance and Surveillance Technology](https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance) | 2027-01-26 to 2027-01-27 | London, United Kingdom | medium | high | 2026-12-17 | Download the brochure/full agenda and sponsor-exhibitor list to confirm dedicated AI-enabled ISR or uncrewed-systems content and which RN/MoD or NATO programme leads attend; book before the 18 Dec 2026 early-bird deadline if confirmed. |
-| **Worth attending** | [Dark Drones 2027](https://oceanautonomy.no/dark-drones) | 2027-01-28 to 2027-01-29 | Trondheim, Norway | high | high | 2027-01-05 | Confirm whether Scaleout can secure an invitation and a demo slot or 1:1 with Skarv/Water Linked/SINTEF Ocean; confirm any fee. |
-| **Worth attending** | [Försvarsentreprenörsdagen 2027](https://soff.se/event/forsvarsentreprenorsdagen-2027/) | 2027-01-28 to 2027-01-28 | Stockholm, Sweden | low | medium | 2027-01-08 | Confirm whether a company pitch slot is available and whether FMV/M&I, Armed Forces or prime integrators will attend; otherwise the value is mainly general market insight. |
-| **Worth attending** | [AI and digitalisation for defence: AVM Ola Fashade, Cyber and Specialist Operations Command](https://www.techuk.org/events/ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-and-specialist-operations-command) | 2027-01-28 to 2027-01-28 | London, United Kingdom | medium | high | 2027-01-14 | Confirm whether the hybrid session includes an in-person venue and networking, and whether non-members can attend via a member host or whether techUK membership is required. |
-| **Worth considering for sponsorship** | [2027 Digital Policing Summit](https://www.cityforum.co.uk/event/2027-digital-policing-summit/) | 2027-01-27 to 2027-01-27 | London, United Kingdom | medium | high | 2027-01-06 | Confirm whether an exhibitor/panelist package is still available and what panel or demo slot is guaranteed, plus the industry ticket price, before committing. |
-| **Worth considering for sponsorship** | [Navy Tech & Seabed Defence 2027](https://navyleaders.com/navy-tech-seabed-defence/) | 2027-02-02 to 2027-02-04 | Gothenburg, Sweden | medium | high | 2027-01-05 | Request the sales brochure to confirm sponsorship cost/deliverables and compare against the £2,950 delegate pass, and check the full 2027 agenda for at least one Seabed Defence session on onboard autonomy, edge AI or subsea data. |
-| **Possible** | [From Frontline to Growth Engine](https://www.eurochambres.eu/event/from-frontline-to-growth-engine/) | 2027-01-14 to 2027-01-14 | Vilnius, Lithuania | low | medium | 2026-12-15 | Confirm the B2B matchmaking participant profile (defence/space primes, uncrewed-systems or border-security integrators) and the fee before committing; if the attendee mix is only policy/general business, downgrade. |
-| **Possible** | [EDA Annual Conference 2027](https://www.eda.europa.eu/news-and-events/events/2027/01/28/default-calendar/eda-annual-conference) | 2027-01-28 to 2027-01-28 | Brussels, Belgium | low | medium | 2026-12-15 | Check the published 2027 agenda and b2match participant list for EDA innovation/capability sessions and edge-AI, uncrewed or space buyers before the 18 December 2026 in-person registration deadline. |
-| **Possible** | [Home Office Digital quarterly session](https://www.techuk.org/events/home-office-digital-quarterly-session) | 2027-01-29 to 2027-01-29 | London, United Kingdom | low | medium | 2027-01-08 | Confirm the agenda/speakers and whether Home Office Digital's AI or innovation owners, rather than only policy/comms staff, will attend; also confirm techUK member booking eligibility and any cost cap. |
-| **Possible** | [Digitalisation and automation of the UK border](https://www.techuk.org/events/digitalisation-and-automation-of-the-uk-border) | ? to ? | United Kingdom | medium | medium | 2026-12-16 | Confirm the exact date, venue/format, and whether the session covers operational AI deployment or is a policy-level keynote. |
+| Verdict | Event | Dates | Location | Fit (T/B) | Recheck |
+| --- | --- | --- | --- | --- | --- |
+| **Worth attending** | [International Armoured Vehicles 2027](https://www.defenceiq.com/events-internationalarmouredvehicles) | 2027-01-19–21 | Farnborough, United Kingdom | medium / high | 2026-12-16 |
+| **Worth attending** | [Maritime Reconnaissance and Surveillance Technology](https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance) | 2027-01-26–27 | London, United Kingdom | medium / high | 2026-12-17 |
+| **Worth attending** | [Dark Drones 2027](https://oceanautonomy.no/dark-drones) | 2027-01-28–29 | Trondheim, Norway | high / high | 2027-01-05 |
+| **Worth attending** | [Försvarsentreprenörsdagen 2027](https://soff.se/event/forsvarsentreprenorsdagen-2027/) | 2027-01-28 | Stockholm, Sweden | low / medium | 2027-01-08 |
+| **Worth attending** | [AI and digitalisation for defence: AVM Ola Fashade, Cyber and Specialist Operations Command](https://www.techuk.org/events/ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-and-specialist-operations-command) | 2027-01-28 | London, United Kingdom | medium / high | 2027-01-14 |
+| **Worth considering for sponsorship** | [2027 Digital Policing Summit](https://www.cityforum.co.uk/event/2027-digital-policing-summit/) | 2027-01-27 | London, United Kingdom | medium / high | 2027-01-06 |
+| **Worth considering for sponsorship** | [Navy Tech & Seabed Defence 2027](https://navyleaders.com/navy-tech-seabed-defence/) | 2027-02-02–04 | Gothenburg, Sweden | medium / high | 2027-01-05 |
+| **Possible** | [From Frontline to Growth Engine](https://www.eurochambres.eu/event/from-frontline-to-growth-engine/) | 2027-01-14 | Vilnius, Lithuania | low / medium | 2026-12-15 |
+| **Possible** | [EDA Annual Conference 2027](https://www.eda.europa.eu/news-and-events/events/2027/01/28/default-calendar/eda-annual-conference) | 2027-01-28 | Brussels, Belgium | low / medium | 2026-12-15 |
+| **Possible** | [Home Office Digital quarterly session](https://www.techuk.org/events/home-office-digital-quarterly-session) | 2027-01-29 | London, United Kingdom | low / medium | 2027-01-08 |
+| **Possible** | [Digitalisation and automation of the UK border](https://www.techuk.org/events/digitalisation-and-automation-of-the-uk-border) | TBD | United Kingdom | medium / medium | 2026-12-16 |
 
 ## Event Details
 
 <details>
-<summary><strong>Worth attending</strong> — International Armoured Vehicles 2027 (2027-01-19 to 2027-01-21, Farnborough, United Kingdom)</summary>
+<summary><strong>Worth attending</strong> — International Armoured Vehicles 2027 (2027-01-19–21, Farnborough, United Kingdom)</summary>
 
 - **Description:** 27th annual International Armoured Vehicles conference and exhibition, run in partnership with the British Army, covering armoured vehicle capability, fleet modernisation, AI/autonomy and procurement. Held at Farnborough International Exhibition Centre, UK.
 - **Mode:** `attend` | **Type:** `conference & exhibition` | **Expo:** `True`
@@ -30,7 +30,7 @@
 </details>
 
 <details>
-<summary><strong>Worth attending</strong> — Maritime Reconnaissance and Surveillance Technology (2027-01-26 to 2027-01-27, London, United Kingdom)</summary>
+<summary><strong>Worth attending</strong> — Maritime Reconnaissance and Surveillance Technology (2027-01-26–27, London, United Kingdom)</summary>
 
 - **Description:** Two-day London defence conference on maritime domain awareness, uncrewed systems, space-based ISR and critical subsea infrastructure protection, aimed at naval, government and industry leaders.
 - **Mode:** `attend` | **Type:** `conference` | **Expo:** `True`
@@ -43,7 +43,7 @@
 </details>
 
 <details>
-<summary><strong>Worth attending</strong> — Dark Drones 2027 (2027-01-28 to 2027-01-29, Trondheim, Norway)</summary>
+<summary><strong>Worth attending</strong> — Dark Drones 2027 (2027-01-28–29, Trondheim, Norway)</summary>
 
 - **Description:** Dark Drones is a two-day Ocean Autonomy Cluster event in Trondheim on 28–29 January 2027 examining the challenges of operating and detecting drones in demanding conditions across air, sea and underwater domains. It combines a conference, workshop and live demonstration day.
 - **Mode:** `attend` | **Type:** `conference` | **Expo:** `False`
@@ -56,7 +56,7 @@
 </details>
 
 <details>
-<summary><strong>Worth attending</strong> — Försvarsentreprenörsdagen 2027 (2027-01-28 to 2027-01-28, Stockholm, Sweden)</summary>
+<summary><strong>Worth attending</strong> — Försvarsentreprenörsdagen 2027 (2027-01-28, Stockholm, Sweden)</summary>
 
 - **Description:** SOFF's one-day seminar in Stockholm for defence contractors, especially SMEs, focused on procurement, cooperation and export to Swedish defence authorities. The preliminary programme includes FMV, Armed Forces and export sessions plus company pitches.
 - **Mode:** `attend` | **Type:** `seminar` | **Expo:** `False`
@@ -69,7 +69,7 @@
 </details>
 
 <details>
-<summary><strong>Worth attending</strong> — AI and digitalisation for defence: AVM Ola Fashade, Cyber and Specialist Operations Command (2027-01-28 to 2027-01-28, London, United Kingdom)</summary>
+<summary><strong>Worth attending</strong> — AI and digitalisation for defence: AVM Ola Fashade, Cyber and Specialist Operations Command (2027-01-28, London, United Kingdom)</summary>
 
 - **Description:** A techUK market briefing in which Air Vice-Marshal Ola Fashade, Director Strategy and Military Digitalisation within Cyber and Specialist Operations Command, will outline MOD AI adoption, Taskforce RAID and the practical challenges of scaling digital technologies across defence. The session is aimed at techUK members and is listed as hybrid.
 - **Mode:** `attend` | **Type:** `market briefing` | **Expo:** `False`
@@ -82,7 +82,7 @@
 </details>
 
 <details>
-<summary><strong>Worth considering for sponsorship</strong> — 2027 Digital Policing Summit (2027-01-27 to 2027-01-27, London, United Kingdom)</summary>
+<summary><strong>Worth considering for sponsorship</strong> — 2027 Digital Policing Summit (2027-01-27, London, United Kingdom)</summary>
 
 - **Description:** Cityforum's 2027 Digital Policing Summit is a one-day London event on police reform, PoliceAI, and data foundations for modern policing. It targets senior UK policing, Home Office, NPCC and industry technology stakeholders.
 - **Mode:** `sponsor/exhibit` | **Type:** `summit` | **Expo:** `True`
@@ -95,7 +95,7 @@
 </details>
 
 <details>
-<summary><strong>Worth considering for sponsorship</strong> — Navy Tech & Seabed Defence 2027 (2027-02-02 to 2027-02-04, Gothenburg, Sweden)</summary>
+<summary><strong>Worth considering for sponsorship</strong> — Navy Tech & Seabed Defence 2027 (2027-02-02–04, Gothenburg, Sweden)</summary>
 
 - **Description:** Navy Tech & Seabed Defence 2027 is a three-day naval technology conference and exhibition at the Swedish Exhibition & Congress Centre in Gothenburg, Sweden, adding a dedicated Seabed Defence stream on protecting undersea infrastructure and offshore assets. It targets military, government, industry and research audiences with streams on digital transformation, cyber resilience, uncrewed/autonomous systems and next-generation naval platforms.
 - **Mode:** `sponsor/exhibit` | **Type:** `conference & exhibition` | **Expo:** `True`
@@ -108,7 +108,7 @@
 </details>
 
 <details>
-<summary><strong>Possible</strong> — From Frontline to Growth Engine (2027-01-14 to 2027-01-14, Vilnius, Lithuania)</summary>
+<summary><strong>Possible</strong> — From Frontline to Growth Engine (2027-01-14, Vilnius, Lithuania)</summary>
 
 - **Description:** High-level policy and business conference on strategic dual-use investment, economic resilience and security, with dedicated B2B matchmaking for dual-use sectors. It is held in Vilnius during the start of Lithuania's 2027 EU Council Presidency.
 - **Mode:** `attend` | **Type:** `conference` | **Expo:** `False`
@@ -121,7 +121,7 @@
 </details>
 
 <details>
-<summary><strong>Possible</strong> — EDA Annual Conference 2027 (2027-01-28 to 2027-01-28, Brussels, Belgium)</summary>
+<summary><strong>Possible</strong> — EDA Annual Conference 2027 (2027-01-28, Brussels, Belgium)</summary>
 
 - **Description:** Annual high-level conference of the European Defence Agency, held under the 2027 theme “Delivering European Defence Readiness 2030: Readiness – Cooperation – Innovation – Investment”. It convenes EU institutions, member-state ministers, NATO, Ukraine and defence-industry leaders.
 - **Mode:** `attend` | **Type:** `policy conference` | **Expo:** `False`
@@ -134,7 +134,7 @@
 </details>
 
 <details>
-<summary><strong>Possible</strong> — Home Office Digital quarterly session (2027-01-29 to 2027-01-29, London, United Kingdom)</summary>
+<summary><strong>Possible</strong> — Home Office Digital quarterly session (2027-01-29, London, United Kingdom)</summary>
 
 - **Description:** A techUK panel discussion bringing technology companies together with Home Office Digital to set out the department's digital priorities and evolving supplier-innovation and market-engagement approach. It promises practical insight from recent innovation activity and AIM trials, plus Q&A and networking.
 - **Mode:** `attend` | **Type:** `panel discussion` | **Expo:** `False`
@@ -147,7 +147,7 @@
 </details>
 
 <details>
-<summary><strong>Possible</strong> — Digitalisation and automation of the UK border (? to ?, United Kingdom)</summary>
+<summary><strong>Possible</strong> — Digitalisation and automation of the UK border (TBD, United Kingdom)</summary>
 
 - **Description:** A techUK event bringing together the Director General of UK Border Force to present on how technology and automation are used to keep the country safe and the border secure.
 - **Mode:** `attend` | **Type:** `event` | **Expo:** `None`
