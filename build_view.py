@@ -1,4 +1,5 @@
 import datetime
+import html
 import json
 import re
 from pathlib import Path
@@ -10,6 +11,14 @@ VERDICT_COLOR = {
     "Possible": "9a6700",
     "Unassessed": "57606a",
     "Pass for now": "cf222e",
+}
+
+VERDICT_ORDER = {
+    "Worth attending": 1,
+    "Worth considering for sponsorship": 2,
+    "Possible": 3,
+    "Unassessed": 4,
+    "Pass for now": 5,
 }
 
 FIT_COLOR = {
@@ -77,6 +86,119 @@ def linkify(text: str | None) -> str:
     return re.sub(pattern, repl, text)
 
 
+def next_month(dt: datetime.date) -> datetime.date:
+    if dt.month == 12:
+        return datetime.date(dt.year + 1, 1, 1)
+    return datetime.date(dt.year, dt.month + 1, 1)
+
+
+def build_timeline_svg(items: list[tuple[str, dict]], output_path: Path) -> bool:
+    dated = []
+    for _, r in items:
+        raw_start = r["metadata"].get("start")
+        if not raw_start:
+            continue
+        try:
+            dt = datetime.date.fromisoformat(raw_start[:10])
+        except ValueError:
+            continue
+        verdict = r["attendance"].get("verdict") or "Unassessed"
+        dated.append((dt, VERDICT_ORDER.get(verdict, 99), verdict, r["metadata"].get("name") or "Untitled"))
+
+    if not dated:
+        return False
+
+    dated.sort(key=lambda x: (x[0], x[1]))
+
+    min_dt = datetime.date(dated[0][0].year, dated[0][0].month, 1)
+    max_dt = next_month(dated[-1][0])
+    total_days = max(1, (max_dt - min_dt).days)
+
+    width = 840
+    pad_x = 32
+    usable_w = width - 2 * pad_x
+    dot_r = 5.5
+    dot_gap = 14
+
+    def x_pos(d: datetime.date) -> float:
+        return pad_x + ((d - min_dt).days / total_days) * usable_w
+
+    # Compute stacked dot positions (priority verdicts anchored closest to the axis)
+    placed: list[tuple[float, int, str, str, str]] = []
+    max_level = 0
+    for dt, _, verdict, name in dated:
+        x = x_pos(dt)
+        level = 0
+        while any(abs(x - px) < dot_gap and pl == level for px, pl, _, _, _ in placed):
+            level += 1
+        max_level = max(max_level, level)
+        color = f"#{VERDICT_COLOR.get(verdict, '57606a')}"
+        tooltip = f"{name} ({dt.isoformat()}) — {verdict}"
+        placed.append((x, level, color, tooltip, verdict))
+
+    top_pad = 38
+    axis_y = top_pad + (max_level + 1) * dot_gap + 10
+    height = axis_y + 34
+
+    svg = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width} {height}" width="100%" role="img" aria-label="Event Timeline">',
+        '  <style>',
+        '    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }',
+        '    .month { font-size: 11px; font-weight: 500; }',
+        '    .legend { font-size: 10.5px; }',
+        '  </style>',
+    ]
+
+    # Minimalist legend at top-left (only shows verdicts currently present)
+    present_verdicts = sorted({p[4] for p in placed}, key=lambda v: VERDICT_ORDER.get(v, 99))
+    lx = pad_x
+    for v in present_verdicts:
+        color = f"#{VERDICT_COLOR.get(v, '57606a')}"
+        svg.append(f'  <circle cx="{lx + 4}" cy="16" r="4" fill="{color}" />')
+        svg.append(f'  <text x="{lx + 13}" y="20" class="legend">{html.escape(v)}</text>')
+        lx += 24 + len(v) * 6.2
+
+    # Horizontal timeline baseline
+    svg.append(
+        f'  <line x1="{pad_x}" y1="{axis_y}" x2="{width - pad_x}" y2="{axis_y}" '
+        f'stroke="#8b949e" stroke-opacity="0.35" stroke-width="1.5" />'
+    )
+
+    # Month ticks and labels
+    cur = min_dt
+    while cur <= max_dt:
+        mx = x_pos(cur)
+        svg.append(
+            f'  <line x1="{mx:.1f}" y1="{axis_y - 4}" x2="{mx:.1f}" y2="{axis_y + 5}" '
+            f'stroke="#8b949e" stroke-opacity="0.45" stroke-width="1" />'
+        )
+        if cur < max_dt:
+            label = cur.strftime("%b '%y")
+            svg.append(f'  <text x="{mx + 4:.1f}" y="{axis_y + 20}" class="month">{label}</text>')
+        cur = next_month(cur)
+
+    # Subtle "Today" marker if today falls inside the timeline window
+    today = datetime.date.today()
+    if min_dt <= today <= max_dt:
+        tx = x_pos(today)
+        svg.append(
+            f'  <line x1="{tx:.1f}" y1="{top_pad}" x2="{tx:.1f}" y2="{axis_y}" '
+            f'stroke="#8b949e" stroke-opacity="0.5" stroke-width="1" stroke-dasharray="3,3" />'
+        )
+
+    # Event dots
+    for x, level, color, tooltip, _ in placed:
+        y = axis_y - 12 - level * dot_gap
+        svg.append(
+            f'  <circle cx="{x:.1f}" cy="{y:.1f}" r="{dot_r}" fill="{color}">'
+            f'<title>{html.escape(tooltip)}</title></circle>'
+        )
+
+    svg.append("</svg>\n")
+    output_path.write_text("\n".join(svg), encoding="utf-8")
+    return True
+
+
 def main():
     events_dir = Path("events")
     items = []
@@ -90,6 +212,8 @@ def main():
             item[1]["metadata"].get("name") or "",
         )
     )
+
+    has_timeline = build_timeline_svg(items, Path("timeline.svg"))
 
     # Group by month while preserving chronological order
     months: dict[str, list[tuple[str, dict]]] = {}
@@ -108,6 +232,9 @@ def main():
 
     if jump_links:
         lines.append(f"**Jump to:** {jump_links}\n")
+
+    if has_timeline:
+        lines.append("![Event Timeline](timeline.svg)\n")
 
     lines.append("---\n")
 
@@ -163,7 +290,7 @@ def main():
             ])
 
     Path("README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"Generated README.md with {len(items)} event(s).")
+    print(f"Generated README.md and timeline.svg with {len(items)} event(s).")
 
 
 if __name__ == "__main__":
