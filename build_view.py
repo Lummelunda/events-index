@@ -77,42 +77,6 @@ def linkify(text: str | None) -> str:
     return re.sub(pattern, repl, text)
 
 
-def build_mermaid_timeline(items: list[tuple[str, dict]]) -> list[str]:
-    priority = {"Worth attending", "Worth considering for sponsorship"}
-    dated = [
-        r for _, r in items
-        if r["metadata"].get("start") and r["attendance"].get("verdict") in priority
-    ]
-    if not dated:
-        dated = [r for _, r in items if r["metadata"].get("start")]
-    if not dated:
-        return []
-
-    lines = [
-        "```mermaid",
-        "gantt",
-        "    title Shortlisted Events Timeline",
-        "    dateFormat YYYY-MM-DD",
-        "    axisFormat %b %d",
-    ]
-    for r in dated:
-        m = r["metadata"]
-        # Mermaid Gantt breaks on colons in task titles
-        clean_name = (m.get("name") or "Untitled").replace(":", " -")[:45]
-        start = m["start"][:10]
-        end = (m.get("end") or start)[:10]
-        try:
-            d_start = datetime.date.fromisoformat(start)
-            d_end = datetime.date.fromisoformat(end)
-            days = max(1, (d_end - d_start).days + 1)
-        except ValueError:
-            continue
-        lines.append(f"    {clean_name} : {start}, {days}d")
-
-    lines.append("```\n")
-    return lines
-
-
 def main():
     events_dir = Path("events")
     items = []
@@ -145,7 +109,6 @@ def main():
     if jump_links:
         lines.append(f"**Jump to:** {jump_links}\n")
 
-    lines.extend(build_mermaid_timeline(items))
     lines.append("---\n")
 
     for label, month_items in months.items():
@@ -173,7 +136,7 @@ def main():
             ])
 
             meta_line = (
-                f"Dates: {full_dates} · Location: {loc} · Type: {event_type} "
+                f"{full_dates} · {loc} · Type: {event_type} "
                 f"· Exhibition: {format_expo(m.get('has_expo'))} "
                 f"· Mode: {a.get('participation_mode') or '-'}"
             )
@@ -185,19 +148,16 @@ def main():
                 f"**{start_only}** · **{country}**\n",
                 f"{linkify(m.get('description'))}\n",
                 f"[Event website]({url})\n",
-                "> [!TIP]",
-                f"> **Next step to verify:** {next_step}\n",
                 "<details>",
                 "<summary><strong>Full event details &amp; attendance assessment</strong></summary>\n",
-                "```text",
-                meta_line,
-                "```\n",
+                f"{meta_line}\n",
                 f"#### Technical fit — {tech_label}\n",
                 f"{linkify(a.get('technical_fit_evidence'))}\n",
                 f"#### Business fit — {biz_label}\n",
                 f"{linkify(a.get('business_fit_evidence'))}\n",
                 "#### Access\n",
                 f"{linkify(a.get('access'))}\n",
+                f"> **Next step to verify:** {next_step}\n",
                 "</details>\n",
                 f"<sub>Last checked: {a.get('last_checked') or '-'} · Recheck after: {a.get('recheck_after') or '-'} · [JSON](events/{filename})</sub>\n",
                 "---\n",
