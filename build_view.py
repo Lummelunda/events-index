@@ -9,22 +9,27 @@ VERDICT_ORDER = {
     "Pass for now": 5,
 }
 
+
 def main():
     events_dir = Path("events")
-    records = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(events_dir.glob("*.json"))]
+    items = []
+    for p in sorted(events_dir.glob("*.json")):
+        items.append((p.name, json.loads(p.read_text(encoding="utf-8"))))
 
-    records.sort(key=lambda r: (
-        VERDICT_ORDER.get(r["attendance"].get("verdict"), 99),
-        r["metadata"].get("start") or "9999-99-99",
-    ))
+    items.sort(
+        key=lambda item: (
+            VERDICT_ORDER.get(item[1]["attendance"].get("verdict"), 99),
+            item[1]["metadata"].get("start") or "9999-99-99",
+        )
+    )
 
     lines = [
-        "# Event Index\n",
+        "# Scaleout Event Index\n",
         "| Verdict | Event | Dates | Location | Tech Fit | Biz Fit | Recheck | Next Step |",
         "| --- | --- | --- | --- | --- | --- | --- | --- |",
     ]
 
-    for r in records:
+    for _, r in items:
         m, a = r["metadata"], r["attendance"]
         dates = f"{m.get('start') or '?'} to {m.get('end') or '?'}"
         loc = ", ".join(x for x in [m.get("city"), m.get("country")] if x) or "TBD"
@@ -35,8 +40,30 @@ def main():
             f"| {a.get('recheck_after') or '-'} | {a.get('next_step_to_verify') or '-'} |"
         )
 
+    lines.append("\n## Event Details\n")
+    for filename, r in items:
+        m, a = r["metadata"], r["attendance"]
+        name = m.get("name") or "Untitled"
+        verdict = a.get("verdict") or "Unassessed"
+        dates = f"{m.get('start') or '?'} to {m.get('end') or '?'}"
+        loc = ", ".join(x for x in [m.get("city"), m.get("country")] if x) or "TBD"
+
+        lines.extend([
+            "<details>",
+            f"<summary><strong>{verdict}</strong> — {name} ({dates}, {loc})</summary>\n",
+            f"- **Description:** {m.get('description') or '-'}",
+            f"- **Mode:** `{a.get('participation_mode') or '-'}` | **Type:** `{m.get('type') or '-'}` | **Expo:** `{m.get('has_expo')}`",
+            f"- **Technical fit ({a.get('technical_fit') or '-'}):** {a.get('technical_fit_evidence') or '-'}",
+            f"- **Business fit ({a.get('business_fit') or '-'}):** {a.get('business_fit_evidence') or '-'}",
+            f"- **Access & fees:** {a.get('access') or '-'}",
+            f"- **Next step:** {a.get('next_step_to_verify') or '-'}",
+            f"- **Checked:** {a.get('last_checked') or '-'} | **Recheck after:** {a.get('recheck_after') or '-'} | [JSON](events/{filename})",
+            "\n</details>\n",
+        ])
+
     Path("README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"Generated README.md with {len(records)} event(s).")
+    print(f"Generated README.md with {len(items)} event(s).")
+
 
 if __name__ == "__main__":
     main()
