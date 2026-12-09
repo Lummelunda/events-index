@@ -113,7 +113,10 @@ def evaluate_event(url: str, pages: list[tuple[str, str]], existing: dict | None
     if existing:
         user_msg += f"Previous JSON record:\n```json\n{json.dumps(existing, indent=2)}\n```\n\n"
 
-    user_msg += "Scraped pages (cite the exact source URL for each fact):\n\n"
+    user_msg += (
+        "Scraped pages (cite the exact source URL for each fact; use web search if "
+        "ticket fees, full agenda details, or confirmed attendee/exhibitor context are missing):\n\n"
+    )
     for page_url, md in pages:
         user_msg += f"=== PAGE: {page_url} ===\n{md[:20000]}\n\n"
 
@@ -125,6 +128,7 @@ def evaluate_event(url: str, pages: list[tuple[str, str]], existing: dict | None
             "venice_parameters": {
                 "include_venice_system_prompt": False,
                 "strip_thinking_response": True,
+                "enable_web_search": "auto",
             }
         },
         messages=[
@@ -144,6 +148,8 @@ def process_url(url: str, force: bool = False) -> None:
         url,
         formats=["markdown", "changeTracking", "links"],
         only_main_content=True,
+        block_ads=True,
+        exclude_tags=["nav", "footer"],
     )
 
     tracking = getattr(result, "changeTracking", None) or getattr(result, "change_tracking", None)
@@ -168,7 +174,13 @@ def process_url(url: str, force: bool = False) -> None:
         time.sleep(6)  # Respect Firecrawl Free-tier rate limit (10 req/min)
         try:
             print(f"  Scraping subpage: {sub_url} ...")
-            sub_res = firecrawl.scrape(sub_url, formats=["markdown"], only_main_content=True)
+            sub_res = firecrawl.scrape(
+                sub_url,
+                formats=["markdown"],
+                only_main_content=True,
+                block_ads=True,
+                exclude_tags=["nav", "footer"],
+            )
             sub_md = getattr(sub_res, "markdown", None) or ""
             if sub_md:
                 pages.append((sub_url, sub_md))
