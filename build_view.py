@@ -1,14 +1,17 @@
-import html
 import json
 from pathlib import Path
 
-VERDICT_GROUPS = [
-    "Worth attending",
-    "Worth considering for sponsorship",
-    "Possible",
-    "Unassessed",
-    "Pass for now",
-]
+FIT_BADGE = {
+    "high": "🟢 High",
+    "medium": "🟡 Medium",
+    "low": "🔴 Low",
+}
+
+
+def format_fit(value: str | None) -> str:
+    if not value:
+        return "⚪ Unassessed"
+    return FIT_BADGE.get(value.lower(), value.capitalize())
 
 
 def format_dates(start: str | None, end: str | None) -> str:
@@ -16,64 +19,84 @@ def format_dates(start: str | None, end: str | None) -> str:
         return "TBD"
     if not end or start == end:
         return start or end
-    if start and end and start[:7] == end[:7]:
-        return f"{start}–{end[8:]}"
-    return f"{start or '?'} – {end or '?'}"
+    return f"{start or '?'} to {end or '?'}"
+
+
+def format_expo(value: object) -> str:
+    if value is True:
+        return "Yes"
+    if value is False:
+        return "No"
+    return "Unknown"
 
 
 def main():
     events_dir = Path("events")
-    grouped: dict[str, list[tuple[str, dict]]] = {v: [] for v in VERDICT_GROUPS}
-
+    items = []
     for p in sorted(events_dir.glob("*.json")):
-        data = json.loads(p.read_text(encoding="utf-8"))
-        verdict = data.get("attendance", {}).get("verdict") or "Unassessed"
-        if verdict not in grouped:
-            grouped[verdict] = []
-        grouped[verdict].append((p.name, data))
+        items.append((p.name, json.loads(p.read_text(encoding="utf-8"))))
 
-    total = sum(len(v) for v in grouped.values())
-    counts = " · ".join(
-        f"**{v}:** {len(items)}" for v, items in grouped.items() if items
+    # Sort chronologically by start date (TBD at the bottom)
+    items.sort(
+        key=lambda item: (
+            item[1]["metadata"].get("start") or "9999-99-99",
+            item[1]["metadata"].get("name") or "",
+        )
     )
 
     lines = [
         "# Scaleout Event Index\n",
-        f"{total} events tracked ({counts})\n" if total else "No events tracked yet.\n",
+        f"*{len(items)} event(s) tracked — sorted chronologically.*\n",
+        "---\n",
     ]
 
-    for verdict, items in grouped.items():
-        if not items:
-            continue
+    for filename, r in items:
+        m, a = r["metadata"], r["attendance"]
+        name = m.get("name") or "Untitled"
+        url = m.get("url") or "#"
+        verdict = a.get("verdict") or "Unassessed"
+        dates = format_dates(m.get("start"), m.get("end"))
+        event_type = m.get("type") or "Event"
+        country = m.get("country") or "TBD"
+        city = m.get("city") or "TBD"
+        tech_raw = a.get("technical_fit")
+        biz_raw = a.get("business_fit")
+        tech_label = (tech_raw or "Unassessed").capitalize()
+        biz_label = (biz_raw or "Unassessed").capitalize()
 
-        items.sort(key=lambda item: item[1]["metadata"].get("start") or "9999-99-99")
-        lines.append(f"## {verdict} ({len(items)})\n")
+        lines.extend([
+            f"## {name}\n",
+            f"**{verdict}** · **{dates}** · **{event_type}** · **{country}** · **Technical fit:** {tech_label} | **Business fit:** {biz_label}\n",
+            f"{m.get('description') or '-'}\n",
+            f"[Event website]({url})\n",
+            "<details>",
+            "<summary><strong>Full event details &amp; attendance assessment</strong></summary>\n",
+            "### Event details\n",
+            "| Field | Value |",
+            "| --- | --- |",
+            f"| Verdict | {verdict} |",
+            f"| Start | {m.get('start') or 'TBD'} |",
+            f"| End | {m.get('end') or 'TBD'} |",
+            f"| Country | {country} |",
+            f"| City | {city} |",
+            f"| Type | {event_type} |",
+            f"| Exhibition | {format_expo(m.get('has_expo'))} |",
+            f"| Participation mode | {a.get('participation_mode') or '-'} |\n",
+            f"### Technical fit — {format_fit(tech_raw)}\n",
+            f"{a.get('technical_fit_evidence') or '-'}\n",
+            f"### Business fit — {format_fit(biz_raw)}\n",
+            f"{a.get('business_fit_evidence') or '-'}\n",
+            "### Access\n",
+            f"{a.get('access') or '-'}\n",
+            "### Next step to verify\n",
+            f"{a.get('next_step_to_verify') or '-'}\n",
+            "</details>\n",
+            f"<sub>Last checked: {a.get('last_checked') or '-'} · Recheck after: {a.get('recheck_after') or '-'} · [JSON](events/{filename})</sub>\n",
+            "---\n",
+        ])
 
-        for filename, r in items:
-            m, a = r["metadata"], r["attendance"]
-            name = html.escape(m.get("name") or "Untitled")
-            dates = html.escape(format_dates(m.get("start"), m.get("end")))
-            loc = html.escape(
-                ", ".join(x for x in [m.get("city"), m.get("country")] if x) or "TBD"
-            )
-            tech = html.escape(a.get("technical_fit") or "-")
-            biz = html.escape(a.get("business_fit") or "-")
-
-            lines.extend([
-                "<details>",
-                f"<summary><strong>{name}</strong> — {dates} · {loc} · Fit: {tech} / {biz}</summary>\n",
-                f"- **Description:** {m.get('description') or '-'}",
-                f"- **Mode:** `{a.get('participation_mode') or '-'}` | **Type:** `{m.get('type') or '-'}` | **Expo:** `{m.get('has_expo')}`",
-                f"- **Technical fit ({a.get('technical_fit') or '-'}):** {a.get('technical_fit_evidence') or '-'}",
-                f"- **Business fit ({a.get('business_fit') or '-'}):** {a.get('business_fit_evidence') or '-'}",
-                f"- **Access & fees:** {a.get('access') or '-'}",
-                f"- **Next step:** {a.get('next_step_to_verify') or '-'}",
-                f"- **Links:** [Event site]({m.get('url') or '#'}) · [JSON](events/{filename}) | **Checked:** {a.get('last_checked') or '-'} | **Recheck:** {a.get('recheck_after') or '-'}",
-                "\n</details>\n",
-            ])
-
-    Path("README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"Generated README.md with {total} event(s).")
+    Path("README.md").write_text("\n".join(lines), encoding="utf-8")
+    print(f"Generated README.md with {len(items)} event(s).")
 
 
 if __name__ == "__main__":
