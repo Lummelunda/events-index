@@ -4,20 +4,6 @@
 
 **Jump to:** [January 2027](#january-2027) · [February 2027](#february-2027) · [Date TBD](#date-tbd)
 
-```mermaid
-gantt
-    title Shortlisted Events Timeline
-    dateFormat YYYY-MM-DD
-    axisFormat %b %d
-    International Armoured Vehicles 2027 : 2027-01-19, 3d
-    Maritime Reconnaissance and Surveillance Tech : 2027-01-26, 2d
-    2027 Digital Policing Summit : 2027-01-27, 1d
-    AI and digitalisation for defence - AVM Ola F : 2027-01-28, 1d
-    Dark Drones 2027 : 2027-01-28, 2d
-    Försvarsentreprenörsdagen 2027 : 2027-01-28, 1d
-    Navy Tech & Seabed Defence 2027 : 2027-02-02, 3d
-```
-
 ---
 
 ## January 2027
@@ -32,15 +18,10 @@ High-level policy and business conference on strategic dual-use investment, econ
 
 [Event website](https://www.eurochambres.eu/event/from-frontline-to-growth-engine/)
 
-> [!TIP]
-> **Next step to verify:** Confirm the B2B matchmaking participant profile (defence/space primes, uncrewed-systems or border-security integrators) and the fee before committing; if the attendee mix is only policy/general business, downgrade.
-
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-```text
-Dates: 2027-01-14 · Location: Vilnius, Lithuania · Type: conference · Exhibition: No · Mode: attend
-```
+2027-01-14 · Vilnius, Lithuania · Type: conference · Exhibition: No · Mode: attend
 
 #### Technical fit — Low
 
@@ -53,6 +34,8 @@ Dedicated B2B matchmaking targets dual-use sectors and sits alongside a high-lev
 #### Access
 
 Registration via the event's Microsoft Forms link; B2B matchmaking interest deadline is 16 December; B2B participation is subject to confirmation by national chambers and a fee applies to selected companies.
+
+> **Next step to verify:** Confirm the B2B matchmaking participant profile (defence/space primes, uncrewed-systems or border-security integrators) and the fee before committing; if the attendee mix is only policy/general business, downgrade.
 
 </details>
 
@@ -70,15 +53,10 @@ Registration via the event's Microsoft Forms link; B2B matchmaking interest dead
 
 [Event website](https://www.defenceiq.com/events-internationalarmouredvehicles)
 
-> [!TIP]
-> **Next step to verify:** Download the full 2027 agenda and confirm whether the AI/autonomy track covers on-vehicle edge inference and model assurance, and obtain the sponsorship/SME rate; if the AI content is generic autonomy only, downgrade to Possible.
-
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-```text
-Dates: 2027-01-19 to 2027-01-21 · Location: Farnborough, United Kingdom · Type: conference & exhibition · Exhibition: Yes · Mode: attend
-```
+2027-01-19 to 2027-01-21 · Farnborough, United Kingdom · Type: conference & exhibition · Exhibition: Yes · Mode: attend
 
 #### Technical fit — Medium
 
@@ -91,6 +69,8 @@ The event is run with the British Army and lists 1,600+ attendees from 60+ natio
 #### Access
 
 Industry 3-day pass £2,299 + 20% VAT if paid by 18 Dec 2026, rising to £2,599 + VAT; military/government passes free subject to approval; SME rate on enquiry to enquire@defenceiq.com ([1](https://www.defenceiq.com/events-internationalarmouredvehicles/srspricing)).
+
+> **Next step to verify:** Download the full 2027 agenda and confirm whether the AI/autonomy track covers on-vehicle edge inference and model assurance, and obtain the sponsorship/SME rate; if the AI content is generic autonomy only, downgrade to Possible.
 
 </details>
 
@@ -108,15 +88,10 @@ Two-day London defence conference on maritime domain awareness, uncrewed systems
 
 [Event website](https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance)
 
-> [!TIP]
-> **Next step to verify:** Download the brochure/full agenda and sponsor-exhibitor list to confirm dedicated AI-enabled ISR or uncrewed-systems content and which RN/MoD or NATO programme leads attend; book before the 18 Dec 2026 early-bird deadline if confirmed.
-
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-```text
-Dates: 2027-01-26 to 2027-01-27 · Location: London, United Kingdom · Type: conference · Exhibition: Yes · Mode: attend
-```
+2027-01-26 to 2027-01-27 · London, United Kingdom · Type: conference · Exhibition: Yes · Mode: attend
 
 #### Technical fit — Medium
 
@@ -129,6 +104,8 @@ Senior operators are listed from the Royal Navy, Royal Netherlands Navy, EUNAVFO
 #### Access
 
 Paid registration required; industry rate £2,498 early-bird by 18 Dec 2026 (£2,598 standard), military/government rate £998/£1,098 with a working military/government email, and free host-nation military/government VIP ticket by application. Registrations are subject to SAE Media Group approval, and the exact venue is released only after booking ([1](https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance/booknow)).
+
+> **Next step to verify:** Download the brochure/full agenda and sponsor-exhibitor list to confirm dedicated AI-enabled ISR or uncrewed-systems content and which RN/MoD or NATO programme leads attend; book before the 18 Dec 2026 early-bird deadline if confirmed.
 
 </details>
 
@@ -146,15 +123,10 @@ Cityforum's 2027 Digital Policing Summit is a one-day London event on police ref
 
 [Event website](https://www.cityforum.co.uk/event/2027-digital-policing-summit/)
 
-> [!TIP]
-> **Next step to verify:** Confirm whether an exhibitor/panelist package is still available and what panel or demo slot is guaranteed, plus the industry ticket price, before committing.
-
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-```text
-Dates: 2027-01-27 · Location: London, United Kingdom · Type: summit · Exhibition: Yes · Mode: sponsor/exhibit
-```
+2027-01-27 · London, United Kingdom · Type: summit · Exhibition: Yes · Mode: sponsor/exhibit
 
 #### Technical fit — Medium
 
@@ -167,6 +139,8 @@ Speakers include the NPCC DDaT Chief of Staff, CEO of the Police Digital Service
 #### Access
 
 Public-sector places are complimentary by email to Rachel Wilson; limited industry places are purchasable; sponsorship via Susannah Shaw. Sponsorship packages range from £3,500 + VAT (small enterprise) to £18,000 + VAT principal, with a £1,500 + VAT panellist add-on; sponsors get an invitation-only dinner on 26 Jan ([1](https://www.cityforum.co.uk/wp-content/uploads/2026/07/2027-Digital-Policing-Sponsorship.pdf)). Industry ticket price is not shown on the page.
+
+> **Next step to verify:** Confirm whether an exhibitor/panelist package is still available and what panel or demo slot is guaranteed, plus the industry ticket price, before committing.
 
 </details>
 
@@ -184,15 +158,10 @@ A techUK market briefing in which Air Vice-Marshal Ola Fashade, Director Strateg
 
 [Event website](https://www.techuk.org/events/ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-and-specialist-operations-command)
 
-> [!TIP]
-> **Next step to verify:** Confirm whether the hybrid session includes an in-person venue and networking, and whether non-members can attend via a member host or whether techUK membership is required.
-
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-```text
-Dates: 2027-01-28 · Location: London, United Kingdom · Type: market briefing · Exhibition: No · Mode: attend
-```
+2027-01-28 · London, United Kingdom · Type: market briefing · Exhibition: No · Mode: attend
 
 #### Technical fit — Medium
 
@@ -205,6 +174,8 @@ The speaker is the MOD Director Strategy and Military Digitalisation in Cyber an
 #### Access
 
 techUK member-only booking; free; hybrid format; registration via techUK member booking. Exact venue and any booking deadline are not stated on the page.
+
+> **Next step to verify:** Confirm whether the hybrid session includes an in-person venue and networking, and whether non-members can attend via a member host or whether techUK membership is required.
 
 </details>
 
@@ -222,15 +193,10 @@ Dark Drones is a two-day Ocean Autonomy Cluster event in Trondheim on 28–29 Ja
 
 [Event website](https://oceanautonomy.no/dark-drones)
 
-> [!TIP]
-> **Next step to verify:** Confirm whether Scaleout can secure an invitation and a demo slot or 1:1 with Skarv/Water Linked/SINTEF Ocean; confirm any fee.
-
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-```text
-Dates: 2027-01-28 to 2027-01-29 · Location: Trondheim, Norway · Type: conference · Exhibition: No · Mode: attend
-```
+2027-01-28 to 2027-01-29 · Trondheim, Norway · Type: conference · Exhibition: No · Mode: attend
 
 #### Technical fit — High
 
@@ -243,6 +209,8 @@ SUBSCAN is presented by Skarv Technologies (AUV OEM), Water Linked (sonar OEM) a
 #### Access
 
 Registration required; event is open to Ocean Autonomy Cluster members/partners and special invitees, others may request an invitation and be selected. Demo Day requires separate registration and photo ID for pier access; no fee stated.
+
+> **Next step to verify:** Confirm whether Scaleout can secure an invitation and a demo slot or 1:1 with Skarv/Water Linked/SINTEF Ocean; confirm any fee.
 
 </details>
 
@@ -260,15 +228,10 @@ Annual high-level conference of the European Defence Agency, held under the 2027
 
 [Event website](https://www.eda.europa.eu/news-and-events/events/2027/01/28/default-calendar/eda-annual-conference)
 
-> [!TIP]
-> **Next step to verify:** Check the published 2027 agenda and b2match participant list for EDA innovation/capability sessions and edge-AI, uncrewed or space buyers before the 18 December 2026 in-person registration deadline.
-
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-```text
-Dates: 2027-01-28 · Location: Brussels, Belgium · Type: policy conference · Exhibition: No · Mode: attend
-```
+2027-01-28 · Brussels, Belgium · Type: policy conference · Exhibition: No · Mode: attend
 
 #### Technical fit — Low
 
@@ -281,6 +244,8 @@ The official page says ministers of defence, the EU Commissioner for Defence and
 #### Access
 
 Registration required via b2match; in-person places close 18 December 2026 at 18:00 Brussels time; livestream available; no fee published.
+
+> **Next step to verify:** Check the published 2027 agenda and b2match participant list for EDA innovation/capability sessions and edge-AI, uncrewed or space buyers before the 18 December 2026 in-person registration deadline.
 
 </details>
 
@@ -298,15 +263,10 @@ SOFF's one-day seminar in Stockholm for defence contractors, especially SMEs, fo
 
 [Event website](https://soff.se/event/forsvarsentreprenorsdagen-2027/)
 
-> [!TIP]
-> **Next step to verify:** Confirm whether a company pitch slot is available and whether FMV/M&I, Armed Forces or prime integrators will attend; otherwise the value is mainly general market insight.
-
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-```text
-Dates: 2027-01-28 · Location: Stockholm, Sweden · Type: seminar · Exhibition: No · Mode: attend
-```
+2027-01-28 · Stockholm, Sweden · Type: seminar · Exhibition: No · Mode: attend
 
 #### Technical fit — Low
 
@@ -319,6 +279,8 @@ FMV's market/procurement sessions and the closing mingel put defence buyers and 
 #### Access
 
 Registration required via InvitePeople; SEK 1,700 excl. VAT for SOFF members, SEK 3,400 excl. VAT for other companies; open to non-members; pitch interest indicated during registration, details to follow; no registration deadline listed.
+
+> **Next step to verify:** Confirm whether a company pitch slot is available and whether FMV/M&I, Armed Forces or prime integrators will attend; otherwise the value is mainly general market insight.
 
 </details>
 
@@ -336,15 +298,10 @@ A techUK panel discussion bringing technology companies together with Home Offic
 
 [Event website](https://www.techuk.org/events/home-office-digital-quarterly-session)
 
-> [!TIP]
-> **Next step to verify:** Confirm the agenda/speakers and whether Home Office Digital's AI or innovation owners, rather than only policy/comms staff, will attend; also confirm techUK member booking eligibility and any cost cap.
-
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-```text
-Dates: 2027-01-29 · Location: London, United Kingdom · Type: panel discussion · Exhibition: No · Mode: attend
-```
+2027-01-29 · London, United Kingdom · Type: panel discussion · Exhibition: No · Mode: attend
 
 #### Technical fit — Low
 
@@ -357,6 +314,8 @@ Home Office Digital is explicitly convening technology companies of all sizes fo
 #### Access
 
 techUK member-only and free; booking is via techUK membership. Public-sector attendees can request an access code. Agenda and speakers are TBC.
+
+> **Next step to verify:** Confirm the agenda/speakers and whether Home Office Digital's AI or innovation owners, rather than only policy/comms staff, will attend; also confirm techUK member booking eligibility and any cost cap.
 
 </details>
 
@@ -376,15 +335,10 @@ Navy Tech & Seabed Defence 2027 is a three-day naval technology conference and e
 
 [Event website](https://navyleaders.com/navy-tech-seabed-defence/)
 
-> [!TIP]
-> **Next step to verify:** Request the sales brochure to confirm sponsorship cost/deliverables and compare against the £2,950 delegate pass, and check the full 2027 agenda for at least one Seabed Defence session on onboard autonomy, edge AI or subsea data.
-
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-```text
-Dates: 2027-02-02 to 2027-02-04 · Location: Gothenburg, Sweden · Type: conference & exhibition · Exhibition: Yes · Mode: sponsor/exhibit
-```
+2027-02-02 to 2027-02-04 · Gothenburg, Sweden · Type: conference & exhibition · Exhibition: Yes · Mode: sponsor/exhibit
 
 #### Technical fit — Medium
 
@@ -397,6 +351,8 @@ Lead partners BAE Systems and Teledyne Marine plus event partners Saab, Kongsber
 #### Access
 
 Industry delegate pass £2,950 + VAT; free for full-time military, non-commercial government and validated end users (oil/gas/utility, submarine cable operators, emergency services); academia by application; media via official partnership. Registration via Cvent. No deadline listed.
+
+> **Next step to verify:** Request the sales brochure to confirm sponsorship cost/deliverables and compare against the £2,950 delegate pass, and check the full 2027 agenda for at least one Seabed Defence session on onboard autonomy, edge AI or subsea data.
 
 </details>
 
@@ -416,15 +372,10 @@ A techUK event bringing together the Director General of UK Border Force to pres
 
 [Event website](https://www.techuk.org/events/digitalisation-and-automation-of-the-uk-border)
 
-> [!TIP]
-> **Next step to verify:** Confirm the exact date, venue/format, and whether the session covers operational AI deployment or is a policy-level keynote.
-
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-```text
-Dates: TBD · Location: United Kingdom · Type: event · Exhibition: Unknown · Mode: attend
-```
+TBD · United Kingdom · Type: event · Exhibition: Unknown · Mode: attend
 
 #### Technical fit — Medium
 
@@ -437,6 +388,8 @@ The confirmed speaker is the Director General of UK Border Force, giving direct 
 #### Access
 
 Free techUK website account required to book; the page shows a sign-up/book route but no confirmed date, venue, or member/non-member ticket terms.
+
+> **Next step to verify:** Confirm the exact date, venue/format, and whether the session covers operational AI deployment or is a policy-level keynote.
 
 </details>
 
