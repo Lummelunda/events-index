@@ -33,7 +33,8 @@ def main() -> None:
     header = (
         "# Event Triage\n\n"
         f"<sub>Updated: {today} · {len(events)} active events · "
-        "[Full Event Index](README.md) · [Raw JSON](events.json)</sub>\n\n"
+        "[Full Event Index](README.md) · "
+        "[Triage View](https://github.com/Lummelunda/events-index/blob/main/TRIAGE.md)</sub>\n\n"
     )
 
     if not events:
