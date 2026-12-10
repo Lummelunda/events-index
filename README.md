@@ -179,7 +179,7 @@ techUK member-only booking; free; hybrid format; registration via techUK member 
 
 </details>
 
-<sub>Last checked: 2026-12-09 · Recheck after: 2027-01-14 · [JSON](events/www-techuk-org-events-ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-an.json)</sub>
+<sub>Last checked: 2026-12-09 · Recheck after: 2027-01-14 · [JSON](events/www-techuk-org-events-ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-an-2027.json)</sub>
 
 ---
 
