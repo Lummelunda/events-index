@@ -42,6 +42,7 @@ jobs:
         run: pip install firecrawl-py openai
 
       - name: Run batch refresh
+        id: refresh
         env:
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
           VENICE_INFERENCE_KEY: ${{ secrets.VENICE_INFERENCE_KEY }}
@@ -53,13 +54,18 @@ jobs:
             python refresh.py --batch urls.txt --limit "$LIMIT"
           fi
 
+      # Triage is a nice-to-have: if it fails, the refreshed events must still be committed.
       - name: Generate TRIAGE.md
+        id: triage
+        if: ${{ !cancelled() }}
+        continue-on-error: true
         env:
           VENICE_INFERENCE_KEY: ${{ secrets.VENICE_INFERENCE_KEY }}
         run: python triage.py
 
       - name: Commit updated events and views
         id: commit_step
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -74,10 +80,18 @@ jobs:
           fi
 
       - name: Email TRIAGE.md
-        if: steps.commit_step.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        if: >-
+          ${{ !cancelled() && (
+          steps.commit_step.outputs.changed == 'true' ||
+          github.event_name == 'workflow_dispatch' ||
+          steps.refresh.outcome == 'failure' ||
+          steps.triage.outcome == 'failure' ||
+          hashFiles('refresh_errors.txt') != '') }}
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          REFRESH_OUTCOME: ${{ steps.refresh.outcome }}
+          TRIAGE_OUTCOME: ${{ steps.triage.outcome }}
         run: |
           python - <<'EOF'
           import os
@@ -113,7 +127,21 @@ jobs:
                       action = re.sub(r"\*\*([^*]+)\*\*", r"\1", cols[3]).strip()
                       groups[section].append(f"- {name}: {action}")
 
+          problems: list[str] = []
+          if os.environ.get("REFRESH_OUTCOME") == "failure":
+              problems.append("The refresh step crashed; some events may not have been updated.")
+          errors_file = Path("refresh_errors.txt")
+          if errors_file.exists():
+              problems.append("These URLs failed and were not updated:")
+              problems.extend(f"  - {e}" for e in errors_file.read_text(encoding="utf-8").splitlines() if e.strip())
+          if os.environ.get("TRIAGE_OUTCOME") == "failure":
+              problems.append("Triage failed; the lists below come from the previous TRIAGE.md and may be stale.")
+
           parts: list[str] = []
+          if problems:
+              parts.append("PROBLEMS")
+              parts.extend(problems)
+              parts.append("")
           for title in ("Act Now", "Upcoming"):
               parts.append(title)
               parts.extend(groups[title] if groups[title] else ["- None"])
@@ -132,3 +160,15 @@ jobs:
               smtp.login(os.environ["GMAIL_USER"], os.environ["GMAIL_APP_PASSWORD"])
               smtp.send_message(msg)
           EOF
+
+      # Show the run as failed (red) when something went wrong, but only after
+      # events were committed and the email was sent.
+      - name: Fail run if there were problems
+        if: >-
+          ${{ !cancelled() && (
+          steps.refresh.outcome == 'failure' ||
+          steps.triage.outcome == 'failure' ||
+          hashFiles('refresh_errors.txt') != '') }}
+        run: |
+          echo "::error::Batch refresh finished with problems (see earlier steps and the email)."
+          exit 1
