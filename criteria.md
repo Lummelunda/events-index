@@ -19,7 +19,7 @@ Assess fit for an edge AI software platform that operates, adapts, and governs m
 - **Geography:** Prioritise **Sweden and the UK**, then **wider Nordics** (Norway, Finland, Denmark, Iceland), then selective European/NATO events. Keep exceptionally strong leads elsewhere visible, but raise the bar for `Worth attending`.
 
 ## Verdict & recheck calibration
-- **`Worth attending`** (default for strong fits): At least one of `technical_fit` or `business_fit` is `high` (or both `medium` in Sweden/UK/Nordics) with credible access to operational buyers, primes/integrators, or relevant technical sessions.
+- **`Worth attending`** (default for strong fits): At least one of `technical_fit` or `business_fit` is `high` (or both `medium` in Sweden/UK/Nordics) with credible access to target buyers, primes/integrators, or relevant technical sessions. Cap events with no confirmed date (`start: null`) or no published agenda/session details at `Possible`, regardless of geography.
 - **`Worth considering for sponsorship`**: Same high-fit bar *plus* confirmed evidence of high-value speaking/demo visibility, structured matchmaking, or dense target-buyer attendance that justifies sponsorship spend. Never select this merely because a site offers a sponsorship brochure.
 - **`Possible`**: Mixed or moderate fit (`medium` in at least one dimension, or strong topic outside priority geography), or promising event whose agenda/exhibitor list is not yet published.
 - **`Pass for now`**: `low` or `none` on both dimensions, pure vendor hype/generic panels, or misaligned audience/geography.
