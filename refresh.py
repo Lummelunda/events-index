@@ -54,7 +54,7 @@ def slugify(url: str) -> str:
     parsed = urlparse(normalize_url(url) or url)
     raw = f"{parsed.netloc}-{parsed.path}".strip("-")
     slug = re.sub(r"[^a-z0-9]+", "-", raw.lower()).strip("-")
-    return slug[:75] or "event"
+    return slug[:75].rstrip("-") or "event"
 
 
 def extract_year(start: str | None) -> str:
