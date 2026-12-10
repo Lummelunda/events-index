@@ -399,6 +399,11 @@ Invitation only; register interest by Monday 14 December 2026. Selection is base
 
 ![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
+> **Your tracking: Info requested**
+> - 2026-12-10: Requested exhibitor information (brochure) for exhibiting. ([link](https://navyleaders.com/exhibit-at-navy-tech-seabed-defence/))
+> - ☐ Ask the management group about sending someone to apply for a speaking slot (due 2026-12-14) ([link](https://navyleaders.com/speak-at-navy-tech-seabed-defence/))
+> - ☐ Chase the exhibitor brochure if it has not arrived (due 2026-12-18) ([link](https://navyleaders.com/exhibit-at-navy-tech-seabed-defence/))
+
 **2027-02-02** · **Sweden**
 
 Three-day naval technology conference and exhibition in Gothenburg with a dedicated Seabed Defence programme covering uncrewed systems, AI, maritime domain awareness and protection of critical undersea infrastructure. Audience includes senior military leaders, government, industry, engineers and academics.
