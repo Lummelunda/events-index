@@ -64,29 +64,6 @@
   },
   "sources": [
     {
-      "id": "adriadefense",
-      "name": "Adria Defense 2027 Calendar",
-      "kind": "aggregator",
-      "operator": "Adria Defense",
-      "url": "https://www.adriadefense.com/defense-trade-shows-2027-global-calendar-top-military-exhibitions/",
-      "lookup": null,
-      "status": "active",
-      "url_verified": true,
-      "url_edition_specific": true,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "defence"
-      ],
-      "event_types": [
-        "expo"
-      ],
-      "cadence": "annual",
-      "feeds": [],
-      "notes": "Editorial roundup of major 2027 shows with short descriptions."
-    },
-    {
       "id": "atndr",
       "name": "atndr Security Events",
       "kind": "aggregator",
@@ -109,31 +86,6 @@
       "cadence": "continuous",
       "feeds": [],
       "notes": "Rolling security event feed."
-    },
-    {
-      "id": "bridge-exhibitions",
-      "name": "Bridge Exhibitions Defence and Aerospace Calendar",
-      "kind": "aggregator",
-      "operator": "Bridge Exhibitions",
-      "url": "https://www.bridgeexhibitions.com/market-intelligence/defence-aerospace-exhibitions-2027/",
-      "lookup": null,
-      "status": "active",
-      "url_verified": true,
-      "url_edition_specific": true,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "defence",
-        "air"
-      ],
-      "event_types": [
-        "expo",
-        "airshow"
-      ],
-      "cadence": "annual",
-      "feeds": [],
-      "notes": "Stand builder's 2027 calendar. Commercial motive, dates we checked were right."
     },
     {
       "id": "conventiongrid",
@@ -354,11 +306,11 @@
       "name": "Défense Zone Worldwide Calendar",
       "kind": "aggregator",
       "operator": "Défense Zone",
-      "url": "https://defense-zone.com/en/blogs/news/calendrier-mondial-salons-defense-2027-2028",
+      "url": "https://defense-zone.com/en/pages/event",
       "lookup": null,
       "status": "active",
       "url_verified": true,
-      "url_edition_specific": true,
+      "url_edition_specific": false,
       "regions": [
         "eu",
         "uk",
@@ -366,7 +318,10 @@
         "global"
       ],
       "topics": [
-        "defence"
+        "defence",
+        "security",
+        "cyber-c4isr",
+        "unmanned"
       ],
       "event_types": [
         "expo",
@@ -376,7 +331,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Interactive globe and chronological list covering 300 events across 65 countries for 2027-2028, tagged as confirmed or TBC across seven themes. Edition-specific URL."
+      "notes": "Worldwide calendar of defence, security, cyber, drone, rescue and military medicine shows on a globe and in a chronological list (currently 2027-2028), tagged as confirmed or TBC.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "globalsecurity",
@@ -402,29 +358,6 @@
       "notes": "Long-running exhibitions calendar. Frequently stale."
     },
     {
-      "id": "hallbrief",
-      "name": "HallBrief Defense Trade Shows",
-      "kind": "aggregator",
-      "operator": "HallBrief",
-      "url": "https://hallbrief.com/trade-shows/defense/2027",
-      "lookup": null,
-      "status": "active",
-      "url_verified": true,
-      "url_edition_specific": true,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "defence"
-      ],
-      "event_types": [
-        "expo"
-      ],
-      "cadence": "annual",
-      "feeds": [],
-      "notes": "Year-indexed listing, sometimes with exhibitor lists."
-    },
-    {
       "id": "militaryexpos",
       "name": "Military Expos",
       "kind": "aggregator",
@@ -447,30 +380,6 @@
       "cadence": "continuous",
       "feeds": [],
       "notes": "Chronological listing searchable by date, theme and location."
-    },
-    {
-      "id": "starbridge",
-      "name": "Starbridge Top 100 Defense Conferences",
-      "kind": "aggregator",
-      "operator": "Starbridge",
-      "url": "https://starbridge.ai/blog/defense-conferences-2026",
-      "lookup": null,
-      "status": "active",
-      "url_verified": true,
-      "url_edition_specific": true,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "defence"
-      ],
-      "event_types": [
-        "conference",
-        "expo+conf"
-      ],
-      "cadence": "annual",
-      "feeds": [],
-      "notes": "Ranked list of 100 US defence conferences with rough attendee numbers. Vendor content, ranking is a useful importance proxy."
     },
     {
       "id": "tradefest",
@@ -528,30 +437,6 @@
         "webcal://warsight.com/calendar/feed.ics"
       ],
       "notes": "About 100 defence events per year across roughly 30 countries, each labelled confirmed or TBC. Has a subscribable .ics feed."
-    },
-    {
-      "id": "whogoes",
-      "name": "WhoGoes Defense and Government Trade Shows",
-      "kind": "aggregator",
-      "operator": "WhoGoes",
-      "url": "https://whogoes.co/blog/defense-government-trade-shows-2026",
-      "lookup": null,
-      "status": "active",
-      "url_verified": true,
-      "url_edition_specific": true,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "defence"
-      ],
-      "event_types": [
-        "expo",
-        "conference"
-      ],
-      "cadence": "annual",
-      "feeds": [],
-      "notes": "Marketing blog ranking the biggest US shows. Scale check, not dates."
     },
     {
       "id": "business-sweden",
@@ -1678,31 +1563,6 @@
       "cadence": "annual",
       "feeds": [],
       "notes": "Norwegian-hosted Nordic defence conference."
-    },
-    {
-      "id": "nordic-space-defence-summit",
-      "name": "Nordic Space Defence Summit",
-      "kind": "organizer",
-      "operator": "THING Stockholm",
-      "url": "https://thingstockholm.confetti.events/nordic-space-defence-summit-2027",
-      "lookup": null,
-      "status": "active",
-      "url_verified": true,
-      "url_edition_specific": true,
-      "regions": [
-        "se",
-        "nordic"
-      ],
-      "topics": [
-        "space",
-        "defence"
-      ],
-      "event_types": [
-        "conference"
-      ],
-      "cadence": "annual",
-      "feeds": [],
-      "notes": "Stockholm. The ticketing-platform URL is edition-specific and will rot; find the series page."
     },
     {
       "id": "nuernbergmesse",

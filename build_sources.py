@@ -132,7 +132,8 @@ def build_markdown(doc: dict) -> str:
                 f"{', '.join(s['event_types'])} | {s['cadence']} | {cell(s['notes'])} |"
             )
         lines.append("")
-    lines.append("⚠️ = the URL points at one year or edition and must be replaced when the next one is published.\n")
+    if any(s.get("url_edition_specific") for s in sources):
+        lines.append("⚠️ = the URL points at one year or edition and must be replaced when the next one is published.\n")
     return "\n".join(lines)
 
 
