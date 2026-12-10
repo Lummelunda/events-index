@@ -1,6 +1,6 @@
 # Event Index
 
-*11 event(s) tracked — sorted chronologically.*
+*11 upcoming event(s) tracked — sorted chronologically.*
 
 **Jump to:** [January 2027](#january-2027) · [February 2027](#february-2027) · [Date TBD](#date-tbd)
 
