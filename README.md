@@ -144,7 +144,7 @@ Public-sector places are complimentary by email to Rachel Wilson; limited indust
 
 </details>
 
-<sub>Last checked: 2026-12-09 · Recheck after: 2027-01-06 · [JSON](events/www-cityforum-co-uk-event-2027-digital-policing-summit.json)</sub>
+<sub>Last checked: 2026-12-09 · Recheck after: 2027-01-06 · [JSON](events/www-cityforum-co-uk-event-2027-digital-policing-summit-2027.json)</sub>
 
 ---
 
