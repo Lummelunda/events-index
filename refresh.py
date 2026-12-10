@@ -386,7 +386,7 @@ def process_url(
     result = firecrawl.scrape(
         url,
         formats=["markdown", "changeTracking", "links"],
-        only_main_content=True,
+        only_main_content=False,
         block_ads=True,
         exclude_tags=["nav", "footer"],
     )
