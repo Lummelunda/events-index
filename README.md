@@ -1,8 +1,8 @@
 # Event Index
 
-*21 upcoming event(s) tracked — sorted chronologically.*
+*27 upcoming event(s) tracked — sorted chronologically.*
 
-**Jump to:** [January 2027](#january-2027) · [February 2027](#february-2027) · [April 2027](#april-2027) · [June 2027](#june-2027) · [August 2027](#august-2027) · [September 2027](#september-2027) · [October 2027](#october-2027)
+**Jump to:** [January 2027](#january-2027) · [February 2027](#february-2027) · [March 2027](#march-2027) · [April 2027](#april-2027) · [June 2027](#june-2027) · [August 2027](#august-2027) · [September 2027](#september-2027) · [October 2027](#october-2027)
 
 ---
 
@@ -465,6 +465,113 @@ Open registration via Trippus. Conference fees: SEK 695 (1 day), SEK 1,195 (2 da
 
 ---
 
+### Space-Comm Expo Europe 2027
+
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-02-24** · **United Kingdom**
+
+Space-Comm Expo Europe is a London trade show and conference connecting commercial space companies with international government, defence, and investor audiences. The 2027 edition features four conference stages, 250+ exhibitors, and defence/national-security and space-technology tracks.
+
+[Event website](https://space-comm.com)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-02-24 to 2027-02-25 · London, United Kingdom · Type: trade show and conference · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The Defence & National Security theatre and sessions such as 'The Invisible Layer: How Space Became the Foundation of Modern Defence' and 'The Atlantic Imperative: Space, Maritime Security and the Infrastructure That Cannot Fail' address space-derived ISR/EO and defence data, but the Space Technology agenda is still 'coming soon', so onboard inference/edge ModelOps content is not yet confirmed ([1](https://www.space-comm.com/conference-pass)).
+
+#### Business fit — High
+
+Organisers claim 600+ government officials and 500+ defence representatives, with MOD, UK Space Command, NATO, ESA, BAE Systems, Airbus, Lockheed Martin, Thales and Babcock listed among floor organisations; the expo floor and six roundtables provide direct access to primes and procurement stakeholders ([1](https://www.space-comm.com/exhibit-enquiries)).
+
+#### Access
+
+Free Expo Pass (registration opens November/December); Conference Pass £399+VAT early-bird until 13 January 2027, then £499+VAT; government, military and press free with verification; roundtables included with Conference Pass and limited.
+
+> **Next step to verify:** Review the Space Technology theatre agenda when published for confirmed onboard inference, EO analytics, or edge-compute sessions and exhibitors.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-20 · [JSON](events/space-comm-com-2027.json)</sub>
+
+---
+
+## March 2027
+
+### Security & Policing 2027
+
+![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-03-16** · **United Kingdom**
+
+Security & Policing is the official UK Government global security event, hosted by the Home Office's Joint Security & Resilience Centre, bringing UK and international government, law enforcement, border, critical-infrastructure and industry stakeholders together at Farnborough.
+
+[Event website](https://securityandpolicing.co.uk)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-03-16 to 2027-03-18 · Farnborough, United Kingdom · Type: trade show · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The 2027 exhibitor list includes Anduril Industries, BAE Systems Digital Intelligence, Axon Public Safety UK and Airbox Systems, with categories covering Unmanned Systems/Robotics & Countermeasures, CCTV & Video Analytics and Communications, Command & Control, all relevant to local inference, sensor fusion and C2 at the edge ([1](https://www.securityandpolicing.co.uk/2027-exhibitor-list/)). The 2027 speaker programme is not yet published, so technical fit is based on exhibitor/category evidence rather than confirmed edge-AI sessions ([2](https://www.securityandpolicing.co.uk/speaker-programme)).
+
+#### Business fit — High
+
+Hosted by the Home Office's JSaRC, the event claims 8,380+ Home Office-approved attendees, 400+ suppliers and 73+ countries, with a secure Security & Policing+ platform for arranging meetings, giving access to UK policing, border, government and critical-infrastructure buyers ([1](https://www.securityandpolicing.co.uk/) and [2](https://www.securityandpolicing.co.uk/visit/apply-to-attend)). A conversation could explore sovereign edge inference and ModelOps for digital policing, border screening or critical-site security, though private-sector providers may need to exhibit to secure approval ([3](https://www.securityandpolicing.co.uk/visit/apply-to-attend)).
+
+#### Access
+
+Free to register, but there is no general admittance: all visitors need Home Office approval, an official work email and an eligible government, law-enforcement, military, academia, critical-infrastructure or security role. Private-sector product/service providers may not be approved unless exhibiting; international registration is separate and Security & Policing+ supports meeting booking.
+
+> **Next step to verify:** Confirm exhibitor/sponsorship package costs and whether a private-sector edge-AI platform can gain visitor approval without exhibiting; also check when 2027 speaker slots and matchmaking open.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-02-16 · [JSON](events/securityandpolicing-co-uk-2027.json)</sub>
+
+---
+
+### DPRTE 2027 Expo
+
+![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-03-23** · **United Kingdom**
+
+DPRTE Expo 2027 is a UK defence procurement and supply-chain marketplace at Farnborough International, connecting MOD buyers, prime contractors, suppliers and innovators through keynotes, knowledge-transfer zones and an exhibition.
+
+[Event website](https://dprte.co.uk)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-03-23 to 2027-03-24 · Farnborough, United Kingdom · Type: trade show · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The new Innovation & Future Capabilities zone explicitly covers AI, autonomy and emerging capability requirements, and the new Live Demo Arena provides technology demos; however, the published programme is procurement-led rather than a deep technical track ([1](https://www.dprte.co.uk/expo)).
+
+#### Business fit — High
+
+MOD buyers and prime contractors such as BAE Systems, Thales, Leidos, QinetiQ and KBR are listed among exhibitors/sponsors, with 4,000+ delegates per day and new bookable meeting hubs; conversations could target edge-AI deployment routes into platforms and supplier frameworks ([1](https://www.dprte.co.uk/expo)).
+
+#### Access
+
+Registration open; private-sector tickets £295 + VAT (two days) or £225 + VAT (one day); MOD and verified public-sector attendees complimentary, subject to verification.
+
+> **Next step to verify:** Confirm sponsor/exhibitor package pricing and Live Demo Arena or meeting-hub availability, and check the draft agenda for edge-AI/autonomy content.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-02-23 · [JSON](events/dprte-co-uk-2027.json)</sub>
+
+---
+
 ## April 2027
 
 ### Military Robotics & Autonomous Systems 2027
@@ -502,6 +609,41 @@ Paid registration required; early-bird £3,197 by 8 Jan 2027, standard £3,597; 
 
 ---
 
+### Ocean Business 2027
+
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+
+**2027-04-06** · **United Kingdom**
+
+Ocean Business 2027 is a demonstration-led ocean science and technology exhibition and training forum at the National Oceanography Centre, with 350+ suppliers, live dockside/vessel/test-tank demos, and a free conference. It targets ocean technology, marine survey, autonomy, sensors and offshore communities.
+
+[Event website](https://oceanbusiness.com)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-04-06 to 2027-04-08 · Southampton, United Kingdom · Type: trade show · Exhibition: Yes
+
+#### Technical fit — Medium
+
+Prior-edition (2025) programme included a Royal Navy session on autonomous systems for maritime GEOINT and machine learning for real-time analysis, while exhibitors such as Kongsberg, L3Harris and Sonardyne point to onboard autonomy and sensor-fusion use cases; the 2027 programme is not yet published. Source: [1](https://oceanbusiness.com/conference-programme-25) and [2](https://oceanbusiness.com).
+
+#### Business fit — Medium
+
+Hosted by the National Oceanography Centre and partnered with SMI, the show claims 350+ ocean technology suppliers including Kongsberg, L3Harris, Teledyne and Sonardyne, giving exhibit-floor access to marine-autonomy OEMs, survey operators and offshore integrators. A conversation could explore local inference on uncrewed vessels/ROVs, remote inspection, and governed model updates across fleets. Source: [1](https://oceanbusiness.com) and [2](https://oceanbusiness.com/our-supporters).
+
+#### Access
+
+Free visitor registration via the online 'Register your interest' form; the two-day conference is free to attend. No fee or security clearance stated; the 2027 exhibitor list is not yet published.
+
+> **Next step to verify:** Check publication of the 2027 conference programme and exhibitor list for confirmed Royal Navy/defence-autonomy sessions and edge-AI-relevant primes or integrators.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-02-09 · [JSON](events/oceanbusiness-com-2027.json)</sub>
+
+---
+
 ### UDT Europe 2027
 
 ![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
@@ -534,6 +676,41 @@ Register interest via the official form; 2027 delegate fees and pass types are n
 </details>
 
 <sub>Last checked: 2026-12-10 · Recheck after: 2027-03-09 · [JSON](events/udt-europe-com-2027.json)</sub>
+
+---
+
+### Counter UAS Technology Europe 2027
+
+![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-04-13** · **United Kingdom**
+
+Counter UAS Technology Europe is a London conference on detecting, targeting and defeating hostile drones for NATO allies and global partners, including a focus day on mobile deployable C-UAS. It targets military, government and industry C-UAS programme, procurement and technology leaders.
+
+[Event website](https://smgconferences.com/defence/uk/conference/counter-uas-europe)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-04-13 to 2027-04-15 · London, United Kingdom · Type: conference · Exhibition: Yes
+
+#### Technical fit — High
+
+The 2027 programme adds a SMART C-UAS main conference built around intelligent sensing, AI and autonomy, plus a Focus Day on mobile deployable C-UAS for contested environments; the overview explicitly covers AI in the kill chain, autonomous effectors and counter-swarm ([1](https://smgconferences.com/defence/uk/conference/counter-uas-europe)).
+
+#### Business fit — High
+
+Confirmed speakers include the UK MoD Joint C-UAS Office, UK MoD DG Commercial and Industry, EDA, NATO NSATU, Belgian MoD innovation/Task Force Drones and Ukrainian unmanned-systems commanders; the event claims 450+ delegates from 45+ nations and 35+ sponsors/exhibitors, giving direct access to requirements and programme owners ([1](https://smgconferences.com/defence/uk/conference/counter-uas-europe)). A conversation could explore on-device inference, model assurance and federated learning for C-UAS sensor/effector fusion.
+
+#### Access
+
+Paid registration; all registrations subject to SAE Media Group approval; military/government rate requires a working military/government email; exact venue disclosed only after booking approval. Commercial early-bird £3,197 until 8 Jan 2027 (standard £3,597); military/government £1,297 early (standard £1,697) ([1](https://www.smgconferences.com/defence/uk/conference/counter-uas-europe/booknow)).
+
+> **Next step to verify:** Confirm sponsorship package deliverables (speaking/demo slot, exhibitor placement, delegate-list access) and the full agenda's edge-AI/on-device inference content before committing.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-18 · [JSON](events/smgconferences-com-defence-uk-conference-counter-uas-europe-2027.json)</sub>
 
 ---
 
@@ -680,6 +857,41 @@ Registration required via the official Register Interest form; trade attendance 
 </details>
 
 <sub>Last checked: 2026-12-10 · Recheck after: 2027-07-13 · [JSON](events/dsei-co-uk-2027.json)</sub>
+
+---
+
+### UAV Technology 2027
+
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-09-20** · **United Kingdom**
+
+12th Annual UAV Technology conference covering military UAV capability, ISR, mini UAS, remotely piloted combat drones, procurement and airspace integration for military, government and industry audiences.
+
+[Event website](https://smgconferences.com/defence/uk/conference/UAV-Technology)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-09-20 to 2027-09-21 · London, United Kingdom · Type: conference · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The 2027 scope covers ISR, soldier-borne battlefield-awareness mini UAS, remotely piloted combat drones and airspace integration—operational contexts requiring onboard inference, sensor fusion and local model assurance—with sponsors such as Leonardo and uAvionix ([1](https://smgconferences.com/defence/uk/conference/UAV-Technology)).
+
+#### Business fit — High
+
+Prior-edition baseline: attendees included British Army, RAF, Royal Australian Air Force, Ukrainian Armed Forces and USAF plus Viasat, Insitu and uAvionix; 2027 sponsors include Leonardo, uAvionix and GoGo Special Missions, so networking/exhibit access reaches military UAV programme staff and primes/integrators. A conversation could explore edge deployment on UAV payloads, sovereign fleet learning and accreditation evidence ([1](https://smgconferences.com/defence/uk/conference/UAV-Technology)).
+
+#### Access
+
+Paid registration required; industry £2,498 early bird by 11 Jun 2027 (standard £2,598), military/government £998–£1,098, free host-nation military/government VIP tickets; all registrations subject to SAE Media Group approval and military rate requires a working military/government email. Venue TBC in London.
+
+> **Next step to verify:** Check whether the 2027 agenda/speaker list is published with explicit onboard AI/autonomy or edge-processing sessions and named military/prime buyers; confirm venue.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-08-02 · [JSON](events/smgconferences-com-defence-uk-conference-uav-technology-2027.json)</sub>
 
 ---
 

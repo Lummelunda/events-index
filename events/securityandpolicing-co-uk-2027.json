@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://securityandpolicing.co.uk",
+    "name": "Security & Policing 2027",
+    "start": "2027-03-16",
+    "end": "2027-03-18",
+    "description": "Security & Policing is the official UK Government global security event, hosted by the Home Office's Joint Security & Resilience Centre, bringing UK and international government, law enforcement, border, critical-infrastructure and industry stakeholders together at Farnborough.",
+    "country": "United Kingdom",
+    "city": "Farnborough",
+    "domain_tags": "security, policing, border security, counter-terrorism, national resilience, C2, uncrewed systems, video analytics, edge AI",
+    "type": "trade show",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://securityandpolicing.co.uk",
+    "participation_mode": "sponsor/exhibit",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The 2027 exhibitor list includes Anduril Industries, BAE Systems Digital Intelligence, Axon Public Safety UK and Airbox Systems, with categories covering Unmanned Systems/Robotics & Countermeasures, CCTV & Video Analytics and Communications, Command & Control, all relevant to local inference, sensor fusion and C2 at the edge (https://www.securityandpolicing.co.uk/2027-exhibitor-list/). The 2027 speaker programme is not yet published, so technical fit is based on exhibitor/category evidence rather than confirmed edge-AI sessions (https://www.securityandpolicing.co.uk/speaker-programme).",
+    "business_fit": "high",
+    "business_fit_evidence": "Hosted by the Home Office's JSaRC, the event claims 8,380+ Home Office-approved attendees, 400+ suppliers and 73+ countries, with a secure Security & Policing+ platform for arranging meetings, giving access to UK policing, border, government and critical-infrastructure buyers (https://www.securityandpolicing.co.uk/ and https://www.securityandpolicing.co.uk/visit/apply-to-attend). A conversation could explore sovereign edge inference and ModelOps for digital policing, border screening or critical-site security, though private-sector providers may need to exhibit to secure approval (https://www.securityandpolicing.co.uk/visit/apply-to-attend).",
+    "access": "Free to register, but there is no general admittance: all visitors need Home Office approval, an official work email and an eligible government, law-enforcement, military, academia, critical-infrastructure or security role. Private-sector product/service providers may not be approved unless exhibiting; international registration is separate and Security & Policing+ supports meeting booking.",
+    "verdict": "Worth considering for sponsorship",
+    "next_step_to_verify": "Confirm exhibitor/sponsorship package costs and whether a private-sector edge-AI platform can gain visitor approval without exhibiting; also check when 2027 speaker slots and matchmaking open.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-02-16"
+  }
+}

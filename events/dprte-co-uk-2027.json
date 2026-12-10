@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://dprte.co.uk",
+    "name": "DPRTE 2027 Expo",
+    "start": "2027-03-23",
+    "end": "2027-03-24",
+    "description": "DPRTE Expo 2027 is a UK defence procurement and supply-chain marketplace at Farnborough International, connecting MOD buyers, prime contractors, suppliers and innovators through keynotes, knowledge-transfer zones and an exhibition.",
+    "country": "United Kingdom",
+    "city": "Farnborough",
+    "domain_tags": "defence, procurement, supply chain, MOD, innovation, autonomy, AI, critical national infrastructure",
+    "type": "trade show",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://dprte.co.uk",
+    "participation_mode": "sponsor/exhibit",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The new Innovation & Future Capabilities zone explicitly covers AI, autonomy and emerging capability requirements, and the new Live Demo Arena provides technology demos; however, the published programme is procurement-led rather than a deep technical track (https://www.dprte.co.uk/expo).",
+    "business_fit": "high",
+    "business_fit_evidence": "MOD buyers and prime contractors such as BAE Systems, Thales, Leidos, QinetiQ and KBR are listed among exhibitors/sponsors, with 4,000+ delegates per day and new bookable meeting hubs; conversations could target edge-AI deployment routes into platforms and supplier frameworks (https://www.dprte.co.uk/expo).",
+    "access": "Registration open; private-sector tickets £295 + VAT (two days) or £225 + VAT (one day); MOD and verified public-sector attendees complimentary, subject to verification.",
+    "verdict": "Worth considering for sponsorship",
+    "next_step_to_verify": "Confirm sponsor/exhibitor package pricing and Live Demo Arena or meeting-hub availability, and check the draft agenda for edge-AI/autonomy content.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-02-23"
+  }
+}

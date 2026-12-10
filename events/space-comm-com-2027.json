@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://space-comm.com",
+    "name": "Space-Comm Expo Europe 2027",
+    "start": "2027-02-24",
+    "end": "2027-02-25",
+    "description": "Space-Comm Expo Europe is a London trade show and conference connecting commercial space companies with international government, defence, and investor audiences. The 2027 edition features four conference stages, 250+ exhibitors, and defence/national-security and space-technology tracks.",
+    "country": "United Kingdom",
+    "city": "London",
+    "domain_tags": "space, defence, national security, satellite, Earth observation, ground segment, edge AI",
+    "type": "trade show and conference",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://space-comm.com",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The Defence & National Security theatre and sessions such as 'The Invisible Layer: How Space Became the Foundation of Modern Defence' and 'The Atlantic Imperative: Space, Maritime Security and the Infrastructure That Cannot Fail' address space-derived ISR/EO and defence data, but the Space Technology agenda is still 'coming soon', so onboard inference/edge ModelOps content is not yet confirmed (https://www.space-comm.com/conference-pass).",
+    "business_fit": "high",
+    "business_fit_evidence": "Organisers claim 600+ government officials and 500+ defence representatives, with MOD, UK Space Command, NATO, ESA, BAE Systems, Airbus, Lockheed Martin, Thales and Babcock listed among floor organisations; the expo floor and six roundtables provide direct access to primes and procurement stakeholders (https://www.space-comm.com/exhibit-enquiries).",
+    "access": "Free Expo Pass (registration opens November/December); Conference Pass £399+VAT early-bird until 13 January 2027, then £499+VAT; government, military and press free with verification; roundtables included with Conference Pass and limited.",
+    "verdict": "Worth attending",
+    "next_step_to_verify": "Review the Space Technology theatre agenda when published for confirmed onboard inference, EO analytics, or edge-compute sessions and exhibitors.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2026-12-20"
+  }
+}

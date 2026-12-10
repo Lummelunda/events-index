@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://smgconferences.com/defence/uk/conference/counter-uas-europe",
+    "name": "Counter UAS Technology Europe 2027",
+    "start": "2027-04-13",
+    "end": "2027-04-15",
+    "description": "Counter UAS Technology Europe is a London conference on detecting, targeting and defeating hostile drones for NATO allies and global partners, including a focus day on mobile deployable C-UAS. It targets military, government and industry C-UAS programme, procurement and technology leaders.",
+    "country": "United Kingdom",
+    "city": "London",
+    "domain_tags": "defence, counter-UAS, ISR, autonomous systems, edge AI, C2",
+    "type": "conference",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://smgconferences.com/defence/uk/conference/counter-uas-europe",
+    "participation_mode": "sponsor/exhibit",
+    "technical_fit": "high",
+    "technical_fit_evidence": "The 2027 programme adds a SMART C-UAS main conference built around intelligent sensing, AI and autonomy, plus a Focus Day on mobile deployable C-UAS for contested environments; the overview explicitly covers AI in the kill chain, autonomous effectors and counter-swarm (https://smgconferences.com/defence/uk/conference/counter-uas-europe).",
+    "business_fit": "high",
+    "business_fit_evidence": "Confirmed speakers include the UK MoD Joint C-UAS Office, UK MoD DG Commercial and Industry, EDA, NATO NSATU, Belgian MoD innovation/Task Force Drones and Ukrainian unmanned-systems commanders; the event claims 450+ delegates from 45+ nations and 35+ sponsors/exhibitors, giving direct access to requirements and programme owners (https://smgconferences.com/defence/uk/conference/counter-uas-europe). A conversation could explore on-device inference, model assurance and federated learning for C-UAS sensor/effector fusion.",
+    "access": "Paid registration; all registrations subject to SAE Media Group approval; military/government rate requires a working military/government email; exact venue disclosed only after booking approval. Commercial early-bird £3,197 until 8 Jan 2027 (standard £3,597); military/government £1,297 early (standard £1,697) (https://www.smgconferences.com/defence/uk/conference/counter-uas-europe/booknow).",
+    "verdict": "Worth considering for sponsorship",
+    "next_step_to_verify": "Confirm sponsorship package deliverables (speaking/demo slot, exhibitor placement, delegate-list access) and the full agenda's edge-AI/on-device inference content before committing.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2026-12-18"
+  }
+}

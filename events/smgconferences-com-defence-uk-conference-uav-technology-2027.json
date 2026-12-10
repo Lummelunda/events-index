@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://smgconferences.com/defence/uk/conference/UAV-Technology",
+    "name": "UAV Technology 2027",
+    "start": "2027-09-20",
+    "end": "2027-09-21",
+    "description": "12th Annual UAV Technology conference covering military UAV capability, ISR, mini UAS, remotely piloted combat drones, procurement and airspace integration for military, government and industry audiences.",
+    "country": "United Kingdom",
+    "city": "London",
+    "domain_tags": "defence, UAV, uncrewed aerial systems, ISR, airspace integration, military procurement, edge AI",
+    "type": "conference",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://smgconferences.com/defence/uk/conference/UAV-Technology",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The 2027 scope covers ISR, soldier-borne battlefield-awareness mini UAS, remotely piloted combat drones and airspace integration—operational contexts requiring onboard inference, sensor fusion and local model assurance—with sponsors such as Leonardo and uAvionix (https://smgconferences.com/defence/uk/conference/UAV-Technology).",
+    "business_fit": "high",
+    "business_fit_evidence": "Prior-edition baseline: attendees included British Army, RAF, Royal Australian Air Force, Ukrainian Armed Forces and USAF plus Viasat, Insitu and uAvionix; 2027 sponsors include Leonardo, uAvionix and GoGo Special Missions, so networking/exhibit access reaches military UAV programme staff and primes/integrators. A conversation could explore edge deployment on UAV payloads, sovereign fleet learning and accreditation evidence (https://smgconferences.com/defence/uk/conference/UAV-Technology).",
+    "access": "Paid registration required; industry £2,498 early bird by 11 Jun 2027 (standard £2,598), military/government £998–£1,098, free host-nation military/government VIP tickets; all registrations subject to SAE Media Group approval and military rate requires a working military/government email. Venue TBC in London.",
+    "verdict": "Possible",
+    "next_step_to_verify": "Check whether the 2027 agenda/speaker list is published with explicit onboard AI/autonomy or edge-processing sessions and named military/prime buyers; confirm venue.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-08-02"
+  }
+}
