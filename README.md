@@ -74,7 +74,7 @@ Industry 3-day pass £2,299 + 20% VAT if paid by 18 Dec 2026, rising to £2,599 
 
 </details>
 
-<sub>Last checked: 2026-12-09 · Recheck after: 2026-12-16 · [JSON](events/www-defenceiq-com-events-internationalarmouredvehicles.json)</sub>
+<sub>Last checked: 2026-12-09 · Recheck after: 2026-12-16 · [JSON](events/www-defenceiq-com-events-internationalarmouredvehicles-2027.json)</sub>
 
 ---
 
