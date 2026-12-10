@@ -10,7 +10,7 @@ EVENTS_JSON = Path("events.json")
 PROMPT_FILE = Path("triage_prompt.md")
 OUTPUT_FILE = Path("TRIAGE.md")
 
-VENICE_BASE_URL = "[https://api.venice.ai/api/v1](https://api.venice.ai/api/v1)"
+VENICE_BASE_URL = "https://api.venice.ai/api/v1"
 DEFAULT_MODEL = "deepseek-v4-1-flash-uncensored"
 
 
