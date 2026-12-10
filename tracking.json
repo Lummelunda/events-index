@@ -23,15 +23,9 @@
       ],
       "todo": [
         {
-          "task": "Ask the management group about sending someone to apply for a speaking slot",
+          "task": "Apply for a speaking slot. Who can go?",
           "link": "https://navyleaders.com/speak-at-navy-tech-seabed-defence/",
           "due": "2026-12-14",
-          "done": false
-        },
-        {
-          "task": "Chase the exhibitor brochure if it has not arrived",
-          "link": "https://navyleaders.com/exhibit-at-navy-tech-seabed-defence/",
-          "due": "2026-12-18",
           "done": false
         }
       ]
