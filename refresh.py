@@ -16,6 +16,7 @@ MAX_SUBPAGES = 3
 EVERGREEN_RECHECK_DAYS = 90
 TRACKING_PARAMS = {"fbclid", "gclid", "mc_cid", "mc_eid", "ref"}
 
+ERRORS_FILE = Path(os.environ.get("REFRESH_ERRORS_FILE", "refresh_errors.txt"))
 EVENTS_DIR = Path("events")
 EVENTS_DIR.mkdir(exist_ok=True)
 
@@ -518,6 +519,7 @@ def process_batch(urls_file: str, limit: int = 10, force: bool = False) -> None:
     ordered_urls = unseen_urls + known_urls
 
     processed = 0
+    errors: list[str] = []
     for url in ordered_urls:
         if processed >= limit:
             print(f"Reached batch limit ({limit}). Run again to process remaining URLs.")
@@ -540,8 +542,19 @@ def process_batch(urls_file: str, limit: int = 10, force: bool = False) -> None:
                 processed += 1
         except Exception as e:
             print(f"Error processing {url}: {e}")
+            errors.append(f"{url}: {type(e).__name__}: {e}")
 
-    print(f"Batch complete: processed {processed} event(s).")
+    print(f"Batch complete: processed {processed} event(s), {len(errors)} error(s).")
+    write_errors_file(errors)
+
+
+def write_errors_file(errors: list[str]) -> None:
+    """Write per-URL failures to a file the workflow reads; remove it when there are none."""
+    if errors:
+        ERRORS_FILE.write_text("\n".join(errors) + "\n", encoding="utf-8")
+        print(f"Wrote {len(errors)} error(s) to {ERRORS_FILE}")
+    elif ERRORS_FILE.exists():
+        ERRORS_FILE.unlink()
 
 
 def migrate_filenames() -> None:
