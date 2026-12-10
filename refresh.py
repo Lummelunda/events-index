@@ -6,7 +6,7 @@ import subprocess
 import sys
 import time
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 from firecrawl import Firecrawl
 from openai import OpenAI
@@ -15,6 +15,7 @@ FIRECRAWL_API_KEY = os.environ["FIRECRAWL_API_KEY"]
 VENICE_INFERENCE_KEY = os.environ["VENICE_INFERENCE_KEY"]
 VENICE_MODEL = os.environ.get("VENICE_MODEL", "deepseek-v4-1-flash-uncensored")
 MAX_SUBPAGES = 3
+TRACKING_PARAMS = {"fbclid", "gclid", "mc_cid", "mc_eid", "ref"}
 
 firecrawl = Firecrawl(api_key=FIRECRAWL_API_KEY)
 llm = OpenAI(
@@ -27,8 +28,28 @@ EVENTS_DIR = Path("events")
 EVENTS_DIR.mkdir(exist_ok=True)
 
 
+def normalize_url(raw: str | None) -> str:
+    if not raw:
+        return ""
+    u = urlparse(raw.strip())
+    scheme = (u.scheme or "https").lower()
+    netloc = u.netloc.lower().removeprefix("www.")
+    path = u.path.rstrip("/")
+    clean_query = urlencode([
+        (k, v) for k, v in parse_qsl(u.query)
+        if not k.lower().startswith("utm_") and k.lower() not in TRACKING_PARAMS
+    ])
+    return urlunparse((scheme, netloc, path, "", clean_query, ""))
+
+
+def normalize_name(name: str | None) -> str:
+    if not name:
+        return ""
+    return re.sub(r"[^a-z0-9]+", " ", name.lower()).strip()
+
+
 def slugify(url: str) -> str:
-    parsed = urlparse(url)
+    parsed = urlparse(normalize_url(url) or url)
     raw = f"{parsed.netloc}-{parsed.path}".strip("-")
     slug = re.sub(r"[^a-z0-9]+", "-", raw.lower()).strip("-")
     return slug[:80] or "event"
@@ -51,9 +72,134 @@ def extract_json(text: str | None) -> dict:
         raise
 
 
+def extract_resolved_urls(scrape_result) -> list[str]:
+    meta = getattr(scrape_result, "metadata", None)
+    if meta is None:
+        return []
+    meta_dict = meta.model_dump() if hasattr(meta, "model_dump") else dict(meta)
+    candidates = [
+        meta_dict.get("sourceURL"),
+        meta_dict.get("source_url"),
+        meta_dict.get("canonical"),
+        meta_dict.get("ogUrl"),
+        meta_dict.get("og_url"),
+        meta_dict.get("url"),
+    ]
+    seen, out = set(), []
+    for c in candidates:
+        norm = normalize_url(c)
+        if norm and norm not in seen:
+            seen.add(norm)
+            out.append(norm)
+    return out
+
+
+def load_existing_events() -> list[dict]:
+    records = []
+    for p in sorted(EVENTS_DIR.glob("*.json")):
+        data = json.loads(p.read_text(encoding="utf-8"))
+        records.append({"path": p, "id": p.stem, "data": data})
+    return records
+
+
+def find_existing_record(
+    existing: list[dict],
+    urls: list[str],
+    matched_id: str | None = None,
+    name: str | None = None,
+    start: str | None = None,
+) -> dict | None:
+    if matched_id:
+        for rec in existing:
+            if rec["id"] == matched_id:
+                return rec
+
+    norm_urls = {normalize_url(u) for u in urls if u}
+    slugs = {slugify(u) for u in urls if u}
+    for rec in existing:
+        m = rec["data"].get("metadata", {})
+        known = {normalize_url(m.get("url", ""))} | {
+            normalize_url(a) for a in m.get("aliases", [])
+        }
+        known.discard("")
+        if (norm_urls & known) or (rec["id"] in slugs):
+            return rec
+
+    norm_n = normalize_name(name)
+    if norm_n and start:
+        for rec in existing:
+            m = rec["data"].get("metadata", {})
+            if normalize_name(m.get("name")) == norm_n and m.get("start") == start:
+                return rec
+
+    return None
+
+
+def load_unique_urls(urls_path: Path) -> list[str]:
+    seen: set[str] = set()
+    urls: list[str] = []
+    cleaned_lines: list[str] = []
+    changed = False
+
+    for line in urls_path.read_text(encoding="utf-8").splitlines():
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            cleaned_lines.append(line)
+            continue
+
+        norm = normalize_url(stripped)
+        if norm in seen:
+            changed = True
+            continue
+
+        seen.add(norm)
+        urls.append(stripped)
+        cleaned_lines.append(stripped)
+
+    if changed:
+        urls_path.write_text("\n".join(cleaned_lines) + "\n", encoding="utf-8")
+        print(f"Removed duplicate URL(s) from {urls_path}.")
+
+    return urls
+
+
+def prune_url_from_list(urls_path: Path | None, duplicate_url: str) -> None:
+    if not urls_path or not urls_path.exists():
+        return
+    target = normalize_url(duplicate_url)
+    if not target:
+        return
+    kept = []
+    changed = False
+    for line in urls_path.read_text(encoding="utf-8").splitlines():
+        stripped = line.strip()
+        if stripped and not stripped.startswith("#") and normalize_url(stripped) == target:
+            changed = True
+            continue
+        kept.append(line)
+    if changed:
+        urls_path.write_text("\n".join(kept) + "\n", encoding="utf-8")
+        print(f"  Pruned duplicate alias {duplicate_url} from {urls_path}.")
+
+
+def record_alias(rec: dict, alias_url: str) -> None:
+    meta = rec["data"].setdefault("metadata", {})
+    primary_norm = normalize_url(meta.get("url"))
+    alias_norm = normalize_url(alias_url)
+    if not alias_norm or alias_norm == primary_norm:
+        return
+    aliases = meta.setdefault("aliases", [])
+    if all(normalize_url(a) != alias_norm for a in aliases):
+        aliases.append(alias_url)
+        rec["path"].write_text(
+            json.dumps(rec["data"], indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
+
+
 def filter_candidate_links(base_url: str, links: list[str]) -> list[str]:
-    base_host = urlparse(base_url).netloc.lower()
-    base_norm = base_url.rstrip("/")
+    base_host = urlparse(base_url).netloc.lower().removeprefix("www.")
+    base_norm = normalize_url(base_url)
     skip_ext = (".jpg", ".jpeg", ".png", ".gif", ".svg", ".webp", ".css", ".js", ".zip")
     skip_words = ("cookie", "privacy", "terms", "policy", "login", "wp-content", "mailto:", "tel:")
 
@@ -61,17 +207,18 @@ def filter_candidate_links(base_url: str, links: list[str]) -> list[str]:
     for link in links or []:
         if not isinstance(link, str) or not link.startswith("http"):
             continue
-        link_norm = link.split("#")[0].rstrip("/")
+        link_clean = link.split("#")[0].rstrip("/")
+        link_norm = normalize_url(link_clean)
         if not link_norm or link_norm == base_norm or link_norm in seen:
             continue
-        parsed = urlparse(link_norm)
-        if parsed.netloc.lower() != base_host:
+        parsed = urlparse(link_clean)
+        if parsed.netloc.lower().removeprefix("www.") != base_host:
             continue
-        lower = link_norm.lower()
+        lower = link_clean.lower()
         if lower.endswith(skip_ext) or any(w in lower for w in skip_words):
             continue
         seen.add(link_norm)
-        clean.append(link_norm)
+        clean.append(link_clean)
     return clean[:80]
 
 
@@ -107,11 +254,34 @@ def pick_subpages(base_url: str, links: list[str]) -> list[str]:
     return valid[:MAX_SUBPAGES]
 
 
-def evaluate_event(url: str, pages: list[tuple[str, str]], existing: dict | None) -> dict:
+def evaluate_event(
+    url: str,
+    pages: list[tuple[str, str]],
+    existing: dict | None,
+    all_existing: list[dict],
+) -> dict:
     today = datetime.date.today().isoformat()
     user_msg = f"Today's date: {today}\nSupplied URL: {url}\n\n"
     if existing:
         user_msg += f"Previous JSON record:\n```json\n{json.dumps(existing, indent=2)}\n```\n\n"
+
+    if all_existing:
+        catalog = [
+            {
+                "id": r["id"],
+                "name": r["data"].get("metadata", {}).get("name"),
+                "start": r["data"].get("metadata", {}).get("start"),
+                "city": r["data"].get("metadata", {}).get("city"),
+                "url": r["data"].get("metadata", {}).get("url"),
+            }
+            for r in all_existing
+        ]
+        user_msg += (
+            "Already-tracked events index (if the scraped page is a subpage, registration portal, "
+            "or duplicate listing for one of these exact events, include top-level "
+            "\"matched_event_id\": \"<id>\" in your JSON response; otherwise set it to null):\n"
+            f"```json\n{json.dumps(catalog, indent=2)}\n```\n\n"
+        )
 
     user_msg += (
         "Scraped pages (cite the exact source URL for each fact; use web search if "
@@ -140,18 +310,29 @@ def evaluate_event(url: str, pages: list[tuple[str, str]], existing: dict | None
 
 
 def is_due(existing: dict) -> tuple[bool, str]:
-    recheck = existing.get("attendance", {}).get("recheck_after")
+    today = datetime.date.today().isoformat()
+    meta = existing.get("metadata", {})
+    att = existing.get("attendance", {})
+
+    end_or_start = (meta.get("end") or meta.get("start") or "")[:10]
+    if end_or_start and end_or_start < today:
+        return False, f"past event ({end_or_start})"
+
+    if att.get("verdict") == "Pass for now":
+        return False, "verdict is Pass for now"
+
+    recheck = att.get("recheck_after")
     if not recheck:
         return False, "no recheck_after date"
-    today = datetime.date.today().isoformat()
     if recheck <= today:
         return True, f"due ({recheck})"
     return False, f"not due until {recheck}"
 
 
-def process_url(url: str, force: bool = False) -> None:
-    path = EVENTS_DIR / f"{slugify(url)}.json"
-    existing = json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+def process_url(url: str, force: bool = False, urls_path: Path | None = None) -> bool:
+    existing_records = load_existing_events()
+    matched_rec = find_existing_record(existing_records, [url])
+    existing = matched_rec["data"] if matched_rec else None
 
     print(f"Scraping landing page: {url} ...")
     result = firecrawl.scrape(
@@ -162,6 +343,21 @@ def process_url(url: str, force: bool = False) -> None:
         exclude_tags=["nav", "footer"],
     )
 
+    resolved_urls = extract_resolved_urls(result)
+    if not matched_rec and resolved_urls:
+        canonical_match = find_existing_record(existing_records, resolved_urls)
+        if canonical_match:
+            matched_rec = canonical_match
+            existing = matched_rec["data"]
+            record_alias(matched_rec, url)
+            prune_url_from_list(urls_path, url)
+            print(f"  Canonical/redirect matched existing event: {matched_rec['id']}")
+            if not force:
+                due, reason = is_due(existing)
+                if not due:
+                    print(f"  Skipping subpages & LLM ({reason}).")
+                    return False
+
     tracking = getattr(result, "changeTracking", None) or getattr(result, "change_tracking", None)
     status = getattr(tracking, "changeStatus", None) or (
         tracking.get("changeStatus") if isinstance(tracking, dict) else "new"
@@ -170,14 +366,18 @@ def process_url(url: str, force: bool = False) -> None:
     links = getattr(result, "links", None) or []
     print(f"  changeStatus = {status} ({len(links)} links found)")
 
-    if status == "same" and existing and not force:
-        existing["attendance"]["last_checked"] = datetime.date.today().isoformat()
-        path.write_text(json.dumps(existing, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    if status == "same" and matched_rec and not force:
+        matched_rec["data"]["attendance"]["last_checked"] = datetime.date.today().isoformat()
+        matched_rec["path"].write_text(
+            json.dumps(matched_rec["data"], indent=2, ensure_ascii=False) + "\n",
+            encoding="utf-8",
+        )
         print("  Unchanged — skipped subpages & LLM, bumped last_checked.")
-        return
+        return False
 
-    pages = [(url, markdown)]
-    subpages = pick_subpages(url, links)
+    base_scrape_url = resolved_urls[0] if resolved_urls else url
+    pages = [(base_scrape_url, markdown)]
+    subpages = pick_subpages(base_scrape_url, links)
     print(f"  Selected subpages ({len(subpages)}): {subpages}")
 
     for sub_url in subpages:
@@ -197,14 +397,49 @@ def process_url(url: str, force: bool = False) -> None:
         except Exception as e:
             print(f"  Warning: failed to scrape {sub_url}: {e}")
 
-    record = evaluate_event(url, pages, existing)
-    path.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"  Saved {path} (verdict: {record['attendance'].get('verdict')})")
+    record = evaluate_event(base_scrape_url, pages, existing, existing_records)
+    matched_id = record.pop("matched_event_id", None)
+
+    final_match = matched_rec or find_existing_record(
+        existing_records,
+        [url] + resolved_urls,
+        matched_id=matched_id,
+        name=record.get("metadata", {}).get("name"),
+        start=record.get("metadata", {}).get("start"),
+    )
+
+    if final_match:
+        target_path = final_match["path"]
+        old_meta = final_match["data"].get("metadata", {})
+        new_meta = record.setdefault("metadata", {})
+        primary_url = old_meta.get("url") or new_meta.get("url") or url
+        new_meta["url"] = primary_url
+
+        merged_aliases = list(old_meta.get("aliases", []))
+        for candidate in [url, *resolved_urls, new_meta.get("url")]:
+            norm_c = normalize_url(candidate)
+            if norm_c and norm_c != normalize_url(primary_url):
+                if all(normalize_url(a) != norm_c for a in merged_aliases):
+                    merged_aliases.append(candidate)
+        if merged_aliases:
+            new_meta["aliases"] = merged_aliases
+
+        if normalize_url(url) != normalize_url(primary_url):
+            prune_url_from_list(urls_path, url)
+        print(f"  Merged into existing event: {target_path.name}")
+    else:
+        target_path = EVENTS_DIR / f"{slugify(base_scrape_url)}.json"
+        record.setdefault("metadata", {}).setdefault("url", base_scrape_url)
+
+    target_path.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"  Saved {target_path} (verdict: {record['attendance'].get('verdict')})")
+    return True
 
 
 def process_batch(urls_file: str, limit: int = 10, force: bool = False) -> None:
-    lines = Path(urls_file).read_text(encoding="utf-8").splitlines()
-    urls = [line.strip() for line in lines if line.strip() and not line.strip().startswith("#")]
+    urls_path = Path(urls_file)
+    urls = load_unique_urls(urls_path)
+    existing_records = load_existing_events()
 
     processed = 0
     for url in urls:
@@ -212,10 +447,9 @@ def process_batch(urls_file: str, limit: int = 10, force: bool = False) -> None:
             print(f"Reached batch limit ({limit}). Run again to process remaining URLs.")
             break
 
-        path = EVENTS_DIR / f"{slugify(url)}.json"
-        if path.exists() and not force:
-            existing = json.loads(path.read_text(encoding="utf-8"))
-            due, reason = is_due(existing)
+        matched_rec = find_existing_record(existing_records, [url])
+        if matched_rec and not force:
+            due, reason = is_due(matched_rec["data"])
             if not due:
                 print(f"Skipping {url} ({reason})")
                 continue
@@ -224,8 +458,10 @@ def process_batch(urls_file: str, limit: int = 10, force: bool = False) -> None:
             time.sleep(6)  # Pause between events for Firecrawl rate limit
 
         try:
-            process_url(url, force=force)
-            processed += 1
+            did_llm = process_url(url, force=force, urls_path=urls_path)
+            existing_records = load_existing_events()
+            if did_llm:
+                processed += 1
         except Exception as e:
             print(f"Error processing {url}: {e}")
 
@@ -237,6 +473,7 @@ def main() -> None:
         raise SystemExit("Usage: python refresh.py <event_url> [--force] | --batch [urls.txt] [--limit N] [--force]")
 
     force = "--force" in sys.argv[1:]
+    default_urls = Path("urls.txt") if Path("urls.txt").exists() else None
 
     if sys.argv[1] == "--batch":
         urls_file = "urls.txt"
@@ -250,7 +487,7 @@ def main() -> None:
         process_batch(urls_file, limit=limit, force=force)
     else:
         url = sys.argv[1].strip()
-        process_url(url, force=force)
+        process_url(url, force=force, urls_path=default_urls)
 
     subprocess.run([sys.executable, "build_view.py"], check=True)
 
