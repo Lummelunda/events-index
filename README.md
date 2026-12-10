@@ -1,6 +1,8 @@
 # Event Index
 
-[January](#january-2027) · [February](#february-2027) · [March](#march-2027) · [April](#april-2027) · [June](#june-2027) · [August](#august-2027) · [September](#september-2027) · [October](#october-2027) (30 upcoming events)
+*30 upcoming events*
+
+[January](#january-2027) · [February](#february-2027) · [March](#march-2027) · [April](#april-2027) · [June](#june-2027) · [August](#august-2027) · [September](#september-2027) · [October](#october-2027)
 
 ---
 
