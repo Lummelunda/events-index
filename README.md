@@ -1,6 +1,6 @@
 # Event Index
 
-*11 upcoming event(s) tracked — sorted chronologically.*
+*12 upcoming event(s) tracked — sorted chronologically.*
 
 **Jump to:** [January 2027](#january-2027) · [February 2027](#february-2027)
 
@@ -392,6 +392,41 @@ Industry delegate pass £2,950 + VAT; free for active military, government and a
 </details>
 
 <sub>Last checked: 2026-12-10 · Recheck after: 2027-01-05 · [JSON](events/navyleaders-com-navy-tech-seabed-defence-2027.json)</sub>
+
+---
+
+### Defence inWest 2027
+
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-02-03** · **Sweden**
+
+Defence inWest 2027 is a Swedish defence conference and exhibition in Trollhättan connecting defence, industry, academia and the public sector around production capability, advanced manufacturing, autonomous systems and operational innovation. It includes plenary sessions, Challenge Rooms, a hackathon and structured matchmaking.
+
+[Event website](https://defenceinwest.se)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-02-03 to 2027-02-05 · Trollhättan, Sweden · Type: conference · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The 4 Feb session 'Autonomous Systems: From Research to Real-World Applications' covers AI, sensor fusion, navigation and systems integration, using Recas' UGV platform as a practical example, with a parallel 'Autonomous Systems' track later that day ([1](https://defenceinwest.se/program/)). The programme is broad defence-industrial rather than edge-AI-specific, but the autonomy and operational-innovation content maps to onboard inference and distributed deployment needs.
+
+#### Business fit — High
+
+Day 2 'Sweden’s Defence Priorities & Business Opportunities' features defence authorities and procurement experts, and Day 3 runs structured matchmaking with requirement owners, buyers and major industry players ([1](https://defenceinwest.se/program/); [2](https://defenceinwest.se/defence-inwest/matchmaking/)). Registering by 22 Dec 2026 enables pre-arranged meetings to explore edge-AI deployment, assurance and integration with Swedish defence supply-chain actors; the 2026 debut drew 286 participants and 42 exhibitors as a prior-edition baseline ([3](https://businessregionvast.se/en/defence-inwest-2027/)).
+
+#### Access
+
+Open registration via Trippus. Conference fees: SEK 695 (1 day), SEK 1,195 (2 days), SEK 1,695 (3 days), excluding VAT; social events cost extra. Matchmaking requires registration by 22 Dec 2026. All exhibition spaces are currently fully booked.
+
+> **Next step to verify:** Confirm before the 22 Dec 2026 matchmaking deadline that the participant mix includes Swedish defence requirement owners, primes or integrators relevant to autonomy, ISR or edge AI; also check whether any exhibition or sponsorship slot opens.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-15 · [JSON](events/defenceinwest-se-2027.json)</sub>
 
 ---
 
