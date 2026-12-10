@@ -507,8 +507,18 @@ def process_batch(urls_file: str, limit: int = 10, force: bool = False) -> None:
     urls = load_unique_urls(urls_path)
     existing_records = load_existing_events()
 
-    processed = 0
+    # Prioritize never-seen URLs ahead of already-tracked URLs while preserving order
+    unseen_urls: list[str] = []
+    known_urls: list[str] = []
     for url in urls:
+        if find_existing_record(existing_records, [url]) is None:
+            unseen_urls.append(url)
+        else:
+            known_urls.append(url)
+    ordered_urls = unseen_urls + known_urls
+
+    processed = 0
+    for url in ordered_urls:
         if processed >= limit:
             print(f"Reached batch limit ({limit}). Run again to process remaining URLs.")
             break
