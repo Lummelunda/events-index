@@ -200,6 +200,13 @@ def main():
             ])
 
     Path("README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    Path("TRACKED.md").write_text(
+        tracking.tracked_page(
+            tracking.load(),
+            {filename.removesuffix(".json"): data for filename, data in items},
+        ),
+        encoding="utf-8",
+    )
     print(f"Generated README.md and events.json with {len(items)} upcoming event(s).")
 
 
