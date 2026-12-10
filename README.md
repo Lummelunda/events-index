@@ -109,7 +109,7 @@ Paid registration required; industry rate £2,498 early-bird by 18 Dec 2026 (£2
 
 </details>
 
-<sub>Last checked: 2026-12-09 · Recheck after: 2026-12-17 · [JSON](events/www-smgconferences-com-defence-uk-conference-maritime-reconnaissance.json)</sub>
+<sub>Last checked: 2026-12-09 · Recheck after: 2026-12-17 · [JSON](events/www-smgconferences-com-defence-uk-conference-maritime-reconnaissance-2027.json)</sub>
 
 ---
 
