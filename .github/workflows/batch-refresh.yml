@@ -80,12 +80,47 @@ jobs:
         run: |
           python - <<'EOF'
           import os
+          import re
           import smtplib
           from datetime import date
           from email.message import EmailMessage
           from pathlib import Path
 
-          body = Path("TRIAGE.md").read_text(encoding="utf-8")
+          triage_url = "https://github.com/Lummelunda/events-index/blob/main/TRIAGE.md"
+          lines = Path("TRIAGE.md").read_text(encoding="utf-8").splitlines()
+
+          section = None
+          groups: dict[str, list[str]] = {"Act Now": [], "Upcoming": []}
+
+          for line in lines:
+              s = line.strip()
+              if s.startswith("## Act Now"):
+                  section = "Act Now"
+                  continue
+              if s.startswith("## Upcoming"):
+                  section = "Upcoming"
+                  continue
+              if s.startswith("## ") or s == "---":
+                  section = None
+                  continue
+
+              if section and s.startswith("|") and not re.match(r"^\|[\s:\-|]+\|$", s):
+                  cols = [c.strip() for c in s.strip("|").split("|")]
+                  if len(cols) >= 4 and cols[0].lower() != "event":
+                      m = re.search(r"\[([^\]]+)\]\([^)]+\)", cols[0])
+                      name = m.group(1).strip() if m else re.sub(r"\*+", "", cols[0]).strip()
+                      action = re.sub(r"\*\*([^*]+)\*\*", r"\1", cols[3]).strip()
+                      groups[section].append(f"- {name}: {action}")
+
+          parts: list[str] = []
+          for title in ("Act Now", "Upcoming"):
+              parts.append(title)
+              parts.extend(groups[title] if groups[title] else ["- None"])
+              parts.append("")
+
+          parts.append(f"Full triage: {triage_url}")
+          body = "\n".join(parts).strip()
+
           msg = EmailMessage()
           msg["Subject"] = f"Event Triage — {date.today().isoformat()}"
           msg["From"] = os.environ["GMAIL_USER"]
