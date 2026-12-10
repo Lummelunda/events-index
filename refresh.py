@@ -11,21 +11,23 @@ from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 from firecrawl import Firecrawl
 from openai import OpenAI
 
-FIRECRAWL_API_KEY = os.environ["FIRECRAWL_API_KEY"]
-VENICE_INFERENCE_KEY = os.environ["VENICE_INFERENCE_KEY"]
 VENICE_MODEL = os.environ.get("VENICE_MODEL", "deepseek-v4-1-flash-uncensored")
 MAX_SUBPAGES = 3
+EVERGREEN_RECHECK_DAYS = 90
 TRACKING_PARAMS = {"fbclid", "gclid", "mc_cid", "mc_eid", "ref"}
 
-firecrawl = Firecrawl(api_key=FIRECRAWL_API_KEY)
-llm = OpenAI(
-    api_key=VENICE_INFERENCE_KEY,
-    base_url="https://api.venice.ai/api/v1",
-)
-
-CRITERIA = Path("criteria.md").read_text(encoding="utf-8")
 EVENTS_DIR = Path("events")
 EVENTS_DIR.mkdir(exist_ok=True)
+
+
+def get_clients() -> tuple[Firecrawl, OpenAI, str]:
+    fc = Firecrawl(api_key=os.environ["FIRECRAWL_API_KEY"])
+    ai = OpenAI(
+        api_key=os.environ["VENICE_INFERENCE_KEY"],
+        base_url="https://api.venice.ai/api/v1",
+    )
+    criteria = Path("criteria.md").read_text(encoding="utf-8")
+    return fc, ai, criteria
 
 
 def normalize_url(raw: str | None) -> str:
@@ -52,7 +54,21 @@ def slugify(url: str) -> str:
     parsed = urlparse(normalize_url(url) or url)
     raw = f"{parsed.netloc}-{parsed.path}".strip("-")
     slug = re.sub(r"[^a-z0-9]+", "-", raw.lower()).strip("-")
-    return slug[:80] or "event"
+    return slug[:75] or "event"
+
+
+def extract_year(start: str | None) -> str:
+    if start and len(start) >= 4 and start[:4].isdigit():
+        return start[:4]
+    return "tbd"
+
+
+def edition_filename(url: str, start: str | None) -> str:
+    base = slugify(url)
+    year = extract_year(start)
+    if base.endswith(f"-{year}"):
+        return f"{base}.json"
+    return f"{base}-{year}.json"
 
 
 def extract_json(text: str | None) -> dict:
@@ -102,6 +118,11 @@ def load_existing_events() -> list[dict]:
     return records
 
 
+def _edition_sort_key(rec: dict) -> tuple[str, str]:
+    start = rec["data"].get("metadata", {}).get("start") or "9999-99-99"
+    return (start, rec["id"])
+
+
 def find_existing_record(
     existing: list[dict],
     urls: list[str],
@@ -115,15 +136,21 @@ def find_existing_record(
                 return rec
 
     norm_urls = {normalize_url(u) for u in urls if u}
-    slugs = {slugify(u) for u in urls if u}
+    base_slugs = {slugify(u) for u in urls if u}
+    url_matches = []
     for rec in existing:
         m = rec["data"].get("metadata", {})
         known = {normalize_url(m.get("url", ""))} | {
             normalize_url(a) for a in m.get("aliases", [])
         }
         known.discard("")
-        if (norm_urls & known) or (rec["id"] in slugs):
-            return rec
+        rec_base = re.sub(r"-(?:\d{4}|tbd)$", "", rec["id"])
+        if (norm_urls & known) or (rec_base in base_slugs):
+            url_matches.append(rec)
+
+    if url_matches:
+        # Prefer the latest edition (or TBD) when multiple years exist for one URL
+        return max(url_matches, key=_edition_sort_key)
 
     norm_n = normalize_name(name)
     if norm_n and start:
@@ -222,7 +249,7 @@ def filter_candidate_links(base_url: str, links: list[str]) -> list[str]:
     return clean[:80]
 
 
-def pick_subpages(base_url: str, links: list[str]) -> list[str]:
+def pick_subpages(llm: OpenAI, base_url: str, links: list[str]) -> list[str]:
     candidates = filter_candidate_links(base_url, links)
     if not candidates:
         return []
@@ -255,6 +282,8 @@ def pick_subpages(base_url: str, links: list[str]) -> list[str]:
 
 
 def evaluate_event(
+    llm: OpenAI,
+    criteria: str,
     url: str,
     pages: list[tuple[str, str]],
     existing: dict | None,
@@ -302,7 +331,7 @@ def evaluate_event(
             }
         },
         messages=[
-            {"role": "system", "content": CRITERIA},
+            {"role": "system", "content": criteria},
             {"role": "user", "content": user_msg},
         ],
     )
@@ -310,13 +339,25 @@ def evaluate_event(
 
 
 def is_due(existing: dict) -> tuple[bool, str]:
-    today = datetime.date.today().isoformat()
+    today_dt = datetime.date.today()
+    today = today_dt.isoformat()
     meta = existing.get("metadata", {})
     att = existing.get("attendance", {})
 
     end_or_start = (meta.get("end") or meta.get("start") or "")[:10]
     if end_or_start and end_or_start < today:
-        return False, f"past event ({end_or_start})"
+        # Wake up every 90 days in case an evergreen URL announces next year's edition
+        last_checked = (att.get("last_checked") or end_or_start)[:10]
+        try:
+            next_wake = (
+                datetime.date.fromisoformat(last_checked)
+                + datetime.timedelta(days=EVERGREEN_RECHECK_DAYS)
+            ).isoformat()
+        except ValueError:
+            next_wake = "9999-99-99"
+        if today >= next_wake:
+            return True, f"evergreen annual check ({EVERGREEN_RECHECK_DAYS}d since {last_checked})"
+        return False, f"past event ({end_or_start}); next annual check {next_wake}"
 
     if att.get("verdict") == "Pass for now":
         return False, "verdict is Pass for now"
@@ -329,7 +370,14 @@ def is_due(existing: dict) -> tuple[bool, str]:
     return False, f"not due until {recheck}"
 
 
-def process_url(url: str, force: bool = False, urls_path: Path | None = None) -> bool:
+def process_url(
+    firecrawl: Firecrawl,
+    llm: OpenAI,
+    criteria: str,
+    url: str,
+    force: bool = False,
+    urls_path: Path | None = None,
+) -> bool:
     existing_records = load_existing_events()
     matched_rec = find_existing_record(existing_records, [url])
     existing = matched_rec["data"] if matched_rec else None
@@ -377,7 +425,7 @@ def process_url(url: str, force: bool = False, urls_path: Path | None = None) ->
 
     base_scrape_url = resolved_urls[0] if resolved_urls else url
     pages = [(base_scrape_url, markdown)]
-    subpages = pick_subpages(base_scrape_url, links)
+    subpages = pick_subpages(llm, base_scrape_url, links)
     print(f"  Selected subpages ({len(subpages)}): {subpages}")
 
     for sub_url in subpages:
@@ -397,21 +445,21 @@ def process_url(url: str, force: bool = False, urls_path: Path | None = None) ->
         except Exception as e:
             print(f"  Warning: failed to scrape {sub_url}: {e}")
 
-    record = evaluate_event(base_scrape_url, pages, existing, existing_records)
+    record = evaluate_event(llm, criteria, base_scrape_url, pages, existing, existing_records)
     matched_id = record.pop("matched_event_id", None)
+    new_meta = record.setdefault("metadata", {})
+    new_start = new_meta.get("start")
 
     final_match = matched_rec or find_existing_record(
         existing_records,
         [url] + resolved_urls,
         matched_id=matched_id,
-        name=record.get("metadata", {}).get("name"),
-        start=record.get("metadata", {}).get("start"),
+        name=new_meta.get("name"),
+        start=new_start,
     )
 
     if final_match:
-        target_path = final_match["path"]
         old_meta = final_match["data"].get("metadata", {})
-        new_meta = record.setdefault("metadata", {})
         primary_url = old_meta.get("url") or new_meta.get("url") or url
         new_meta["url"] = primary_url
 
@@ -426,10 +474,27 @@ def process_url(url: str, force: bool = False, urls_path: Path | None = None) ->
 
         if normalize_url(url) != normalize_url(primary_url):
             prune_url_from_list(urls_path, url)
-        print(f"  Merged into existing event: {target_path.name}")
+
+        old_year = extract_year(old_meta.get("start"))
+        new_year = extract_year(new_start)
+        desired_path = EVENTS_DIR / edition_filename(primary_url, new_start)
+
+        if old_year != "tbd" and new_year != "tbd" and old_year != new_year:
+            # New annual edition on an evergreen URL: archive old JSON, write new edition file
+            target_path = desired_path
+            print(f"  New {new_year} edition detected — archiving {final_match['path'].name}, writing {target_path.name}")
+        elif final_match["path"].stem.endswith("-tbd") and desired_path != final_match["path"]:
+            # TBD event now has confirmed dates: promote filename from -tbd to -YYYY
+            target_path = desired_path
+            final_match["path"].unlink()
+            print(f"  Promoted {final_match['path'].name} -> {target_path.name}")
+        else:
+            target_path = final_match["path"]
+            print(f"  Updated existing event: {target_path.name}")
     else:
-        target_path = EVENTS_DIR / f"{slugify(base_scrape_url)}.json"
-        record.setdefault("metadata", {}).setdefault("url", base_scrape_url)
+        primary_url = new_meta.get("url") or base_scrape_url
+        new_meta["url"] = primary_url
+        target_path = EVENTS_DIR / edition_filename(primary_url, new_start)
 
     target_path.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"  Saved {target_path} (verdict: {record['attendance'].get('verdict')})")
@@ -437,6 +502,7 @@ def process_url(url: str, force: bool = False, urls_path: Path | None = None) ->
 
 
 def process_batch(urls_file: str, limit: int = 10, force: bool = False) -> None:
+    firecrawl, llm, criteria = get_clients()
     urls_path = Path(urls_file)
     urls = load_unique_urls(urls_path)
     existing_records = load_existing_events()
@@ -458,7 +524,7 @@ def process_batch(urls_file: str, limit: int = 10, force: bool = False) -> None:
             time.sleep(6)  # Pause between events for Firecrawl rate limit
 
         try:
-            did_llm = process_url(url, force=force, urls_path=urls_path)
+            did_llm = process_url(firecrawl, llm, criteria, url, force=force, urls_path=urls_path)
             existing_records = load_existing_events()
             if did_llm:
                 processed += 1
@@ -468,9 +534,32 @@ def process_batch(urls_file: str, limit: int = 10, force: bool = False) -> None:
     print(f"Batch complete: processed {processed} event(s).")
 
 
+def migrate_filenames() -> None:
+    """Rename existing events/*.json files to include their start year (zero API calls)."""
+    renamed = 0
+    for p in sorted(EVENTS_DIR.glob("*.json")):
+        data = json.loads(p.read_text(encoding="utf-8"))
+        meta = data.get("metadata", {})
+        url = meta.get("url") or p.stem
+        new_name = edition_filename(url, meta.get("start"))
+        target = EVENTS_DIR / new_name
+        if p != target and not target.exists():
+            p.rename(target)
+            print(f"Renamed {p.name} -> {target.name}")
+            renamed += 1
+    print(f"Migration complete: renamed {renamed} file(s).")
+
+
 def main() -> None:
     if len(sys.argv) < 2:
-        raise SystemExit("Usage: python refresh.py <event_url> [--force] | --batch [urls.txt] [--limit N] [--force]")
+        raise SystemExit(
+            "Usage: python refresh.py <event_url> [--force] | --batch [urls.txt] [--limit N] [--force] | --migrate-filenames"
+        )
+
+    if sys.argv[1] == "--migrate-filenames":
+        migrate_filenames()
+        subprocess.run([sys.executable, "build_view.py"], check=True)
+        return
 
     force = "--force" in sys.argv[1:]
     default_urls = Path("urls.txt") if Path("urls.txt").exists() else None
@@ -486,8 +575,9 @@ def main() -> None:
                 urls_file = arg
         process_batch(urls_file, limit=limit, force=force)
     else:
+        firecrawl, llm, criteria = get_clients()
         url = sys.argv[1].strip()
-        process_url(url, force=force, urls_path=default_urls)
+        process_url(firecrawl, llm, criteria, url, force=force, urls_path=default_urls)
 
     subprocess.run([sys.executable, "build_view.py"], check=True)
 
