@@ -393,7 +393,7 @@ Free techUK website account required to book; the page shows a sign-up/book rout
 
 </details>
 
-<sub>Last checked: 2026-12-09 · Recheck after: 2026-12-16 · [JSON](events/www-techuk-org-events-digitalisation-and-automation-of-the-uk-border.json)</sub>
+<sub>Last checked: 2026-12-09 · Recheck after: 2026-12-16 · [JSON](events/www-techuk-org-events-digitalisation-and-automation-of-the-uk-border-2027.json)</sub>
 
 ---
 
