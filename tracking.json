@@ -41,6 +41,18 @@
           "done": false
         }
       ]
+    },
+    "myhelsinki-fi-business-key-business-sectors-dual-use-helsinki-arctic-defenc-2027": {
+      "status": "interested",
+      "log": [],
+      "todo": [
+        {
+          "task": "Who can go? It is invite only, so register interest if someone can",
+          "link": "https://www.myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week/",
+          "due": null,
+          "done": false
+        }
+      ]
     }
   }
 }

@@ -367,6 +367,9 @@ techUK member booking; public-sector attendees can request an access code. Agend
 
 ![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
+> **Your tracking: Interested**
+> - ☐ Who can go? It is invite only, so register interest if someone can ([link](https://www.myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week/))
+
 **2027-02-01** · **Finland**
 
 Invitation-only curated programme of company visits and matchmaking in Helsinki for international defence and dual-use technology companies, built around the SecD-Day Conference & Exhibition. It targets local R&D partners and ecosystem players in space, sensing, connectivity, cybersecurity, quantum, autonomy and advanced materials.
