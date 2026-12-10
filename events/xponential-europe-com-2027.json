@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://xponential-europe.com",
+    "name": "XPONENTIAL Europe 2027",
+    "start": "2027-03-16",
+    "end": "2027-03-18",
+    "description": "XPONENTIAL Europe is a Düsseldorf trade fair and conference for uncrewed and autonomous systems, robotics, drones and enabling technologies across air, land, maritime and space, with a new Counter-UAS focus for 2027.",
+    "country": "Germany",
+    "city": "Düsseldorf",
+    "domain_tags": "defence, security, uncrewed systems, robotics, autonomy, counter-UAS, edge AI, maritime, space",
+    "type": "trade show and conference",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://xponential-europe.com",
+    "participation_mode": "attend",
+    "technical_fit": "high",
+    "technical_fit_evidence": "The 2027 programme adds a Counter-UAS focus and runs Defence & Security, Technical Research and Enabling Technologies tracks alongside live demonstrations, covering AI-based software, sensor integration and autonomous platforms relevant to onboard inference, sensor fusion and cUAS (https://www.xponential-europe.com/en/supporting_Program; https://www.xponential-europe.com/).",
+    "business_fit": "high",
+    "business_fit_evidence": "The live 2027 exhibitor database lists Rheinmetall, Airbus and Hensoldt, while the Bundeswehr Innovation Center/Diehl Defence forum connects procurement, digitalisation and capability development; this gives direct access to primes and German defence stakeholders for discussions on edge deployment and sovereign model operations (https://www.xponential-europe.com/; https://www.xponential-europe.com/en/partner).",
+    "access": "Open ticket shop; visitor ticket required. Keynotes are open to everyone; conference session access details are not yet fully published.",
+    "verdict": "Worth attending",
+    "next_step_to_verify": "Confirm ticket price and whether Defence & Security/Counter-UAS conference sessions require separate registration or invitation.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-02-16"
+  }
+}

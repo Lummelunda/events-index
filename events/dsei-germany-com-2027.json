@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://dsei-germany.com",
+    "name": "DSEI Germany 2027",
+    "start": "2027-03-09",
+    "end": "2027-03-12",
+    "description": "DSEI Germany is a large defence and security exhibition at Hanover Fairgrounds, organised around Bundeswehr operational domains including air/space, land, naval, cyber/information and joint support. It targets governments, armed forces, industry and research with exhibits, live demonstrations and a high-level conference.",
+    "country": "Germany",
+    "city": "Hanover",
+    "domain_tags": "defence, security, multi-domain operations, land, naval, air & space, cyber & information, uncrewed systems, edge AI",
+    "type": "trade show",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://dsei-germany.com",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The exhibitor taxonomy includes edge computing modules, AI decision support, autonomous mission management, C5ISR, counter-UAS and uncrewed systems, with exhibitors such as Helsing, Quantum-Systems, HENSOLDT and Fraunhofer; the show is structured around Bundeswehr operational domains, creating direct use cases for offline inference and sensor fusion (https://www.dsei-germany.com/exhibit/exhibiting-companies).",
+    "business_fit": "high",
+    "business_fit_evidence": "The event is backed by a quote from Federal Minister of Defence Boris Pistorius and a senior military advisory board, and exhibitors include Rheinmetall, KNDS, TKMS, Airbus, BAE Systems and HENSOLDT; the VIP Delegation Programme targets official delegations, giving access to Bundeswehr/MoD and prime integrators (https://dsei-germany.com; https://www.dsei-germany.com/exhibit/exhibiting-companies).",
+    "access": "Paid visitor pass required; Expo Pass €220/day early bird until 14 Dec 2026 (€255 standard), MeetMe €500/€570, Gateway €1,325/€1,500 excl. VAT; eligibility verification before badge issuance. Exhibitors register via EZONE.",
+    "verdict": "Worth attending",
+    "next_step_to_verify": "Before the 14 Dec 2026 early-bird deadline, confirm the published conference agenda and VIP delegation/exhibitor attendance for edge AI, autonomy and C2 buyers.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-01-19"
+  }
+}

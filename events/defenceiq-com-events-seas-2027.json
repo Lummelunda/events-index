@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://defenceiq.com/events-seas",
+    "name": "SEAS 2027",
+    "start": "2027-10-13",
+    "end": "2027-10-14",
+    "description": "Defence IQ's naval conference, delivered exclusively in association with REPMUS27, covering surface warships, enhanced maritime ISR, autonomous naval systems and seabed security for naval, NATO, government and industry audiences.",
+    "country": "Portugal",
+    "city": "Lisbon",
+    "domain_tags": "defence, maritime, naval, maritime ISR, autonomous/uncrewed systems, seabed security, C2, edge AI",
+    "type": "conference",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://defenceiq.com/events-seas",
+    "participation_mode": "sponsor/exhibit",
+    "technical_fit": "high",
+    "technical_fit_evidence": "The four streams include Enhanced Maritime ISR, Autonomous Naval Systems and Seabed Security, with a CEOM site visit for live UUV/USV/UAV demonstrations and REPMUS27 lessons on autonomy, interoperability and data sharing in contested maritime operations (https://defenceiq.com/events-seas).",
+    "business_fit": "high",
+    "business_fit_evidence": "Senior naval leaders, NATO/government representatives and 2026 partners such as Northrop Grumman, Ultra Maritime, Saronic and Marine Instruments attend; the CEOM demo visit puts selected industry partners in front of naval end users and decision-makers (https://defenceiq.com/events-seas/sponsors).",
+    "access": "Industry pass €2,199 early-bird by 25 Jun 2027 or €2,599 standard, plus 23% VAT; SME €1,099/€1,499; academia €499/€899; military/government complimentary via enquire@defenceiq.com; registration required; all passes include the 12 Oct CEOM site visit.",
+    "verdict": "Worth considering for sponsorship",
+    "next_step_to_verify": "Check the published 2027 agenda and speaker list for dedicated edge AI/onboard inference, sensor-fusion or model-assurance sessions, and confirm whether software-only providers can access CEOM demo slots.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-08-18"
+  }
+}

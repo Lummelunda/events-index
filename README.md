@@ -1,6 +1,6 @@
 # Event Index
 
-*27 upcoming event(s) tracked — sorted chronologically.*
+*30 upcoming event(s) tracked — sorted chronologically.*
 
 **Jump to:** [January 2027](#january-2027) · [February 2027](#february-2027) · [March 2027](#march-2027) · [April 2027](#april-2027) · [June 2027](#june-2027) · [August 2027](#august-2027) · [September 2027](#september-2027) · [October 2027](#october-2027)
 
@@ -502,6 +502,41 @@ Free Expo Pass (registration opens November/December); Conference Pass £399+VAT
 
 ## March 2027
 
+### DSEI Germany 2027
+
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-03-09** · **Germany**
+
+DSEI Germany is a large defence and security exhibition at Hanover Fairgrounds, organised around Bundeswehr operational domains including air/space, land, naval, cyber/information and joint support. It targets governments, armed forces, industry and research with exhibits, live demonstrations and a high-level conference.
+
+[Event website](https://dsei-germany.com)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-03-09 to 2027-03-12 · Hanover, Germany · Type: trade show · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The exhibitor taxonomy includes edge computing modules, AI decision support, autonomous mission management, C5ISR, counter-UAS and uncrewed systems, with exhibitors such as Helsing, Quantum-Systems, HENSOLDT and Fraunhofer; the show is structured around Bundeswehr operational domains, creating direct use cases for offline inference and sensor fusion ([1](https://www.dsei-germany.com/exhibit/exhibiting-companies)).
+
+#### Business fit — High
+
+The event is backed by a quote from Federal Minister of Defence Boris Pistorius and a senior military advisory board, and exhibitors include Rheinmetall, KNDS, TKMS, Airbus, BAE Systems and HENSOLDT; the VIP Delegation Programme targets official delegations, giving access to Bundeswehr/MoD and prime integrators ([1](https://dsei-germany.com); [2](https://www.dsei-germany.com/exhibit/exhibiting-companies)).
+
+#### Access
+
+Paid visitor pass required; Expo Pass €220/day early bird until 14 Dec 2026 (€255 standard), MeetMe €500/€570, Gateway €1,325/€1,500 excl. VAT; eligibility verification before badge issuance. Exhibitors register via EZONE.
+
+> **Next step to verify:** Before the 14 Dec 2026 early-bird deadline, confirm the published conference agenda and VIP delegation/exhibitor attendance for edge AI, autonomy and C2 buyers.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-19 · [JSON](events/dsei-germany-com-2027.json)</sub>
+
+---
+
 ### Security & Policing 2027
 
 ![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
@@ -534,6 +569,41 @@ Free to register, but there is no general admittance: all visitors need Home Off
 </details>
 
 <sub>Last checked: 2026-12-10 · Recheck after: 2027-02-16 · [JSON](events/securityandpolicing-co-uk-2027.json)</sub>
+
+---
+
+### XPONENTIAL Europe 2027
+
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-03-16** · **Germany**
+
+XPONENTIAL Europe is a Düsseldorf trade fair and conference for uncrewed and autonomous systems, robotics, drones and enabling technologies across air, land, maritime and space, with a new Counter-UAS focus for 2027.
+
+[Event website](https://xponential-europe.com)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-03-16 to 2027-03-18 · Düsseldorf, Germany · Type: trade show and conference · Exhibition: Yes
+
+#### Technical fit — High
+
+The 2027 programme adds a Counter-UAS focus and runs Defence & Security, Technical Research and Enabling Technologies tracks alongside live demonstrations, covering AI-based software, sensor integration and autonomous platforms relevant to onboard inference, sensor fusion and cUAS ([1](https://www.xponential-europe.com/en/supporting_Program); [2](https://www.xponential-europe.com/)).
+
+#### Business fit — High
+
+The live 2027 exhibitor database lists Rheinmetall, Airbus and Hensoldt, while the Bundeswehr Innovation Center/Diehl Defence forum connects procurement, digitalisation and capability development; this gives direct access to primes and German defence stakeholders for discussions on edge deployment and sovereign model operations ([1](https://www.xponential-europe.com/); [2](https://www.xponential-europe.com/en/partner)).
+
+#### Access
+
+Open ticket shop; visitor ticket required. Keynotes are open to everyone; conference session access details are not yet fully published.
+
+> **Next step to verify:** Confirm ticket price and whether Defence & Security/Counter-UAS conference sessions require separate registration or invitation.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-02-16 · [JSON](events/xponential-europe-com-2027.json)</sub>
 
 ---
 
@@ -931,6 +1001,41 @@ Open participant registration via the official Cognito form; exhibitor registrat
 ---
 
 ## October 2027
+
+### SEAS 2027
+
+![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-10-13** · **Portugal**
+
+Defence IQ's naval conference, delivered exclusively in association with REPMUS27, covering surface warships, enhanced maritime ISR, autonomous naval systems and seabed security for naval, NATO, government and industry audiences.
+
+[Event website](https://defenceiq.com/events-seas)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-10-13 to 2027-10-14 · Lisbon, Portugal · Type: conference · Exhibition: Yes
+
+#### Technical fit — High
+
+The four streams include Enhanced Maritime ISR, Autonomous Naval Systems and Seabed Security, with a CEOM site visit for live UUV/USV/UAV demonstrations and REPMUS27 lessons on autonomy, interoperability and data sharing in contested maritime operations ([1](https://defenceiq.com/events-seas)).
+
+#### Business fit — High
+
+Senior naval leaders, NATO/government representatives and 2026 partners such as Northrop Grumman, Ultra Maritime, Saronic and Marine Instruments attend; the CEOM demo visit puts selected industry partners in front of naval end users and decision-makers ([1](https://defenceiq.com/events-seas/sponsors)).
+
+#### Access
+
+Industry pass €2,199 early-bird by 25 Jun 2027 or €2,599 standard, plus 23% VAT; SME €1,099/€1,499; academia €499/€899; military/government complimentary via enquire@defenceiq.com; registration required; all passes include the 12 Oct CEOM site visit.
+
+> **Next step to verify:** Check the published 2027 agenda and speaker list for dedicated edge AI/onboard inference, sensor-fusion or model-assurance sessions, and confirm whether software-only providers can access CEOM demo slots.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-08-18 · [JSON](events/defenceiq-com-events-seas-2027.json)</sub>
+
+---
 
 ### Total Defence Expo 2027
 

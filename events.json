@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-10",
-  "count": 27,
+  "count": 30,
   "events": [
     {
       "id": "www-techuk-org-events-digitalisation-and-automation-of-the-uk-border-2027",
@@ -399,6 +399,34 @@
       }
     },
     {
+      "id": "dsei-germany-com-2027",
+      "metadata": {
+        "url": "https://dsei-germany.com",
+        "name": "DSEI Germany 2027",
+        "start": "2027-03-09",
+        "end": "2027-03-12",
+        "description": "DSEI Germany is a large defence and security exhibition at Hanover Fairgrounds, organised around Bundeswehr operational domains including air/space, land, naval, cyber/information and joint support. It targets governments, armed forces, industry and research with exhibits, live demonstrations and a high-level conference.",
+        "country": "Germany",
+        "city": "Hanover",
+        "domain_tags": "defence, security, multi-domain operations, land, naval, air & space, cyber & information, uncrewed systems, edge AI",
+        "type": "trade show",
+        "has_expo": true
+      },
+      "attendance": {
+        "url": "https://dsei-germany.com",
+        "participation_mode": "attend",
+        "technical_fit": "medium",
+        "technical_fit_evidence": "The exhibitor taxonomy includes edge computing modules, AI decision support, autonomous mission management, C5ISR, counter-UAS and uncrewed systems, with exhibitors such as Helsing, Quantum-Systems, HENSOLDT and Fraunhofer; the show is structured around Bundeswehr operational domains, creating direct use cases for offline inference and sensor fusion (https://www.dsei-germany.com/exhibit/exhibiting-companies).",
+        "business_fit": "high",
+        "business_fit_evidence": "The event is backed by a quote from Federal Minister of Defence Boris Pistorius and a senior military advisory board, and exhibitors include Rheinmetall, KNDS, TKMS, Airbus, BAE Systems and HENSOLDT; the VIP Delegation Programme targets official delegations, giving access to Bundeswehr/MoD and prime integrators (https://dsei-germany.com; https://www.dsei-germany.com/exhibit/exhibiting-companies).",
+        "access": "Paid visitor pass required; Expo Pass €220/day early bird until 14 Dec 2026 (€255 standard), MeetMe €500/€570, Gateway €1,325/€1,500 excl. VAT; eligibility verification before badge issuance. Exhibitors register via EZONE.",
+        "verdict": "Worth attending",
+        "next_step_to_verify": "Before the 14 Dec 2026 early-bird deadline, confirm the published conference agenda and VIP delegation/exhibitor attendance for edge AI, autonomy and C2 buyers.",
+        "last_checked": "2026-12-10",
+        "recheck_after": "2027-01-19"
+      }
+    },
+    {
       "id": "securityandpolicing-co-uk-2027",
       "metadata": {
         "url": "https://securityandpolicing.co.uk",
@@ -422,6 +450,34 @@
         "access": "Free to register, but there is no general admittance: all visitors need Home Office approval, an official work email and an eligible government, law-enforcement, military, academia, critical-infrastructure or security role. Private-sector product/service providers may not be approved unless exhibiting; international registration is separate and Security & Policing+ supports meeting booking.",
         "verdict": "Worth considering for sponsorship",
         "next_step_to_verify": "Confirm exhibitor/sponsorship package costs and whether a private-sector edge-AI platform can gain visitor approval without exhibiting; also check when 2027 speaker slots and matchmaking open.",
+        "last_checked": "2026-12-10",
+        "recheck_after": "2027-02-16"
+      }
+    },
+    {
+      "id": "xponential-europe-com-2027",
+      "metadata": {
+        "url": "https://xponential-europe.com",
+        "name": "XPONENTIAL Europe 2027",
+        "start": "2027-03-16",
+        "end": "2027-03-18",
+        "description": "XPONENTIAL Europe is a Düsseldorf trade fair and conference for uncrewed and autonomous systems, robotics, drones and enabling technologies across air, land, maritime and space, with a new Counter-UAS focus for 2027.",
+        "country": "Germany",
+        "city": "Düsseldorf",
+        "domain_tags": "defence, security, uncrewed systems, robotics, autonomy, counter-UAS, edge AI, maritime, space",
+        "type": "trade show and conference",
+        "has_expo": true
+      },
+      "attendance": {
+        "url": "https://xponential-europe.com",
+        "participation_mode": "attend",
+        "technical_fit": "high",
+        "technical_fit_evidence": "The 2027 programme adds a Counter-UAS focus and runs Defence & Security, Technical Research and Enabling Technologies tracks alongside live demonstrations, covering AI-based software, sensor integration and autonomous platforms relevant to onboard inference, sensor fusion and cUAS (https://www.xponential-europe.com/en/supporting_Program; https://www.xponential-europe.com/).",
+        "business_fit": "high",
+        "business_fit_evidence": "The live 2027 exhibitor database lists Rheinmetall, Airbus and Hensoldt, while the Bundeswehr Innovation Center/Diehl Defence forum connects procurement, digitalisation and capability development; this gives direct access to primes and German defence stakeholders for discussions on edge deployment and sovereign model operations (https://www.xponential-europe.com/; https://www.xponential-europe.com/en/partner).",
+        "access": "Open ticket shop; visitor ticket required. Keynotes are open to everyone; conference session access details are not yet fully published.",
+        "verdict": "Worth attending",
+        "next_step_to_verify": "Confirm ticket price and whether Defence & Security/Counter-UAS conference sessions require separate registration or invitation.",
         "last_checked": "2026-12-10",
         "recheck_after": "2027-02-16"
       }
@@ -732,6 +788,34 @@
         "next_step_to_verify": "Check the 2027 programme/speaker release for edge-AI, autonomy/C2 and named prime/agency participation, plus the participant fee.",
         "last_checked": "2026-12-10",
         "recheck_after": "2027-08-10"
+      }
+    },
+    {
+      "id": "defenceiq-com-events-seas-2027",
+      "metadata": {
+        "url": "https://defenceiq.com/events-seas",
+        "name": "SEAS 2027",
+        "start": "2027-10-13",
+        "end": "2027-10-14",
+        "description": "Defence IQ's naval conference, delivered exclusively in association with REPMUS27, covering surface warships, enhanced maritime ISR, autonomous naval systems and seabed security for naval, NATO, government and industry audiences.",
+        "country": "Portugal",
+        "city": "Lisbon",
+        "domain_tags": "defence, maritime, naval, maritime ISR, autonomous/uncrewed systems, seabed security, C2, edge AI",
+        "type": "conference",
+        "has_expo": true
+      },
+      "attendance": {
+        "url": "https://defenceiq.com/events-seas",
+        "participation_mode": "sponsor/exhibit",
+        "technical_fit": "high",
+        "technical_fit_evidence": "The four streams include Enhanced Maritime ISR, Autonomous Naval Systems and Seabed Security, with a CEOM site visit for live UUV/USV/UAV demonstrations and REPMUS27 lessons on autonomy, interoperability and data sharing in contested maritime operations (https://defenceiq.com/events-seas).",
+        "business_fit": "high",
+        "business_fit_evidence": "Senior naval leaders, NATO/government representatives and 2026 partners such as Northrop Grumman, Ultra Maritime, Saronic and Marine Instruments attend; the CEOM demo visit puts selected industry partners in front of naval end users and decision-makers (https://defenceiq.com/events-seas/sponsors).",
+        "access": "Industry pass €2,199 early-bird by 25 Jun 2027 or €2,599 standard, plus 23% VAT; SME €1,099/€1,499; academia €499/€899; military/government complimentary via enquire@defenceiq.com; registration required; all passes include the 12 Oct CEOM site visit.",
+        "verdict": "Worth considering for sponsorship",
+        "next_step_to_verify": "Check the published 2027 agenda and speaker list for dedicated edge AI/onboard inference, sensor-fusion or model-assurance sessions, and confirm whether software-only providers can access CEOM demo slots.",
+        "last_checked": "2026-12-10",
+        "recheck_after": "2027-08-18"
       }
     },
     {
