@@ -4,6 +4,8 @@ import re
 from pathlib import Path
 from urllib.parse import urlencode
 
+import tracking
+
 VERDICT_COLOR = {
     "Worth attending": "1a7f37",
     "Worth considering for sponsorship": "0969da",
@@ -130,6 +132,8 @@ def main():
         f"[{link_text(label)}](#{heading_anchor(label)})" for label in months
     )
 
+    tracked = tracking.load().get("events", {})
+
     lines = [
         "# Event Index\n",
         f"*{len(items)} upcoming {'event' if len(items) == 1 else 'events'}*\n",
@@ -170,9 +174,13 @@ def main():
             )
             next_step = linkify(a.get("next_step_to_verify"))
 
+            track = tracked.get(filename.removesuffix(".json"))
+            track_md = tracking.readme_block(track) if track else None
+
             lines.extend([
                 f"### {name}\n",
                 f"{badges}\n",
+                *([f"{track_md}"] if track_md else []),
                 f"**{start_only}** · **{country}**\n",
                 f"{linkify(m.get('description'))}\n",
                 f"[Event website]({url})\n",

@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "description": "Your own actions and notes per event, kept separate from events/*.json because the evaluator rewrites those files on every re-evaluation. Keyed by event id (the file name in events/ without .json). NOTE: this repository is public, so keep contacts, quoted prices and internal discussions out of here.",
+    "statuses": {
+      "interested": "On the radar, nothing done yet",
+      "info_requested": "Asked the organiser for information (e.g. a brochure); waiting for a reply",
+      "in_discussion": "In contact with the organiser or deciding internally",
+      "registered": "Registered to attend",
+      "confirmed": "Booked as sponsor, exhibitor or speaker",
+      "declined": "Decided not to take part"
+    },
+    "howto": "Add a log entry for what you did, add a todo for what you must remember, and update status. Edit this file on GitHub or ask Claude to do it."
+  },
+  "events": {
+    "navyleaders-com-navy-tech-seabed-defence-2027": {
+      "status": "info_requested",
+      "log": [
+        {
+          "date": "2026-12-10",
+          "note": "Requested exhibitor information (brochure) for exhibiting.",
+          "link": "https://navyleaders.com/exhibit-at-navy-tech-seabed-defence/"
+        }
+      ],
+      "todo": [
+        {
+          "task": "Ask the management group about sending someone to apply for a speaking slot",
+          "link": "https://navyleaders.com/speak-at-navy-tech-seabed-defence/",
+          "due": null,
+          "done": false
+        }
+      ]
+    }
+  }
+}

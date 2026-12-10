@@ -105,10 +105,13 @@ jobs:
           lines = Path("TRIAGE.md").read_text(encoding="utf-8").splitlines()
 
           section = None
-          groups: dict[str, list[str]] = {"Act Now": [], "Upcoming": []}
+          groups: dict[str, list[str]] = {"Open actions": [], "Act Now": [], "Upcoming": []}
 
           for line in lines:
               s = line.strip()
+              if s.startswith("## Open actions"):
+                  section = "Open actions"
+                  continue
               if s.startswith("## Act Now"):
                   section = "Act Now"
                   continue
@@ -119,6 +122,10 @@ jobs:
                   section = None
                   continue
 
+              if section == "Open actions":
+                  if s.startswith("- "):
+                      groups[section].append(re.sub(r"\*\*([^*]+)\*\*", r"\1", re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r"\1: \2", s)))
+                  continue
               if section and s.startswith("|") and not re.match(r"^\|[\s:\-|]+\|$", s):
                   cols = [c.strip() for c in s.strip("|").split("|")]
                   if len(cols) >= 4 and cols[0].lower() != "event":
@@ -142,7 +149,9 @@ jobs:
               parts.append("PROBLEMS")
               parts.extend(problems)
               parts.append("")
-          for title in ("Act Now", "Upcoming"):
+          for title in ("Open actions", "Act Now", "Upcoming"):
+              if title == "Open actions" and not groups[title]:
+                  continue
               parts.append(title)
               parts.extend(groups[title] if groups[title] else ["- None"])
               parts.append("")

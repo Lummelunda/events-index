@@ -6,6 +6,8 @@ on:
     paths:
       - "events/*.json"
       - "build_view.py"
+      - "tracking.json"
+      - "tracking.py"
 
 permissions:
   contents: write

@@ -6,6 +6,8 @@ from pathlib import Path
 
 from openai import OpenAI
 
+import tracking
+
 EVENTS_JSON = Path("events.json")
 PROMPT_FILE = Path("triage_prompt.md")
 OUTPUT_FILE = Path("TRIAGE.md")
@@ -36,6 +38,13 @@ def main() -> None:
         "[Full Event Index](README.md) · "
         "[Triage View](https://github.com/Lummelunda/events-index/blob/main/TRIAGE.md)</sub>\n\n"
     )
+
+    # Deterministic section from tracking.json (not LLM-generated)
+    open_actions = tracking.open_actions_markdown(
+        tracking.load(), {e["id"]: e for e in events}
+    )
+    if open_actions:
+        header += open_actions + "\n"
 
     if not events:
         OUTPUT_FILE.write_text(
