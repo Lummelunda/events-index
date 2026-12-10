@@ -239,7 +239,7 @@ The 2027 agenda is unpublished; the 2026 programme’s strongest technical-adjac
 
 #### Business fit — Medium
 
-The official page says Kaja Kallas, André Denk, Ministers of Defence, EU Commissioner for Defence and Space Andrius Kubilius, EU institutions, NATO, Ukraine and European defence-industry leaders attend; registration runs through b2match, giving a route to request meetings where Scaleout could probe edge-AI pilots for uncrewed/space systems and EDF/EDIP-funded programmes. Sources: [1](https://eda.europa.eu/news-and-events/events/2027/01/28/default-calendar/eda-annual-conference) and [2](https://www.b2match.com/e/eda-annual-conference-27)
+The official page says Kaja Kallas, André Denk, Ministers of Defence, EU Commissioner for Defence and Space Andrius Kubilius, EU institutions, NATO, Ukraine and European defence-industry leaders attend; registration runs through b2match, giving a route to request meetings to could probe edge-AI pilots for uncrewed/space systems and EDF/EDIP-funded programmes. Sources: [1](https://eda.europa.eu/news-and-events/events/2027/01/28/default-calendar/eda-annual-conference) and [2](https://www.b2match.com/e/eda-annual-conference-27)
 
 #### Access
 
