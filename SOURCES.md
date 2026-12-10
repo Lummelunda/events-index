@@ -1,6 +1,6 @@
 # Event Sources
 
-*101 sources. Master list for event discovery, not a list of events to evaluate (those go in `urls.txt`).*
+*98 sources. Master list for event discovery, not a list of events to evaluate (those go in `urls.txt`).*
 
 Generated from [`sources.json`](sources.json) by `build_sources.py`. Edit the JSON, not this file.
 
@@ -20,13 +20,13 @@ python build_sources.py --list --kind organizer,association --region se,uk,nordi
 
 | Value | Meaning | Sources |
 | :--- | :--- | ---: |
-| `aggregator` | Calendar or directory that lists many events from many organisers. Visit to find events. | 14 |
+| `aggregator` | Calendar or directory that lists many events from many organisers. Visit to find events. | 13 |
 | `government` | Official calendars and programmes of governments, NATO, EU and agencies. | 10 |
-| `organizer` | Company or body that runs one or more events. Visit to find new editions and sister events. | 51 |
+| `organizer` | Company or body that runs one or more events. Visit to find new editions and sister events. | 50 |
 | `association` | Industry association or cluster that runs or lists member events. | 13 |
 | `academic` | University or learned-society events. | 4 |
 | `thinktank` | Think tanks and policy institutes. Mostly policy forums, usually without an exhibition. | 5 |
-| `media` | Trade press and news sites with event calendars or show previews. | 4 |
+| `media` | Trade press and news sites with event calendars or show previews. | 3 |
 
 **Regions**
 
@@ -35,19 +35,19 @@ python build_sources.py --list --kind organizer,association --region se,uk,nordi
 | `se` | Sweden | 3 |
 | `nordic` | Nordic countries other than Sweden, or Nordic-wide | 4 |
 | `baltic` | Baltic states | 3 |
-| `uk` | United Kingdom | 37 |
+| `uk` | United Kingdom | 35 |
 | `eu` | Rest of Europe (EU member states and other European countries) | 49 |
 | `us` | United States | 20 |
 | `nato` | Other NATO members (e.g. Canada, Turkey) or NATO itself | 5 |
-| `global` | Lists events worldwide; filter by region when checking | 20 |
+| `global` | Lists events worldwide; filter by region when checking | 19 |
 
 **Topics**
 
 | Value | Meaning | Sources |
 | :--- | :--- | ---: |
-| `defence` | General defence industry, procurement and capability | 83 |
+| `defence` | General defence industry, procurement and capability | 80 |
 | `security` | Homeland security, public safety, policing, borders, counter-terror | 22 |
-| `land` | Land forces and vehicles | 14 |
+| `land` | Land forces and vehicles | 13 |
 | `maritime` | Naval and maritime, including undersea | 13 |
 | `air` | Aerospace, air power and airshows | 16 |
 | `unmanned` | Drones, uncrewed and autonomous systems, counter-UAS | 7 |
@@ -59,7 +59,7 @@ python build_sources.py --list --kind organizer,association --region se,uk,nordi
 | `innovation` | Defence-tech, startups, hackathons and innovation programmes | 8 |
 | `policy` | Policy, strategy and political forums | 18 |
 
-## Aggregator (14)
+## Aggregator (13)
 
 Calendar or directory that lists many events from many organisers. Visit to find events.
 
@@ -69,13 +69,12 @@ Calendar or directory that lists many events from many organisers. Visit to find
 | [ConventionGrid Military and Defense Tradeshows](https://conventiongrid.com/military-defense-tradeshows/) | global | defence | expo, expo+conf | continuous | Per-show pages naming the next edition and city. |
 | [Defence Agenda](https://defenceagenda.com/defence-aerospace-events) | eu, uk, us, global | defence, air, land, maritime, space, cyber-c4isr, unmanned | expo, expo+conf, airshow, conference | continuous | Editorial calendar with domain tags (Aerospace, Land, Naval, Space, Cyber, Unmanned) linking directly to official show pages. |
 | [Defence Industries Events](https://www.defence-industries.com/events) | eu, global | defence | expo, expo+conf | continuous | 2025-2026 global listing with event-type tags. |
-| [Defence Jobs EU - Defence Events](https://www.defencejobs.org/defence-events) | eu | defence | expo, conference | continuous | Job board's event list. Occasional unique finds in smaller member states. |
+| [Defence Jobs EU - Defence Events](https://www.defencejobs.org/defence-events) | eu | defence | expo, conference | continuous | Job board's event list. Occasional unique finds in smaller member states. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper. |
 | [DefenceCal (MIKES)](https://defencecal.com/) | eu, uk, us, global | defence | expo, expo+conf, conference | continuous | ~187 curated events, 55 conferences. Carries exhibitor cost bands and registration deadlines, which almost nobody else does. |
-| [Defense Advancement Events](https://www.defenseadvancement.com/events/) | eu, uk, us, global | defence | expo, expo+conf, airshow | continuous | Global military expo diary, one page per event. Commercial site, dates unverified. |
+| [Defense Advancement Events](https://www.defenseadvancement.com/events/) | eu, uk, us, global | defence | expo, expo+conf, airshow | continuous | Global military expo diary, one page per event. Commercial site, dates unverified. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper. |
 | [Defense Matrix Lab Exhibitions Calendar](https://www.defensematrixlab.com/en/defence-exhibitions-calendar) | global | defence | expo | continuous | Month-level only, no exact dates. |
 | [DefSec Events Agenda](https://defsec.events/agenda) | eu, global | defence, security | expo, expo+conf, conference | continuous | Bilingual FR/EN directory for 2026-2027, searchable by country and category. |
 | [Défense Zone Worldwide Calendar](https://defense-zone.com/en/pages/event) | eu, uk, us, global | defence, security, cyber-c4isr, unmanned | expo, expo+conf, airshow, conference | annual | Worldwide calendar of defence, security, cyber, drone, rescue and military medicine shows on a globe and in a chronological list (currently 2027-2028), tagged as confirmed or TBC. |
-| [GlobalSecurity.org World Defense Exhibitions](https://www.globalsecurity.org/military/world/industry.htm) | global | defence | expo | irregular | Long-running exhibitions calendar. Frequently stale. |
 | [Military Expos](https://www.militaryexpos.com/) | global | defence | expo, expo+conf | continuous | Chronological listing searchable by date, theme and location. |
 | [Tradefest Defense and Space](https://tradefest.io/en/tag/defense-and-space) | global | defence, space | expo, conference | continuous | Attendee reviews. Dates are user-submitted and frequently wrong. |
 | [Warsight Defence Events Calendar](https://warsight.com/calendar/) | eu, uk, us, global | defence | expo, expo+conf, airshow, conference, policy | continuous | About 100 defence events per year across roughly 30 countries, each labelled confirmed or TBC. Has a subscribable .ics feed. |
@@ -91,24 +90,24 @@ Official calendars and programmes of governments, NATO, EU and agencies.
 | [EUDIS Hackathon](https://eudis-hackathon.eu/) | eu | innovation, defence | conference | annual | EU-funded defence innovation hackathon series across member states. |
 | [European Defence Agency Events](https://eda.europa.eu/news-and-events/events) | eu | defence, policy | conference, policy | continuous | Official calendar for EDA Defence Industry Conferences, workshops, and capability development briefings in Brussels. |
 | [European Defence Fund / EOA Network](https://edfnetwork.eu/events/) | eu | defence, policy, innovation | conference, policy | continuous | Tracks national EDF Info Days, consortia matchmaking, and EU-level defence innovation conferences. |
-| [NATO ACT Industry Forum](https://www.act.nato.int/activities/nato-industry-forum/) | nato, eu | defence, policy | policy, conference | annual | Official NATO industry engagement forum. |
-| [NATO Edge](https://www.natoedge.nato.int/) | nato, eu | defence, innovation | conference, expo | annual | NATO's flagship innovation and technology conference with exhibition and demo stream. |
+| [NATO ACT Industry Forum](https://www.act.nato.int/activities/nato-industry-forum/) | nato, eu | defence, policy | policy, conference | annual | Official NATO industry engagement forum. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper. |
+| [NATO Edge](https://www.natoedge.nato.int/) | nato, eu | defence, innovation | conference, expo | annual | NATO's flagship innovation and technology conference with exhibition and demo stream. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper. |
 | [NATO Events and Summits](https://www.nato.int/en/news-and-events/events) | nato, eu | defence, policy | policy, conference | continuous | Summit, ministerial meetings and agency events. Mostly policy. Industry-facing events are listed separately at https://www.nato.int/en/work-with-us/business-and-project-opportunities/events. |
 | [UK Defence and Security Exports Exhibition Calendar](https://www.gov.uk/government/publications/defence-event-and-exhibition-support/defence-export-exhibition-event-calendar) | uk, global | defence, security, air | expo, expo+conf, airshow | continuous | Official list of DSE-supported exhibitions with explicit start and end dates. Covers many non-UK events. |
-| [US Defense Logistics Agency Events](https://www.dla.mil/Working-With-DLA/Events/) | us | defence, industrial | conference, expo | continuous | Official DLA-hosted industry days and supplier events. |
+| [US Defense Logistics Agency Events](https://www.dla.mil/Working-With-DLA/Events/) | us | defence, industrial | conference, expo | continuous | Official DLA-hosted industry days and supplier events. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper. |
 
-## Organizer (51)
+## Organizer (50)
 
 Company or body that runs one or more events. Visit to find new editions and sister events.
 
 | Source | Regions | Topics | Events | Cadence | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [AUSA Meetings](https://www.ausa.org/meet) | us | defence, land | expo | annual | AUSA Annual in Washington DC. Also runs Global Force and LANPAC. |
+| [AUSA Meetings](https://www.ausa.org/meet) | us | defence, land | expo | annual | AUSA Annual in Washington DC. Also runs Global Force and LANPAC. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper. |
 | [BVV Brno](https://www.bvv.cz/en/idet/) | eu | defence, security | expo | annual | Runs IDET in Brno. |
 | [Chief Disruptor](https://www.chiefdisruptor.com/) | uk | innovation, defence | conference | annual | Runs Future of Warfare Conference and DAIC Connect. Innovation framing, not procurement. |
 | [Clarion Events Defence Portfolio](https://clarionevents.com/sectors/defence-and-security) | uk, eu, global | defence, maritime, security | expo, expo+conf | continuous | Runs DSEI UK, DSEI Germany, DSEI Japan, IT2EC, UDT. One relationship covers five records. |
 | [Coges Events (Eurosatory)](https://www.cogesevents.com/) | eu | defence, land | expo | biennial-even | Runs Eurosatory (even years). Confirm the next edition's dates on the official site. |
-| [Corinium CDAO Defence UK](https://cdao-defence-uk.coriniumintelligence.com/) | uk | ai-data, defence | conference | annual | Chief Data and Analytics Officer Defence UK. Senior data and AI leadership. |
+| [Corinium CDAO Defence UK](https://uk-dais.coriniumintelligence.com/government-uk) | uk | ai-data, defence | conference | annual | Chief Data and Analytics Officer Defence UK. Senior data and AI leadership. The old address redirects here (Data, AI & Security Summit UK), so the event may have been renamed or replaced; check before relying on it. |
 | [Defence Disrupted](https://www.defence-disrupted.co.uk/) | uk | innovation, defence | conference | annual | UK defence innovation conference. |
 | [Defence Expo Sweden](https://www.defenceexpo.se/) | se | defence | expo | annual | Swedish defence exhibition. |
 | [Defence in Space](https://defenceinspace.com/) | uk | space, defence | conference | annual | UK military space conference. |
@@ -118,7 +117,6 @@ Company or body that runs one or more events. Visit to find new editions and sis
 | [DroneX](https://dronexpo.co.uk/) | uk | unmanned | expo, expo+conf | annual | UK drone and uncrewed systems expo, co-located with security shows. |
 | [DSEI Germany](https://www.dsei-germany.com/) | eu | defence, land, maritime, air, security | expo | annual | German edition of DSEI, held in Hannover. |
 | [DSEI UK](https://www.dsei.co.uk/) | uk, global | defence, land, maritime, air, security | expo | biennial-odd | Biennial defence and security exhibition at ExCeL London (odd years). |
-| [DVD Defence Vehicle Dynamics](https://www.dvdshow.co.uk) | uk | land, defence | expo | biennial-even | Biennial even years at Millbrook Proving Ground. |
 | [Enforce Tac](https://www.enforcetac.com/en) | eu | security | expo | annual | Sits immediately before IWA OutdoorClassics at the same venue. |
 | [Estonian Defence Week](https://edw.ee/en/estonian-defence-week/) | baltic | defence, policy | conference, expo | annual | Week-long programme including a symposium and industry days. One 'event' that is really several. |
 | [EuroDefense Tech](https://eurodefense.tech/) | uk, eu | innovation, defence | conference, expo | annual | Defence-tech conference series with a London edition. Startup and VC oriented. |
@@ -131,7 +129,7 @@ Company or body that runs one or more events. Visit to find new editions and sis
 | [Future Forces Exhibition and Conference](https://future-forces.org/?lang=en) | eu | defence, security | expo+conf | biennial-even | Prague. CBRN, medical and military technology. Even years. |
 | [International Security Expo](https://www.internationalsecurityexpo.com) | uk | security, cyber-c4isr | expo, expo+conf | annual | London, Olympia. Counter-terror, borders, cyber and protective security. |
 | [IT2EC](https://www.itec.co.uk/) | uk, eu | defence | expo+conf | annual | Rebranded IT2EC. Military training and simulation expo and conference in London. |
-| [Marine Corps Association / Modern Day Marine](https://marinemilitaryexpos.com/) | us | defence, land | expo, expo+conf | annual | Primary organiser site for Modern Day Marine in Washington, D.C. |
+| [Marine Corps Association / Modern Day Marine](https://marinemilitaryexpos.com/) | us | defence, land | expo, expo+conf | annual | Primary organiser site for Modern Day Marine in Washington, D.C. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper. |
 | [Messe Duesseldorf](https://www.xponential-europe.com/) | eu | unmanned | expo | annual | Runs XPONENTIAL Europe with AUVSI. URL is the XPONENTIAL Europe show site. |
 | [Messe Essen — EURO DEFENCE EXPO (EUDEX)](https://www.eurodefenceexpo.de/) | eu | defence, security | expo, expo+conf | unknown | Co-located with security essen in Germany; covers civil-military security and defence industry. Replaces stale/squatted euro-defence-eu domain. |
 | [Military International Drone Racing Tournament (MIDRT)](https://www.midrt.org/) | global | unmanned | conference | unknown | Competitive military drone pilot tournament involving international partner nations. Niche competition rather than a traditional expo. |
@@ -148,12 +146,12 @@ Company or body that runs one or more events. Visit to find new editions and sis
 | [SIAE Paris Air Show](https://www.siae.fr/en/the-show/) | eu | air, space, defence | airshow | biennial-odd | Odd years at Le Bourget. |
 | [SOF Week](https://sofweek.org/) | us | defence, security | expo+conf | annual | SOF Week in Tampa. Same operator runs GSOF Symposium Europe and SAWS. |
 | [Space Foundation](https://spacesymposium.org/) | us | space | expo+conf | annual | Runs Space Symposium at The Broadmoor. URL is the Space Symposium site. Blocks plain HTTP clients (403); open in a browser or use a scraper. |
-| [Space Tech Expo Europe](https://www.spacetechexpo-europe.com/) | eu | space, industrial | expo, expo+conf | annual | Bremen, November. Commercial and institutional space supply chain. |
+| [Space Tech Expo Europe](https://www.spacetechexpo-europe.com/) | eu | space, industrial | expo, expo+conf | annual | Bremen, November. Commercial and institutional space supply chain. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper. |
 | [Specialist Defence & Security Convention UK (SDSC UK)](https://www.sdsc-uk.co.uk/) | uk | defence, security, cyber-c4isr | expo+conf, conference | annual | 2-day UK MOD/tech-scout event focused on modernization, cyber, and emergency response. |
 | [TAFF Turkish Armed Forces Foundation](https://idef.com.tr/) | nato | defence | expo | biennial-odd | Runs IDEF in Istanbul. URL is the IDEF show site; TAFF itself is at tskgv.org.tr. Not verified: TLS certificate-chain error when fetched from our environment. |
 | [Tehnopol](https://www.tehnopol.ee/en/) | baltic | innovation, defence | conference, expo | continuous | Estonian tech park. Runs Defence Innovation Day and Baltic defence-tech events. |
 | [TNT Productions / ASDA](https://adriaticseadefense.com/) | eu | defence, air, maritime | expo | unknown | Primary organiser for Adriatic Sea Defense & Aerospace (ASDA) in Zagreb. Not verified: named as the official site in a directory listing, but the connection was reset when fetched from our environment. |
-| [UDT Undersea Defence Technology](https://www.udt-global.com/) | uk, eu | maritime, defence | expo+conf | annual | Rotating European host city. |
+| [UDT Undersea Defence Technology](https://www.udt-europe.com/) | uk, eu | maritime, defence | expo+conf | annual | Rotating European host city. udt-global.com redirects to this site. |
 
 ## Association (13)
 
@@ -171,7 +169,7 @@ Industry association or cluster that runs or lists member events.
 | [GICAN](https://gican.asso.fr/) | eu | maritime, defence | expo | continuous | French naval industry group. Co-organiser of Euronaval. |
 | [GICAT](https://gicat.com/) | eu | land, defence | expo, conference | continuous | French land defence association. Co-organiser of Eurosatory, publishes French pavilion lists. |
 | [Make UK Defence Summit](https://www.makeuk.org/defence-summit) | uk | industrial, defence, policy | conference, policy | annual | Manufacturers' association summit on supply chain and industrial strategy. |
-| [NDIA Calendar of Events](https://www.ndia.org/events) | us | defence, industrial | conference, expo+conf, expo | continuous | Dozens of US events a year plus I/ITSEC via NTSA. Separate exhibitions page shows which have a floor. |
+| [NDIA Calendar of Events](https://www.ndia.org/events) | us | defence, industrial | conference, expo+conf, expo | continuous | Dozens of US events a year plus I/ITSEC via NTSA. Separate exhibitions page shows which have a floor. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper. |
 | [NIDV](https://www.nidv.eu/) | eu | defence | expo | annual | Runs NEDS in Rotterdam with the Dutch MoD. |
 | [SOFF Swedish Security and Defence Industry](https://soff.se/) | se | defence, security, policy | expo, conference, policy | continuous | Runs ENDR European Young Professionals Defence Summit and NDIS, plus outbound delegation trips. Delegation pages are travel logistics, not public events. |
 
@@ -195,16 +193,15 @@ Think tanks and policy institutes. Mostly policy forums, usually without an exhi
 | [London Defence Conference](https://londondefenceconference.com/) | uk | policy, defence | policy | annual | UK policy conference, typically May. Ministerial and industry attendance. No exhibition floor. |
 | [Munich Security Conference](https://securityconference.org/en/msc/) | eu | policy | policy | annual | Munich Security Conference. Invitation only, no exhibition floor. |
 | [Reagan National Defense Forum](https://www.reaganfoundation.org/reagan-institute/programs/reagan-national-defense-forum/) | us | policy | policy | annual | Annual US defence policy forum at the Reagan Library, typically early December. Redirects to a newer page path. |
-| [RUSI Events](https://my.rusi.org/events/) | uk | policy, defence | policy, conference | continuous | Dense programme, mostly free. RUSI Military Technology Conference, UK PONI, plus single-speaker lectures. Lecture pages are ephemeral; record the series URL. |
+| [RUSI Events](https://my.rusi.org/events/) | uk | policy, defence | policy, conference | continuous | Dense programme, mostly free. RUSI Military Technology Conference, UK PONI, plus single-speaker lectures. Lecture pages are ephemeral; record the series URL. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper. |
 | [Warsaw Security Forum](https://warsawsecurityforum.org/) | eu | policy, security | policy | annual | Major Central European security forum, early October. No exhibition floor. |
 
-## Media (4)
+## Media (3)
 
 Trade press and news sites with event calendars or show previews.
 
 | Source | Regions | Topics | Events | Cadence | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Defence Online](https://www.defenceonline.co.uk/) | uk | defence | conference | continuous | Trade publication. Posts MOD and Army industry engagement announcements. Article pages, not an event database. |
 | [Defense News Events](https://conference.defensenews.com/) | us, global | defence, policy | conference, policy | continuous | Runs its own conferences and covers major shows. Events are run by Sightline Media Group; more at https://events.defensenews.com/. |
 | [Janes](https://www.janes.com/company/events) | global | defence | conference | continuous | Defence intelligence publisher. Show previews and daily reporting. |
 | [Shephard Media Event Calendar and Show News](https://businessinfo.shephardmedia.com/show-news) | eu, uk, us, global | defence, air, land, maritime | expo, expo+conf, airshow | continuous | Per-show news portals plus a running calendar. Editorial with reporters on the floor. |
