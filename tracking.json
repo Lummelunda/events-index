@@ -53,6 +53,18 @@
           "done": false
         }
       ]
+    },
+    "defenceinwest-se-2027": {
+      "status": "interested",
+      "log": [],
+      "todo": [
+        {
+          "task": "Who can go? The event has matchmaking",
+          "link": "https://defenceinwest.se/defence-inwest/matchmaking/",
+          "due": null,
+          "done": false
+        }
+      ]
     }
   }
 }

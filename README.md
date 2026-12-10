@@ -479,6 +479,9 @@ Registration required. Ticket €200 early bird until 31 Oct 2026, regular €25
 
 ![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
+> **Your tracking: Interested**
+> - ☐ Who can go? The event has matchmaking ([link](https://defenceinwest.se/defence-inwest/matchmaking/))
+
 **2027-02-03** · **Sweden**
 
 Defence inWest 2027 is a Swedish defence conference and exhibition in Trollhättan connecting defence, industry, academia and the public sector around production capability, advanced manufacturing, autonomous systems and operational innovation. It includes plenary sessions, Challenge Rooms, a hackathon and structured matchmaking.
