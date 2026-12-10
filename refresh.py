@@ -14,6 +14,7 @@ from openai import OpenAI
 VENICE_MODEL = os.environ.get("VENICE_MODEL", "deepseek-v4-1-flash-uncensored")
 MAX_SUBPAGES = 3
 EVERGREEN_RECHECK_DAYS = 90
+FALLBACK_RECHECK_DAYS = 45  # upcoming events with no recheck_after are still looked at this often
 TRACKING_PARAMS = {"fbclid", "gclid", "mc_cid", "mc_eid", "ref"}
 
 ERRORS_FILE = Path(os.environ.get("REFRESH_ERRORS_FILE", "refresh_errors.txt"))
@@ -339,6 +340,38 @@ def evaluate_event(
     return extract_json(resp.choices[0].message.content)
 
 
+def upcoming_recheck_due(existing: dict) -> bool:
+    """True if an upcoming (not yet ended) event has reached its recheck date.
+
+    Used to decide whether an unchanged landing page may be trusted. Subpages such as
+    /programme or /exhibitors can change while the landing page stays the same, so when an
+    event is due we always re-evaluate it, subpages included.
+    """
+    today = datetime.date.today().isoformat()
+    meta = existing.get("metadata", {})
+    att = existing.get("attendance", {})
+
+    end_or_start = (meta.get("end") or meta.get("start") or "")[:10]
+    if end_or_start and end_or_start < today:
+        return False  # past event: the evergreen annual check handles it
+    if att.get("verdict") == "Pass for now":
+        return False
+
+    recheck = att.get("recheck_after")
+    if recheck:
+        return recheck <= today
+    return _fallback_recheck_due(att)
+
+
+def _fallback_recheck_due(att: dict) -> bool:
+    last_checked = (att.get("last_checked") or "")[:10]
+    try:
+        due_date = datetime.date.fromisoformat(last_checked) + datetime.timedelta(days=FALLBACK_RECHECK_DAYS)
+    except ValueError:
+        return True  # never checked or unreadable: check now
+    return due_date <= datetime.date.today()
+
+
 def is_due(existing: dict) -> tuple[bool, str]:
     today_dt = datetime.date.today()
     today = today_dt.isoformat()
@@ -365,7 +398,9 @@ def is_due(existing: dict) -> tuple[bool, str]:
 
     recheck = att.get("recheck_after")
     if not recheck:
-        return False, "no recheck_after date"
+        if _fallback_recheck_due(att):
+            return True, f"no recheck_after; fallback check ({FALLBACK_RECHECK_DAYS}d since last check)"
+        return False, "no recheck_after date; fallback check not yet due"
     if recheck <= today:
         return True, f"due ({recheck})"
     return False, f"not due until {recheck}"
@@ -415,7 +450,9 @@ def process_url(
     links = getattr(result, "links", None) or []
     print(f"  changeStatus = {status} ({len(links)} links found)")
 
-    if status == "same" and matched_rec and not force:
+    if status == "same" and matched_rec and not force and upcoming_recheck_due(matched_rec["data"]):
+        print("  Landing page unchanged, but recheck is due — re-evaluating including subpages.")
+    elif status == "same" and matched_rec and not force:
         matched_rec["data"]["attendance"]["last_checked"] = datetime.date.today().isoformat()
         matched_rec["path"].write_text(
             json.dumps(matched_rec["data"], indent=2, ensure_ascii=False) + "\n",
