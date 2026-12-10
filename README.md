@@ -356,7 +356,7 @@ Industry delegate pass £2,950 + VAT; free for full-time military, non-commercia
 
 </details>
 
-<sub>Last checked: 2026-12-09 · Recheck after: 2027-01-05 · [JSON](events/navyleaders-com-navy-tech-seabed-defence.json)</sub>
+<sub>Last checked: 2026-12-09 · Recheck after: 2027-01-05 · [JSON](events/navyleaders-com-navy-tech-seabed-defence-2027.json)</sub>
 
 ---
 
