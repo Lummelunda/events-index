@@ -47,6 +47,9 @@ Free; a free techUK website account is required to book, and sign-in is needed t
 
 ![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
+> **Your tracking: Interested**
+> - ☐ Check if someone can go (drones and counter-drone protection topic). Matchmaking form: ([link](https://forms.cloud.microsoft/pages/responsepage.aspx?id=aKWdZWLi3UeUWksxOnhuUKIRkYSTiQBKsWjQn4BBPJBUM05GMFQ5VkpaTDMxVjQ0UE5NOVREWURMOC4u&route=shorturl))
+
 **2027-01-14** · **Lithuania**
 
 High-level policy and business conference on strategic dual-use investment, economic resilience and security, with dedicated B2B matchmaking for dual-use sectors. It is held in Vilnius during the start of Lithuania's 2027 EU Council Presidency.
@@ -364,6 +367,9 @@ techUK member booking; public-sector attendees can request an access code. Agend
 
 ![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
+> **Your tracking: Interested**
+> - ☐ Who can go? It is invite only, so register interest if someone can ([link](https://www.myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week/))
+
 **2027-02-01** · **Finland**
 
 Invitation-only curated programme of company visits and matchmaking in Helsinki for international defence and dual-use technology companies, built around the SecD-Day Conference & Exhibition. It targets local R&D partners and ecosystem players in space, sensing, connectivity, cybersecurity, quantum, autonomy and advanced materials.
@@ -472,6 +478,9 @@ Registration required. Ticket €200 early bird until 31 Oct 2026, regular €25
 ### Defence inWest 2027
 
 ![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+> **Your tracking: Interested**
+> - ☐ Who can go? The event has matchmaking ([link](https://defenceinwest.se/defence-inwest/matchmaking/))
 
 **2027-02-03** · **Sweden**
 

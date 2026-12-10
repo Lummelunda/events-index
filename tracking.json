@@ -29,6 +29,42 @@
           "done": false
         }
       ]
+    },
+    "www-eurochambres-eu-event-from-frontline-to-growth-engine-2027": {
+      "status": "interested",
+      "log": [],
+      "todo": [
+        {
+          "task": "Check if someone can go (drones and counter-drone protection topic). Matchmaking form:",
+          "link": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=aKWdZWLi3UeUWksxOnhuUKIRkYSTiQBKsWjQn4BBPJBUM05GMFQ5VkpaTDMxVjQ0UE5NOVREWURMOC4u&route=shorturl",
+          "due": null,
+          "done": false
+        }
+      ]
+    },
+    "myhelsinki-fi-business-key-business-sectors-dual-use-helsinki-arctic-defenc-2027": {
+      "status": "interested",
+      "log": [],
+      "todo": [
+        {
+          "task": "Who can go? It is invite only, so register interest if someone can",
+          "link": "https://www.myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week/",
+          "due": null,
+          "done": false
+        }
+      ]
+    },
+    "defenceinwest-se-2027": {
+      "status": "interested",
+      "log": [],
+      "todo": [
+        {
+          "task": "Who can go? The event has matchmaking",
+          "link": "https://defenceinwest.se/defence-inwest/matchmaking/",
+          "due": null,
+          "done": false
+        }
+      ]
     }
   }
 }
