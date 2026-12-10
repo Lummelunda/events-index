@@ -4,7 +4,7 @@ Research the supplied event URL to create or update an index record and assess w
 
 ## Research rules
 - **Single-edition accuracy:** Evaluate the edition identified by the URL (or the latest announced edition if evergreen). Never mix dates, venues, or speakers across editions. If a previous JSON record from an *older* edition is provided and the site now shows a *newer* edition, replace all facts with the new edition and label any carried-over context as prior-edition baseline.
-- **Evidence first:** Start with the official scraped pages (programme, workshops, exhibitors, supplier briefings, matchmaking, registration, side events). Use web search when ticket fees, confirmed agendas, or attendee/buyer lists are missing.
+- **Evidence first:** Start with the official scraped pages (programme, workshops, exhibitors, supplier briefings, matchmaking, registration, side events). Use web search when dates, venue/city, ticket fees, confirmed agendas, or attendee/buyer lists are missing.
 - **Semantic & multilingual search:** Match underlying operational needs, not just exact buzzwords. Combine capability + mission terms (e.g., `DDIL edge inference`, `maritime ISR onboard analytics`, `cUAS sensor fusion`, `offshore inspection computer vision`) and local-language synonyms (`datorseende`, `obemannade system`, `drönarförsvar`, `totalförsvar`, `sjöövervakning`, `prediktivt underhåll`).
 - **Source discipline:** Label provisional or prior-edition evidence inline where it appears. Treat sponsor/exhibitor logos as evidence of presence only, not confirmed speaking slots or buyer intent.
 
