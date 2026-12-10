@@ -401,8 +401,7 @@ Invitation only; register interest by Monday 14 December 2026. Selection is base
 
 > **Your tracking: Info requested**
 > - 2026-12-10: Requested exhibitor information (brochure) for exhibiting. ([link](https://navyleaders.com/exhibit-at-navy-tech-seabed-defence/))
-> - ☐ Ask the management group about sending someone to apply for a speaking slot (due 2026-12-14) ([link](https://navyleaders.com/speak-at-navy-tech-seabed-defence/))
-> - ☐ Chase the exhibitor brochure if it has not arrived (due 2026-12-18) ([link](https://navyleaders.com/exhibit-at-navy-tech-seabed-defence/))
+> - ☐ Apply for a speaking slot. Who can go? (due 2026-12-14) ([link](https://navyleaders.com/speak-at-navy-tech-seabed-defence/))
 
 **2027-02-02** · **Sweden**
 
