@@ -214,7 +214,7 @@ Registration required; event is open to Ocean Autonomy Cluster members/partners 
 
 </details>
 
-<sub>Last checked: 2026-12-09 · Recheck after: 2027-01-05 · [JSON](events/oceanautonomy-no-dark-drones.json)</sub>
+<sub>Last checked: 2026-12-09 · Recheck after: 2027-01-05 · [JSON](events/oceanautonomy-no-dark-drones-2027.json)</sub>
 
 ---
 
