@@ -261,24 +261,28 @@
         "name": "Navy Tech & Seabed Defence 2027",
         "start": "2027-02-02",
         "end": "2027-02-04",
-        "description": "Navy Tech & Seabed Defence 2027 is a three-day naval technology conference and exhibition at the Swedish Exhibition & Congress Centre in Gothenburg, Sweden, adding a dedicated Seabed Defence stream on protecting undersea infrastructure and offshore assets. It targets military, government, industry and research audiences with streams on digital transformation, cyber resilience, uncrewed/autonomous systems and next-generation naval platforms.",
+        "description": "Three-day naval technology conference and exhibition in Gothenburg with a dedicated Seabed Defence programme covering uncrewed systems, AI, maritime domain awareness and protection of critical undersea infrastructure. Audience includes senior military leaders, government, industry, engineers and academics.",
         "country": "Sweden",
         "city": "Gothenburg",
-        "domain_tags": "naval defence, seabed defence, subsea infrastructure, uncrewed systems, autonomous systems, maritime technology, cyber resilience, digital transformation",
+        "domain_tags": "defence, maritime, naval, seabed security, critical undersea infrastructure, uncrewed systems, autonomous systems, maritime domain awareness, edge AI",
         "type": "conference & exhibition",
-        "has_expo": true
+        "has_expo": true,
+        "aliases": [
+          "navyleaders.com/navy-tech-seabed-defence/](https://navyleaders.com/navy-tech-seabed-defence/",
+          "https://navyleaders.com/navy-tech-seabed-defence/%5D(https:/navyleaders.com/navy-tech-seabed-defence"
+        ]
       },
       "attendance": {
-        "url": "https://navyleaders.com/navy-tech-seabed-defence/",
+        "url": "https:navyleaders.com/navy-tech-seabed-defence/](https://navyleaders.com/navy-tech-seabed-defence",
         "participation_mode": "sponsor/exhibit",
-        "technical_fit": "medium",
-        "technical_fit_evidence": "The 2027 agenda adds a dedicated Seabed Defence stream alongside uncrewed/autonomous systems and digital transformation sessions, and the exhibitor list includes Greensea IQ, SeeByte, Cellula Robotics, Kraken Robotics and Maritime Robotics — concrete subsea inspection and onboard autonomy use cases where local inference and model ops matter. Source: https://navyleaders.com/navy-tech-seabed-defence-conference-agenda and https://navyleaders.com/navy-tech-seabed-defence-sponsors-exhibitors",
+        "technical_fit": "high",
+        "technical_fit_evidence": "The 2027 programme has four streams including Seabed Defence and sessions on uncrewed/autonomous systems, AI, maritime domain awareness and operational experimentation, directly matching onboard inference, sensor fusion and local adaptation for DDIL maritime/seabed operations (https://navyleaders.com/attend-ntsd/; https://www.investingothenburg.com/events/navy-tech-and-seabed-defence-2027).",
         "business_fit": "high",
-        "business_fit_evidence": "Lead partners BAE Systems and Teledyne Marine plus event partners Saab, Kongsberg, Fugro, Shield AI and Cellula Robotics put OEMs, integrators and asset owners on one floor; free passes for validated end users such as oil/gas/utility providers and submarine cable operators mean buyers attend, and the networking app is the route to discuss edge AI for AUV/ROV fleets and federated model ops across sites. Source: https://navyleaders.com/navy-tech-seabed-defence-sponsors-exhibitors and https://navyleaders.com/attend-ntsd",
-        "access": "Industry delegate pass £2,950 + VAT; free for full-time military, non-commercial government and validated end users (oil/gas/utility, submarine cable operators, emergency services); academia by application; media via official partnership. Registration via Cvent. No deadline listed.",
+        "business_fit_evidence": "Organiser expects 1,200+ attendees from 40+ nations and 150+ exhibitors, with official support from the Swedish Navy, FMV and Northern Naval Capability Cooperation; senior military, government and programme-management buyers are the stated audience, reachable through the exhibition or paid industry delegation (https://navyleaders.com/attend-ntsd/; https://www.investingothenburg.com/events/navy-tech-and-seabed-defence-2027).",
+        "access": "Industry delegate pass £2,950 + VAT; free for active military, government and academia within reason; media by official partnership; registration deadline 2 Feb 2027; venue Swedish Exhibition & Congress Centre/Gothia Towers.",
         "verdict": "Worth considering for sponsorship",
-        "next_step_to_verify": "Request the sales brochure to confirm sponsorship cost/deliverables and compare against the £2,950 delegate pass, and check the full 2027 agenda for at least one Seabed Defence session on onboard autonomy, edge AI or subsea data.",
-        "last_checked": "2026-12-09",
+        "next_step_to_verify": "Request the 2027 sponsorship/exhibitor prospectus and full agenda to confirm demo/speaking slots, cost and named Swedish Navy/FMV/prime attendance.",
+        "last_checked": "2026-12-10",
         "recheck_after": "2027-01-05"
       }
     },
