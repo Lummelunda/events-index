@@ -29,6 +29,18 @@
           "done": false
         }
       ]
+    },
+    "www-eurochambres-eu-event-from-frontline-to-growth-engine-2027": {
+      "status": "interested",
+      "log": [],
+      "todo": [
+        {
+          "task": "Check if someone can go: topic on drones and counter-drone protection, and the event has matchmaking",
+          "link": "https://www.eurochambres.eu/event/from-frontline-to-growth-engine/",
+          "due": null,
+          "done": false
+        }
+      ]
     }
   }
 }

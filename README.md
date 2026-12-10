@@ -47,6 +47,9 @@ Free; a free techUK website account is required to book, and sign-in is needed t
 
 ![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
+> **Your tracking: Interested**
+> - ☐ Check if someone can go: topic on drones and counter-drone protection, and the event has matchmaking ([link](https://www.eurochambres.eu/event/from-frontline-to-growth-engine/))
+
 **2027-01-14** · **Lithuania**
 
 High-level policy and business conference on strategic dual-use investment, economic resilience and security, with dedicated B2B matchmaking for dual-use sectors. It is held in Vilnius during the start of Lithuania's 2027 EU Council Presidency.
