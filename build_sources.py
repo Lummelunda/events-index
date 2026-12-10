@@ -8,6 +8,7 @@ Within one filter, values are OR-ed (--region se,uk = Sweden or UK). Different f
 """
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 from urllib.parse import urlparse
@@ -58,6 +59,10 @@ def validate(doc: dict) -> list[str]:
             for v in values:
                 if v not in allowed[field]:
                     errors.append(f"{sid}: unknown {field} value {v!r}")
+
+        checked = s.get("url_checked")
+        if checked is not None and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(checked)):
+            errors.append(f"{sid}: url_checked must be YYYY-MM-DD, got {checked!r}")
 
         url, lookup, status = s.get("url"), s.get("lookup"), s.get("status")
         if status not in ("active", "needs_url", "dead"):
