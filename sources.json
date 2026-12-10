@@ -1,0 +1,2745 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "description": "Master list of event sources (organisers, calendars, associations). Not filtered for one purpose: select by kind, region and topic. Specific events to evaluate belong in urls.txt, not here.",
+    "source_registry": "Converted from an external defence-expo source registry (updated 2026-12-10)."
+  },
+  "taxonomy": {
+    "kinds": {
+      "aggregator": "Calendar or directory that lists many events from many organisers. Visit to find events.",
+      "government": "Official calendars and programmes of governments, NATO, EU and agencies.",
+      "organizer": "Company or body that runs one or more events. Visit to find new editions and sister events.",
+      "association": "Industry association or cluster that runs or lists member events.",
+      "academic": "University or learned-society events.",
+      "thinktank": "Think tanks and policy institutes. Mostly policy forums, usually without an exhibition.",
+      "media": "Trade press and news sites with event calendars or show previews."
+    },
+    "regions": {
+      "se": "Sweden",
+      "nordic": "Nordic countries other than Sweden, or Nordic-wide",
+      "baltic": "Baltic states",
+      "uk": "United Kingdom",
+      "eu": "Rest of Europe (EU member states and other European countries)",
+      "us": "United States",
+      "nato": "Other NATO members (e.g. Canada, Turkey) or NATO itself",
+      "global": "Lists events worldwide; filter by region when checking"
+    },
+    "topics": {
+      "defence": "General defence industry, procurement and capability",
+      "security": "Homeland security, public safety, policing, borders, counter-terror",
+      "land": "Land forces and vehicles",
+      "maritime": "Naval and maritime, including undersea",
+      "air": "Aerospace, air power and airshows",
+      "unmanned": "Drones, uncrewed and autonomous systems, counter-UAS",
+      "space": "Space and satellite, military and commercial",
+      "cyber-c4isr": "Cyber, C4ISR, networks, electronic warfare and IT",
+      "ai-data": "AI, data and analytics",
+      "industrial": "Industrial base, manufacturing, supply chain, infrastructure and logistics",
+      "energy": "Energy and utilities (no sources yet)",
+      "innovation": "Defence-tech, startups, hackathons and innovation programmes",
+      "policy": "Policy, strategy and political forums"
+    },
+    "event_types": {
+      "expo": "Trade show or exhibition",
+      "expo+conf": "Exhibition combined with a conference",
+      "conference": "Conference or symposium",
+      "policy": "Policy or political forum",
+      "airshow": "Air show"
+    },
+    "cadence": {
+      "continuous": "Calendar or portfolio updated all the time",
+      "annual": "Once a year",
+      "biennial-odd": "Every two years, odd years",
+      "biennial-even": "Every two years, even years",
+      "irregular": "No fixed rhythm",
+      "unknown": "Not known"
+    },
+    "priority_tiers": {
+      "1": "se, uk",
+      "2": "nordic",
+      "3": "baltic, eu, nato, us",
+      "-": "global (depends on the events found)"
+    }
+  },
+  "sources": [
+    {
+      "id": "adriadefense",
+      "name": "Adria Defense 2027 Calendar",
+      "kind": "aggregator",
+      "operator": "Adria Defense",
+      "url": "https://www.adriadefense.com/defense-trade-shows-2027-global-calendar-top-military-exhibitions/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": true,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Editorial roundup of major 2027 shows with short descriptions."
+    },
+    {
+      "id": "atndr",
+      "name": "atndr Security Events",
+      "kind": "aggregator",
+      "operator": "atndr",
+      "url": "https://atndr.com/unitedstates/security/today",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "security"
+      ],
+      "event_types": [
+        "conference",
+        "expo"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Rolling security event feed."
+    },
+    {
+      "id": "bridge-exhibitions",
+      "name": "Bridge Exhibitions Defence and Aerospace Calendar",
+      "kind": "aggregator",
+      "operator": "Bridge Exhibitions",
+      "url": "https://www.bridgeexhibitions.com/market-intelligence/defence-aerospace-exhibitions-2027/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": true,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "defence",
+        "air"
+      ],
+      "event_types": [
+        "expo",
+        "airshow"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Stand builder's 2027 calendar. Commercial motive, dates we checked were right."
+    },
+    {
+      "id": "conventiongrid",
+      "name": "ConventionGrid Military and Defense Tradeshows",
+      "kind": "aggregator",
+      "operator": "ConventionGrid",
+      "url": "https://conventiongrid.com/military-defense-tradeshows/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Per-show pages naming the next edition and city."
+    },
+    {
+      "id": "defence-agenda",
+      "name": "Defence Agenda",
+      "kind": "aggregator",
+      "operator": "Defence Agenda",
+      "url": "https://defenceagenda.com/defence-aerospace-events",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu",
+        "uk",
+        "us",
+        "global"
+      ],
+      "topics": [
+        "defence",
+        "air",
+        "land",
+        "maritime",
+        "space",
+        "cyber-c4isr",
+        "unmanned"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf",
+        "airshow",
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Editorial calendar with domain tags (Aerospace, Land, Naval, Space, Cyber, Unmanned) linking directly to official show pages."
+    },
+    {
+      "id": "defence-industries",
+      "name": "Defence Industries Events",
+      "kind": "aggregator",
+      "operator": "Defence Industries",
+      "url": "https://www.defence-industries.com/events",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu",
+        "global"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "2025-2026 global listing with event-type tags."
+    },
+    {
+      "id": "defencejobs",
+      "name": "Defence Jobs EU - Defence Events",
+      "kind": "aggregator",
+      "operator": "Defence Jobs",
+      "url": "https://www.defencejobs.org/defence-events",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo",
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Job board's event list. Occasional unique finds in smaller member states."
+    },
+    {
+      "id": "defencecal",
+      "name": "DefenceCal (MIKES)",
+      "kind": "aggregator",
+      "operator": "MIKES",
+      "url": "https://defencecal.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu",
+        "uk",
+        "us",
+        "global"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf",
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "~187 curated events, 55 conferences. Carries exhibitor cost bands and registration deadlines, which almost nobody else does."
+    },
+    {
+      "id": "defenseadvancement",
+      "name": "Defense Advancement Events",
+      "kind": "aggregator",
+      "operator": "Defense Advancement",
+      "url": "https://www.defenseadvancement.com/events/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu",
+        "uk",
+        "us",
+        "global"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf",
+        "airshow"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Global military expo diary, one page per event. Commercial site, dates unverified."
+    },
+    {
+      "id": "defensematrixlab",
+      "name": "Defense Matrix Lab Exhibitions Calendar",
+      "kind": "aggregator",
+      "operator": "Defense Matrix Lab",
+      "url": "https://www.defensematrixlab.com/en/defence-exhibitions-calendar",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Month-level only, no exact dates."
+    },
+    {
+      "id": "defsec-events",
+      "name": "DefSec Events Agenda",
+      "kind": "aggregator",
+      "operator": "DefSec Events",
+      "url": "https://defsec.events/agenda",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu",
+        "global"
+      ],
+      "topics": [
+        "defence",
+        "security"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf",
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Bilingual FR/EN directory for 2026-2027, searchable by country and category."
+    },
+    {
+      "id": "defense-zone",
+      "name": "Défense Zone Worldwide Calendar",
+      "kind": "aggregator",
+      "operator": "Défense Zone",
+      "url": "https://defense-zone.com/en/blogs/news/calendrier-mondial-salons-defense-2027-2028",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": true,
+      "regions": [
+        "eu",
+        "uk",
+        "us",
+        "global"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf",
+        "airshow",
+        "conference"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Interactive globe and chronological list covering 300 events across 65 countries for 2027-2028, tagged as confirmed or TBC across seven themes. Edition-specific URL."
+    },
+    {
+      "id": "globalsecurity",
+      "name": "GlobalSecurity.org World Defense Exhibitions",
+      "kind": "aggregator",
+      "operator": "GlobalSecurity.org",
+      "url": "https://www.globalsecurity.org/military/world/industry.htm",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "irregular",
+      "feeds": [],
+      "notes": "Long-running exhibitions calendar. Frequently stale."
+    },
+    {
+      "id": "hallbrief",
+      "name": "HallBrief Defense Trade Shows",
+      "kind": "aggregator",
+      "operator": "HallBrief",
+      "url": "https://hallbrief.com/trade-shows/defense/2027",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": true,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Year-indexed listing, sometimes with exhibitor lists."
+    },
+    {
+      "id": "militaryexpos",
+      "name": "Military Expos",
+      "kind": "aggregator",
+      "operator": "Military Expos",
+      "url": "https://www.militaryexpos.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Chronological listing searchable by date, theme and location."
+    },
+    {
+      "id": "starbridge",
+      "name": "Starbridge Top 100 Defense Conferences",
+      "kind": "aggregator",
+      "operator": "Starbridge",
+      "url": "https://starbridge.ai/blog/defense-conferences-2026",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": true,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "conference",
+        "expo+conf"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Ranked list of 100 US defence conferences with rough attendee numbers. Vendor content, ranking is a useful importance proxy."
+    },
+    {
+      "id": "tradefest",
+      "name": "Tradefest Defense and Space",
+      "kind": "aggregator",
+      "operator": "Tradefest",
+      "url": "https://tradefest.io/en/tag/defense-and-space",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "defence",
+        "space"
+      ],
+      "event_types": [
+        "expo",
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Attendee reviews. Dates are user-submitted and frequently wrong."
+    },
+    {
+      "id": "warsight",
+      "name": "Warsight Defence Events Calendar",
+      "kind": "aggregator",
+      "operator": "CPM Verlag",
+      "url": "https://warsight.com/calendar/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu",
+        "uk",
+        "us",
+        "global"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf",
+        "airshow",
+        "conference",
+        "policy"
+      ],
+      "cadence": "continuous",
+      "feeds": [
+        "webcal://warsight.com/calendar/feed.ics"
+      ],
+      "notes": "About 100 defence events per year across roughly 30 countries, each labelled confirmed or TBC. Has a subscribable .ics feed."
+    },
+    {
+      "id": "whogoes",
+      "name": "WhoGoes Defense and Government Trade Shows",
+      "kind": "aggregator",
+      "operator": "WhoGoes",
+      "url": "https://whogoes.co/blog/defense-government-trade-shows-2026",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": true,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo",
+        "conference"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Marketing blog ranking the biggest US shows. Scale check, not dates."
+    },
+    {
+      "id": "business-sweden",
+      "name": "Business Sweden Events Calendar",
+      "kind": "government",
+      "operator": "Business Sweden",
+      "url": "https://www.business-sweden.com/insights/calendar/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "se",
+        "global"
+      ],
+      "topics": [
+        "industrial",
+        "defence"
+      ],
+      "event_types": [
+        "conference",
+        "expo"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Swedish export agency. Market-entry briefings and pavilion programmes."
+    },
+    {
+      "id": "dalo",
+      "name": "DALO Danish Defence Acquisition",
+      "kind": "government",
+      "operator": "DALO / FMI",
+      "url": null,
+      "lookup": "DALO Industry Days Denmark",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "nordic"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo",
+        "conference"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Danish acquisition agency industry days in Herning."
+    },
+    {
+      "id": "eudis-hackathon",
+      "name": "EUDIS Hackathon",
+      "kind": "government",
+      "operator": "EU Defence Innovation Scheme",
+      "url": "https://eudis-hackathon.eu/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "innovation",
+        "defence"
+      ],
+      "event_types": [
+        "conference"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "EU-funded defence innovation hackathon series across member states."
+    },
+    {
+      "id": "eda",
+      "name": "European Defence Agency Events",
+      "kind": "government",
+      "operator": "European Defence Agency",
+      "url": "https://eda.europa.eu/news-and-events/events",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "defence",
+        "policy"
+      ],
+      "event_types": [
+        "conference",
+        "policy"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Official calendar for EDA Defence Industry Conferences, workshops, and capability development briefings in Brussels."
+    },
+    {
+      "id": "edf-network",
+      "name": "European Defence Fund / EOA Network",
+      "kind": "government",
+      "operator": "European Defence Fund / EOA Network",
+      "url": "https://edfnetwork.eu/events/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "defence",
+        "policy",
+        "innovation"
+      ],
+      "event_types": [
+        "conference",
+        "policy"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Tracks national EDF Info Days, consortia matchmaking, and EU-level defence innovation conferences."
+    },
+    {
+      "id": "nato-act",
+      "name": "NATO ACT Industry Forum",
+      "kind": "government",
+      "operator": "NATO Allied Command Transformation",
+      "url": "https://www.act.nato.int/activities/nato-industry-forum/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "nato",
+        "eu"
+      ],
+      "topics": [
+        "defence",
+        "policy"
+      ],
+      "event_types": [
+        "policy",
+        "conference"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Official NATO industry engagement forum."
+    },
+    {
+      "id": "nato-edge",
+      "name": "NATO Edge",
+      "kind": "government",
+      "operator": "NATO",
+      "url": "https://www.natoedge.nato.int/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "nato",
+        "eu"
+      ],
+      "topics": [
+        "defence",
+        "innovation"
+      ],
+      "event_types": [
+        "conference",
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "NATO's flagship innovation and technology conference with exhibition and demo stream."
+    },
+    {
+      "id": "nato",
+      "name": "NATO Events and Summits",
+      "kind": "government",
+      "operator": "NATO",
+      "url": null,
+      "lookup": "NATO events calendar nato.int",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "nato",
+        "eu"
+      ],
+      "topics": [
+        "defence",
+        "policy"
+      ],
+      "event_types": [
+        "policy",
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Summit, ministerial meetings and agency events. Mostly policy."
+    },
+    {
+      "id": "uk-dse-calendar",
+      "name": "UK Defence and Security Exports Exhibition Calendar",
+      "kind": "government",
+      "operator": "UK Department for Business and Trade",
+      "url": "https://www.gov.uk/government/publications/defence-event-and-exhibition-support/defence-export-exhibition-event-calendar",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk",
+        "global"
+      ],
+      "topics": [
+        "defence",
+        "security",
+        "air"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf",
+        "airshow"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Official list of DSE-supported exhibitions with explicit start and end dates. Covers many non-UK events."
+    },
+    {
+      "id": "us-dla",
+      "name": "US Defense Logistics Agency Events",
+      "kind": "government",
+      "operator": "US DLA",
+      "url": "https://www.dla.mil/Working-With-DLA/Events/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "defence",
+        "industrial"
+      ],
+      "event_types": [
+        "conference",
+        "expo"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Official DLA-hosted industry days and supplier events."
+    },
+    {
+      "id": "ausa",
+      "name": "AUSA Meetings",
+      "kind": "organizer",
+      "operator": "Association of the US Army",
+      "url": "https://www.ausa.org/meet",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "defence",
+        "land"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "AUSA Annual in Washington DC. Also runs Global Force and LANPAC."
+    },
+    {
+      "id": "bvv",
+      "name": "BVV Brno",
+      "kind": "organizer",
+      "operator": "Brno Trade Fairs",
+      "url": null,
+      "lookup": "BVV Brno IDET",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "defence",
+        "security"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Runs IDET in Brno."
+    },
+    {
+      "id": "chief-disruptor",
+      "name": "Chief Disruptor",
+      "kind": "organizer",
+      "operator": "Chief Disruptor",
+      "url": "https://www.chiefdisruptor.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "innovation",
+        "defence"
+      ],
+      "event_types": [
+        "conference"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Runs Future of Warfare Conference and DAIC Connect. Innovation framing, not procurement."
+    },
+    {
+      "id": "clarion",
+      "name": "Clarion Events Defence Portfolio",
+      "kind": "organizer",
+      "operator": "Clarion Events",
+      "url": null,
+      "lookup": "Clarion Events defence security portfolio",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "uk",
+        "eu",
+        "global"
+      ],
+      "topics": [
+        "defence",
+        "maritime",
+        "security"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Runs DSEI UK, DSEI Germany, DSEI Japan, IT2EC, UDT. One relationship covers five records."
+    },
+    {
+      "id": "coges",
+      "name": "Coges Events (Eurosatory)",
+      "kind": "organizer",
+      "operator": "Coges / GICAT",
+      "url": null,
+      "lookup": "Coges Events Eurosatory organiser",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "defence",
+        "land"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "biennial-even",
+      "feeds": [],
+      "notes": "Runs Eurosatory (even years). Confirm the next edition's dates on the official site."
+    },
+    {
+      "id": "corinium",
+      "name": "Corinium CDAO Defence UK",
+      "kind": "organizer",
+      "operator": "Corinium Intelligence",
+      "url": "https://cdao-defence-uk.coriniumintelligence.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "ai-data",
+        "defence"
+      ],
+      "event_types": [
+        "conference"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Chief Data and Analytics Officer Defence UK. Senior data and AI leadership."
+    },
+    {
+      "id": "defence-disrupted",
+      "name": "Defence Disrupted",
+      "kind": "organizer",
+      "operator": "Defence Disrupted",
+      "url": "https://www.defence-disrupted.co.uk/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "innovation",
+        "defence"
+      ],
+      "event_types": [
+        "conference"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "UK defence innovation conference."
+    },
+    {
+      "id": "defence-expo-se",
+      "name": "Defence Expo Sweden",
+      "kind": "organizer",
+      "operator": "Defence Expo Sweden",
+      "url": "https://www.defenceexpo.se/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "se"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Swedish defence exhibition."
+    },
+    {
+      "id": "defence-in-space",
+      "name": "Defence in Space",
+      "kind": "organizer",
+      "operator": "Defence in Space",
+      "url": "https://defenceinspace.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "space",
+        "defence"
+      ],
+      "event_types": [
+        "conference"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "UK military space conference."
+    },
+    {
+      "id": "defenceiq",
+      "name": "Defence iQ / IQPC",
+      "kind": "organizer",
+      "operator": "IQPC",
+      "url": "https://www.defenceiq.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk",
+        "eu",
+        "us"
+      ],
+      "topics": [
+        "defence",
+        "land",
+        "maritime",
+        "air",
+        "unmanned",
+        "cyber-c4isr"
+      ],
+      "event_types": [
+        "conference",
+        "expo+conf"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Runs IAV, Future Artillery, Military Helicopter, Maritime ISR, Uncrewed and Autonomous Systems, Counter-UAS Homeland, C4ISR Global and Full Spectrum Air Defence."
+    },
+    {
+      "id": "defence-leaders",
+      "name": "Defence Leaders",
+      "kind": "organizer",
+      "operator": "Defence Leaders",
+      "url": "https://defenceleaders.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk",
+        "eu"
+      ],
+      "topics": [
+        "defence",
+        "land",
+        "maritime"
+      ],
+      "event_types": [
+        "conference",
+        "expo+conf"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Runs Future Land Forces, Combat Engineer and Logistics, Combined Naval Event."
+    },
+    {
+      "id": "dprte",
+      "name": "DPRTE",
+      "kind": "organizer",
+      "operator": "DPRTE",
+      "url": "https://www.dprte.co.uk/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo+conf"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "UK MOD-facing procurement and export event, strong SME attendance. Separate Defence Summit strand."
+    },
+    {
+      "id": "dronex",
+      "name": "DroneX",
+      "kind": "organizer",
+      "operator": "DroneX",
+      "url": "https://dronexpo.co.uk/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "unmanned"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "UK drone and uncrewed systems expo, co-located with security shows."
+    },
+    {
+      "id": "dsei-germany",
+      "name": "DSEI Germany",
+      "kind": "organizer",
+      "operator": "Clarion Events",
+      "url": "https://www.dsei-germany.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "defence",
+        "land",
+        "maritime",
+        "air",
+        "security"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "German edition of DSEI, held in Hannover."
+    },
+    {
+      "id": "dsei-uk",
+      "name": "DSEI UK",
+      "kind": "organizer",
+      "operator": "Clarion Events",
+      "url": "https://www.dsei.co.uk/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk",
+        "global"
+      ],
+      "topics": [
+        "defence",
+        "land",
+        "maritime",
+        "air",
+        "security"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "biennial-odd",
+      "feeds": [],
+      "notes": "Biennial defence and security exhibition at ExCeL London (odd years)."
+    },
+    {
+      "id": "dvd-show",
+      "name": "DVD Defence Vehicle Dynamics",
+      "kind": "organizer",
+      "operator": "Millbrook / UK MOD",
+      "url": "https://www.dvdshow.co.uk",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "land",
+        "defence"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "biennial-even",
+      "feeds": [],
+      "notes": "Biennial even years at Millbrook Proving Ground."
+    },
+    {
+      "id": "enforce-tac",
+      "name": "Enforce Tac",
+      "kind": "organizer",
+      "operator": "NuernbergMesse",
+      "url": "https://www.enforcetac.com/en",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "security"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Sits immediately before IWA OutdoorClassics at the same venue."
+    },
+    {
+      "id": "edw",
+      "name": "Estonian Defence Week",
+      "kind": "organizer",
+      "operator": "Estonian Defence Week",
+      "url": "https://edw.ee/en/estonian-defence-week/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "baltic"
+      ],
+      "topics": [
+        "defence",
+        "policy"
+      ],
+      "event_types": [
+        "conference",
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Week-long programme including a symposium and industry days. One 'event' that is really several."
+    },
+    {
+      "id": "eurodefense-tech",
+      "name": "EuroDefense Tech",
+      "kind": "organizer",
+      "operator": "EuroDefense",
+      "url": "https://eurodefense.tech/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk",
+        "eu"
+      ],
+      "topics": [
+        "innovation",
+        "defence"
+      ],
+      "event_types": [
+        "conference",
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Defence-tech conference series with a London edition. Startup and VC oriented."
+    },
+    {
+      "id": "euronaval",
+      "name": "Euronaval",
+      "kind": "organizer",
+      "operator": "GICAN / Sogena",
+      "url": "https://www.euronaval.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "maritime"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "biennial-even",
+      "feeds": [],
+      "notes": "Even years at Le Bourget."
+    },
+    {
+      "id": "exponaut",
+      "name": "Exponaut",
+      "kind": "organizer",
+      "operator": "Exponaut",
+      "url": null,
+      "lookup": "SSD Supply Security Defence Expo Riga",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "baltic"
+      ],
+      "topics": [
+        "defence",
+        "security"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Runs SSD in Riga."
+    },
+    {
+      "id": "farnborough-intl",
+      "name": "Farnborough International",
+      "kind": "organizer",
+      "operator": "Farnborough International Ltd",
+      "url": null,
+      "lookup": "Farnborough International Airshow dates",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "air",
+        "defence"
+      ],
+      "event_types": [
+        "airshow"
+      ],
+      "cadence": "biennial-even",
+      "feeds": [],
+      "notes": "Runs the airshow and the Farnborough exhibition centre used by IAV."
+    },
+    {
+      "id": "fisa",
+      "name": "FISA",
+      "kind": "organizer",
+      "operator": "FISA",
+      "url": null,
+      "lookup": "BEDEX Brussels European Defence Exhibition",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Runs BEDEX in Brussels. Young show, verify it is still running each cycle."
+    },
+    {
+      "id": "fmuk",
+      "name": "FMUK Events",
+      "kind": "organizer",
+      "operator": "FMUK",
+      "url": "https://fmuk-online.co.uk/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "industrial"
+      ],
+      "event_types": [
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Facilities management events including Defence Estates Infrastructure."
+    },
+    {
+      "id": "feindef-foundation",
+      "name": "Fundacion FEINDEF",
+      "kind": "organizer",
+      "operator": "Fundacion FEINDEF",
+      "url": null,
+      "lookup": "FEINDEF IFEMA Madrid dates",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "biennial-odd",
+      "feeds": [],
+      "notes": "Runs FEINDEF at IFEMA Madrid."
+    },
+    {
+      "id": "future-forces",
+      "name": "Future Forces Exhibition and Conference",
+      "kind": "organizer",
+      "operator": "Future Forces / Czech MoD",
+      "url": "https://future-forces.org/?lang=en",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "defence",
+        "security"
+      ],
+      "event_types": [
+        "expo+conf"
+      ],
+      "cadence": "biennial-even",
+      "feeds": [],
+      "notes": "Prague. CBRN, medical and military technology. Even years."
+    },
+    {
+      "id": "international-security-expo",
+      "name": "International Security Expo",
+      "kind": "organizer",
+      "operator": "Nineteen Group",
+      "url": "https://www.internationalsecurityexpo.com",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "security",
+        "cyber-c4isr"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "London, Olympia. Counter-terror, borders, cyber and protective security."
+    },
+    {
+      "id": "itec",
+      "name": "IT2EC",
+      "kind": "organizer",
+      "operator": "Clarion Events",
+      "url": "https://www.itec.co.uk/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk",
+        "eu"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo+conf"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Rebranded IT2EC. Military training and simulation expo and conference in London."
+    },
+    {
+      "id": "modern-day-marine",
+      "name": "Marine Corps Association / Modern Day Marine",
+      "kind": "organizer",
+      "operator": "Marine Corps Association",
+      "url": "https://marinemilitaryexpos.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "defence",
+        "land"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Primary organiser site for Modern Day Marine in Washington, D.C."
+    },
+    {
+      "id": "messe-duesseldorf",
+      "name": "Messe Duesseldorf",
+      "kind": "organizer",
+      "operator": "Messe Duesseldorf",
+      "url": null,
+      "lookup": "Messe Dusseldorf XPONENTIAL Europe",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "unmanned"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Runs XPONENTIAL Europe with AUVSI."
+    },
+    {
+      "id": "eudex",
+      "name": "Messe Essen — EURO DEFENCE EXPO (EUDEX)",
+      "kind": "organizer",
+      "operator": "Messe Essen",
+      "url": "https://www.eurodefenceexpo.de/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "defence",
+        "security"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf"
+      ],
+      "cadence": "unknown",
+      "feeds": [],
+      "notes": "Co-located with security essen in Germany; covers civil-military security and defence industry. Replaces stale/squatted euro-defence-eu domain."
+    },
+    {
+      "id": "midrt",
+      "name": "Military International Drone Racing Tournament (MIDRT)",
+      "kind": "organizer",
+      "operator": "MIDRT",
+      "url": "https://www.midrt.org/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "unmanned"
+      ],
+      "event_types": [
+        "conference"
+      ],
+      "cadence": "unknown",
+      "feeds": [],
+      "notes": "Competitive military drone pilot tournament involving international partner nations. Niche competition rather than a traditional expo."
+    },
+    {
+      "id": "mspo",
+      "name": "MSPO Kielce",
+      "kind": "organizer",
+      "operator": "Targi Kielce",
+      "url": "https://www.targikielce.pl/en/mspo",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "defence",
+        "land"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Large Polish defence expo in Kielce, held in late summer."
+    },
+    {
+      "id": "navy-league",
+      "name": "Navy League of the United States",
+      "kind": "organizer",
+      "operator": "Navy League",
+      "url": "https://navyleaders.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "maritime",
+        "defence"
+      ],
+      "event_types": [
+        "expo",
+        "conference"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Runs Sea-Air-Space and Sea-Air-Space Europe. Association site, not the show domain."
+    },
+    {
+      "id": "nordic-defence-summit",
+      "name": "Nordic Defence Summit",
+      "kind": "organizer",
+      "operator": "Nordic Defence Summit",
+      "url": "https://nordicdefensesummit.no/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "nordic"
+      ],
+      "topics": [
+        "defence",
+        "policy"
+      ],
+      "event_types": [
+        "conference",
+        "policy"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Norwegian-hosted Nordic defence conference."
+    },
+    {
+      "id": "nordic-space-defence-summit",
+      "name": "Nordic Space Defence Summit",
+      "kind": "organizer",
+      "operator": "THING Stockholm",
+      "url": "https://thingstockholm.confetti.events/nordic-space-defence-summit-2027",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": true,
+      "regions": [
+        "se",
+        "nordic"
+      ],
+      "topics": [
+        "space",
+        "defence"
+      ],
+      "event_types": [
+        "conference"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Stockholm. The ticketing-platform URL is edition-specific and will rot; find the series page."
+    },
+    {
+      "id": "nuernbergmesse",
+      "name": "NuernbergMesse",
+      "kind": "organizer",
+      "operator": "NuernbergMesse",
+      "url": null,
+      "lookup": "NurnbergMesse it-sa IWA",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "security",
+        "cyber-c4isr"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Runs it-sa and IWA. Enforce Tac has its own record now."
+    },
+    {
+      "id": "omconf",
+      "name": "Omega Conferences",
+      "kind": "organizer",
+      "operator": "Omega Conferences",
+      "url": "https://omconf.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk",
+        "eu"
+      ],
+      "topics": [
+        "defence",
+        "land"
+      ],
+      "event_types": [
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Runs Future Indirect Fires and related fires conferences."
+    },
+    {
+      "id": "rafcte",
+      "name": "RAF Charitable Trust Enterprises RIAT",
+      "kind": "organizer",
+      "operator": "RAFCTE",
+      "url": "https://www.airtattoo.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "air"
+      ],
+      "event_types": [
+        "airshow"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Official RIAT site with display and ticket info."
+    },
+    {
+      "id": "resilience-media",
+      "name": "Resilience Media",
+      "kind": "organizer",
+      "operator": "Resilience Media",
+      "url": "https://resiliencemedia.co/events/resilience-conference/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "security",
+        "policy"
+      ],
+      "event_types": [
+        "conference"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Resilience Conference. Civil contingencies and national resilience framing."
+    },
+    {
+      "id": "rota",
+      "name": "ROTA Exhibitions",
+      "kind": "organizer",
+      "operator": "ROTA",
+      "url": null,
+      "lookup": "ROTA Exhibitions DEFEA Athens",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "biennial-odd",
+      "feeds": [],
+      "notes": "Runs DEFEA in Athens."
+    },
+    {
+      "id": "smg-conferences",
+      "name": "SAE Media Group Defence Conferences",
+      "kind": "organizer",
+      "operator": "SAE Media Group",
+      "url": "https://www.smgconferences.com/defence",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk",
+        "eu",
+        "us"
+      ],
+      "topics": [
+        "defence",
+        "unmanned",
+        "maritime",
+        "air",
+        "land",
+        "space"
+      ],
+      "event_types": [
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "One portfolio page covering roughly 15 UK conferences: UAV Technology, Future Soldier Technology, Airborne ISR, Air and Missile Defence, Global MILSATCOM, Loitering Munitions, FAV Survivability, Maritime Reconnaissance, Robotic and Autonomous Systems, Counter-UAS Europe, MilSpace, Defence Safety."
+    },
+    {
+      "id": "messukeskus-secd",
+      "name": "SecD-Day",
+      "kind": "organizer",
+      "operator": "Messukeskus Helsinki",
+      "url": "https://secd-day.messukeskus.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "nordic"
+      ],
+      "topics": [
+        "defence",
+        "security",
+        "space"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Finnish security and defence expo."
+    },
+    {
+      "id": "siae",
+      "name": "SIAE Paris Air Show",
+      "kind": "organizer",
+      "operator": "SIAE",
+      "url": "https://www.siae.fr/en/the-show/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "air",
+        "space",
+        "defence"
+      ],
+      "event_types": [
+        "airshow"
+      ],
+      "cadence": "biennial-odd",
+      "feeds": [],
+      "notes": "Odd years at Le Bourget."
+    },
+    {
+      "id": "sofweek",
+      "name": "SOF Week",
+      "kind": "organizer",
+      "operator": "Global SOF Foundation",
+      "url": "https://sofweek.org/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "defence",
+        "security"
+      ],
+      "event_types": [
+        "expo+conf"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "SOF Week in Tampa. Same operator runs GSOF Symposium Europe and SAWS."
+    },
+    {
+      "id": "space-foundation",
+      "name": "Space Foundation",
+      "kind": "organizer",
+      "operator": "Space Foundation",
+      "url": null,
+      "lookup": "Space Symposium Colorado Springs dates",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "space"
+      ],
+      "event_types": [
+        "expo+conf"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Runs Space Symposium at The Broadmoor."
+    },
+    {
+      "id": "space-tech-expo-europe",
+      "name": "Space Tech Expo Europe",
+      "kind": "organizer",
+      "operator": "Informa",
+      "url": "https://www.spacetechexpo-europe.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "space",
+        "industrial"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Bremen, November. Commercial and institutional space supply chain."
+    },
+    {
+      "id": "sdsc-uk",
+      "name": "Specialist Defence & Security Convention UK (SDSC UK)",
+      "kind": "organizer",
+      "operator": "SDSC UK",
+      "url": "https://www.sdsc-uk.co.uk/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "defence",
+        "security",
+        "cyber-c4isr"
+      ],
+      "event_types": [
+        "expo+conf",
+        "conference"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "2-day UK MOD/tech-scout event focused on modernization, cyber, and emergency response."
+    },
+    {
+      "id": "taff",
+      "name": "TAFF Turkish Armed Forces Foundation",
+      "kind": "organizer",
+      "operator": "TAFF",
+      "url": null,
+      "lookup": "IDEF Istanbul defence fair organiser",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "nato"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "biennial-odd",
+      "feeds": [],
+      "notes": "Runs IDEF in Istanbul."
+    },
+    {
+      "id": "tehnopol",
+      "name": "Tehnopol",
+      "kind": "organizer",
+      "operator": "Tehnopol Science and Business Park",
+      "url": "https://www.tehnopol.ee/en/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "baltic"
+      ],
+      "topics": [
+        "innovation",
+        "defence"
+      ],
+      "event_types": [
+        "conference",
+        "expo"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Estonian tech park. Runs Defence Innovation Day and Baltic defence-tech events."
+    },
+    {
+      "id": "asda-croatia",
+      "name": "TNT Productions / ASDA",
+      "kind": "organizer",
+      "operator": "TNT Productions",
+      "url": null,
+      "lookup": "TNT Productions ASDA Adriatic Sea Defense Aerospace Zagreb",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "defence",
+        "air",
+        "maritime"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "unknown",
+      "feeds": [],
+      "notes": "Primary organiser for Adriatic Sea Defense & Aerospace (ASDA) in Zagreb. Domain needs verification."
+    },
+    {
+      "id": "udt-global",
+      "name": "UDT Undersea Defence Technology",
+      "kind": "organizer",
+      "operator": "Clarion Events",
+      "url": "https://www.udt-global.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk",
+        "eu"
+      ],
+      "topics": [
+        "maritime",
+        "defence"
+      ],
+      "event_types": [
+        "expo+conf"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Rotating European host city."
+    },
+    {
+      "id": "ads-group",
+      "name": "ADS Group Events",
+      "kind": "association",
+      "operator": "ADS Group",
+      "url": "https://www.adsgroup.org.uk/events/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "defence",
+        "air",
+        "space",
+        "security"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf",
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "UK aerospace, defence, security and space association. Co-owner of DSEI. Runs pavilions and bilateral conferences."
+    },
+    {
+      "id": "afcea-europe",
+      "name": "AFCEA Europe",
+      "kind": "association",
+      "operator": "AFCEA International",
+      "url": "https://europe.afcea.org/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu",
+        "uk"
+      ],
+      "topics": [
+        "cyber-c4isr",
+        "defence"
+      ],
+      "event_types": [
+        "expo+conf",
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Runs TechNet Europe (TNE26) plus national chapters including Bonn Fachausstellung."
+    },
+    {
+      "id": "asd-europe",
+      "name": "ASD Europe",
+      "kind": "association",
+      "operator": "AeroSpace and Defence Industries Association of Europe",
+      "url": "https://www.asd-europe.org/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "air",
+        "space",
+        "defence",
+        "policy"
+      ],
+      "event_types": [
+        "conference",
+        "policy"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Runs the annual ASD Convention and major European industrial policy gatherings."
+    },
+    {
+      "id": "aoc",
+      "name": "Association of Old Crows",
+      "kind": "association",
+      "operator": "Association of Old Crows",
+      "url": "https://crows.org/events/annual-convention-symposium/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "topics": [
+        "defence",
+        "cyber-c4isr"
+      ],
+      "event_types": [
+        "expo+conf",
+        "conference"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Electronic warfare association. Runs AOC International (US) and AOC Europe."
+    },
+    {
+      "id": "bdli",
+      "name": "BDLI German Aerospace Industries Association",
+      "kind": "association",
+      "operator": "BDLI",
+      "url": "https://www.bdli.de/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "air",
+        "space",
+        "defence"
+      ],
+      "event_types": [
+        "airshow",
+        "expo"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Publishes DSEI Germany dates. Co-organiser of ILA Berlin with Messe Berlin."
+    },
+    {
+      "id": "cadsi",
+      "name": "CADSI",
+      "kind": "association",
+      "operator": "Canadian Association of Defence and Security Industries",
+      "url": null,
+      "lookup": "CANSEC CADSI Ottawa",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "nato"
+      ],
+      "topics": [
+        "defence",
+        "security"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Runs CANSEC in Ottawa."
+    },
+    {
+      "id": "defense-valley",
+      "name": "Defense Valley",
+      "kind": "association",
+      "operator": "Defense Valley",
+      "url": "https://defensevalley.tech/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "nordic"
+      ],
+      "topics": [
+        "innovation",
+        "defence"
+      ],
+      "event_types": [
+        "conference",
+        "expo"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Nordic defence-tech cluster and event organiser."
+    },
+    {
+      "id": "gican",
+      "name": "GICAN",
+      "kind": "association",
+      "operator": "GICAN",
+      "url": null,
+      "lookup": "GICAN French naval Euronaval",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "maritime",
+        "defence"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "French naval industry group. Co-organiser of Euronaval."
+    },
+    {
+      "id": "gicat",
+      "name": "GICAT",
+      "kind": "association",
+      "operator": "GICAT",
+      "url": null,
+      "lookup": "GICAT French land defence events",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "land",
+        "defence"
+      ],
+      "event_types": [
+        "expo",
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "French land defence association. Co-organiser of Eurosatory, publishes French pavilion lists."
+    },
+    {
+      "id": "makeuk",
+      "name": "Make UK Defence Summit",
+      "kind": "association",
+      "operator": "Make UK",
+      "url": "https://www.makeuk.org/defence-summit",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "industrial",
+        "defence",
+        "policy"
+      ],
+      "event_types": [
+        "conference",
+        "policy"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Manufacturers' association summit on supply chain and industrial strategy."
+    },
+    {
+      "id": "ndia",
+      "name": "NDIA Calendar of Events",
+      "kind": "association",
+      "operator": "National Defense Industrial Association",
+      "url": "https://www.ndia.org/events",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "defence",
+        "industrial"
+      ],
+      "event_types": [
+        "conference",
+        "expo+conf",
+        "expo"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Dozens of US events a year plus I/ITSEC via NTSA. Separate exhibitions page shows which have a floor."
+    },
+    {
+      "id": "nidv",
+      "name": "NIDV",
+      "kind": "association",
+      "operator": "NIDV",
+      "url": null,
+      "lookup": "NIDV NEDS Rotterdam",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "expo"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Runs NEDS in Rotterdam with the Dutch MoD."
+    },
+    {
+      "id": "soff",
+      "name": "SOFF Swedish Security and Defence Industry",
+      "kind": "association",
+      "operator": "SOFF",
+      "url": "https://soff.se/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "se"
+      ],
+      "topics": [
+        "defence",
+        "security",
+        "policy"
+      ],
+      "event_types": [
+        "expo",
+        "conference",
+        "policy"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Runs ENDR European Young Professionals Defence Summit and NDIS, plus outbound delegation trips. Delegation pages are travel logistics, not public events."
+    },
+    {
+      "id": "aiaa",
+      "name": "AIAA Events and Forums",
+      "kind": "academic",
+      "operator": "American Institute of Aeronautics and Astronautics",
+      "url": "https://aiaa.org/events-learning/events/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "air",
+        "space",
+        "defence"
+      ],
+      "event_types": [
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "AIAA DEFENSE Forum (JHU/APL, Maryland) plus other technical forums. Some sessions are classified."
+    },
+    {
+      "id": "price-of-war",
+      "name": "CERGE-EI: The Price of War",
+      "kind": "academic",
+      "operator": "CERGE-EI",
+      "url": "https://the-price-of-war.org/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "event_types": [
+        "policy"
+      ],
+      "cadence": "unknown",
+      "feeds": [],
+      "notes": "One-day academic and economic symposium in Prague ('Understanding Conflict Economics in a Volatile World')."
+    },
+    {
+      "id": "cranfield",
+      "name": "Cranfield University at Shrivenham",
+      "kind": "academic",
+      "operator": "Cranfield University",
+      "url": null,
+      "lookup": "Cranfield Shrivenham defence conference",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Runs the Electromagnetic Warfare Technology Conference and Close Combat Symposium at the Defence Academy."
+    },
+    {
+      "id": "aerosociety",
+      "name": "Royal Aeronautical Society Events",
+      "kind": "academic",
+      "operator": "Royal Aeronautical Society",
+      "url": "https://www.aerosociety.com/events",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "air",
+        "space",
+        "policy"
+      ],
+      "event_types": [
+        "conference",
+        "policy"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Learned society with a dense lecture and conference programme."
+    },
+    {
+      "id": "london-defence-conference",
+      "name": "London Defence Conference",
+      "kind": "thinktank",
+      "operator": "King's College London / partners",
+      "url": "https://londondefenceconference.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "policy",
+        "defence"
+      ],
+      "event_types": [
+        "policy"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "UK policy conference, typically May. Ministerial and industry attendance. No exhibition floor."
+    },
+    {
+      "id": "msc",
+      "name": "Munich Security Conference",
+      "kind": "thinktank",
+      "operator": "Munich Security Conference Foundation",
+      "url": "https://securityconference.org/en/msc/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "event_types": [
+        "policy"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Munich Security Conference. Invitation only, no exhibition floor."
+    },
+    {
+      "id": "reagan-forum",
+      "name": "Reagan National Defense Forum",
+      "kind": "thinktank",
+      "operator": "Reagan Foundation",
+      "url": null,
+      "lookup": "Reagan National Defense Forum Simi Valley dates",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "us"
+      ],
+      "topics": [
+        "policy"
+      ],
+      "event_types": [
+        "policy"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Annual US defence policy forum at the Reagan Library, typically early December."
+    },
+    {
+      "id": "rusi",
+      "name": "RUSI Events",
+      "kind": "thinktank",
+      "operator": "Royal United Services Institute",
+      "url": "https://my.rusi.org/events/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "policy",
+        "defence"
+      ],
+      "event_types": [
+        "policy",
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Dense programme, mostly free. RUSI Military Technology Conference, UK PONI, plus single-speaker lectures. Lecture pages are ephemeral; record the series URL."
+    },
+    {
+      "id": "warsaw-security-forum",
+      "name": "Warsaw Security Forum",
+      "kind": "thinktank",
+      "operator": "Casimir Pulaski Foundation",
+      "url": "https://warsawsecurityforum.org/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu"
+      ],
+      "topics": [
+        "policy",
+        "security"
+      ],
+      "event_types": [
+        "policy"
+      ],
+      "cadence": "annual",
+      "feeds": [],
+      "notes": "Major Central European security forum, early October. No exhibition floor."
+    },
+    {
+      "id": "defence-online",
+      "name": "Defence Online",
+      "kind": "media",
+      "operator": "Defence Online",
+      "url": "https://www.defenceonline.co.uk/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "uk"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Trade publication. Posts MOD and Army industry engagement announcements. Article pages, not an event database."
+    },
+    {
+      "id": "defense-news",
+      "name": "Defense News Events",
+      "kind": "media",
+      "operator": "Defense News",
+      "url": null,
+      "lookup": "Defense News events conferences",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "us",
+        "global"
+      ],
+      "topics": [
+        "defence",
+        "policy"
+      ],
+      "event_types": [
+        "conference",
+        "policy"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Runs its own conferences and covers major shows."
+    },
+    {
+      "id": "janes",
+      "name": "Janes",
+      "kind": "media",
+      "operator": "Janes",
+      "url": null,
+      "lookup": "Janes events defence exhibitions",
+      "status": "needs_url",
+      "url_verified": false,
+      "url_edition_specific": false,
+      "regions": [
+        "global"
+      ],
+      "topics": [
+        "defence"
+      ],
+      "event_types": [
+        "conference"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Defence intelligence publisher. Show previews and daily reporting."
+    },
+    {
+      "id": "shephard",
+      "name": "Shephard Media Event Calendar and Show News",
+      "kind": "media",
+      "operator": "Shephard Media",
+      "url": "https://businessinfo.shephardmedia.com/show-news",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
+      "url_edition_specific": false,
+      "regions": [
+        "eu",
+        "uk",
+        "us",
+        "global"
+      ],
+      "topics": [
+        "defence",
+        "air",
+        "land",
+        "maritime"
+      ],
+      "event_types": [
+        "expo",
+        "expo+conf",
+        "airshow"
+      ],
+      "cadence": "continuous",
+      "feeds": [],
+      "notes": "Per-show news portals plus a running calendar. Editorial with reporters on the floor."
+    }
+  ]
+}
