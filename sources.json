@@ -85,7 +85,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Rolling security event feed."
+      "notes": "Rolling security event feed.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "conventiongrid",
@@ -109,7 +110,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Per-show pages naming the next edition and city."
+      "notes": "Per-show pages naming the next edition and city.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defence-agenda",
@@ -144,7 +146,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Editorial calendar with domain tags (Aerospace, Land, Naval, Space, Cyber, Unmanned) linking directly to official show pages."
+      "notes": "Editorial calendar with domain tags (Aerospace, Land, Naval, Space, Cyber, Unmanned) linking directly to official show pages.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defence-industries",
@@ -169,7 +172,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "2025-2026 global listing with event-type tags."
+      "notes": "2025-2026 global listing with event-type tags.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defencejobs",
@@ -193,7 +197,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Job board's event list. Occasional unique finds in smaller member states."
+      "notes": "Job board's event list. Occasional unique finds in smaller member states. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defencecal",
@@ -221,7 +226,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "~187 curated events, 55 conferences. Carries exhibitor cost bands and registration deadlines, which almost nobody else does."
+      "notes": "~187 curated events, 55 conferences. Carries exhibitor cost bands and registration deadlines, which almost nobody else does.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defenseadvancement",
@@ -249,7 +255,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Global military expo diary, one page per event. Commercial site, dates unverified."
+      "notes": "Global military expo diary, one page per event. Commercial site, dates unverified. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defensematrixlab",
@@ -272,7 +279,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Month-level only, no exact dates."
+      "notes": "Month-level only, no exact dates.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defsec-events",
@@ -299,7 +307,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Bilingual FR/EN directory for 2026-2027, searchable by country and category."
+      "notes": "Bilingual FR/EN directory for 2026-2027, searchable by country and category.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defense-zone",
@@ -342,7 +351,7 @@
       "url": "https://www.globalsecurity.org/military/world/industry.htm",
       "lookup": null,
       "status": "active",
-      "url_verified": true,
+      "url_verified": false,
       "url_edition_specific": false,
       "regions": [
         "global"
@@ -355,7 +364,8 @@
       ],
       "cadence": "irregular",
       "feeds": [],
-      "notes": "Long-running exhibitions calendar. Frequently stale."
+      "notes": "Long-running exhibitions calendar. Frequently stale. Returned 402 to scripts on 2026-12-10; unconfirmed.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "militaryexpos",
@@ -379,7 +389,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Chronological listing searchable by date, theme and location."
+      "notes": "Chronological listing searchable by date, theme and location.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "tradefest",
@@ -404,7 +415,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Attendee reviews. Dates are user-submitted and frequently wrong."
+      "notes": "Attendee reviews. Dates are user-submitted and frequently wrong.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "warsight",
@@ -436,7 +448,8 @@
       "feeds": [
         "webcal://warsight.com/calendar/feed.ics"
       ],
-      "notes": "About 100 defence events per year across roughly 30 countries, each labelled confirmed or TBC. Has a subscribable .ics feed."
+      "notes": "About 100 defence events per year across roughly 30 countries, each labelled confirmed or TBC. Has a subscribable .ics feed.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "business-sweden",
@@ -462,7 +475,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Swedish export agency. Market-entry briefings and pavilion programmes."
+      "notes": "Swedish export agency. Market-entry briefings and pavilion programmes.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "dalo",
@@ -511,7 +525,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "EU-funded defence innovation hackathon series across member states."
+      "notes": "EU-funded defence innovation hackathon series across member states.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "eda",
@@ -536,7 +551,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Official calendar for EDA Defence Industry Conferences, workshops, and capability development briefings in Brussels."
+      "notes": "Official calendar for EDA Defence Industry Conferences, workshops, and capability development briefings in Brussels.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "edf-network",
@@ -562,7 +578,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Tracks national EDF Info Days, consortia matchmaking, and EU-level defence innovation conferences."
+      "notes": "Tracks national EDF Info Days, consortia matchmaking, and EU-level defence innovation conferences.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "nato-act",
@@ -588,7 +605,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Official NATO industry engagement forum."
+      "notes": "Official NATO industry engagement forum. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "nato-edge",
@@ -614,7 +632,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "NATO's flagship innovation and technology conference with exhibition and demo stream."
+      "notes": "NATO's flagship innovation and technology conference with exhibition and demo stream. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "nato",
@@ -669,7 +688,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Official list of DSE-supported exhibitions with explicit start and end dates. Covers many non-UK events."
+      "notes": "Official list of DSE-supported exhibitions with explicit start and end dates. Covers many non-UK events.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "us-dla",
@@ -694,7 +714,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Official DLA-hosted industry days and supplier events."
+      "notes": "Official DLA-hosted industry days and supplier events. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "ausa",
@@ -718,7 +739,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "AUSA Annual in Washington DC. Also runs Global Force and LANPAC."
+      "notes": "AUSA Annual in Washington DC. Also runs Global Force and LANPAC. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "bvv",
@@ -767,7 +789,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Runs Future of Warfare Conference and DAIC Connect. Innovation framing, not procurement."
+      "notes": "Runs Future of Warfare Conference and DAIC Connect. Innovation framing, not procurement.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "clarion",
@@ -828,7 +851,7 @@
       "name": "Corinium CDAO Defence UK",
       "kind": "organizer",
       "operator": "Corinium Intelligence",
-      "url": "https://cdao-defence-uk.coriniumintelligence.com/",
+      "url": "https://uk-dais.coriniumintelligence.com/government-uk",
       "lookup": null,
       "status": "active",
       "url_verified": true,
@@ -845,7 +868,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Chief Data and Analytics Officer Defence UK. Senior data and AI leadership."
+      "notes": "Chief Data and Analytics Officer Defence UK. Senior data and AI leadership. The old address redirects here (Data, AI & Security Summit UK), so the event may have been renamed or replaced; check before relying on it.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defence-disrupted",
@@ -869,7 +893,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "UK defence innovation conference."
+      "notes": "UK defence innovation conference.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defence-expo-se",
@@ -892,7 +917,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Swedish defence exhibition."
+      "notes": "Swedish defence exhibition.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defence-in-space",
@@ -916,7 +942,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "UK military space conference."
+      "notes": "UK military space conference.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defenceiq",
@@ -947,7 +974,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Runs IAV, Future Artillery, Military Helicopter, Maritime ISR, Uncrewed and Autonomous Systems, Counter-UAS Homeland, C4ISR Global and Full Spectrum Air Defence."
+      "notes": "Runs IAV, Future Artillery, Military Helicopter, Maritime ISR, Uncrewed and Autonomous Systems, Counter-UAS Homeland, C4ISR Global and Full Spectrum Air Defence.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defence-leaders",
@@ -974,7 +1002,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Runs Future Land Forces, Combat Engineer and Logistics, Combined Naval Event."
+      "notes": "Runs Future Land Forces, Combat Engineer and Logistics, Combined Naval Event.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "dprte",
@@ -997,7 +1026,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "UK MOD-facing procurement and export event, strong SME attendance. Separate Defence Summit strand."
+      "notes": "UK MOD-facing procurement and export event, strong SME attendance. Separate Defence Summit strand.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "dronex",
@@ -1021,7 +1051,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "UK drone and uncrewed systems expo, co-located with security shows."
+      "notes": "UK drone and uncrewed systems expo, co-located with security shows.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "dsei-germany",
@@ -1048,7 +1079,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "German edition of DSEI, held in Hannover."
+      "notes": "German edition of DSEI, held in Hannover.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "dsei-uk",
@@ -1076,17 +1108,18 @@
       ],
       "cadence": "biennial-odd",
       "feeds": [],
-      "notes": "Biennial defence and security exhibition at ExCeL London (odd years)."
+      "notes": "Biennial defence and security exhibition at ExCeL London (odd years).",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "dvd-show",
       "name": "DVD Defence Vehicle Dynamics",
       "kind": "organizer",
       "operator": "Millbrook / UK MOD",
-      "url": "https://www.dvdshow.co.uk",
-      "lookup": null,
-      "status": "active",
-      "url_verified": true,
+      "url": null,
+      "lookup": "Defence Vehicle Dynamics DVD Millbrook official site",
+      "status": "needs_url",
+      "url_verified": false,
       "url_edition_specific": false,
       "regions": [
         "uk"
@@ -1100,7 +1133,8 @@
       ],
       "cadence": "biennial-even",
       "feeds": [],
-      "notes": "Biennial even years at Millbrook Proving Ground."
+      "notes": "Biennial even years at Millbrook Proving Ground. Former domain dvdshow.co.uk no longer resolves (checked 2026-12-10). DVD 2026 was held at Millbrook in September 2026; find the current site.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "enforce-tac",
@@ -1123,7 +1157,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Sits immediately before IWA OutdoorClassics at the same venue."
+      "notes": "Sits immediately before IWA OutdoorClassics at the same venue.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "edw",
@@ -1148,7 +1183,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Week-long programme including a symposium and industry days. One 'event' that is really several."
+      "notes": "Week-long programme including a symposium and industry days. One 'event' that is really several.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "eurodefense-tech",
@@ -1174,7 +1210,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Defence-tech conference series with a London edition. Startup and VC oriented."
+      "notes": "Defence-tech conference series with a London edition. Startup and VC oriented.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "euronaval",
@@ -1197,7 +1234,8 @@
       ],
       "cadence": "biennial-even",
       "feeds": [],
-      "notes": "Even years at Le Bourget."
+      "notes": "Even years at Le Bourget.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "exponaut",
@@ -1294,7 +1332,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Facilities management events including Defence Estates Infrastructure."
+      "notes": "Facilities management events including Defence Estates Infrastructure.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "feindef-foundation",
@@ -1342,7 +1381,8 @@
       ],
       "cadence": "biennial-even",
       "feeds": [],
-      "notes": "Prague. CBRN, medical and military technology. Even years."
+      "notes": "Prague. CBRN, medical and military technology. Even years.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "international-security-expo",
@@ -1367,7 +1407,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "London, Olympia. Counter-terror, borders, cyber and protective security."
+      "notes": "London, Olympia. Counter-terror, borders, cyber and protective security.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "itec",
@@ -1391,7 +1432,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Rebranded IT2EC. Military training and simulation expo and conference in London."
+      "notes": "Rebranded IT2EC. Military training and simulation expo and conference in London.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "modern-day-marine",
@@ -1416,7 +1458,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Primary organiser site for Modern Day Marine in Washington, D.C."
+      "notes": "Primary organiser site for Modern Day Marine in Washington, D.C. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "messe-duesseldorf",
@@ -1465,7 +1508,8 @@
       ],
       "cadence": "unknown",
       "feeds": [],
-      "notes": "Co-located with security essen in Germany; covers civil-military security and defence industry. Replaces stale/squatted euro-defence-eu domain."
+      "notes": "Co-located with security essen in Germany; covers civil-military security and defence industry. Replaces stale/squatted euro-defence-eu domain.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "midrt",
@@ -1488,7 +1532,8 @@
       ],
       "cadence": "unknown",
       "feeds": [],
-      "notes": "Competitive military drone pilot tournament involving international partner nations. Niche competition rather than a traditional expo."
+      "notes": "Competitive military drone pilot tournament involving international partner nations. Niche competition rather than a traditional expo.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "mspo",
@@ -1512,7 +1557,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Large Polish defence expo in Kielce, held in late summer."
+      "notes": "Large Polish defence expo in Kielce, held in late summer.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "navy-league",
@@ -1537,7 +1583,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Runs Sea-Air-Space and Sea-Air-Space Europe. Association site, not the show domain."
+      "notes": "Runs Sea-Air-Space and Sea-Air-Space Europe. Association site, not the show domain.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "nordic-defence-summit",
@@ -1562,7 +1609,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Norwegian-hosted Nordic defence conference."
+      "notes": "Norwegian-hosted Nordic defence conference.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "nuernbergmesse",
@@ -1613,7 +1661,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Runs Future Indirect Fires and related fires conferences."
+      "notes": "Runs Future Indirect Fires and related fires conferences.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "rafcte",
@@ -1636,7 +1685,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Official RIAT site with display and ticket info."
+      "notes": "Official RIAT site with display and ticket info.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "resilience-media",
@@ -1660,7 +1710,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Resilience Conference. Civil contingencies and national resilience framing."
+      "notes": "Resilience Conference. Civil contingencies and national resilience framing.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "rota",
@@ -1714,7 +1765,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "One portfolio page covering roughly 15 UK conferences: UAV Technology, Future Soldier Technology, Airborne ISR, Air and Missile Defence, Global MILSATCOM, Loitering Munitions, FAV Survivability, Maritime Reconnaissance, Robotic and Autonomous Systems, Counter-UAS Europe, MilSpace, Defence Safety."
+      "notes": "One portfolio page covering roughly 15 UK conferences: UAV Technology, Future Soldier Technology, Airborne ISR, Air and Missile Defence, Global MILSATCOM, Loitering Munitions, FAV Survivability, Maritime Reconnaissance, Robotic and Autonomous Systems, Counter-UAS Europe, MilSpace, Defence Safety.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "messukeskus-secd",
@@ -1739,7 +1791,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Finnish security and defence expo."
+      "notes": "Finnish security and defence expo.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "siae",
@@ -1764,7 +1817,8 @@
       ],
       "cadence": "biennial-odd",
       "feeds": [],
-      "notes": "Odd years at Le Bourget."
+      "notes": "Odd years at Le Bourget.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "sofweek",
@@ -1788,7 +1842,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "SOF Week in Tampa. Same operator runs GSOF Symposium Europe and SAWS."
+      "notes": "SOF Week in Tampa. Same operator runs GSOF Symposium Europe and SAWS.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "space-foundation",
@@ -1837,7 +1892,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Bremen, November. Commercial and institutional space supply chain."
+      "notes": "Bremen, November. Commercial and institutional space supply chain. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "sdsc-uk",
@@ -1863,7 +1919,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "2-day UK MOD/tech-scout event focused on modernization, cyber, and emergency response."
+      "notes": "2-day UK MOD/tech-scout event focused on modernization, cyber, and emergency response.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "taff",
@@ -1912,7 +1969,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Estonian tech park. Runs Defence Innovation Day and Baltic defence-tech events."
+      "notes": "Estonian tech park. Runs Defence Innovation Day and Baltic defence-tech events.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "asda-croatia",
@@ -1945,7 +2003,7 @@
       "name": "UDT Undersea Defence Technology",
       "kind": "organizer",
       "operator": "Clarion Events",
-      "url": "https://www.udt-global.com/",
+      "url": "https://www.udt-europe.com/",
       "lookup": null,
       "status": "active",
       "url_verified": true,
@@ -1963,7 +2021,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Rotating European host city."
+      "notes": "Rotating European host city. udt-global.com redirects to this site.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "ads-group",
@@ -1991,7 +2050,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "UK aerospace, defence, security and space association. Co-owner of DSEI. Runs pavilions and bilateral conferences."
+      "notes": "UK aerospace, defence, security and space association. Co-owner of DSEI. Runs pavilions and bilateral conferences.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "afcea-europe",
@@ -2017,7 +2077,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Runs TechNet Europe (TNE26) plus national chapters including Bonn Fachausstellung."
+      "notes": "Runs TechNet Europe (TNE26) plus national chapters including Bonn Fachausstellung.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "asd-europe",
@@ -2044,7 +2105,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Runs the annual ASD Convention and major European industrial policy gatherings."
+      "notes": "Runs the annual ASD Convention and major European industrial policy gatherings.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "aoc",
@@ -2070,7 +2132,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Electronic warfare association. Runs AOC International (US) and AOC Europe."
+      "notes": "Electronic warfare association. Runs AOC International (US) and AOC Europe.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "bdli",
@@ -2096,7 +2159,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Publishes DSEI Germany dates. Co-organiser of ILA Berlin with Messe Berlin."
+      "notes": "Publishes DSEI Germany dates. Co-organiser of ILA Berlin with Messe Berlin.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "cadsi",
@@ -2146,7 +2210,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Nordic defence-tech cluster and event organiser."
+      "notes": "Nordic defence-tech cluster and event organiser.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "gican",
@@ -2223,7 +2288,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Manufacturers' association summit on supply chain and industrial strategy."
+      "notes": "Manufacturers' association summit on supply chain and industrial strategy.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "ndia",
@@ -2249,7 +2315,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Dozens of US events a year plus I/ITSEC via NTSA. Separate exhibitions page shows which have a floor."
+      "notes": "Dozens of US events a year plus I/ITSEC via NTSA. Separate exhibitions page shows which have a floor. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "nidv",
@@ -2300,7 +2367,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Runs ENDR European Young Professionals Defence Summit and NDIS, plus outbound delegation trips. Delegation pages are travel logistics, not public events."
+      "notes": "Runs ENDR European Young Professionals Defence Summit and NDIS, plus outbound delegation trips. Delegation pages are travel logistics, not public events.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "aiaa",
@@ -2325,7 +2393,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "AIAA DEFENSE Forum (JHU/APL, Maryland) plus other technical forums. Some sessions are classified."
+      "notes": "AIAA DEFENSE Forum (JHU/APL, Maryland) plus other technical forums. Some sessions are classified.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "price-of-war",
@@ -2348,7 +2417,8 @@
       ],
       "cadence": "unknown",
       "feeds": [],
-      "notes": "One-day academic and economic symposium in Prague ('Understanding Conflict Economics in a Volatile World')."
+      "notes": "One-day academic and economic symposium in Prague ('Understanding Conflict Economics in a Volatile World').",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "cranfield",
@@ -2398,7 +2468,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Learned society with a dense lecture and conference programme."
+      "notes": "Learned society with a dense lecture and conference programme.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "london-defence-conference",
@@ -2422,7 +2493,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "UK policy conference, typically May. Ministerial and industry attendance. No exhibition floor."
+      "notes": "UK policy conference, typically May. Ministerial and industry attendance. No exhibition floor.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "msc",
@@ -2445,7 +2517,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Munich Security Conference. Invitation only, no exhibition floor."
+      "notes": "Munich Security Conference. Invitation only, no exhibition floor.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "reagan-forum",
@@ -2494,7 +2567,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Dense programme, mostly free. RUSI Military Technology Conference, UK PONI, plus single-speaker lectures. Lecture pages are ephemeral; record the series URL."
+      "notes": "Dense programme, mostly free. RUSI Military Technology Conference, UK PONI, plus single-speaker lectures. Lecture pages are ephemeral; record the series URL. Blocks plain HTTP clients (bot protection); open in a browser or use a scraper.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "warsaw-security-forum",
@@ -2518,7 +2592,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Major Central European security forum, early October. No exhibition floor."
+      "notes": "Major Central European security forum, early October. No exhibition floor.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defence-online",
@@ -2528,7 +2603,7 @@
       "url": "https://www.defenceonline.co.uk/",
       "lookup": null,
       "status": "active",
-      "url_verified": true,
+      "url_verified": false,
       "url_edition_specific": false,
       "regions": [
         "uk"
@@ -2541,7 +2616,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Trade publication. Posts MOD and Army industry engagement announcements. Article pages, not an event database."
+      "notes": "Trade publication. Posts MOD and Army industry engagement announcements. Article pages, not an event database. Returned 503 (temporarily unavailable) on every attempt on 2026-12-10; check again later.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defense-news",
@@ -2623,7 +2699,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Per-show news portals plus a running calendar. Editorial with reporters on the floor."
+      "notes": "Per-show news portals plus a running calendar. Editorial with reporters on the floor.",
+      "url_checked": "2026-12-10"
     }
   ]
 }
