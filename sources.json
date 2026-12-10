@@ -2,7 +2,8 @@
   "meta": {
     "schema_version": 1,
     "description": "Master list of event sources (organisers, calendars, associations). Not filtered for one purpose: select by kind, region and topic. Specific events to evaluate belong in urls.txt, not here.",
-    "source_registry": "Converted from an external defence-expo source registry (updated 2026-12-10)."
+    "source_registry": "Converted from an external defence-expo source registry (updated 2026-12-10).",
+    "url_check": "url_verified is true when the official URL was found and answered over HTTP (a 403 from bot protection counts). url_checked is the date a URL was last checked; entries without it come from the source registry unchecked."
   },
   "taxonomy": {
     "kinds": {
@@ -63,29 +64,6 @@
   },
   "sources": [
     {
-      "id": "adriadefense",
-      "name": "Adria Defense 2027 Calendar",
-      "kind": "aggregator",
-      "operator": "Adria Defense",
-      "url": "https://www.adriadefense.com/defense-trade-shows-2027-global-calendar-top-military-exhibitions/",
-      "lookup": null,
-      "status": "active",
-      "url_verified": true,
-      "url_edition_specific": true,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "defence"
-      ],
-      "event_types": [
-        "expo"
-      ],
-      "cadence": "annual",
-      "feeds": [],
-      "notes": "Editorial roundup of major 2027 shows with short descriptions."
-    },
-    {
       "id": "atndr",
       "name": "atndr Security Events",
       "kind": "aggregator",
@@ -108,31 +86,6 @@
       "cadence": "continuous",
       "feeds": [],
       "notes": "Rolling security event feed."
-    },
-    {
-      "id": "bridge-exhibitions",
-      "name": "Bridge Exhibitions Defence and Aerospace Calendar",
-      "kind": "aggregator",
-      "operator": "Bridge Exhibitions",
-      "url": "https://www.bridgeexhibitions.com/market-intelligence/defence-aerospace-exhibitions-2027/",
-      "lookup": null,
-      "status": "active",
-      "url_verified": true,
-      "url_edition_specific": true,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "defence",
-        "air"
-      ],
-      "event_types": [
-        "expo",
-        "airshow"
-      ],
-      "cadence": "annual",
-      "feeds": [],
-      "notes": "Stand builder's 2027 calendar. Commercial motive, dates we checked were right."
     },
     {
       "id": "conventiongrid",
@@ -353,11 +306,11 @@
       "name": "Défense Zone Worldwide Calendar",
       "kind": "aggregator",
       "operator": "Défense Zone",
-      "url": "https://defense-zone.com/en/blogs/news/calendrier-mondial-salons-defense-2027-2028",
+      "url": "https://defense-zone.com/en/pages/event",
       "lookup": null,
       "status": "active",
       "url_verified": true,
-      "url_edition_specific": true,
+      "url_edition_specific": false,
       "regions": [
         "eu",
         "uk",
@@ -365,7 +318,10 @@
         "global"
       ],
       "topics": [
-        "defence"
+        "defence",
+        "security",
+        "cyber-c4isr",
+        "unmanned"
       ],
       "event_types": [
         "expo",
@@ -375,7 +331,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Interactive globe and chronological list covering 300 events across 65 countries for 2027-2028, tagged as confirmed or TBC across seven themes. Edition-specific URL."
+      "notes": "Worldwide calendar of defence, security, cyber, drone, rescue and military medicine shows on a globe and in a chronological list (currently 2027-2028), tagged as confirmed or TBC.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "globalsecurity",
@@ -401,29 +358,6 @@
       "notes": "Long-running exhibitions calendar. Frequently stale."
     },
     {
-      "id": "hallbrief",
-      "name": "HallBrief Defense Trade Shows",
-      "kind": "aggregator",
-      "operator": "HallBrief",
-      "url": "https://hallbrief.com/trade-shows/defense/2027",
-      "lookup": null,
-      "status": "active",
-      "url_verified": true,
-      "url_edition_specific": true,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "defence"
-      ],
-      "event_types": [
-        "expo"
-      ],
-      "cadence": "annual",
-      "feeds": [],
-      "notes": "Year-indexed listing, sometimes with exhibitor lists."
-    },
-    {
       "id": "militaryexpos",
       "name": "Military Expos",
       "kind": "aggregator",
@@ -446,30 +380,6 @@
       "cadence": "continuous",
       "feeds": [],
       "notes": "Chronological listing searchable by date, theme and location."
-    },
-    {
-      "id": "starbridge",
-      "name": "Starbridge Top 100 Defense Conferences",
-      "kind": "aggregator",
-      "operator": "Starbridge",
-      "url": "https://starbridge.ai/blog/defense-conferences-2026",
-      "lookup": null,
-      "status": "active",
-      "url_verified": true,
-      "url_edition_specific": true,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "defence"
-      ],
-      "event_types": [
-        "conference",
-        "expo+conf"
-      ],
-      "cadence": "annual",
-      "feeds": [],
-      "notes": "Ranked list of 100 US defence conferences with rough attendee numbers. Vendor content, ranking is a useful importance proxy."
     },
     {
       "id": "tradefest",
@@ -529,30 +439,6 @@
       "notes": "About 100 defence events per year across roughly 30 countries, each labelled confirmed or TBC. Has a subscribable .ics feed."
     },
     {
-      "id": "whogoes",
-      "name": "WhoGoes Defense and Government Trade Shows",
-      "kind": "aggregator",
-      "operator": "WhoGoes",
-      "url": "https://whogoes.co/blog/defense-government-trade-shows-2026",
-      "lookup": null,
-      "status": "active",
-      "url_verified": true,
-      "url_edition_specific": true,
-      "regions": [
-        "us"
-      ],
-      "topics": [
-        "defence"
-      ],
-      "event_types": [
-        "expo",
-        "conference"
-      ],
-      "cadence": "annual",
-      "feeds": [],
-      "notes": "Marketing blog ranking the biggest US shows. Scale check, not dates."
-    },
-    {
       "id": "business-sweden",
       "name": "Business Sweden Events Calendar",
       "kind": "government",
@@ -583,10 +469,10 @@
       "name": "DALO Danish Defence Acquisition",
       "kind": "government",
       "operator": "DALO / FMI",
-      "url": null,
-      "lookup": "DALO Industry Days Denmark",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://www.daloindustrydays.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "nordic"
@@ -600,7 +486,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Danish acquisition agency industry days in Herning."
+      "notes": "Danish acquisition agency industry days in Herning. URL is the Industry Days series site; DALO itself is the acquisition organisation under the Danish MoD.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "eudis-hackathon",
@@ -734,10 +621,10 @@
       "name": "NATO Events and Summits",
       "kind": "government",
       "operator": "NATO",
-      "url": null,
-      "lookup": "NATO events calendar nato.int",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://www.nato.int/en/news-and-events/events",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "nato",
@@ -753,7 +640,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Summit, ministerial meetings and agency events. Mostly policy."
+      "notes": "Summit, ministerial meetings and agency events. Mostly policy. Industry-facing events are listed separately at https://www.nato.int/en/work-with-us/business-and-project-opportunities/events.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "uk-dse-calendar",
@@ -837,10 +725,10 @@
       "name": "BVV Brno",
       "kind": "organizer",
       "operator": "Brno Trade Fairs",
-      "url": null,
-      "lookup": "BVV Brno IDET",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://www.bvv.cz/en/idet/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "eu"
@@ -854,7 +742,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Runs IDET in Brno."
+      "notes": "Runs IDET in Brno.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "chief-disruptor",
@@ -885,10 +774,10 @@
       "name": "Clarion Events Defence Portfolio",
       "kind": "organizer",
       "operator": "Clarion Events",
-      "url": null,
-      "lookup": "Clarion Events defence security portfolio",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://clarionevents.com/sectors/defence-and-security",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "uk",
@@ -906,17 +795,18 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Runs DSEI UK, DSEI Germany, DSEI Japan, IT2EC, UDT. One relationship covers five records."
+      "notes": "Runs DSEI UK, DSEI Germany, DSEI Japan, IT2EC, UDT. One relationship covers five records.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "coges",
       "name": "Coges Events (Eurosatory)",
       "kind": "organizer",
       "operator": "Coges / GICAT",
-      "url": null,
-      "lookup": "Coges Events Eurosatory organiser",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://www.cogesevents.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "eu"
@@ -930,7 +820,8 @@
       ],
       "cadence": "biennial-even",
       "feeds": [],
-      "notes": "Runs Eurosatory (even years). Confirm the next edition's dates on the official site."
+      "notes": "Runs Eurosatory (even years). Confirm the next edition's dates on the official site.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "corinium",
@@ -1313,10 +1204,10 @@
       "name": "Exponaut",
       "kind": "organizer",
       "operator": "Exponaut",
-      "url": null,
-      "lookup": "SSD Supply Security Defence Expo Riga",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://ssdexpo.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "baltic"
@@ -1330,17 +1221,18 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Runs SSD in Riga."
+      "notes": "Runs SSD in Riga. Organiser is based in Tallinn; earlier editions were held there, the next is in Riga.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "farnborough-intl",
       "name": "Farnborough International",
       "kind": "organizer",
       "operator": "Farnborough International Ltd",
-      "url": null,
-      "lookup": "Farnborough International Airshow dates",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://farnborough.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "uk"
@@ -1354,17 +1246,18 @@
       ],
       "cadence": "biennial-even",
       "feeds": [],
-      "notes": "Runs the airshow and the Farnborough exhibition centre used by IAV."
+      "notes": "Runs the airshow and the Farnborough exhibition centre used by IAV. The airshow is biennial (even years, no show in odd years); its own site is https://www.farnboroughairshow.com/.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "fisa",
       "name": "FISA",
       "kind": "organizer",
       "operator": "FISA",
-      "url": null,
-      "lookup": "BEDEX Brussels European Defence Exhibition",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://www.bedex.brussels/en/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "eu"
@@ -1377,7 +1270,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Runs BEDEX in Brussels. Young show, verify it is still running each cycle."
+      "notes": "Runs BEDEX in Brussels. Young show (first edition 2026): verify it is still running each cycle. Official BEDEX site (Brussels European Defence Exhibition & Conference).",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "fmuk",
@@ -1407,10 +1301,10 @@
       "name": "Fundacion FEINDEF",
       "kind": "organizer",
       "operator": "Fundacion FEINDEF",
-      "url": null,
-      "lookup": "FEINDEF IFEMA Madrid dates",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://feindef.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "eu"
@@ -1423,7 +1317,8 @@
       ],
       "cadence": "biennial-odd",
       "feeds": [],
-      "notes": "Runs FEINDEF at IFEMA Madrid."
+      "notes": "Runs FEINDEF at IFEMA Madrid. Blocks plain HTTP clients (403); open in a browser or use a scraper.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "future-forces",
@@ -1528,10 +1423,10 @@
       "name": "Messe Duesseldorf",
       "kind": "organizer",
       "operator": "Messe Duesseldorf",
-      "url": null,
-      "lookup": "Messe Dusseldorf XPONENTIAL Europe",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://www.xponential-europe.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "eu"
@@ -1544,7 +1439,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Runs XPONENTIAL Europe with AUVSI."
+      "notes": "Runs XPONENTIAL Europe with AUVSI. URL is the XPONENTIAL Europe show site.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "eudex",
@@ -1669,39 +1565,14 @@
       "notes": "Norwegian-hosted Nordic defence conference."
     },
     {
-      "id": "nordic-space-defence-summit",
-      "name": "Nordic Space Defence Summit",
-      "kind": "organizer",
-      "operator": "THING Stockholm",
-      "url": "https://thingstockholm.confetti.events/nordic-space-defence-summit-2027",
-      "lookup": null,
-      "status": "active",
-      "url_verified": true,
-      "url_edition_specific": true,
-      "regions": [
-        "se",
-        "nordic"
-      ],
-      "topics": [
-        "space",
-        "defence"
-      ],
-      "event_types": [
-        "conference"
-      ],
-      "cadence": "annual",
-      "feeds": [],
-      "notes": "Stockholm. The ticketing-platform URL is edition-specific and will rot; find the series page."
-    },
-    {
       "id": "nuernbergmesse",
       "name": "NuernbergMesse",
       "kind": "organizer",
       "operator": "NuernbergMesse",
-      "url": null,
-      "lookup": "NurnbergMesse it-sa IWA",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://www.nuernbergmesse.de/en/events/portfolio-of-events",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "eu"
@@ -1716,7 +1587,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Runs it-sa and IWA. Enforce Tac has its own record now."
+      "notes": "Runs it-sa and IWA. Enforce Tac has its own record now. it-sa has its own site at https://www.itsa365.de/.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "omconf",
@@ -1795,10 +1667,10 @@
       "name": "ROTA Exhibitions",
       "kind": "organizer",
       "operator": "ROTA",
-      "url": null,
-      "lookup": "ROTA Exhibitions DEFEA Athens",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://defea.gr/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "eu"
@@ -1811,7 +1683,8 @@
       ],
       "cadence": "biennial-odd",
       "feeds": [],
-      "notes": "Runs DEFEA in Athens."
+      "notes": "Runs DEFEA in Athens. URL is the DEFEA show site.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "smg-conferences",
@@ -1922,10 +1795,10 @@
       "name": "Space Foundation",
       "kind": "organizer",
       "operator": "Space Foundation",
-      "url": null,
-      "lookup": "Space Symposium Colorado Springs dates",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://spacesymposium.org/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "us"
@@ -1938,7 +1811,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Runs Space Symposium at The Broadmoor."
+      "notes": "Runs Space Symposium at The Broadmoor. URL is the Space Symposium site. Blocks plain HTTP clients (403); open in a browser or use a scraper.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "space-tech-expo-europe",
@@ -1996,9 +1870,9 @@
       "name": "TAFF Turkish Armed Forces Foundation",
       "kind": "organizer",
       "operator": "TAFF",
-      "url": null,
-      "lookup": "IDEF Istanbul defence fair organiser",
-      "status": "needs_url",
+      "url": "https://idef.com.tr/",
+      "lookup": null,
+      "status": "active",
       "url_verified": false,
       "url_edition_specific": false,
       "regions": [
@@ -2012,7 +1886,8 @@
       ],
       "cadence": "biennial-odd",
       "feeds": [],
-      "notes": "Runs IDEF in Istanbul."
+      "notes": "Runs IDEF in Istanbul. URL is the IDEF show site; TAFF itself is at tskgv.org.tr. Not verified: TLS certificate-chain error when fetched from our environment.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "tehnopol",
@@ -2044,9 +1919,9 @@
       "name": "TNT Productions / ASDA",
       "kind": "organizer",
       "operator": "TNT Productions",
-      "url": null,
-      "lookup": "TNT Productions ASDA Adriatic Sea Defense Aerospace Zagreb",
-      "status": "needs_url",
+      "url": "https://adriaticseadefense.com/",
+      "lookup": null,
+      "status": "active",
       "url_verified": false,
       "url_edition_specific": false,
       "regions": [
@@ -2062,7 +1937,8 @@
       ],
       "cadence": "unknown",
       "feeds": [],
-      "notes": "Primary organiser for Adriatic Sea Defense & Aerospace (ASDA) in Zagreb. Domain needs verification."
+      "notes": "Primary organiser for Adriatic Sea Defense & Aerospace (ASDA) in Zagreb. Not verified: named as the official site in a directory listing, but the connection was reset when fetched from our environment.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "udt-global",
@@ -2227,10 +2103,10 @@
       "name": "CADSI",
       "kind": "association",
       "operator": "Canadian Association of Defence and Security Industries",
-      "url": null,
-      "lookup": "CANSEC CADSI Ottawa",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://www.defenceandsecurity.ca/en/events-/events",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "nato"
@@ -2244,7 +2120,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Runs CANSEC in Ottawa."
+      "notes": "Runs CANSEC in Ottawa.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "defense-valley",
@@ -2276,10 +2153,10 @@
       "name": "GICAN",
       "kind": "association",
       "operator": "GICAN",
-      "url": null,
-      "lookup": "GICAN French naval Euronaval",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://gican.asso.fr/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "eu"
@@ -2293,17 +2170,18 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "French naval industry group. Co-organiser of Euronaval."
+      "notes": "French naval industry group. Co-organiser of Euronaval.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "gicat",
       "name": "GICAT",
       "kind": "association",
       "operator": "GICAT",
-      "url": null,
-      "lookup": "GICAT French land defence events",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://gicat.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "eu"
@@ -2318,7 +2196,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "French land defence association. Co-organiser of Eurosatory, publishes French pavilion lists."
+      "notes": "French land defence association. Co-organiser of Eurosatory, publishes French pavilion lists.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "makeuk",
@@ -2377,10 +2256,10 @@
       "name": "NIDV",
       "kind": "association",
       "operator": "NIDV",
-      "url": null,
-      "lookup": "NIDV NEDS Rotterdam",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://www.nidv.eu/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "eu"
@@ -2393,7 +2272,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Runs NEDS in Rotterdam with the Dutch MoD."
+      "notes": "Runs NEDS in Rotterdam with the Dutch MoD.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "soff",
@@ -2475,10 +2355,10 @@
       "name": "Cranfield University at Shrivenham",
       "kind": "academic",
       "operator": "Cranfield University",
-      "url": null,
-      "lookup": "Cranfield Shrivenham defence conference",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://www.cranfield.ac.uk/events/symposia/ewtc",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "uk"
@@ -2491,7 +2371,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Runs the Electromagnetic Warfare Technology Conference and Close Combat Symposium at the Defence Academy."
+      "notes": "Runs the Electromagnetic Warfare Technology Conference and Close Combat Symposium at the Defence Academy. URL is the EWTC page; check Cranfield's events section for sister events.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "aerosociety",
@@ -2571,10 +2452,10 @@
       "name": "Reagan National Defense Forum",
       "kind": "thinktank",
       "operator": "Reagan Foundation",
-      "url": null,
-      "lookup": "Reagan National Defense Forum Simi Valley dates",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://www.reaganfoundation.org/reagan-institute/programs/reagan-national-defense-forum/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "us"
@@ -2587,7 +2468,8 @@
       ],
       "cadence": "annual",
       "feeds": [],
-      "notes": "Annual US defence policy forum at the Reagan Library, typically early December."
+      "notes": "Annual US defence policy forum at the Reagan Library, typically early December. Redirects to a newer page path.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "rusi",
@@ -2666,10 +2548,10 @@
       "name": "Defense News Events",
       "kind": "media",
       "operator": "Defense News",
-      "url": null,
-      "lookup": "Defense News events conferences",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://conference.defensenews.com/",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "us",
@@ -2685,17 +2567,18 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Runs its own conferences and covers major shows."
+      "notes": "Runs its own conferences and covers major shows. Events are run by Sightline Media Group; more at https://events.defensenews.com/.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "janes",
       "name": "Janes",
       "kind": "media",
       "operator": "Janes",
-      "url": null,
-      "lookup": "Janes events defence exhibitions",
-      "status": "needs_url",
-      "url_verified": false,
+      "url": "https://www.janes.com/company/events",
+      "lookup": null,
+      "status": "active",
+      "url_verified": true,
       "url_edition_specific": false,
       "regions": [
         "global"
@@ -2708,7 +2591,8 @@
       ],
       "cadence": "continuous",
       "feeds": [],
-      "notes": "Defence intelligence publisher. Show previews and daily reporting."
+      "notes": "Defence intelligence publisher. Show previews and daily reporting.",
+      "url_checked": "2026-12-10"
     },
     {
       "id": "shephard",
