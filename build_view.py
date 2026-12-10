@@ -77,11 +77,20 @@ def linkify(text: str | None) -> str:
     return re.sub(pattern, repl, text)
 
 
+def is_past(record: dict, today: str) -> bool:
+    meta = record.get("metadata", {})
+    end_or_start = (meta.get("end") or meta.get("start") or "")[:10]
+    return bool(end_or_start and end_or_start < today)
+
+
 def main():
+    today = datetime.date.today().isoformat()
     events_dir = Path("events")
     items = []
     for p in sorted(events_dir.glob("*.json")):
-        items.append((p.name, json.loads(p.read_text(encoding="utf-8"))))
+        data = json.loads(p.read_text(encoding="utf-8"))
+        if not is_past(data, today):
+            items.append((p.name, data))
 
     # Sort chronologically by start date (TBD at the bottom)
     items.sort(
@@ -93,7 +102,7 @@ def main():
 
     # Export combined JSON for LLM / external consumption
     combined = {
-        "generated_at": datetime.date.today().isoformat(),
+        "generated_at": today,
         "count": len(items),
         "events": [
             {"id": filename.removesuffix(".json"), **data}
@@ -117,7 +126,7 @@ def main():
 
     lines = [
         "# Event Index\n",
-        f"*{len(items)} event(s) tracked — sorted chronologically.*\n",
+        f"*{len(items)} upcoming event(s) tracked — sorted chronologically.*\n",
     ]
 
     if jump_links:
@@ -177,7 +186,7 @@ def main():
             ])
 
     Path("README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    print(f"Generated README.md and events.json with {len(items)} event(s).")
+    print(f"Generated README.md and events.json with {len(items)} upcoming event(s).")
 
 
 if __name__ == "__main__":
