@@ -120,8 +120,14 @@ def main():
         label = month_label(item[1]["metadata"].get("start"))
         months.setdefault(label, []).append(item)
 
+    # Drop the year from link text when every month falls in the same year
+    years = {l.rsplit(" ", 1)[-1] for l in months if l.rsplit(" ", 1)[-1].isdigit()}
+    def link_text(label: str) -> str:
+        head, _, tail = label.rpartition(" ")
+        return head if len(years) == 1 and tail.isdigit() else label
+
     jump_links = " · ".join(
-        f"[{label}](#{heading_anchor(label)})" for label in months
+        f"[{link_text(label)}](#{heading_anchor(label)})" for label in months
     )
 
     lines = [
