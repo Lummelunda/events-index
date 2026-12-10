@@ -1,8 +1,8 @@
 # Event Index
 
-*12 upcoming event(s) tracked — sorted chronologically.*
+*16 upcoming event(s) tracked — sorted chronologically.*
 
-**Jump to:** [January 2027](#january-2027) · [February 2027](#february-2027)
+**Jump to:** [January 2027](#january-2027) · [February 2027](#february-2027) · [April 2027](#april-2027) · [September 2027](#september-2027)
 
 ---
 
@@ -395,6 +395,41 @@ Industry delegate pass £2,950 + VAT; free for active military, government and a
 
 ---
 
+### SecD-Day Conference & Exhibition 2027
+
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-02-02** · **Finland**
+
+SecD-Day is a Finnish defence, security, space and aviation conference and exhibition organised on behalf of Finnish Defence and Aerospace Industries (PIA). The 2027 edition, themed “Northern Flank”, combines a high-level conference with a sold-out exhibition of over 300 companies and public authorities.
+
+[Event website](https://secd-day.messukeskus.com)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-02-02 to 2027-02-03 · Helsinki, Finland · Type: conference and exhibition · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The 2027 programme is not yet published, but organisers say a Technology Stage will explore technological developments and industry solutions, and the sold-out exhibition includes 300+ exhibitors such as Advantech Europe and Aeronautics ([1](https://secd-day.messukeskus.com/secd-day-2027-northern-flank-ticket-sales-are-now-open/); [2](https://secd-day.messukeskus.com/exhibitors)). This gives a plausible venue for edge inference, onboard analytics and ruggedised deployment, though no edge-AI session is confirmed.
+
+#### Business fit — High
+
+Public authorities from Finland and abroad can register free, and PIA—Finnish Defence and Aerospace Industries—builds the programme; the exhibition is sold out with 300+ companies ([1](https://secd-day.messukeskus.com/whats-on/registration/); [2](https://secd-day.messukeskus.com/exhibitors)). Conversations could target Finnish defence/security authorities and primes/integrators on sovereign edge ModelOps, TAK/C2 integration and field retraining.
+
+#### Access
+
+Registration required. Ticket €200 early bird until 31 Oct 2026, regular €250, covering both days; free for public authorities from Finland and abroad, sector students and media; invitation-code route available. ID check and security control at venue.
+
+> **Next step to verify:** Check publication of the Technology Stage sessions/speakers and exhibitor list for edge AI, autonomy, C2/TAK and Finnish defence integrators.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-22 · [JSON](events/secd-day-messukeskus-com-2027.json)</sub>
+
+---
+
 ### Defence inWest 2027
 
 ![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
@@ -427,6 +462,115 @@ Open registration via Trippus. Conference fees: SEK 695 (1 day), SEK 1,195 (2 da
 </details>
 
 <sub>Last checked: 2026-12-10 · Recheck after: 2026-12-15 · [JSON](events/defenceinwest-se-2027.json)</sub>
+
+---
+
+## April 2027
+
+### Military Robotics & Autonomous Systems 2027
+
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-04-06** · **United Kingdom**
+
+SAE Media Group conference focused on the development, procurement and integration of uncrewed systems and autonomous capabilities for future ground warfare, aimed at military, government and industry stakeholders.
+
+[Event website](https://smgconferences.com/defence/uk/conference/robotic-autonomous-systems)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-04-06 to 2027-04-08 · London, United Kingdom · Type: conference · Exhibition: Yes
+
+#### Technical fit — High
+
+The speaker roster includes US Army Mission Autonomy and Formation Based Mission Autonomy leads plus NATO STO explainable-AI and UK DE&S certification speakers, addressing scalable operationalisation of uncrewed systems and assurance of autonomous behaviour ([1](https://www.smgconferences.com/defence/uk/conference/robotic-autonomous-systems)).
+
+#### Business fit — High
+
+UK MoD UKDI, DE&S, British Army Futures, NATO and US Army/DIU speakers create direct access to requirements and certification teams; conversations can target edge inference, model assurance and C2 integration for fielded UxS ([1](https://www.smgconferences.com/defence/uk/conference/robotic-autonomous-systems)).
+
+#### Access
+
+Paid registration required; early-bird £3,197 by 8 Jan 2027, standard £3,597; military/government rate £1,297–£1,697 and free host-nation military/government VIP tickets subject to approval with military/government email. Exact venue disclosed only after booking ([1](https://www.smgconferences.com/defence/uk/conference/robotic-autonomous-systems/booknow)).
+
+> **Next step to verify:** Download the full brochure/agenda and confirm dedicated sessions on onboard autonomy, C2/TAK integration, model assurance and any sponsor demo slots.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-02-09 · [JSON](events/smgconferences-com-defence-uk-conference-robotic-autonomous-systems-2027.json)</sub>
+
+---
+
+### UDT Europe 2027
+
+![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-04-06** · **United Kingdom**
+
+Undersea Defence Technology (UDT) Europe is a three-day conference and exhibition covering undersea defence, naval platforms, sensors, autonomous/uncrewed systems, underwater communications and operational effectiveness. It targets navies, ministries of defence, primes, technology suppliers and researchers across the international naval community.
+
+[Event website](https://udt-europe.com)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-04-06 to 2027-04-08 · Glasgow, United Kingdom · Type: conference and exhibition · Exhibition: Yes
+
+#### Technical fit — High
+
+The 2027 agenda includes 'Quiet Contacts in a Congested Domain: Cooperative Edge Intelligence Across Towed Arrays and Sonobuoy Fields' plus 'Seeing Is Believing: Perception-Driven Adaptive Underwater Autonomy', directly addressing distributed onboard inference, sensor fusion and autonomous undersea operations ([1](https://www.udt-europe.com/conference/agenda)).
+
+#### Business fit — High
+
+The event claims over 1,500 naval professionals and its exhibitor/speaker base includes BAE Systems, Babcock, Thales UK, Saab, KONGSBERG, HENSOLDT, TKMS/Atlas, Naval Group and UK MoD/Dstl, giving access to primes, integrators and defence buyers for undersea ISR and edge-AI deployment conversations ([1](https://www.udt-europe.com/exhibit/udt-exhibitors); [2](https://www.udt-europe.com/)).
+
+#### Access
+
+Register interest via the official form; 2027 delegate fees and pass types are not yet published. Exhibition stand and sponsorship enquiries are open. Event venue is SEC Glasgow.
+
+> **Next step to verify:** Confirm 2027 delegate fees, exhibition visitor access and sponsorship packages, including whether sponsorship includes speaking, demo or matchmaking visibility.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-03-09 · [JSON](events/udt-europe-com-2027.json)</sub>
+
+---
+
+## September 2027
+
+### DSEI UK 2027
+
+![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-09-07** · **United Kingdom**
+
+DSEI UK 2027 is a flagship biennial UK defence and security exhibition at ExCeL London, covering aerospace, land, naval, space, manufacturing and technology zones with strategic forums and live dockside demonstrations. It targets global defence industry, ministries of defence, prime contractors, SMEs and procurement bodies under the theme 'Delivering the Integrated Force'.
+
+[Event website](https://dsei.co.uk)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-09-07 to 2027-09-10 · London, United Kingdom · Type: trade show · Exhibition: Yes
+
+#### Technical fit — High
+
+The Tech Zone and forum programme explicitly cover AI, cyber, digitalisation, autonomy and advanced sensors, while daily dockside USV trials demonstrate autonomous ISR—relevant to edge inference, local adaptation and C2 for distributed uncrewed systems ([1](https://www.dsei.co.uk/); [2](https://www.dsei.co.uk/at-the-show/forums)).
+
+#### Business fit — High
+
+Attendees gain access to UK MOD, DE&S, the National Armaments organisation and international Ministries of Defence from over 100 countries, with 2,000+ pre-planned bilateral meetings and MeetMe matchmaking; conversations could target edge-AI assurance, accreditation and deployment with primes and buyer delegations ([1](https://www.dsei.co.uk/)).
+
+#### Access
+
+Registration required via the official Register Interest form; trade attendance and approval criteria apply. Ticket fees, registration deadlines and sponsorship rates are not published.
+
+> **Next step to verify:** Confirm sponsorship package costs and deliverables, including guaranteed MeetMe/delegation access and visibility in the Tech/autonomy forum programme.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-07-13 · [JSON](events/dsei-co-uk-2027.json)</sub>
 
 ---
 

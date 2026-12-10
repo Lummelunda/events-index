@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://smgconferences.com/defence/uk/conference/robotic-autonomous-systems",
+    "name": "Military Robotics & Autonomous Systems 2027",
+    "start": "2027-04-06",
+    "end": "2027-04-08",
+    "description": "SAE Media Group conference focused on the development, procurement and integration of uncrewed systems and autonomous capabilities for future ground warfare, aimed at military, government and industry stakeholders.",
+    "country": "United Kingdom",
+    "city": "London",
+    "domain_tags": "defence, robotics, autonomous systems, uncrewed systems, land warfare, mission autonomy, C2, edge AI, assurance",
+    "type": "conference",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://smgconferences.com/defence/uk/conference/robotic-autonomous-systems",
+    "participation_mode": "attend",
+    "technical_fit": "high",
+    "technical_fit_evidence": "The speaker roster includes US Army Mission Autonomy and Formation Based Mission Autonomy leads plus NATO STO explainable-AI and UK DE&S certification speakers, addressing scalable operationalisation of uncrewed systems and assurance of autonomous behaviour (https://www.smgconferences.com/defence/uk/conference/robotic-autonomous-systems).",
+    "business_fit": "high",
+    "business_fit_evidence": "UK MoD UKDI, DE&S, British Army Futures, NATO and US Army/DIU speakers create direct access to requirements and certification teams; conversations can target edge inference, model assurance and C2 integration for fielded UxS (https://www.smgconferences.com/defence/uk/conference/robotic-autonomous-systems).",
+    "access": "Paid registration required; early-bird £3,197 by 8 Jan 2027, standard £3,597; military/government rate £1,297–£1,697 and free host-nation military/government VIP tickets subject to approval with military/government email. Exact venue disclosed only after booking (https://www.smgconferences.com/defence/uk/conference/robotic-autonomous-systems/booknow).",
+    "verdict": "Worth attending",
+    "next_step_to_verify": "Download the full brochure/agenda and confirm dedicated sessions on onboard autonomy, C2/TAK integration, model assurance and any sponsor demo slots.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-02-09"
+  }
+}

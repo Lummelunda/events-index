@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://dsei.co.uk",
+    "name": "DSEI UK 2027",
+    "start": "2027-09-07",
+    "end": "2027-09-10",
+    "description": "DSEI UK 2027 is a flagship biennial UK defence and security exhibition at ExCeL London, covering aerospace, land, naval, space, manufacturing and technology zones with strategic forums and live dockside demonstrations. It targets global defence industry, ministries of defence, prime contractors, SMEs and procurement bodies under the theme 'Delivering the Integrated Force'.",
+    "country": "United Kingdom",
+    "city": "London",
+    "domain_tags": "defence, security, maritime, naval, aerospace, land, space, autonomy, AI, sensors, edge AI, procurement",
+    "type": "trade show",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://dsei.co.uk",
+    "participation_mode": "sponsor/exhibit",
+    "technical_fit": "high",
+    "technical_fit_evidence": "The Tech Zone and forum programme explicitly cover AI, cyber, digitalisation, autonomy and advanced sensors, while daily dockside USV trials demonstrate autonomous ISR—relevant to edge inference, local adaptation and C2 for distributed uncrewed systems (https://www.dsei.co.uk/; https://www.dsei.co.uk/at-the-show/forums).",
+    "business_fit": "high",
+    "business_fit_evidence": "Attendees gain access to UK MOD, DE&S, the National Armaments organisation and international Ministries of Defence from over 100 countries, with 2,000+ pre-planned bilateral meetings and MeetMe matchmaking; conversations could target edge-AI assurance, accreditation and deployment with primes and buyer delegations (https://www.dsei.co.uk/).",
+    "access": "Registration required via the official Register Interest form; trade attendance and approval criteria apply. Ticket fees, registration deadlines and sponsorship rates are not published.",
+    "verdict": "Worth considering for sponsorship",
+    "next_step_to_verify": "Confirm sponsorship package costs and deliverables, including guaranteed MeetMe/delegation access and visibility in the Tech/autonomy forum programme.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-07-13"
+  }
+}

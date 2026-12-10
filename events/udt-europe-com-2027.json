@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://udt-europe.com",
+    "name": "UDT Europe 2027",
+    "start": "2027-04-06",
+    "end": "2027-04-08",
+    "description": "Undersea Defence Technology (UDT) Europe is a three-day conference and exhibition covering undersea defence, naval platforms, sensors, autonomous/uncrewed systems, underwater communications and operational effectiveness. It targets navies, ministries of defence, primes, technology suppliers and researchers across the international naval community.",
+    "country": "United Kingdom",
+    "city": "Glasgow",
+    "domain_tags": "defence, maritime, undersea warfare, naval, autonomous systems, sensors, edge AI, ISR",
+    "type": "conference and exhibition",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://udt-europe.com",
+    "participation_mode": "sponsor/exhibit",
+    "technical_fit": "high",
+    "technical_fit_evidence": "The 2027 agenda includes 'Quiet Contacts in a Congested Domain: Cooperative Edge Intelligence Across Towed Arrays and Sonobuoy Fields' plus 'Seeing Is Believing: Perception-Driven Adaptive Underwater Autonomy', directly addressing distributed onboard inference, sensor fusion and autonomous undersea operations (https://www.udt-europe.com/conference/agenda).",
+    "business_fit": "high",
+    "business_fit_evidence": "The event claims over 1,500 naval professionals and its exhibitor/speaker base includes BAE Systems, Babcock, Thales UK, Saab, KONGSBERG, HENSOLDT, TKMS/Atlas, Naval Group and UK MoD/Dstl, giving access to primes, integrators and defence buyers for undersea ISR and edge-AI deployment conversations (https://www.udt-europe.com/exhibit/udt-exhibitors; https://www.udt-europe.com/).",
+    "access": "Register interest via the official form; 2027 delegate fees and pass types are not yet published. Exhibition stand and sponsorship enquiries are open. Event venue is SEC Glasgow.",
+    "verdict": "Worth considering for sponsorship",
+    "next_step_to_verify": "Confirm 2027 delegate fees, exhibition visitor access and sponsorship packages, including whether sponsorship includes speaking, demo or matchmaking visibility.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-03-09"
+  }
+}
