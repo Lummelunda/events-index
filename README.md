@@ -319,7 +319,7 @@ techUK member-only and free; booking is via techUK membership. Public-sector att
 
 </details>
 
-<sub>Last checked: 2026-12-09 · Recheck after: 2027-01-08 · [JSON](events/www-techuk-org-events-home-office-digital-quarterly-session.json)</sub>
+<sub>Last checked: 2026-12-09 · Recheck after: 2027-01-08 · [JSON](events/www-techuk-org-events-home-office-digital-quarterly-session-2027.json)</sub>
 
 ---
 
