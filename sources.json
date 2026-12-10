@@ -344,30 +344,6 @@
       "url_checked": "2026-12-10"
     },
     {
-      "id": "globalsecurity",
-      "name": "GlobalSecurity.org World Defense Exhibitions",
-      "kind": "aggregator",
-      "operator": "GlobalSecurity.org",
-      "url": "https://www.globalsecurity.org/military/world/industry.htm",
-      "lookup": null,
-      "status": "active",
-      "url_verified": false,
-      "url_edition_specific": false,
-      "regions": [
-        "global"
-      ],
-      "topics": [
-        "defence"
-      ],
-      "event_types": [
-        "expo"
-      ],
-      "cadence": "irregular",
-      "feeds": [],
-      "notes": "Long-running exhibitions calendar. Frequently stale. Returned 402 to scripts on 2026-12-10; unconfirmed.",
-      "url_checked": "2026-12-10"
-    },
-    {
       "id": "militaryexpos",
       "name": "Military Expos",
       "kind": "aggregator",
@@ -1109,31 +1085,6 @@
       "cadence": "biennial-odd",
       "feeds": [],
       "notes": "Biennial defence and security exhibition at ExCeL London (odd years).",
-      "url_checked": "2026-12-10"
-    },
-    {
-      "id": "dvd-show",
-      "name": "DVD Defence Vehicle Dynamics",
-      "kind": "organizer",
-      "operator": "Millbrook / UK MOD",
-      "url": null,
-      "lookup": "Defence Vehicle Dynamics DVD Millbrook official site",
-      "status": "needs_url",
-      "url_verified": false,
-      "url_edition_specific": false,
-      "regions": [
-        "uk"
-      ],
-      "topics": [
-        "land",
-        "defence"
-      ],
-      "event_types": [
-        "expo"
-      ],
-      "cadence": "biennial-even",
-      "feeds": [],
-      "notes": "Biennial even years at Millbrook Proving Ground. Former domain dvdshow.co.uk no longer resolves (checked 2026-12-10). DVD 2026 was held at Millbrook in September 2026; find the current site.",
       "url_checked": "2026-12-10"
     },
     {
@@ -2593,30 +2544,6 @@
       "cadence": "annual",
       "feeds": [],
       "notes": "Major Central European security forum, early October. No exhibition floor.",
-      "url_checked": "2026-12-10"
-    },
-    {
-      "id": "defence-online",
-      "name": "Defence Online",
-      "kind": "media",
-      "operator": "Defence Online",
-      "url": "https://www.defenceonline.co.uk/",
-      "lookup": null,
-      "status": "active",
-      "url_verified": false,
-      "url_edition_specific": false,
-      "regions": [
-        "uk"
-      ],
-      "topics": [
-        "defence"
-      ],
-      "event_types": [
-        "conference"
-      ],
-      "cadence": "continuous",
-      "feeds": [],
-      "notes": "Trade publication. Posts MOD and Army industry engagement announcements. Article pages, not an event database. Returned 503 (temporarily unavailable) on every attempt on 2026-12-10; check again later.",
       "url_checked": "2026-12-10"
     },
     {
