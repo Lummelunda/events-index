@@ -2,6 +2,8 @@
 
 *30 upcoming events*
 
+[January 2027](#january-2027) · [February 2027](#february-2027) · [March 2027](#march-2027) · [April 2027](#april-2027) · [June 2027](#june-2027) · [August 2027](#august-2027) · [September 2027](#september-2027) · [October 2027](#october-2027)
+
 ---
 
 ## January 2027

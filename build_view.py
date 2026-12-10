@@ -50,6 +50,10 @@ def month_label(start: str | None) -> str:
         return "Date TBD"
 
 
+def heading_anchor(text: str) -> str:
+    return re.sub(r"[^a-z0-9 -]", "", text.lower()).replace(" ", "-")
+
+
 def linkify(text: str | None) -> str:
     if not text:
         return "-"
@@ -116,11 +120,19 @@ def main():
         label = month_label(item[1]["metadata"].get("start"))
         months.setdefault(label, []).append(item)
 
+    jump_links = " · ".join(
+        f"[{label}](#{heading_anchor(label)})" for label in months
+    )
+
     lines = [
         "# Event Index\n",
         f"*{len(items)} upcoming {'event' if len(items) == 1 else 'events'}*\n",
-        "---\n",
     ]
+
+    if jump_links:
+        lines.append(f"{jump_links}\n")
+
+    lines.append("---\n")
 
     for label, month_items in months.items():
         lines.append(f"## {label}\n")
