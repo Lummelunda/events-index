@@ -2,11 +2,46 @@
 
 *11 upcoming event(s) tracked — sorted chronologically.*
 
-**Jump to:** [January 2027](#january-2027) · [February 2027](#february-2027) · [Date TBD](#date-tbd)
+**Jump to:** [January 2027](#january-2027) · [February 2027](#february-2027)
 
 ---
 
 ## January 2027
+
+### Digitalisation and automation of the UK border
+
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+
+**2027-01-12** · **United Kingdom**
+
+A one-hour techUK industry briefing in London at which the Director General of UK Border Force presents on technology and automation for a secure, efficient and world-leading UK border. It targets UK government technology suppliers and public-sector technology stakeholders.
+
+[Event website](https://www.techuk.org/events/digitalisation-and-automation-of-the-uk-border)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-01-12 · London, United Kingdom · Type: industry briefing · Exhibition: No
+
+#### Technical fit — Medium
+
+The confirmed session is a presentation by the Director General of UK Border Force on technology and automation keeping the border secure, efficient and world-leading, which maps to edge AI at ports and checkpoints, but the page gives no session-level detail on local inference, model assurance or multi-site deployment. Source: [1](https://techuk.org/events/digitalisation-and-automation-of-the-uk-border)
+
+#### Business fit — Medium
+
+The event offers direct access to the Director General of UK Border Force, a senior government owner of border technology and automation; a conversation could explore operational AI assurance, local inference at border sites and integration or procurement routes. Source: [1](https://techuk.org/events/digitalisation-and-automation-of-the-uk-border)
+
+#### Access
+
+Free; a free techUK website account is required to book, and sign-in is needed to see available tickets. In-person at techUK, 10 St Bride St, London.
+
+> **Next step to verify:** Confirm whether the one-hour briefing includes Q&A or technical detail and the expected attendee mix (Border Force operational/technical leads vs policy audience).
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-22 · [JSON](events/www-techuk-org-events-digitalisation-and-automation-of-the-uk-border-2027.json)</sub>
+
+---
 
 ### From Frontline to Growth Engine
 
@@ -357,43 +392,6 @@ Industry delegate pass £2,950 + VAT; free for active military, government and a
 </details>
 
 <sub>Last checked: 2026-12-10 · Recheck after: 2027-01-05 · [JSON](events/navyleaders-com-navy-tech-seabed-defence-2027.json)</sub>
-
----
-
-## Date TBD
-
-### Digitalisation and automation of the UK border
-
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
-
-**TBD** · **United Kingdom**
-
-A techUK event bringing together the Director General of UK Border Force to present on how technology and automation are used to keep the country safe and the border secure. It targets UK government technology suppliers and public-sector technology stakeholders.
-
-[Event website](https://www.techuk.org/events/digitalisation-and-automation-of-the-uk-border)
-
-<details>
-<summary><strong>Full event details &amp; attendance assessment</strong></summary>
-
-TBD · United Kingdom · Type: market briefing · Exhibition: No
-
-#### Technical fit — Medium
-
-The confirmed session is a presentation by the Director General of UK Border Force on technology and automation for border security, relevant to distributed edge AI at ports and checkpoints, but the page gives no session-level detail on edge inference, model ops, or multi-site deployment. Source: [1](https://techuk.org/events/digitalisation-and-automation-of-the-uk-border)
-
-#### Business fit — Medium
-
-The event offers direct access to the Director General of UK Border Force, a senior government owner of border technology and automation; a conversation could explore operational AI assurance, local inference at border sites, and integration routes. Source: [1](https://techuk.org/events/digitalisation-and-automation-of-the-uk-border)
-
-#### Access
-
-Free techUK website account required to book; the page shows a sign-up/book route but no confirmed date, venue, or member/non-member ticket terms.
-
-> **Next step to verify:** Confirm the exact date, venue/format, and whether the session includes operational/technical detail or is a policy-level keynote.
-
-</details>
-
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-09 · [JSON](events/www-techuk-org-events-digitalisation-and-automation-of-the-uk-border-2027.json)</sub>
 
 ---
 
