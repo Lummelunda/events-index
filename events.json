@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-10",
-  "count": 30,
+  "count": 40,
   "events": [
     {
       "id": "www-techuk-org-events-digitalisation-and-automation-of-the-uk-border-2027",
@@ -283,6 +283,34 @@
       }
     },
     {
+      "id": "myhelsinki-fi-business-key-business-sectors-dual-use-helsinki-arctic-defenc-2027",
+      "metadata": {
+        "url": "https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week",
+        "name": "Arctic Defence Week",
+        "start": "2027-02-01",
+        "end": "2027-02-04",
+        "description": "Invitation-only curated programme of company visits and matchmaking in Helsinki for international defence and dual-use technology companies, built around the SecD-Day Conference & Exhibition. It targets local R&D partners and ecosystem players in space, sensing, connectivity, cybersecurity, quantum, autonomy and advanced materials.",
+        "country": "Finland",
+        "city": "Helsinki",
+        "domain_tags": "defence, dual-use, security, space, autonomy, sensing, cybersecurity, matchmaking",
+        "type": "curated business programme",
+        "has_expo": true
+      },
+      "attendance": {
+        "url": "https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week",
+        "participation_mode": "attend",
+        "technical_fit": "medium",
+        "technical_fit_evidence": "SecD-Day is described as Finland’s largest industry gathering for defence, aviation, space and security technology, and Arctic Defence Week adds curated visits to local sensing, autonomy, space and cybersecurity companies (https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week).",
+        "business_fit": "medium",
+        "business_fit_evidence": "Helsinki Partners curates meetings with local companies, potential R&D partners and ecosystem players across a region with 200+ dual-use firms, with SecD-Day organised by PIA Finnish Defence and Aerospace Industries; access is via invitation/application (https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week).",
+        "access": "Invitation only; register interest by Monday 14 December 2026. Selection is based on strategic fit and limited capacity; selected participants receive a SecD-Day ticket and up to four nights’ accommodation for one person per company, while travel is self-funded.",
+        "verdict": "Possible",
+        "next_step_to_verify": "Before the 14 December 2026 application deadline, confirm the SecD-Day 2027 agenda/exhibitor list and whether confirmed primes, defence agencies or procurement teams will attend.",
+        "last_checked": "2026-12-10",
+        "recheck_after": "2026-12-14"
+      }
+    },
+    {
       "id": "navyleaders-com-navy-tech-seabed-defence-2027",
       "metadata": {
         "url": "https://navyleaders.com/navy-tech-seabed-defence/",
@@ -424,6 +452,34 @@
         "next_step_to_verify": "Before the 14 Dec 2026 early-bird deadline, confirm the published conference agenda and VIP delegation/exhibitor attendance for edge AI, autonomy and C2 buyers.",
         "last_checked": "2026-12-10",
         "recheck_after": "2027-01-19"
+      }
+    },
+    {
+      "id": "nato-int-en-work-with-us-business-and-project-opportunities-events-2027-03-2027",
+      "metadata": {
+        "url": "https://nato.int/en/work-with-us/business-and-project-opportunities/events/2027/03/baltdefsec-2027-baltic-defence-and-security-2027",
+        "name": "BALTDEFSEC 2027 (Baltic Defence and Security 2027)",
+        "start": "2027-03-10",
+        "end": "2027-03-12",
+        "description": "Second edition of the Baltic defence and security industry event combining an exhibition, conference and live product/technology demonstrations at the BT1 Exhibition Centre in Riga. Organised by the Latvian, Estonian and Lithuanian defence industry associations (FSDI Latvia/DAIF Latvija, EDIA, LDSIA) to build industrial cooperation and dialogue with the three Baltic armed forces and international stakeholders.",
+        "country": "Latvia",
+        "city": "Riga",
+        "domain_tags": "defence, security, Baltic states, land, maritime, uncrewed systems, C2, live demonstrations, edge AI",
+        "type": "conference and trade show with live demonstrations",
+        "has_expo": true
+      },
+      "attendance": {
+        "url": "https://nato.int/en/work-with-us/business-and-project-opportunities/events/2027/03/baltdefsec-2027-baltic-defence-and-security-2027",
+        "participation_mode": "attend",
+        "technical_fit": "medium",
+        "technical_fit_evidence": "The format explicitly includes product and technology demonstrations alongside the exhibition and conference, aimed at defence capabilities and internal security for Baltic armed forces — a plausible venue to show offline edge inference, sensor-fusion or C2/TAK integration on deployed kit. No session-level agenda is published yet, so the depth of technical content is unverified (https://nato.int/en/work-with-us/business-and-project-opportunities/events/2027/03/baltdefsec-2027-baltic-defence-and-security-2027; https://federacija.lv/pasakumi/BaltDefSec2027).",
+        "business_fit": "medium",
+        "business_fit_evidence": "Organisers are the three Baltic defence industry associations, and the stated goal is deepening dialogue with the Latvian, Lithuanian and Estonian armed forces and international stakeholders — reachable via an exhibition stand or the planned matchmaking/registration channel, with conversations on sovereign on-prem edge ModelOps for national deployments (https://baltdefsec.com/; https://federacija.lv/pasakumi/BaltDefSec2027).",
+        "access": "Professionals-only industry event; registration portal not yet open ('will be opened shortly' per DAIF Latvija, Nov 2026). Paid exhibition space with 20% discount for members of the organising associations; sponsorship packages offered. Venue: BT1 Exhibition Centre, Riga. Note date discrepancy: organiser site and LinkedIn say 10–12 March 2027, NATO listing says 11–12 March 2027.",
+        "verdict": "Possible",
+        "next_step_to_verify": "Check whether the registration page and conference programme go live with named sessions/speakers and delegate fees — and confirm the true dates (10–12 vs 11–12 March) — before committing; without a published agenda the event stays capped at Possible.",
+        "last_checked": "2026-12-10",
+        "recheck_after": "2027-01-20"
       }
     },
     {
@@ -595,6 +651,34 @@
       }
     },
     {
+      "id": "bedex-brussels-en-2027",
+      "metadata": {
+        "url": "https://bedex.brussels/en",
+        "name": "BEDEX – Brussels European Defence Exhibition & Conference 2027",
+        "start": "2027-04-12",
+        "end": "2027-04-14",
+        "description": "BEDEX is a Brussels defence exhibition and conference at Brussels Expo, with professional days, conference tracks, a demo zone, recruitment area and B2B matchmaking for industry, institutions, armed forces and international delegations.",
+        "country": "Belgium",
+        "city": "Brussels",
+        "domain_tags": "defence, security, aerospace, land defence, naval, uncrewed systems, ISR, C2, cyber, space, edge AI",
+        "type": "trade show & conference",
+        "has_expo": true
+      },
+      "attendance": {
+        "url": "https://bedex.brussels/en",
+        "participation_mode": "attend",
+        "technical_fit": "medium",
+        "technical_fit_evidence": "The prior-edition 2026 programme includes 'The New Drone Playbook' (General Atomics, Tekever, WB Group, NATO innovation) and 'Emerging Defense Technologies' (Calian, TYTAN, EDA), while exhibitors include Anduril, Hexagon, Kongsberg, Indra and QinetiQ—relevant to uncrewed systems, ISR/C2 and edge deployment, though not edge-AI-specific (https://www.bedex.brussels/en/bedexschedule/schedule/index; https://www.bedex.brussels/en/bedexexhibitors/exhibitor/list).",
+        "business_fit": "high",
+        "business_fit_evidence": "The official 2027 page claims 300 exhibitors and 35+ international delegations, with NATO/EU/Belgian MoD speakers and primes such as Lockheed Martin, Airbus, RTX, Thales and Kongsberg; B2B areas and an online matchmaking platform provide structured access (https://bedex.brussels/en). A conversation could explore edge inference on uncrewed/ISR platforms, sovereign model governance, and integrator partnerships.",
+        "access": "Professional days 12–13 Apr require defence/security professional justification; online pre-registration is mandatory and no on-site ticket sales are possible. PRO Pass early-bird €99 excl. VAT until 31 Jan 2027 (€199 after), VIP Pass €450/€550; conferences included subject to capacity (https://tickets.bedex.brussels/selection?language=en; https://www.bedex.brussels/en/faqs).",
+        "verdict": "Possible",
+        "next_step_to_verify": "Check whether the 2027 agenda/exhibitor list confirms edge-AI, ISR/C2 or uncrewed-systems sessions and prime/integrator attendance before the 31 Jan 2027 early-bird deadline.",
+        "last_checked": "2026-12-10",
+        "recheck_after": "2027-01-15"
+      }
+    },
+    {
       "id": "smgconferences-com-defence-uk-conference-counter-uas-europe-2027",
       "metadata": {
         "url": "https://smgconferences.com/defence/uk/conference/counter-uas-europe",
@@ -651,6 +735,146 @@
       }
     },
     {
+      "id": "adriaticseadefense-com-2027",
+      "metadata": {
+        "url": "https://adriaticseadefense.com",
+        "name": "Adriatic Sea Defense & Aerospace (ASDA) 2027",
+        "start": "2027-04-27",
+        "end": "2027-04-29",
+        "description": "Biennial international tri-service defence, aerospace and security exhibition in Zagreb, with live equipment displays and official military delegations. The 2025 edition reported 230+ exhibitors from 27 countries and 8,000+ military and business visitors.",
+        "country": "Croatia",
+        "city": "Zagreb",
+        "domain_tags": "defence, aerospace, security, maritime, C4ISR, uncrewed systems, homeland security, edge AI",
+        "type": "trade show",
+        "has_expo": true
+      },
+      "attendance": {
+        "url": "https://adriaticseadefense.com",
+        "participation_mode": "attend",
+        "technical_fit": "medium",
+        "technical_fit_evidence": "The official concept page says ASDA includes live equipment demos plus conference and workshop presentations across defence, aerospace and security; a listing tags C4ISR/homeland security, but no 2027 session agenda is published (https://adriaticseadefense.com/; https://warsight.com/calendar/asda/).",
+        "business_fit": "medium",
+        "business_fit_evidence": "The Croatian Ministry of Defence (MORH) is listed as a partner, and the organizer pitches access to decision makers from Croatia and neighbouring countries plus 100+ foreign military delegates at the 2025 edition (prior-edition baseline) (https://adriaticseadefense.com/exhibit-register).",
+        "access": "Free visitor registration via online form for a voucher or onsite from 10:00; business/government visitor days 27–28 April, general public 29 April.",
+        "verdict": "Possible",
+        "next_step_to_verify": "Check the 2027 exhibitor list and conference/workshop agenda for edge-AI/C4ISR primes and confirmed Croatian MoD or regional procurement delegations.",
+        "last_checked": "2026-12-10",
+        "recheck_after": "2027-03-02"
+      }
+    },
+    {
+      "id": "idef-com-tr-2027",
+      "metadata": {
+        "url": "https://idef.com.tr",
+        "name": "IDEF 2027 – 18th International Defence Industry Fair",
+        "start": "2027-05-03",
+        "end": "2027-05-09",
+        "description": "IDEF 2027 is the 18th International Defence Industry Fair, a large Turkish defence trade show covering land, naval, aviation/aerospace, security, logistics and supply, with exhibitions, international delegations, meetings, ship visits and live demos.",
+        "country": "Türkiye",
+        "city": "Istanbul",
+        "domain_tags": "defence, land systems, naval, aerospace, security, uncrewed systems, logistics, edge AI",
+        "type": "trade show",
+        "has_expo": true
+      },
+      "attendance": {
+        "url": "https://idef.com.tr",
+        "participation_mode": "attend",
+        "technical_fit": "medium",
+        "technical_fit_evidence": "The official scope covers UAVs, satellite systems, naval platforms, communication equipment and security, and exhibitor logos include Aselsan and Turkish defence firms—relevant to onboard inference, sensor fusion and C2/edge deployment, though no edge-AI-specific track is published (https://idef.com.tr/ and https://idef.com.tr/kapsam/havacilik-ve-uzay).",
+        "business_fit": "high",
+        "business_fit_evidence": "Hosted by the Turkish Ministry of National Defence and supported by the Presidency of Defence Industries, with a Meetings Platform for Turkish authorities, international delegations and companies; the 2025 edition reported 1,491 exhibitors and 967 delegation members (https://idef.com.tr/ and https://idef.com.tr/idef-etkinlik).",
+        "access": "Trade-only, 18+, free entry but mandatory online visitor pre-registration and confirmation code; visitor registration for 2027 is not yet open; ID required at entrance; exhibitor applications are open (https://idef.com.tr/sikca-sorulan-sorular and https://idef.com.tr/form).",
+        "verdict": "Possible",
+        "next_step_to_verify": "Check whether the IDEF 2027 fair programme/IDEF Talks agenda and visitor registration open, and confirm access to the Meetings Platform for foreign companies.",
+        "last_checked": "2026-12-10",
+        "recheck_after": "2027-03-08"
+      }
+    },
+    {
+      "id": "defea-gr-2027",
+      "metadata": {
+        "url": "https://defea.gr",
+        "name": "DEFEA – Defence Exhibition Athens 2027",
+        "start": "2027-05-18",
+        "end": "2027-05-20",
+        "description": "High-profile international defence and security exhibition covering land, naval, aerospace, national and cyber security systems, organised under the auspices of the Hellenic Ministry of National Defence. It targets government officials, armed forces, industry leaders and official delegations.",
+        "country": "Greece",
+        "city": "Athens",
+        "domain_tags": "defence, naval, aerospace, cyber security, national security, land systems, defence exhibition",
+        "type": "trade show",
+        "has_expo": true
+      },
+      "attendance": {
+        "url": "https://defea.gr",
+        "participation_mode": "attend",
+        "technical_fit": "medium",
+        "technical_fit_evidence": "DEFEA's programme includes high-level conferences, VIP roundtables and DEFEA Academy workshops/product pitches, while the exhibition covers land, naval, aerospace and cyber systems; this maps to onboard ISR analytics, uncrewed systems and C2, though no edge-AI-specific track or named edge-AI exhibitor is published (https://defea.gr/events-programme/; https://defea.gr/).",
+        "business_fit": "high",
+        "business_fit_evidence": "The 2027 edition already has more than 400 exhibitors from over 35 countries confirmed, and the 2025 baseline drew 106 official delegations from 48 countries; the event is under Hellenic Ministry of National Defence auspices and offers free B2B/G2B matchmaking for registered participants, giving access to Greek MoD/armed forces, primes and international delegations (https://defea.gr/defea-2027-on-track-to-become-the-largest-edition-in-its-history-3/; https://defea.gr/matchmaking-event/).",
+        "access": "Visitor pre-registration for 2027 is not yet open; an interest form is available at https://defea.gr/pre-registration/. Stand booking is via https://defea.gr/kratisi-chorou/. Matchmaking is free of charge to registered exhibitors and visitors, with registration/scheduling details TBA (https://defea.gr/matchmaking-event/). Professional defence/security audience; accreditation likely required.",
+        "verdict": "Worth attending",
+        "next_step_to_verify": "Check the published 2027 conference/Academy agenda and named exhibitors in ISR, uncrewed systems, naval C2 or edge AI; confirm visitor accreditation and any fee.",
+        "last_checked": "2026-12-10",
+        "recheck_after": "2027-03-23"
+      }
+    },
+    {
+      "id": "feindef-com-2027",
+      "metadata": {
+        "url": "https://feindef.com",
+        "name": "FEINDEF 27 (International Defence and Security Fair)",
+        "start": "2027-05-18",
+        "end": "2027-05-20",
+        "description": "FEINDEF is Spain's international defence and security trade fair, held at IFEMA Madrid with exhibitors and delegations across land, naval, air, space, cyber and cognitive domains. The 2027 edition is institutionally supported by Spain's Ministry of Defence and targets industry, public administrations and international delegations.",
+        "country": "Spain",
+        "city": "Madrid",
+        "domain_tags": "defence, security, aerospace, naval, land systems, space, cyber, dual-use, C2, uncrewed systems, edge AI",
+        "type": "trade show",
+        "has_expo": true
+      },
+      "attendance": {
+        "url": "https://feindef.com",
+        "participation_mode": "sponsor/exhibit",
+        "technical_fit": "medium",
+        "technical_fit_evidence": "The exhibitor catalogue includes rugged embedded-computing supplier Abaco Systems plus defence-software/prime players GMV, Indra, Telefónica Defensa, Sener and Escribano, creating relevant edge-inference, C2 and uncrewed-system integration conversations; no conference programme is published yet (https://feindef.com/index.php/es/catalogo-expositores).",
+        "business_fit": "high",
+        "business_fit_evidence": "FEINDEF is institutionally supported by Spain's Ministry of Defence and reports 43,000 professionals, 600+ exhibitors, 68 countries and 91 international delegation heads, with Airbus, Indra, Navantia, Thales, GMV, Telefónica, Sener, Oesía and Escribano as sponsors/exhibitors. This gives direct access to Spanish MoD procurement, primes and integrators for teaming or platform-integration discussions (https://feindef.com; https://feindef.com/index.php/es/patrocinadores-2027).",
+        "access": "Professional trade fair at IFEMA; exhibitor space is booked via https://feindef.com/index.php/es/reserva-tu-espacio-en-feindef-27 or comercial@feindef.com. Visitor registration/fees and the conference programme are not yet published.",
+        "verdict": "Possible",
+        "next_step_to_verify": "Check whether the 2027 conference programme, visitor registration/fees and confirmed MoD/prime delegation attendance are published; confirm exhibitor package costs and any matchmaking/B2B programme.",
+        "last_checked": "2026-12-10",
+        "recheck_after": "2027-03-23"
+      }
+    },
+    {
+      "id": "bvv-cz-en-idet-2027",
+      "metadata": {
+        "url": "https://bvv.cz/en/idet",
+        "name": "IDET 2027 – International Defence and Security Technologies Fair",
+        "start": "2027-05-26",
+        "end": "2027-05-28",
+        "description": "Biennial Central European defence and security technology trade fair, designed as an export platform for the Czech defence industry, with the Czech Ministry of Defence and Czech Army as major participants and an outdoor IDET Arena for dynamic equipment demonstrations.",
+        "country": "Czech Republic",
+        "city": "Brno",
+        "domain_tags": "defence, security, C4I2, command and communications, observation/ISR, uncrewed systems, space technology, police/fire/rescue",
+        "type": "trade show",
+        "has_expo": true
+      },
+      "attendance": {
+        "url": "https://bvv.cz/en/idet",
+        "participation_mode": "attend",
+        "technical_fit": "medium",
+        "technical_fit_evidence": "The 2027 agenda is not yet published; prior-edition baseline includes IDET Arena live UAV manufacturing/assembly by the University of Defence and 3DFENSE plus exhibition sectors for C4I2, command/communication, observation and space technology, giving a venue to discuss local inference for uncrewed/ISR and C2 use cases (https://www.bvv.cz/en/idet/idet-arena; https://www.bvv.cz/en/idet/for-exhibitors).",
+        "business_fit": "high",
+        "business_fit_evidence": "The Czech Ministry of Defence and Czech Army are the largest exhibitors, with foreign military and ministry-of-defence delegations from more than 50 countries; the prior edition also saw Lockheed Martin industrial-cooperation agreements, so attendance or exhibiting can reach national procurement and prime/integrator teams for edge ModelOps and C4I2 deployment conversations (https://www.bvv.cz/en/idet/event-profile; https://www.bvv.cz/en/idet/news/three-new-lockheed-martin-agreements-with-czech-companies-signed-at-idet).",
+        "access": "Trade-visitor registration required; 2027 ticket fees and opening hours are not yet published. Exhibitor applications have a discounted deadline of 2026-12-10 (https://www.bvv.cz/en/idet/for-visitors; https://www.bvv.cz/en/idet/for-exhibitors).",
+        "verdict": "Possible",
+        "next_step_to_verify": "Check the 2027 exhibitor catalogue and arena/conference programme for confirmed Czech MoD/Army, prime/integrator and edge-AI/C4I2/UAV exhibitors or sessions.",
+        "last_checked": "2026-12-10",
+        "recheck_after": "2027-04-07"
+      }
+    },
+    {
       "id": "internationaldroneshow-com-2027",
       "metadata": {
         "url": "https://internationaldroneshow.com",
@@ -676,6 +900,34 @@
         "next_step_to_verify": "Confirm 2027 stand/demo-flight pricing and whether Danish Defence/DDDC, primes or integrators are confirmed, before the 31 Dec 2026 early-bird deadline.",
         "last_checked": "2026-12-10",
         "recheck_after": "2026-12-17"
+      }
+    },
+    {
+      "id": "ssdexpo-com-2027",
+      "metadata": {
+        "url": "https://ssdexpo.com",
+        "name": "Supply Security & Defence Expo 2027",
+        "start": "2027-06-16",
+        "end": "2027-06-17",
+        "description": "SSD 2027 is a Baltic defence, security and dual-use trade expo in Riga combining an exhibition, conference sessions, indoor/outdoor live demos and B2B matchmaking for government, military, procurement and industry stakeholders.",
+        "country": "Latvia",
+        "city": "Riga",
+        "domain_tags": "defence, security, dual-use, drones, counter-UAS, maritime security, critical infrastructure, AI & surveillance, space, NATO eastern flank, matchmaking",
+        "type": "trade show",
+        "has_expo": true
+      },
+      "attendance": {
+        "url": "https://ssdexpo.com",
+        "participation_mode": "sponsor/exhibit",
+        "technical_fit": "high",
+        "technical_fit_evidence": "The Space & Security 'Decide: AI, Data & Decision Superiority' track covers AI-enabled decision support, sensor fusion, autonomous systems and sovereign data control, while the expo advertises live UAV/autonomous-system demos and exhibitors such as ICEYE, Quantum Systems and Maritime Robotics (https://ssdexpo.com/sector/space; https://ssdexpo.com/visitors/).",
+        "business_fit": "high",
+        "business_fit_evidence": "The organiser positions SSD around direct access to end-users, procurement agencies and international partners, with NATO/EU innovation engagement, Baltic ministries, primes such as BAE Systems Bofors and Nammo, and a matchmaking platform for booked meetings (https://ssdexpo.com/sector/defence; https://ssdexpo.com/).",
+        "access": "Invite-only visitor registration with pre-approval and personal QR code; valid ID/passport required at entry. Exhibitor booth booking and sponsorship/content-partner packages are separate via 2027@ssdexpo.com; no public visitor fee found.",
+        "verdict": "Worth considering for sponsorship",
+        "next_step_to_verify": "Confirm the sponsorship/content-partner deliverables, including stage/demo slot and matchmaking access, and whether a non-exhibiting software vendor can obtain visitor approval.",
+        "last_checked": "2026-12-10",
+        "recheck_after": "2027-04-21"
       }
     },
     {
@@ -788,6 +1040,34 @@
         "next_step_to_verify": "Check the 2027 programme/speaker release for edge-AI, autonomy/C2 and named prime/agency participation, plus the participant fee.",
         "last_checked": "2026-12-10",
         "recheck_after": "2027-08-10"
+      }
+    },
+    {
+      "id": "smgconferences-com-defence-uk-conference-counter-uas-homeland-security-eu-2027",
+      "metadata": {
+        "url": "https://smgconferences.com/defence/uk/conference/counter-uas-homeland-security-eu",
+        "name": "Counter UAS Homeland Security Europe 2027",
+        "start": "2027-09-22",
+        "end": "2027-09-23",
+        "description": "Two-day London conference on strengthening European homeland-security counter-UAS capabilities across critical infrastructure, borders, events and urban environments. It targets UK, European and international government, military, police and industry stakeholders with strategic briefings and sponsor/exhibit networking.",
+        "country": "United Kingdom",
+        "city": "London",
+        "domain_tags": "defence, homeland security, counter-UAS, critical infrastructure, airspace security, sensor fusion, edge AI",
+        "type": "conference",
+        "has_expo": true
+      },
+      "attendance": {
+        "url": "https://smgconferences.com/defence/uk/conference/counter-uas-homeland-security-eu",
+        "participation_mode": "attend",
+        "technical_fit": "medium",
+        "technical_fit_evidence": "Sessions on Data & Aviation, testing and evaluation, and C-UAS systems, plus sponsor examples such as Fortem's 'AI at the Edge, deep sensor integration' and Robin Radar's DNN-based classification, map to local inference and sensor fusion for counter-drone operations. Source: https://smgconferences.com/defence/uk/conference/counter-uas-homeland-security-eu",
+        "business_fit": "high",
+        "business_fit_evidence": "The programme targets UK/European senior leadership and programme managers from government, military, police and critical-infrastructure security, with sponsor/exhibit access to C-UAS radar and sensor vendors such as Robin Radar, Echodyne, D-Fend and Fortem; conversations could explore onboard sensor-fusion inference, local model assurance and federated learning across fixed sites. Source: https://smgconferences.com/defence/uk/conference/counter-uas-homeland-security-eu",
+        "access": "Paid registration required; early-bird £2198 by 25 Jun 2027, standard £2598; military/government rate £698–£1098 with a working government email; free host-nation military/government VIP ticket by application; all registrations subject to SAE Media Group approval; venue TBC and disclosed after registration.",
+        "verdict": "Worth attending",
+        "next_step_to_verify": "Obtain the full agenda/speaker list and confirm whether UK Home Office, police or MoD programme leads and sponsor demo/speaking slots are confirmed before the 25 Jun 2027 early-bird deadline.",
+        "last_checked": "2026-12-10",
+        "recheck_after": "2027-06-04"
       }
     },
     {

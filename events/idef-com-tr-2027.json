@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://idef.com.tr",
+    "name": "IDEF 2027 – 18th International Defence Industry Fair",
+    "start": "2027-05-03",
+    "end": "2027-05-09",
+    "description": "IDEF 2027 is the 18th International Defence Industry Fair, a large Turkish defence trade show covering land, naval, aviation/aerospace, security, logistics and supply, with exhibitions, international delegations, meetings, ship visits and live demos.",
+    "country": "Türkiye",
+    "city": "Istanbul",
+    "domain_tags": "defence, land systems, naval, aerospace, security, uncrewed systems, logistics, edge AI",
+    "type": "trade show",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://idef.com.tr",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The official scope covers UAVs, satellite systems, naval platforms, communication equipment and security, and exhibitor logos include Aselsan and Turkish defence firms—relevant to onboard inference, sensor fusion and C2/edge deployment, though no edge-AI-specific track is published (https://idef.com.tr/ and https://idef.com.tr/kapsam/havacilik-ve-uzay).",
+    "business_fit": "high",
+    "business_fit_evidence": "Hosted by the Turkish Ministry of National Defence and supported by the Presidency of Defence Industries, with a Meetings Platform for Turkish authorities, international delegations and companies; the 2025 edition reported 1,491 exhibitors and 967 delegation members (https://idef.com.tr/ and https://idef.com.tr/idef-etkinlik).",
+    "access": "Trade-only, 18+, free entry but mandatory online visitor pre-registration and confirmation code; visitor registration for 2027 is not yet open; ID required at entrance; exhibitor applications are open (https://idef.com.tr/sikca-sorulan-sorular and https://idef.com.tr/form).",
+    "verdict": "Possible",
+    "next_step_to_verify": "Check whether the IDEF 2027 fair programme/IDEF Talks agenda and visitor registration open, and confirm access to the Meetings Platform for foreign companies.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-03-08"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://nato.int/en/work-with-us/business-and-project-opportunities/events/2027/03/baltdefsec-2027-baltic-defence-and-security-2027",
+    "name": "BALTDEFSEC 2027 (Baltic Defence and Security 2027)",
+    "start": "2027-03-10",
+    "end": "2027-03-12",
+    "description": "Second edition of the Baltic defence and security industry event combining an exhibition, conference and live product/technology demonstrations at the BT1 Exhibition Centre in Riga. Organised by the Latvian, Estonian and Lithuanian defence industry associations (FSDI Latvia/DAIF Latvija, EDIA, LDSIA) to build industrial cooperation and dialogue with the three Baltic armed forces and international stakeholders.",
+    "country": "Latvia",
+    "city": "Riga",
+    "domain_tags": "defence, security, Baltic states, land, maritime, uncrewed systems, C2, live demonstrations, edge AI",
+    "type": "conference and trade show with live demonstrations",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://nato.int/en/work-with-us/business-and-project-opportunities/events/2027/03/baltdefsec-2027-baltic-defence-and-security-2027",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The format explicitly includes product and technology demonstrations alongside the exhibition and conference, aimed at defence capabilities and internal security for Baltic armed forces — a plausible venue to show offline edge inference, sensor-fusion or C2/TAK integration on deployed kit. No session-level agenda is published yet, so the depth of technical content is unverified (https://nato.int/en/work-with-us/business-and-project-opportunities/events/2027/03/baltdefsec-2027-baltic-defence-and-security-2027; https://federacija.lv/pasakumi/BaltDefSec2027).",
+    "business_fit": "medium",
+    "business_fit_evidence": "Organisers are the three Baltic defence industry associations, and the stated goal is deepening dialogue with the Latvian, Lithuanian and Estonian armed forces and international stakeholders — reachable via an exhibition stand or the planned matchmaking/registration channel, with conversations on sovereign on-prem edge ModelOps for national deployments (https://baltdefsec.com/; https://federacija.lv/pasakumi/BaltDefSec2027).",
+    "access": "Professionals-only industry event; registration portal not yet open ('will be opened shortly' per DAIF Latvija, Nov 2026). Paid exhibition space with 20% discount for members of the organising associations; sponsorship packages offered. Venue: BT1 Exhibition Centre, Riga. Note date discrepancy: organiser site and LinkedIn say 10–12 March 2027, NATO listing says 11–12 March 2027.",
+    "verdict": "Possible",
+    "next_step_to_verify": "Check whether the registration page and conference programme go live with named sessions/speakers and delegate fees — and confirm the true dates (10–12 vs 11–12 March) — before committing; without a published agenda the event stays capped at Possible.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-01-20"
+  }
+}

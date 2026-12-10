@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://ssdexpo.com",
+    "name": "Supply Security & Defence Expo 2027",
+    "start": "2027-06-16",
+    "end": "2027-06-17",
+    "description": "SSD 2027 is a Baltic defence, security and dual-use trade expo in Riga combining an exhibition, conference sessions, indoor/outdoor live demos and B2B matchmaking for government, military, procurement and industry stakeholders.",
+    "country": "Latvia",
+    "city": "Riga",
+    "domain_tags": "defence, security, dual-use, drones, counter-UAS, maritime security, critical infrastructure, AI & surveillance, space, NATO eastern flank, matchmaking",
+    "type": "trade show",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://ssdexpo.com",
+    "participation_mode": "sponsor/exhibit",
+    "technical_fit": "high",
+    "technical_fit_evidence": "The Space & Security 'Decide: AI, Data & Decision Superiority' track covers AI-enabled decision support, sensor fusion, autonomous systems and sovereign data control, while the expo advertises live UAV/autonomous-system demos and exhibitors such as ICEYE, Quantum Systems and Maritime Robotics (https://ssdexpo.com/sector/space; https://ssdexpo.com/visitors/).",
+    "business_fit": "high",
+    "business_fit_evidence": "The organiser positions SSD around direct access to end-users, procurement agencies and international partners, with NATO/EU innovation engagement, Baltic ministries, primes such as BAE Systems Bofors and Nammo, and a matchmaking platform for booked meetings (https://ssdexpo.com/sector/defence; https://ssdexpo.com/).",
+    "access": "Invite-only visitor registration with pre-approval and personal QR code; valid ID/passport required at entry. Exhibitor booth booking and sponsorship/content-partner packages are separate via 2027@ssdexpo.com; no public visitor fee found.",
+    "verdict": "Worth considering for sponsorship",
+    "next_step_to_verify": "Confirm the sponsorship/content-partner deliverables, including stage/demo slot and matchmaking access, and whether a non-exhibiting software vendor can obtain visitor approval.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-04-21"
+  }
+}

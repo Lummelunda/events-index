@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://bvv.cz/en/idet",
+    "name": "IDET 2027 – International Defence and Security Technologies Fair",
+    "start": "2027-05-26",
+    "end": "2027-05-28",
+    "description": "Biennial Central European defence and security technology trade fair, designed as an export platform for the Czech defence industry, with the Czech Ministry of Defence and Czech Army as major participants and an outdoor IDET Arena for dynamic equipment demonstrations.",
+    "country": "Czech Republic",
+    "city": "Brno",
+    "domain_tags": "defence, security, C4I2, command and communications, observation/ISR, uncrewed systems, space technology, police/fire/rescue",
+    "type": "trade show",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://bvv.cz/en/idet",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The 2027 agenda is not yet published; prior-edition baseline includes IDET Arena live UAV manufacturing/assembly by the University of Defence and 3DFENSE plus exhibition sectors for C4I2, command/communication, observation and space technology, giving a venue to discuss local inference for uncrewed/ISR and C2 use cases (https://www.bvv.cz/en/idet/idet-arena; https://www.bvv.cz/en/idet/for-exhibitors).",
+    "business_fit": "high",
+    "business_fit_evidence": "The Czech Ministry of Defence and Czech Army are the largest exhibitors, with foreign military and ministry-of-defence delegations from more than 50 countries; the prior edition also saw Lockheed Martin industrial-cooperation agreements, so attendance or exhibiting can reach national procurement and prime/integrator teams for edge ModelOps and C4I2 deployment conversations (https://www.bvv.cz/en/idet/event-profile; https://www.bvv.cz/en/idet/news/three-new-lockheed-martin-agreements-with-czech-companies-signed-at-idet).",
+    "access": "Trade-visitor registration required; 2027 ticket fees and opening hours are not yet published. Exhibitor applications have a discounted deadline of 2026-12-10 (https://www.bvv.cz/en/idet/for-visitors; https://www.bvv.cz/en/idet/for-exhibitors).",
+    "verdict": "Possible",
+    "next_step_to_verify": "Check the 2027 exhibitor catalogue and arena/conference programme for confirmed Czech MoD/Army, prime/integrator and edge-AI/C4I2/UAV exhibitors or sessions.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-04-07"
+  }
+}

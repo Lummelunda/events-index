@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://adriaticseadefense.com",
+    "name": "Adriatic Sea Defense & Aerospace (ASDA) 2027",
+    "start": "2027-04-27",
+    "end": "2027-04-29",
+    "description": "Biennial international tri-service defence, aerospace and security exhibition in Zagreb, with live equipment displays and official military delegations. The 2025 edition reported 230+ exhibitors from 27 countries and 8,000+ military and business visitors.",
+    "country": "Croatia",
+    "city": "Zagreb",
+    "domain_tags": "defence, aerospace, security, maritime, C4ISR, uncrewed systems, homeland security, edge AI",
+    "type": "trade show",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://adriaticseadefense.com",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The official concept page says ASDA includes live equipment demos plus conference and workshop presentations across defence, aerospace and security; a listing tags C4ISR/homeland security, but no 2027 session agenda is published (https://adriaticseadefense.com/; https://warsight.com/calendar/asda/).",
+    "business_fit": "medium",
+    "business_fit_evidence": "The Croatian Ministry of Defence (MORH) is listed as a partner, and the organizer pitches access to decision makers from Croatia and neighbouring countries plus 100+ foreign military delegates at the 2025 edition (prior-edition baseline) (https://adriaticseadefense.com/exhibit-register).",
+    "access": "Free visitor registration via online form for a voucher or onsite from 10:00; business/government visitor days 27–28 April, general public 29 April.",
+    "verdict": "Possible",
+    "next_step_to_verify": "Check the 2027 exhibitor list and conference/workshop agenda for edge-AI/C4ISR primes and confirmed Croatian MoD or regional procurement delegations.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-03-02"
+  }
+}
