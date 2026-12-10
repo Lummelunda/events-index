@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://daloindustrydays.com",
+    "name": "DALO Industry Days 2027",
+    "start": "2027-08-24",
+    "end": "2027-08-26",
+    "description": "DALO Industry Days is Denmark's MoD/DALO/FMI-hosted defence industry exhibition, covering land, maritime, air & space, cyber, IT and security. The 2027 edition expands to three days and a larger exhibition area; the 2026 baseline drew 1,244 exhibitors and 21,095 attendees.",
+    "country": "Denmark",
+    "city": "Herning",
+    "domain_tags": "defence, land systems, maritime, air and space, cyber, security, defence industry, edge AI",
+    "type": "trade show",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://daloindustrydays.com",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The 2027 stage programme is not yet published, but the exhibition spans land, maritime, air & space, cyber, IT and security and promises stage talks plus technology/equipment demonstrations, giving a route to test edge inference, sensor fusion and C2/TAK use cases against operational defence needs (https://www.daloindustrydays.com/exhibition/useful-info; https://daloindustrydays.com).",
+    "business_fit": "high",
+    "business_fit_evidence": "DALO/FMI hosts the event and advertises direct access to DALO case officers, operational units and international delegations, with a 2026 baseline of 1,244 exhibitors and 21,095 attendees. Conversations could target Danish Armed Forces acquisition, Nordic primes and integrators for edge deployment, assurance and sovereign fleet learning (https://daloindustrydays.com).",
+    "access": "The event is unclassified and requires no security clearance. New-exhibitor registration opens 14 December 2026; visitor ticket/registration details are not yet published.",
+    "verdict": "Possible",
+    "next_step_to_verify": "Check whether visitor registration is open/free and whether the 2027 stage programme or exhibitor demo list names edge AI, ISR/C2, uncrewed systems or Danish/Allied operational buyers.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-06-29"
+  }
+}

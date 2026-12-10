@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://internationaldroneshow.com",
+    "name": "International Drone Show 2027",
+    "start": "2027-06-02",
+    "end": "2027-06-03",
+    "description": "International Drone Show 2027 is a two-day expo and conference in Odense for the global drone and unmanned-systems community, combining conference stages, an exhibition, live demo flights, and defence/security plus civil-use-case content.",
+    "country": "Denmark",
+    "city": "Odense",
+    "domain_tags": "drones, uncrewed systems, defence, security, CUAS, autonomous systems, edge AI, civil use cases",
+    "type": "expo & conference",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://internationaldroneshow.com",
+    "participation_mode": "sponsor/exhibit",
+    "technical_fit": "high",
+    "technical_fit_evidence": "IDS 2027 has a Main Stage, Civil Use Case Track and live demo flights at HCA Airport, with defence/security, CUAS, software and autonomous systems central; this supports conversations on onboard inference, sensor fusion and fielded autonomy (https://internationaldroneshow.com/idsprogramme/; https://internationaldroneshow.com/).",
+    "business_fit": "high",
+    "business_fit_evidence": "2026 baseline: 1,500 participants from 41 countries, 170 exhibitors and 227 B2B matchmaking meetings; speakers included the Commander of the Danish Defence Drone Centre and DOVZHIK, and 2027 targets authorities, defence stakeholders and investors. Use matchmaking/exhibition to discuss sovereign model updates and CUAS/ISR deployment (https://internationaldroneshow.com/).",
+    "access": "Registration/ticket required via https://internationaldroneshow.com/tickets/; exhibitor early-bird pricing until 31 Dec 2026; demo-flight applications via https://internationaldroneshow.com/demo-flight-at-ids/; speaker proposals to lrh@Odenserobotics.dk. No security clearance mentioned.",
+    "verdict": "Worth considering for sponsorship",
+    "next_step_to_verify": "Confirm 2027 stand/demo-flight pricing and whether Danish Defence/DDDC, primes or integrators are confirmed, before the 31 Dec 2026 early-bird deadline.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2026-12-17"
+  }
+}

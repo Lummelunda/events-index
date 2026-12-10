@@ -1,8 +1,8 @@
 # Event Index
 
-*16 upcoming event(s) tracked — sorted chronologically.*
+*21 upcoming event(s) tracked — sorted chronologically.*
 
-**Jump to:** [January 2027](#january-2027) · [February 2027](#february-2027) · [April 2027](#april-2027) · [September 2027](#september-2027)
+**Jump to:** [January 2027](#january-2027) · [February 2027](#february-2027) · [April 2027](#april-2027) · [June 2027](#june-2027) · [August 2027](#august-2027) · [September 2027](#september-2027) · [October 2027](#october-2027)
 
 ---
 
@@ -537,6 +537,115 @@ Register interest via the official form; 2027 delegate fees and pass types are n
 
 ---
 
+### WindEurope Annual Event 2027
+
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-04-20** · **Denmark**
+
+WindEurope Annual Event 2027 is a large European wind-energy conference and trade show covering onshore and offshore wind technology, operations, digitalisation, grid integration and electrification. It expects 16,000+ participants and 500+ exhibitors at Copenhagen's Bella Center.
+
+[Event website](https://windeurope.org/annual2027)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-04-20 to 2027-04-22 · Copenhagen, Denmark · Type: trade show and conference · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The conference's Digitalisation & Data track explicitly covers 'Data management, engineering, and AI-readiness', while O&M includes 'Digitalisation and automation in O&M and logistics' and turbine technology covers robotics—relevant to offshore inspection and predictive maintenance, though edge inference is not a named theme ([1](https://windeurope.org/annual2027/conference)).
+
+#### Business fit — High
+
+Confirmed exhibitors include major wind owner/operators and OEMs—Ørsted, Vestas, Siemens Gamesa, GE Vernova, Equinor, Iberdrola, RWE, Statkraft, Ocean Winds, RES and DNV—reachable via the exhibition floor and event networking app; conversations could target edge inference for blade/turbine inspection, predictive maintenance and offshore site autonomy ([1](https://windeurope.org/annual2027/exhibition)).
+
+#### Access
+
+Paid registration required; no onsite registration; Visa/MasterCard only; pre-event rates until 19 April 2027; 3-day exhibition-only non-member pass €537.50 incl. 25% VAT, 3-day conference pass €1,613.75; member, academic/NGO, government and student categories apply. Exhibition stands are sold out; sponsorship catalogue is available ([1](https://windeurope.org/annual2027/registration)).
+
+> **Next step to verify:** Confirm whether the final programme includes edge-AI or computer-vision O&M case studies, and whether any sponsorship inventory remains after the sold-out exhibition.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-03-23 · [JSON](events/windeurope-org-annual2027-2027.json)</sub>
+
+---
+
+## June 2027
+
+### International Drone Show 2027
+
+![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-06-02** · **Denmark**
+
+International Drone Show 2027 is a two-day expo and conference in Odense for the global drone and unmanned-systems community, combining conference stages, an exhibition, live demo flights, and defence/security plus civil-use-case content.
+
+[Event website](https://internationaldroneshow.com)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-06-02 to 2027-06-03 · Odense, Denmark · Type: expo & conference · Exhibition: Yes
+
+#### Technical fit — High
+
+IDS 2027 has a Main Stage, Civil Use Case Track and live demo flights at HCA Airport, with defence/security, CUAS, software and autonomous systems central; this supports conversations on onboard inference, sensor fusion and fielded autonomy ([1](https://internationaldroneshow.com/idsprogramme/); [2](https://internationaldroneshow.com/)).
+
+#### Business fit — High
+
+2026 baseline: 1,500 participants from 41 countries, 170 exhibitors and 227 B2B matchmaking meetings; speakers included the Commander of the Danish Defence Drone Centre and DOVZHIK, and 2027 targets authorities, defence stakeholders and investors. Use matchmaking/exhibition to discuss sovereign model updates and CUAS/ISR deployment ([1](https://internationaldroneshow.com/)).
+
+#### Access
+
+Registration/ticket required via [1](https://internationaldroneshow.com/tickets/); exhibitor early-bird pricing until 31 Dec 2026; demo-flight applications via [2](https://internationaldroneshow.com/demo-flight-at-ids/); speaker proposals to lrh@Odenserobotics.dk. No security clearance mentioned.
+
+> **Next step to verify:** Confirm 2027 stand/demo-flight pricing and whether Danish Defence/DDDC, primes or integrators are confirmed, before the 31 Dec 2026 early-bird deadline.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-17 · [JSON](events/internationaldroneshow-com-2027.json)</sub>
+
+---
+
+## August 2027
+
+### DALO Industry Days 2027
+
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-08-24** · **Denmark**
+
+DALO Industry Days is Denmark's MoD/DALO/FMI-hosted defence industry exhibition, covering land, maritime, air & space, cyber, IT and security. The 2027 edition expands to three days and a larger exhibition area; the 2026 baseline drew 1,244 exhibitors and 21,095 attendees.
+
+[Event website](https://daloindustrydays.com)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-08-24 to 2027-08-26 · Herning, Denmark · Type: trade show · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The 2027 stage programme is not yet published, but the exhibition spans land, maritime, air & space, cyber, IT and security and promises stage talks plus technology/equipment demonstrations, giving a route to test edge inference, sensor fusion and C2/TAK use cases against operational defence needs ([1](https://www.daloindustrydays.com/exhibition/useful-info); [2](https://daloindustrydays.com)).
+
+#### Business fit — High
+
+DALO/FMI hosts the event and advertises direct access to DALO case officers, operational units and international delegations, with a 2026 baseline of 1,244 exhibitors and 21,095 attendees. Conversations could target Danish Armed Forces acquisition, Nordic primes and integrators for edge deployment, assurance and sovereign fleet learning ([1](https://daloindustrydays.com)).
+
+#### Access
+
+The event is unclassified and requires no security clearance. New-exhibitor registration opens 14 December 2026; visitor ticket/registration details are not yet published.
+
+> **Next step to verify:** Check whether visitor registration is open/free and whether the 2027 stage programme or exhibitor demo list names edge AI, ISR/C2, uncrewed systems or Danish/Allied operational buyers.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-06-29 · [JSON](events/daloindustrydays-com-2027.json)</sub>
+
+---
+
 ## September 2027
 
 ### DSEI UK 2027
@@ -571,6 +680,78 @@ Registration required via the official Register Interest form; trade attendance 
 </details>
 
 <sub>Last checked: 2026-12-10 · Recheck after: 2027-07-13 · [JSON](events/dsei-co-uk-2027.json)</sub>
+
+---
+
+### Forsvarskonferansen – Nordic Defence and Security Conference 2027
+
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-09-21** · **Norway**
+
+Annual Norwegian defence and security conference bringing Nordic defence staffs, policymakers, academia and industry together around total defence, procurement, innovation and Nordic/Baltic/NATO cooperation. The 2027 edition is scheduled at Scandic Hell, Stjørdal, with an exhibition area and side events.
+
+[Event website](https://nordsec-conference.no)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-09-21 to 2027-09-22 · Stjørdal, Norway · Type: conference · Exhibition: Yes
+
+#### Technical fit — Medium
+
+Prior-edition (2026) baseline includes a research/innovation session with FFI, NTNU and NFC plus exhibitors such as Kongsberg Discovery, Ubiq Aerospace and Frontline Robotics, giving exposure to defence autonomy and innovation but not explicit edge-inference or ModelOps content ([1](https://www.nordsec-conference.no/program); [2](https://www.nordsec-conference.no/exhibitor-list)).
+
+#### Business fit — High
+
+The prior-edition (2026) programme shows direct access to Norwegian Home Guard commanders, FMA, FSI, FFI and Kongsberg Discovery, plus SME/Ukraine robotics firms; conference networking and the exhibition could support conversations on edge deployment, sovereign model governance and integrator partnerships ([1](https://www.nordsec-conference.no/program)).
+
+#### Access
+
+Open participant registration via the official Cognito form; exhibitor registration is separate. The 2027 participant fee is not shown on the scraped pages. The German-Norwegian Defence Dialogue and other side/follow-on events require separate registration.
+
+> **Next step to verify:** Check the 2027 programme/speaker release for edge-AI, autonomy/C2 and named prime/agency participation, plus the participant fee.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-08-10 · [JSON](events/nordsec-conference-no-2027.json)</sub>
+
+---
+
+## October 2027
+
+### Total Defence Expo 2027
+
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-10-26** · **Sweden**
+
+Sweden's total defence trade show bringing together government agencies, the Swedish Armed Forces, municipalities, industry and civil-defence organisations to showcase military and civil defence, security, preparedness and emergency-response solutions.
+
+[Event website](https://totalforsvarsmassan.se/en)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-10-26 to 2027-10-28 · Stockholm, Sweden · Type: trade show · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The 2026 edition included drone demonstrations, a Saab stand and the Swedish Armed Forces as largest exhibitor, with stated focus on security technology, communications, cybersecurity, logistics and civil protection—relevant to edge inference, C2/TAK and uncrewed systems, though not edge-AI-specific. Source: [1](https://totalforsvarsmassan.se/en/for-visitors/highlights-of-2026) ; [2](https://stockholmsmassan.se/en/calendar/totalforsvarsmassan-2027/).
+
+#### Business fit — High
+
+The organisers report approximately 15,000 attendees and 400 exhibitors in 2026, with the Swedish Armed Forces as largest exhibitor plus Saab, government agencies, municipalities and procurement professionals; the event platform supports attendee search and meeting booking. A conversation could target Armed Forces innovation/operational units, Saab and civil-defence agencies on edge deployment, assurance and sovereign fleet learning. Source: [1](https://totalforsvarsmassan.se/en/for-visitors/highlights-of-2026) ; [2](https://totalforsvarsmassan.se/en/nyheter/plan-your-visit-with-the-event-platform).
+
+#### Access
+
+2027 visitor tickets are not yet released; 2026 access required a purchased ticket and a personalised event-platform link. Exhibitor expressions of interest are open, with an early-booking discount until 2026-12-31; no security clearance requirement is stated.
+
+> **Next step to verify:** Check whether the 2027 stage programme and exhibitor list are published with edge-AI, autonomy, C2 or ISR content and Armed Forces/Saab participation, and confirm ticket price/access.
+
+</details>
+
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-09-01 · [JSON](events/totalforsvarsmassan-se-en-2027.json)</sub>
 
 ---
 

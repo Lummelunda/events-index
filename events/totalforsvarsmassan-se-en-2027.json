@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://totalforsvarsmassan.se/en",
+    "name": "Total Defence Expo 2027",
+    "start": "2027-10-26",
+    "end": "2027-10-28",
+    "description": "Sweden's total defence trade show bringing together government agencies, the Swedish Armed Forces, municipalities, industry and civil-defence organisations to showcase military and civil defence, security, preparedness and emergency-response solutions.",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "domain_tags": "defence, total defence, civil defence, security, emergency preparedness, uncrewed systems, cybersecurity, logistics, C2",
+    "type": "trade show",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://totalforsvarsmassan.se/en",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The 2026 edition included drone demonstrations, a Saab stand and the Swedish Armed Forces as largest exhibitor, with stated focus on security technology, communications, cybersecurity, logistics and civil protection—relevant to edge inference, C2/TAK and uncrewed systems, though not edge-AI-specific. Source: https://totalforsvarsmassan.se/en/for-visitors/highlights-of-2026 ; https://stockholmsmassan.se/en/calendar/totalforsvarsmassan-2027/.",
+    "business_fit": "high",
+    "business_fit_evidence": "The organisers report approximately 15,000 attendees and 400 exhibitors in 2026, with the Swedish Armed Forces as largest exhibitor plus Saab, government agencies, municipalities and procurement professionals; the event platform supports attendee search and meeting booking. A conversation could target Armed Forces innovation/operational units, Saab and civil-defence agencies on edge deployment, assurance and sovereign fleet learning. Source: https://totalforsvarsmassan.se/en/for-visitors/highlights-of-2026 ; https://totalforsvarsmassan.se/en/nyheter/plan-your-visit-with-the-event-platform.",
+    "access": "2027 visitor tickets are not yet released; 2026 access required a purchased ticket and a personalised event-platform link. Exhibitor expressions of interest are open, with an early-booking discount until 2026-12-31; no security clearance requirement is stated.",
+    "verdict": "Possible",
+    "next_step_to_verify": "Check whether the 2027 stage programme and exhibitor list are published with edge-AI, autonomy, C2 or ISR content and Armed Forces/Saab participation, and confirm ticket price/access.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-09-01"
+  }
+}

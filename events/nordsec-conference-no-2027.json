@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://nordsec-conference.no",
+    "name": "Forsvarskonferansen – Nordic Defence and Security Conference 2027",
+    "start": "2027-09-21",
+    "end": "2027-09-22",
+    "description": "Annual Norwegian defence and security conference bringing Nordic defence staffs, policymakers, academia and industry together around total defence, procurement, innovation and Nordic/Baltic/NATO cooperation. The 2027 edition is scheduled at Scandic Hell, Stjørdal, with an exhibition area and side events.",
+    "country": "Norway",
+    "city": "Stjørdal",
+    "domain_tags": "defence, security, total defence, defence industry, procurement, innovation, space, SMEs, Ukraine",
+    "type": "conference",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://nordsec-conference.no",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "Prior-edition (2026) baseline includes a research/innovation session with FFI, NTNU and NFC plus exhibitors such as Kongsberg Discovery, Ubiq Aerospace and Frontline Robotics, giving exposure to defence autonomy and innovation but not explicit edge-inference or ModelOps content (https://www.nordsec-conference.no/program; https://www.nordsec-conference.no/exhibitor-list).",
+    "business_fit": "high",
+    "business_fit_evidence": "The prior-edition (2026) programme shows direct access to Norwegian Home Guard commanders, FMA, FSI, FFI and Kongsberg Discovery, plus SME/Ukraine robotics firms; conference networking and the exhibition could support conversations on edge deployment, sovereign model governance and integrator partnerships (https://www.nordsec-conference.no/program).",
+    "access": "Open participant registration via the official Cognito form; exhibitor registration is separate. The 2027 participant fee is not shown on the scraped pages. The German-Norwegian Defence Dialogue and other side/follow-on events require separate registration.",
+    "verdict": "Possible",
+    "next_step_to_verify": "Check the 2027 programme/speaker release for edge-AI, autonomy/C2 and named prime/agency participation, plus the participant fee.",
+    "last_checked": "2026-12-10",
+    "recheck_after": "2027-08-10"
+  }
+}
