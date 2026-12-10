@@ -4,7 +4,7 @@
     "name": "EDA Annual Conference 2027",
     "start": "2027-01-28",
     "end": "2027-01-28",
-    "description": "Annual high-level conference of the European Defence Agency, held under the 2027 theme “Delivering European Defence Readiness 2030: Readiness – Cooperation – Innovation – Investment”. It convenes EU institutions, member-state ministers, NATO, Ukraine and defence-industry leaders.",
+    "description": "Annual high-level conference of the European Defence Agency, held under the 2027 theme “Delivering European Defence Readiness 2030: Readiness – Cooperation – Innovation – Investment”. It convenes EU institutions, member-state defence ministers, NATO, Ukraine and defence-industry leaders.",
     "country": "Belgium",
     "city": "Brussels",
     "domain_tags": "defence, EU policy, defence innovation, capability development, space, security",
@@ -12,16 +12,16 @@
     "has_expo": false
   },
   "attendance": {
-    "url": "https://www.eda.europa.eu/news-and-events/events/2027/01/28/default-calendar/eda-annual-conference",
+    "url": "https://eda.europa.eu/news-and-events/events/2027/01/28/default-calendar/eda-annual-conference",
     "participation_mode": "attend",
     "technical_fit": "low",
     "technical_fit_evidence": "The 2027 agenda is unpublished; the 2026 programme’s strongest technical-adjacent element was an EDA Hub for European Defence Innovation roundtable on future warfare plus a cross-border OPEX innovation campaign, focused on capability innovation rather than edge-AI demos (prior-edition evidence). Source: https://eda.europa.eu/docs/default-source/documents/fin-printed-eda-annual-conference-2026_agenda_v26january.pdf",
     "business_fit": "medium",
-    "business_fit_evidence": "The official page says ministers of defence, the EU Commissioner for Defence and Space, NATO/Ukraine officials and defence-industry leaders attend; registration runs through b2match, giving a route to request meetings where Scaleout could probe edge-AI pilots for uncrewed/space systems and EDF/EDIP-funded programmes. Sources: https://www.eda.europa.eu/news-and-events/events/2027/01/28/default-calendar/eda-annual-conference and https://www.b2match.com/e/eda-annual-conference-27",
-    "access": "Registration required via b2match; in-person places close 18 December 2026 at 18:00 Brussels time; livestream available; no fee published.",
+    "business_fit_evidence": "The official page says Kaja Kallas, André Denk, Ministers of Defence, EU Commissioner for Defence and Space Andrius Kubilius, EU institutions, NATO, Ukraine and European defence-industry leaders attend; registration runs through b2match, giving a route to request meetings where Scaleout could probe edge-AI pilots for uncrewed/space systems and EDF/EDIP-funded programmes. Sources: https://eda.europa.eu/news-and-events/events/2027/01/28/default-calendar/eda-annual-conference and https://www.b2match.com/e/eda-annual-conference-27",
+    "access": "Registration required via b2match; in-person places reportedly close 18 December 2026 at 18:00 Brussels time; livestream available; no fee published.",
     "verdict": "Possible",
     "next_step_to_verify": "Check the published 2027 agenda and b2match participant list for EDA innovation/capability sessions and edge-AI, uncrewed or space buyers before the 18 December 2026 in-person registration deadline.",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "recheck_after": "2026-12-15"
   }
 }

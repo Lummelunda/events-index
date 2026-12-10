@@ -4,10 +4,10 @@
     "name": "Dark Drones 2027",
     "start": "2027-01-28",
     "end": "2027-01-29",
-    "description": "Dark Drones is a two-day Ocean Autonomy Cluster event in Trondheim on 28–29 January 2027 examining the challenges of operating and detecting drones in demanding conditions across air, sea and underwater domains. It combines a conference, workshop and live demonstration day.",
+    "description": "Dark Drones is a two-day Ocean Autonomy Cluster event in Trondheim on 28–29 January 2027 examining the challenges of operating and detecting drones in demanding air, sea and underwater conditions. It combines a conference, workshop and live demonstration day.",
     "country": "Norway",
     "city": "Trondheim",
-    "domain_tags": "uncrewed systems, maritime robotics, underwater inspection, counter-UAS, ocean autonomy, offshore energy, edge AI",
+    "domain_tags": "defence, maritime, uncrewed systems, counter-UAS, underwater inspection, ocean autonomy, offshore energy, edge AI",
     "type": "conference",
     "has_expo": false
   },
@@ -15,13 +15,13 @@
     "url": "https://oceanautonomy.no/dark-drones",
     "participation_mode": "attend",
     "technical_fit": "high",
-    "technical_fit_evidence": "Session Four includes SUBSCAN: autonomous underwater inspection and anomaly detection in harbors using the Skarv CORAX AUV, Water Linked 3D sonar and SINTEF Ocean navigation, detecting changes between repeated surveys. The conference also covers operating and detecting drones across air, sea and underwater domains (https://oceanautonomy.no/dark-drones).",
+    "technical_fit_evidence": "Session Four presents SUBSCAN, an autonomous underwater inspection and anomaly-detection system using the Skarv CORAX AUV, Water Linked 3D sonar and SINTEF Ocean navigation to detect changes between repeated harbour surveys (https://oceanautonomy.no/dark-drones). The programme also covers operating and detecting drones across air, sea and underwater domains, including counter-UAS challenges.",
     "business_fit": "high",
-    "business_fit_evidence": "SUBSCAN is presented by Skarv Technologies (AUV OEM), Water Linked (sonar OEM) and SINTEF Ocean, giving direct access to an operational subsea-inspection stack; the curated Ocean Autonomy Cluster audience and Nyhavna demo day add end-users and integrators. Request an invitation via the registration form and use the demo-day contact to explore onboard inference, model assurance and federated learning across surveys (https://oceanautonomy.no/dark-drones).",
-    "access": "Registration required; event is open to Ocean Autonomy Cluster members/partners and special invitees, others may request an invitation and be selected. Demo Day requires separate registration and photo ID for pier access; no fee stated.",
+    "business_fit_evidence": "SUBSCAN is presented by Skarv Technologies (AUV OEM), Water Linked (sonar OEM) and SINTEF Ocean, giving direct access to an operational subsea-inspection stack; the curated Ocean Autonomy Cluster audience and Nyhavna demo day add end-users and integrators (https://oceanautonomy.no/dark-drones). Request an invitation via the registration form and use the demo-day contact to explore onboard inference, model assurance and federated learning across surveys.",
+    "access": "Registration required; event is open to Ocean Autonomy Cluster members/partners and special invitees, others may request an invitation and be selected. Demo Day requires separate registration and photo ID for pier access; no fee stated and no participant list is shared.",
     "verdict": "Worth attending",
-    "next_step_to_verify": "Confirm whether Scaleout can secure an invitation and a demo slot or 1:1 with Skarv/Water Linked/SINTEF Ocean; confirm any fee.",
-    "last_checked": "2026-12-09",
+    "next_step_to_verify": "Confirm whether an invitation and a demo-day slot or 1:1 with Skarv/Water Linked/SINTEF Ocean can be secured; confirm any fee.",
+    "last_checked": "2026-12-10",
     "recheck_after": "2027-01-05"
   }
 }

@@ -7,21 +7,21 @@
     "description": "Two-day London defence conference on maritime domain awareness, uncrewed systems, space-based ISR and critical subsea infrastructure protection, aimed at naval, government and industry leaders.",
     "country": "United Kingdom",
     "city": "London",
-    "domain_tags": "maritime ISR, naval defence, uncrewed systems, space-based ISR, subsea infrastructure, maritime domain awareness",
+    "domain_tags": "maritime ISR, naval defence, uncrewed systems, C-UAS, space-based ISR, subsea infrastructure, maritime domain awareness, edge AI",
     "type": "conference",
     "has_expo": true
   },
   "attendance": {
-    "url": "https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance",
+    "url": "https://smgconferences.com/defence/uk/conference/Maritime-Reconnaissance",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "Sessions include Commander Pieter Blank on the Royal Netherlands Navy’s embedded maritime UAV squad (Nederdrone) and Ferdinand Peters on integrating unmanned aerial systems into RNLN ships, addressing distributed maritime sensing/ISR where local inference and model assurance matter. The programme also covers space-based ISR and subsea infrastructure protection, though AI platform mechanics are not the main focus (https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance).",
+    "technical_fit_evidence": "The agenda features Commander Pieter Blank on the Royal Netherlands Navy’s embedded maritime UAV squad (Nederdrone) and Ferdinand Peters on integrating unmanned aerial systems into RNLN ships, plus UNOCT’s UxS/ISR/C-UAS specialist and a Royal Marines session on connecting sensors, decision-makers and effectors across the maritime kill chain—relevant to distributed maritime sensing where local inference and model assurance matter, though AI platform mechanics are not the main focus (https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance).",
     "business_fit": "high",
-    "business_fit_evidence": "Senior operators are listed from the Royal Navy, Royal Netherlands Navy, EUNAVFOR Atalanta, Finnish Border Guard, Royal Canadian Navy and UNOCT, giving direct access to maritime ISR buyers and programme leads via Q&A and networking. Conversations could explore edge AI across ships, UAVs and coast-guard sites, plus federated learning without moving raw data (https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance).",
+    "business_fit_evidence": "Senior operators are listed from the Royal Navy (including the Maritime Capability Coalition for Ukraine, Diving and Threat Exploitation Group, and Maritime Air Ops Centre), Royal Netherlands Navy, Finnish Border Guard, Royal Canadian Navy TRINITY, EUNAVFOR Atalanta and UNOCT, giving direct access to maritime ISR buyers and programme leads via Q&A and networking. Conversations could explore edge AI across ships, UAVs and coast-guard sites, plus federated learning without moving raw data (https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance).",
     "access": "Paid registration required; industry rate £2,498 early-bird by 18 Dec 2026 (£2,598 standard), military/government rate £998/£1,098 with a working military/government email, and free host-nation military/government VIP ticket by application. Registrations are subject to SAE Media Group approval, and the exact venue is released only after booking (https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance/booknow).",
     "verdict": "Worth attending",
     "next_step_to_verify": "Download the brochure/full agenda and sponsor-exhibitor list to confirm dedicated AI-enabled ISR or uncrewed-systems content and which RN/MoD or NATO programme leads attend; book before the 18 Dec 2026 early-bird deadline if confirmed.",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "recheck_after": "2026-12-17"
   }
 }

@@ -7,21 +7,21 @@
     "description": "27th annual International Armoured Vehicles conference and exhibition, run in partnership with the British Army, covering armoured vehicle capability, fleet modernisation, AI/autonomy and procurement. Held at Farnborough International Exhibition Centre, UK.",
     "country": "United Kingdom",
     "city": "Farnborough",
-    "domain_tags": "defence, armoured vehicles, land systems, AI, autonomy, fleet modernisation, procurement",
+    "domain_tags": "defence, armoured vehicles, land systems, AI, autonomy, fleet modernisation, procurement, exhibition",
     "type": "conference & exhibition",
     "has_expo": true
   },
   "attendance": {
-    "url": "https://www.defenceiq.com/events-internationalarmouredvehicles",
-    "participation_mode": "attend",
+    "url": "https://defenceiq.com/events-internationalarmouredvehicles",
+    "participation_mode": "sponsor/exhibit",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The 2027 programme explicitly adds expanded AI and autonomy sessions alongside fleet modernisation and sustainment, and the exhibition includes vehicle electronics/sensor firms such as Echodyne and Leonardo DRS (https://www.defenceiq.com/events-internationalarmouredvehicles; https://www.defenceiq.com/events-internationalarmouredvehicles/agenda-mc). This maps to onboard inference, model assurance and multi-vehicle fleet learning, though the event is vehicle-programme-led rather than an AI platform show.",
+    "technical_fit_evidence": "The 2027 programme explicitly adds expanded AI and autonomy sessions alongside fleet modernisation and sustainment, and exhibitors include radar/sensor and vehicle-electronics firms such as Echodyne, Leonardo DRS and MilDef (https://www.defenceiq.com/events-internationalarmouredvehicles; https://www.defenceiq.com/events-internationalarmouredvehicles/sponsors). This maps to onboard inference, model assurance and multi-vehicle fleet learning, though the event is vehicle-programme-led rather than an AI platform show.",
     "business_fit": "high",
-    "business_fit_evidence": "The event is run with the British Army and lists 1,600+ attendees from 60+ nations, with procurement officials and OEMs/integrators including GDLS, KNDS, Rheinmetall, Thales, BAE Systems, Babcock, NSPA and the US Army (https://www.defenceiq.com/events-internationalarmouredvehicles; https://www.defenceiq.com/events-internationalarmouredvehicles/sponsors). The exhibition hall and structured networking give a route to discuss distributed edge AI, model assurance and federated learning across vehicle fleets.",
-    "access": "Industry 3-day pass £2,299 + 20% VAT if paid by 18 Dec 2026, rising to £2,599 + VAT; military/government passes free subject to approval; SME rate on enquiry to enquire@defenceiq.com (https://www.defenceiq.com/events-internationalarmouredvehicles/srspricing).",
-    "verdict": "Worth attending",
-    "next_step_to_verify": "Download the full 2027 agenda and confirm whether the AI/autonomy track covers on-vehicle edge inference and model assurance, and obtain the sponsorship/SME rate; if the AI content is generic autonomy only, downgrade to Possible.",
-    "last_checked": "2026-12-09",
+    "business_fit_evidence": "The event is run with the British Army and lists 1,600+ attendees from 60+ nations, with procurement officials and OEMs/integrators including GDLS, KNDS, Rheinmetall, Thales, BAE Systems, Babcock, NSPA and the US Army (https://www.defenceiq.com/events-internationalarmouredvehicles; https://www.defenceiq.com/events-internationalarmouredvehicles/sponsors). The exhibition hall and structured networking groups give a route to discuss distributed edge AI, model assurance and federated learning across vehicle fleets.",
+    "access": "Industry 3-day pass £2,299 + 20% VAT if paid by 18 Dec 2026, rising to £2,599 + VAT; military/government delegate pass free subject to approval; SME rate on enquiry to enquire@defenceiq.com (https://www.defenceiq.com/events-internationalarmouredvehicles/srspricing).",
+    "verdict": "Worth considering for sponsorship",
+    "next_step_to_verify": "Request the 2027 sponsorship prospectus with pricing and confirm whether a package includes a speaking/demo slot or exhibition presence plus access to the AI/autonomy track; if cost is disproportionate to the medium technical fit, revert to attend-only.",
+    "last_checked": "2026-12-10",
     "recheck_after": "2026-12-16"
   }
 }
