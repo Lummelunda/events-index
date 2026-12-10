@@ -249,7 +249,7 @@ Registration required via b2match; in-person places close 18 December 2026 at 18
 
 </details>
 
-<sub>Last checked: 2026-12-09 · Recheck after: 2026-12-15 · [JSON](events/www-eda-europa-eu-news-and-events-events-2027-01-28-default-calendar-eda-annual-.json)</sub>
+<sub>Last checked: 2026-12-09 · Recheck after: 2026-12-15 · [JSON](events/www-eda-europa-eu-news-and-events-events-2027-01-28-default-calendar-eda-annual-2027.json)</sub>
 
 ---
 
