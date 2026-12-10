@@ -130,15 +130,12 @@ def main():
         f"[{link_text(label)}](#{heading_anchor(label)})" for label in months
     )
 
+    count_text = f"({len(items)} upcoming {'event' if len(items) == 1 else 'events'})"
     lines = [
         "# Event Index\n",
-        f"*{len(items)} upcoming {'event' if len(items) == 1 else 'events'}*\n",
+        f"{jump_links} {count_text}\n" if jump_links else f"{count_text}\n",
+        "---\n",
     ]
-
-    if jump_links:
-        lines.append(f"{jump_links}\n")
-
-    lines.append("---\n")
 
     for label, month_items in months.items():
         lines.append(f"## {label}\n")
