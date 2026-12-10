@@ -3,7 +3,11 @@ Read today's date and the event JSON below, and output an ultra-compact Markdown
 Output ONLY these sections in this exact order (no H1 title, no intro, no outro, no surrounding code fences):
 
 ## Act Now (Deadlines within 14 days)
-Include any event (including `Possible`) with a registration cutoff, early-bird deadline, CfP/matchmaking deadline, or `recheck_after` within 14 days of today (scan `access` and `next_step_to_verify` text too). Sort by earliest deadline first. If none qualify, write `_No urgent deadlines in the next 14 days._`
+Include any event (including `Possible`) that has either (a) a real deadline or (b) a re-check date within 14 days of today. Keep the two kinds clearly apart:
+- **Deadline** = a registration cutoff, early-bird deadline, CfP or matchmaking deadline whose date is explicitly stated in the `access` or `next_step_to_verify` text. Never treat `recheck_after` as a deadline.
+- **Re-check** = the event has no explicit deadline within 14 days, but its `recheck_after` falls within 14 days. This only means "look at the event page again", nothing is closing.
+If an event has both, list it once as a Deadline.
+Sort all Deadline rows first (earliest date first), then all Re-check rows (earliest date first). If none qualify, write `_No urgent deadlines in the next 14 days._`
 
 ## Upcoming Shortlist (Next ~3 months)
 Include remaining `Worth attending` and `Worth considering for sponsorship` events starting within roughly 90 days (~3 months) of today, sorted chronologically by `start`. Never repeat an event already listed in Act Now. Where an event in this window has a concrete early step worth taking now (such as requesting a sponsorship prospectus, checking agenda/speakers, securing membership/invite access, or booking early-bird/demo slots), state that action clearly in `Action`; if registration or agenda details are not yet open or due, state a low-friction next step (such as `Check agenda and registration opening`) rather than inventing a deadline. Events further than ~3 months out or with `null`/TBD start dates belong in `Skipped` rather than crowding the near-term shortlist unless an urgent deadline within 14 days puts them in `Act Now`.
@@ -16,7 +20,7 @@ Column rules:
 - **Event:** Concise clickable Markdown link `[Short Name](metadata.url)`.
 - **Date & City:** `DD–DD Mon · City` (e.g., `26–27 Jan · London`, `14 Jan · Vilnius`, or `TBD · City`). Add the year only if events span multiple years.
 - **Rec:** Map verdicts strictly to `**Sponsor**`, `**Attend**`, or `Possible`.
-- **Action:** Max 12 words. Start Act Now rows with `**By DD Mon:**`. Append the key fee or access gate in parentheses at the end (e.g., `(£2.3k)`, `(free, techUK)`, `(invite req)`). Use `TBD` if unknown.
+- **Action:** Max 12 words. Start Act Now rows with `**Deadline DD Mon:**` for real deadlines or `**Re-check DD Mon:**` for re-check dates (DD Mon is the deadline or the `recheck_after` date). Append the key fee or access gate in parentheses at the end (e.g., `(£2.3k)`, `(free, techUK)`, `(invite req)`). Use `TBD` if unknown.
 
 Finish with a horizontal rule (`---`) followed by these compact portfolio lines (1 line each; omit `Trip bundles`, `Shared blockers`, or `Clashes` if none apply):
 
