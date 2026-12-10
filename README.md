@@ -39,7 +39,7 @@ Registration via the event's Microsoft Forms link; B2B matchmaking interest dead
 
 </details>
 
-<sub>Last checked: 2026-12-09 · Recheck after: 2026-12-15 · [JSON](events/www-eurochambres-eu-event-from-frontline-to-growth-engine.json)</sub>
+<sub>Last checked: 2026-12-09 · Recheck after: 2026-12-15 · [JSON](events/www-eurochambres-eu-event-from-frontline-to-growth-engine-2027.json)</sub>
 
 ---
 
