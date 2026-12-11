@@ -12,8 +12,9 @@ import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
-TRACKING_JSON = Path("tracking.json")
-EVENTS_DIR = Path("events")
+HERE = Path(__file__).resolve().parent  # tracking/
+TRACKING_JSON = HERE / "tracking.json"
+EVENTS_DIR = HERE.parent / "event_screening" / "events"
 
 STATUS_LABELS = {
     "interested": "Interested",

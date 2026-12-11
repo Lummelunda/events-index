@@ -6,8 +6,8 @@ on:
     branches:
       - main
     paths:
-      - "sources.json"
-      - "build_sources.py"
+      - "event_sources/sources.json"
+      - "event_sources/build_sources.py"
 
 permissions:
   contents: write
@@ -23,7 +23,7 @@ jobs:
 
       # Fails the run (and shows the problems) if sources.json is invalid.
       - name: Validate sources.json and generate SOURCES.md
-        run: python build_sources.py
+        run: python event_sources/build_sources.py
 
       - name: Commit updated SOURCES.md
         run: |

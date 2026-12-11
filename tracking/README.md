@@ -1,0 +1,10 @@
+# Tracking
+
+Our own actions and notes per event: what we asked for, what we must remember, and a link to the research report. Kept apart from `../event_screening/events/*.json` because the evaluator rewrites those files on every re-evaluation.
+
+| File | Purpose |
+|---|---|
+| `tracking.json` | one entry per event id: status, dated log, to-dos, and optional `event_research` link |
+| `tracking.py` | validates the file (`python tracking/tracking.py`) and renders the tracking notes used by the README, `../TRACKED.md` and the "Open actions" section of `../TRIAGE.md` |
+
+Edit `tracking.json` on GitHub or ask Claude. The README and `TRACKED.md` rebuild automatically. The repo is public, so keep third parties' contact details, prices and internal discussions out of it.

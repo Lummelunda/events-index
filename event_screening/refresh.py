@@ -17,8 +17,10 @@ EVERGREEN_RECHECK_DAYS = 90
 FALLBACK_RECHECK_DAYS = 45  # upcoming events with no recheck_after are still looked at this often
 TRACKING_PARAMS = {"fbclid", "gclid", "mc_cid", "mc_eid", "ref"}
 
-ERRORS_FILE = Path(os.environ.get("REFRESH_ERRORS_FILE", "refresh_errors.txt"))
-EVENTS_DIR = Path("events")
+HERE = Path(__file__).resolve().parent  # event_screening/
+ROOT = HERE.parent  # repo root
+ERRORS_FILE = Path(os.environ.get("REFRESH_ERRORS_FILE", str(ROOT / "refresh_errors.txt")))
+EVENTS_DIR = HERE / "events"
 EVENTS_DIR.mkdir(exist_ok=True)
 
 
@@ -28,7 +30,7 @@ def get_clients() -> tuple[Firecrawl, OpenAI, str]:
         api_key=os.environ["VENICE_INFERENCE_KEY"],
         base_url="https://api.venice.ai/api/v1",
     )
-    criteria = Path("criteria.md").read_text(encoding="utf-8")
+    criteria = (HERE / "criteria.md").read_text(encoding="utf-8")
     return fc, ai, criteria
 
 
@@ -613,19 +615,19 @@ def migrate_filenames() -> None:
 def main() -> None:
     if len(sys.argv) < 2:
         raise SystemExit(
-            "Usage: python refresh.py <event_url> [--force] | --batch [urls.txt] [--limit N] [--force] | --migrate-filenames"
+            "Usage: python event_screening/refresh.py <event_url> [--force] | --batch [urls.txt] [--limit N] [--force] | --migrate-filenames"
         )
 
     if sys.argv[1] == "--migrate-filenames":
         migrate_filenames()
-        subprocess.run([sys.executable, "build_view.py"], check=True)
+        subprocess.run([sys.executable, str(HERE / "build_view.py")], check=True)
         return
 
     force = "--force" in sys.argv[1:]
-    default_urls = Path("urls.txt") if Path("urls.txt").exists() else None
+    default_urls = HERE / "urls.txt" if (HERE / "urls.txt").exists() else None
 
     if sys.argv[1] == "--batch":
-        urls_file = "urls.txt"
+        urls_file = str(HERE / "urls.txt")
         limit = 10
         args = sys.argv[2:]
         for i, arg in enumerate(args):
@@ -639,7 +641,7 @@ def main() -> None:
         url = sys.argv[1].strip()
         process_url(firecrawl, llm, criteria, url, force=force, urls_path=default_urls)
 
-    subprocess.run([sys.executable, "build_view.py"], check=True)
+    subprocess.run([sys.executable, str(HERE / "build_view.py")], check=True)
 
 
 if __name__ == "__main__":

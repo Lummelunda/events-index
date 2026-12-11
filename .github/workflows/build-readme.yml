@@ -4,10 +4,9 @@ on:
   workflow_dispatch: # Adds a manual "Run workflow" button
   push:
     paths:
-      - "events/*.json"
-      - "build_view.py"
-      - "tracking.json"
-      - "tracking.py"
+      - "event_screening/events/*.json"
+      - "event_screening/build_view.py"
+      - "tracking/**"
 
 permissions:
   contents: write
@@ -22,7 +21,7 @@ jobs:
           python-version: "3.13"
 
       - name: Generate README.md
-        run: python build_view.py
+        run: python event_screening/build_view.py
 
       - name: Commit updated README
         run: |

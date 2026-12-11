@@ -1,10 +1,14 @@
 import datetime
 import json
 import re
+import sys
 from pathlib import Path
 from urllib.parse import urlencode
 
-import tracking
+HERE = Path(__file__).resolve().parent  # event_screening/
+ROOT = HERE.parent  # repo root
+sys.path.insert(0, str(ROOT / "tracking"))
+import tracking  # noqa: E402
 
 VERDICT_COLOR = {
     "Worth attending": "1a7f37",
@@ -87,7 +91,7 @@ def is_past(record: dict, today: str) -> bool:
 
 def main():
     today = datetime.date.today().isoformat()
-    events_dir = Path("events")
+    events_dir = HERE / "events"
     items = []
     for p in sorted(events_dir.glob("*.json")):
         data = json.loads(p.read_text(encoding="utf-8"))
@@ -111,7 +115,7 @@ def main():
             for filename, data in items
         ],
     }
-    Path("events.json").write_text(
+    (ROOT / "events.json").write_text(
         json.dumps(combined, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
@@ -195,12 +199,12 @@ def main():
                 f"{linkify(a.get('access'))}\n",
                 f"> **Next step to verify:** {next_step}\n",
                 "</details>\n",
-                f"<sub>Last checked: {a.get('last_checked') or '-'} · Recheck after: {a.get('recheck_after') or '-'} · [JSON](events/{filename})</sub>\n",
+                f"<sub>Last checked: {a.get('last_checked') or '-'} · Recheck after: {a.get('recheck_after') or '-'} · [JSON](event_screening/events/{filename})</sub>\n",
                 "---\n",
             ])
 
-    Path("README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    Path("TRACKED.md").write_text(
+    (ROOT / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (ROOT / "TRACKED.md").write_text(
         tracking.tracked_page(
             tracking.load(),
             {filename.removesuffix(".json"): data for filename, data in items},

@@ -1,8 +1,8 @@
 """Validate sources.json, generate SOURCES.md, and optionally list a filtered selection.
 
-    python build_sources.py                      # validate + regenerate SOURCES.md
-    python build_sources.py --list --kind organizer --region se,nordic --topic space
-    python build_sources.py --list --kind aggregator --region eu,uk --json
+    python event_sources/build_sources.py        # validate + regenerate SOURCES.md
+    python event_sources/build_sources.py --list --kind organizer --region se,nordic --topic space
+    python event_sources/build_sources.py --list --kind aggregator --region eu,uk --json
 
 Within one filter, values are OR-ed (--region se,uk = Sweden or UK). Different filters are AND-ed.
 """
@@ -13,8 +13,9 @@ import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
-SOURCES_JSON = Path("sources.json")
-SOURCES_MD = Path("SOURCES.md")
+HERE = Path(__file__).resolve().parent  # event_sources/
+SOURCES_JSON = HERE / "sources.json"
+SOURCES_MD = HERE.parent / "SOURCES.md"  # generated view, kept at the repo root
 
 REQUIRED = [
     "id", "name", "kind", "operator", "url", "lookup", "status", "url_verified",
@@ -94,12 +95,12 @@ def build_markdown(doc: dict) -> str:
     lines = [
         "# Event Sources\n",
         f"*{len(sources)} sources. Master list for event discovery, not a list of events to evaluate "
-        "(those go in `urls.txt`).*\n",
-        "Generated from [`sources.json`](sources.json) by `build_sources.py`. Edit the JSON, not this file.\n",
+        "(those go in `event_screening/urls.txt`).*\n",
+        "Generated from [`sources.json`](event_sources/sources.json) by `event_sources/build_sources.py`. Edit the JSON, not this file.\n",
         "## How to select sources\n",
         "Filter by **kind**, **region** and **topic**. Values within one filter are OR-ed, different filters are AND-ed:\n",
         "```bash",
-        "python build_sources.py --list --kind organizer,association --region se,uk,nordic --topic unmanned,space",
+        "python event_sources/build_sources.py --list --kind organizer,association --region se,uk,nordic --topic unmanned,space",
         "```\n",
         "**Priority:** Sweden and UK first, then Nordics, then Baltics, rest of Europe, NATO and the US. "
         "`global` sources list events worldwide, so filter their results by region when checking.\n",

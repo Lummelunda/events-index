@@ -39,7 +39,7 @@ Free; a free techUK website account is required to book, and sign-in is needed t
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-22 · [JSON](events/www-techuk-org-events-digitalisation-and-automation-of-the-uk-border-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-22 · [JSON](event_screening/events/www-techuk-org-events-digitalisation-and-automation-of-the-uk-border-2027.json)</sub>
 
 ---
 
@@ -77,7 +77,7 @@ Registration via the event's Microsoft Forms link; B2B matchmaking interest dead
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-15 · [JSON](events/www-eurochambres-eu-event-from-frontline-to-growth-engine-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-15 · [JSON](event_screening/events/www-eurochambres-eu-event-from-frontline-to-growth-engine-2027.json)</sub>
 
 ---
 
@@ -112,7 +112,7 @@ Industry 3-day pass £2,299 + 20% VAT if paid by 18 Dec 2026, rising to £2,599 
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-16 · [JSON](events/www-defenceiq-com-events-internationalarmouredvehicles-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-16 · [JSON](event_screening/events/www-defenceiq-com-events-internationalarmouredvehicles-2027.json)</sub>
 
 ---
 
@@ -147,7 +147,7 @@ Paid registration required; industry rate £2,498 early-bird by 18 Dec 2026 (£2
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-17 · [JSON](events/www-smgconferences-com-defence-uk-conference-maritime-reconnaissance-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-17 · [JSON](event_screening/events/www-smgconferences-com-defence-uk-conference-maritime-reconnaissance-2027.json)</sub>
 
 ---
 
@@ -182,7 +182,7 @@ Public-sector places are complimentary by email to Rachel Wilson; limited indust
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-06 · [JSON](events/www-cityforum-co-uk-event-2027-digital-policing-summit-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-06 · [JSON](event_screening/events/www-cityforum-co-uk-event-2027-digital-policing-summit-2027.json)</sub>
 
 ---
 
@@ -217,7 +217,7 @@ techUK member-only booking; free; registration via techUK member booking. Exact 
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-07 · [JSON](events/www-techuk-org-events-ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-an-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-07 · [JSON](event_screening/events/www-techuk-org-events-ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-an-2027.json)</sub>
 
 ---
 
@@ -252,7 +252,7 @@ Registration required; event is open to Ocean Autonomy Cluster members/partners 
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-05 · [JSON](events/oceanautonomy-no-dark-drones-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-05 · [JSON](event_screening/events/oceanautonomy-no-dark-drones-2027.json)</sub>
 
 ---
 
@@ -287,7 +287,7 @@ Registration required via b2match; in-person places reportedly close 18 December
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-15 · [JSON](events/www-eda-europa-eu-news-and-events-events-2027-01-28-default-calendar-eda-annual-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-15 · [JSON](event_screening/events/www-eda-europa-eu-news-and-events-events-2027-01-28-default-calendar-eda-annual-2027.json)</sub>
 
 ---
 
@@ -322,7 +322,7 @@ Registration required via InvitePeople; SEK 1,700 excl. VAT for SOFF members, SE
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-08 · [JSON](events/soff-se-event-forsvarsentreprenorsdagen-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-08 · [JSON](event_screening/events/soff-se-event-forsvarsentreprenorsdagen-2027.json)</sub>
 
 ---
 
@@ -357,7 +357,7 @@ techUK member booking; public-sector attendees can request an access code. Agend
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-18 · [JSON](events/www-techuk-org-events-home-office-digital-quarterly-session-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-18 · [JSON](event_screening/events/www-techuk-org-events-home-office-digital-quarterly-session-2027.json)</sub>
 
 ---
 
@@ -397,7 +397,7 @@ Invitation only; register interest by Monday 14 December 2026. Selection is base
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-14 · [JSON](events/myhelsinki-fi-business-key-business-sectors-dual-use-helsinki-arctic-defenc-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-14 · [JSON](event_screening/events/myhelsinki-fi-business-key-business-sectors-dual-use-helsinki-arctic-defenc-2027.json)</sub>
 
 ---
 
@@ -436,7 +436,7 @@ Industry delegate pass £2,950 + VAT; free for active military, government and a
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-05 · [JSON](events/navyleaders-com-navy-tech-seabed-defence-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-05 · [JSON](event_screening/events/navyleaders-com-navy-tech-seabed-defence-2027.json)</sub>
 
 ---
 
@@ -471,7 +471,7 @@ Registration required. Ticket €200 early bird until 31 Oct 2026, regular €25
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-22 · [JSON](events/secd-day-messukeskus-com-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-22 · [JSON](event_screening/events/secd-day-messukeskus-com-2027.json)</sub>
 
 ---
 
@@ -511,7 +511,7 @@ Open registration via Trippus. Conference fees: SEK 695 (1 day), SEK 1,195 (2 da
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-15 · [JSON](events/defenceinwest-se-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-15 · [JSON](event_screening/events/defenceinwest-se-2027.json)</sub>
 
 ---
 
@@ -546,7 +546,7 @@ Free Expo Pass (registration opens November/December); Conference Pass £399+VAT
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-20 · [JSON](events/space-comm-com-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-20 · [JSON](event_screening/events/space-comm-com-2027.json)</sub>
 
 ---
 
@@ -583,7 +583,7 @@ Paid visitor pass required; Expo Pass €220/day early bird until 14 Dec 2026 (�
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-19 · [JSON](events/dsei-germany-com-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-19 · [JSON](event_screening/events/dsei-germany-com-2027.json)</sub>
 
 ---
 
@@ -618,7 +618,7 @@ Professionals-only industry event; registration portal not yet open ('will be op
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-20 · [JSON](events/nato-int-en-work-with-us-business-and-project-opportunities-events-2027-03-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-20 · [JSON](event_screening/events/nato-int-en-work-with-us-business-and-project-opportunities-events-2027-03-2027.json)</sub>
 
 ---
 
@@ -653,7 +653,7 @@ Free to register, but there is no general admittance: all visitors need Home Off
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-02-16 · [JSON](events/securityandpolicing-co-uk-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-02-16 · [JSON](event_screening/events/securityandpolicing-co-uk-2027.json)</sub>
 
 ---
 
@@ -688,7 +688,7 @@ Open ticket shop; visitor ticket required. Keynotes are open to everyone; confer
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-02-16 · [JSON](events/xponential-europe-com-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-02-16 · [JSON](event_screening/events/xponential-europe-com-2027.json)</sub>
 
 ---
 
@@ -723,7 +723,7 @@ Registration open; private-sector tickets £295 + VAT (two days) or £225 + VAT 
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-02-23 · [JSON](events/dprte-co-uk-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-02-23 · [JSON](event_screening/events/dprte-co-uk-2027.json)</sub>
 
 ---
 
@@ -760,7 +760,7 @@ Paid registration required; early-bird £3,197 by 8 Jan 2027, standard £3,597; 
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-02-09 · [JSON](events/smgconferences-com-defence-uk-conference-robotic-autonomous-systems-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-02-09 · [JSON](event_screening/events/smgconferences-com-defence-uk-conference-robotic-autonomous-systems-2027.json)</sub>
 
 ---
 
@@ -795,7 +795,7 @@ Free visitor registration via the online 'Register your interest' form; the two-
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-02-09 · [JSON](events/oceanbusiness-com-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-02-09 · [JSON](event_screening/events/oceanbusiness-com-2027.json)</sub>
 
 ---
 
@@ -830,7 +830,7 @@ Register interest via the official form; 2027 delegate fees and pass types are n
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-03-09 · [JSON](events/udt-europe-com-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-03-09 · [JSON](event_screening/events/udt-europe-com-2027.json)</sub>
 
 ---
 
@@ -865,7 +865,7 @@ Professional days 12–13 Apr require defence/security professional justificatio
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-15 · [JSON](events/bedex-brussels-en-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-15 · [JSON](event_screening/events/bedex-brussels-en-2027.json)</sub>
 
 ---
 
@@ -900,7 +900,7 @@ Paid registration; all registrations subject to SAE Media Group approval; milita
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-18 · [JSON](events/smgconferences-com-defence-uk-conference-counter-uas-europe-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-18 · [JSON](event_screening/events/smgconferences-com-defence-uk-conference-counter-uas-europe-2027.json)</sub>
 
 ---
 
@@ -935,7 +935,7 @@ Paid registration required; no onsite registration; Visa/MasterCard only; pre-ev
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-03-23 · [JSON](events/windeurope-org-annual2027-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-03-23 · [JSON](event_screening/events/windeurope-org-annual2027-2027.json)</sub>
 
 ---
 
@@ -970,7 +970,7 @@ Free visitor registration via online form for a voucher or onsite from 10:00; bu
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-03-02 · [JSON](events/adriaticseadefense-com-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-03-02 · [JSON](event_screening/events/adriaticseadefense-com-2027.json)</sub>
 
 ---
 
@@ -1007,7 +1007,7 @@ Trade-only, 18+, free entry but mandatory online visitor pre-registration and co
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-03-08 · [JSON](events/idef-com-tr-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-03-08 · [JSON](event_screening/events/idef-com-tr-2027.json)</sub>
 
 ---
 
@@ -1042,7 +1042,7 @@ Visitor pre-registration for 2027 is not yet open; an interest form is available
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-03-23 · [JSON](events/defea-gr-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-03-23 · [JSON](event_screening/events/defea-gr-2027.json)</sub>
 
 ---
 
@@ -1077,7 +1077,7 @@ Professional trade fair at IFEMA; exhibitor space is booked via [1](https://fein
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-03-23 · [JSON](events/feindef-com-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-03-23 · [JSON](event_screening/events/feindef-com-2027.json)</sub>
 
 ---
 
@@ -1112,7 +1112,7 @@ Trade-visitor registration required; 2027 ticket fees and opening hours are not 
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-04-07 · [JSON](events/bvv-cz-en-idet-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-04-07 · [JSON](event_screening/events/bvv-cz-en-idet-2027.json)</sub>
 
 ---
 
@@ -1149,7 +1149,7 @@ Registration/ticket required via [1](https://internationaldroneshow.com/tickets/
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-17 · [JSON](events/internationaldroneshow-com-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2026-12-17 · [JSON](event_screening/events/internationaldroneshow-com-2027.json)</sub>
 
 ---
 
@@ -1184,7 +1184,7 @@ Invite-only visitor registration with pre-approval and personal QR code; valid I
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-04-21 · [JSON](events/ssdexpo-com-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-04-21 · [JSON](event_screening/events/ssdexpo-com-2027.json)</sub>
 
 ---
 
@@ -1221,7 +1221,7 @@ The event is unclassified and requires no security clearance. New-exhibitor regi
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-06-29 · [JSON](events/daloindustrydays-com-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-06-29 · [JSON](event_screening/events/daloindustrydays-com-2027.json)</sub>
 
 ---
 
@@ -1258,7 +1258,7 @@ Registration required via the official Register Interest form; trade attendance 
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-07-13 · [JSON](events/dsei-co-uk-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-07-13 · [JSON](event_screening/events/dsei-co-uk-2027.json)</sub>
 
 ---
 
@@ -1293,7 +1293,7 @@ Paid registration required; industry £2,498 early bird by 11 Jun 2027 (standard
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-08-02 · [JSON](events/smgconferences-com-defence-uk-conference-uav-technology-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-08-02 · [JSON](event_screening/events/smgconferences-com-defence-uk-conference-uav-technology-2027.json)</sub>
 
 ---
 
@@ -1328,7 +1328,7 @@ Open participant registration via the official Cognito form; exhibitor registrat
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-08-10 · [JSON](events/nordsec-conference-no-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-08-10 · [JSON](event_screening/events/nordsec-conference-no-2027.json)</sub>
 
 ---
 
@@ -1363,7 +1363,7 @@ Paid registration required; early-bird £2198 by 25 Jun 2027, standard £2598; m
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-06-04 · [JSON](events/smgconferences-com-defence-uk-conference-counter-uas-homeland-security-eu-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-06-04 · [JSON](event_screening/events/smgconferences-com-defence-uk-conference-counter-uas-homeland-security-eu-2027.json)</sub>
 
 ---
 
@@ -1400,7 +1400,7 @@ Industry pass €2,199 early-bird by 25 Jun 2027 or €2,599 standard, plus 23% 
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-08-18 · [JSON](events/defenceiq-com-events-seas-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-08-18 · [JSON](event_screening/events/defenceiq-com-events-seas-2027.json)</sub>
 
 ---
 
@@ -1435,7 +1435,7 @@ The organisers report approximately 15,000 attendees and 400 exhibitors in 2026,
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-09-01 · [JSON](events/totalforsvarsmassan-se-en-2027.json)</sub>
+<sub>Last checked: 2026-12-10 · Recheck after: 2027-09-01 · [JSON](event_screening/events/totalforsvarsmassan-se-en-2027.json)</sub>
 
 ---
 

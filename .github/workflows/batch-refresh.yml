@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - "urls.txt"
+      - "event_screening/urls.txt"
   schedule:
     - cron: "17 6 * * 1" # Every Monday at 06:17 UTC
   workflow_dispatch:
@@ -49,9 +49,9 @@ jobs:
         run: |
           LIMIT="${{ inputs.limit || '10' }}"
           if [ "${{ inputs.force }}" = "true" ]; then
-            python refresh.py --batch urls.txt --limit "$LIMIT" --force
+            python event_screening/refresh.py --batch event_screening/urls.txt --limit "$LIMIT" --force
           else
-            python refresh.py --batch urls.txt --limit "$LIMIT"
+            python event_screening/refresh.py --batch event_screening/urls.txt --limit "$LIMIT"
           fi
 
       # Triage is a nice-to-have: if it fails, the refreshed events must still be committed.
@@ -61,7 +61,7 @@ jobs:
         continue-on-error: true
         env:
           VENICE_INFERENCE_KEY: ${{ secrets.VENICE_INFERENCE_KEY }}
-        run: python triage.py
+        run: python event_screening/triage.py
 
       - name: Commit updated events and views
         id: commit_step
@@ -69,7 +69,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add urls.txt events/ README.md events.json TRACKED.md TRIAGE.md
+          git add event_screening/urls.txt event_screening/events/ README.md events.json TRACKED.md TRIAGE.md
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else

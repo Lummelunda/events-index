@@ -1,16 +1,20 @@
 import json
 import os
 import re
+import sys
 from datetime import date
 from pathlib import Path
 
 from openai import OpenAI
 
-import tracking
+HERE = Path(__file__).resolve().parent  # event_screening/
+ROOT = HERE.parent  # repo root
+sys.path.insert(0, str(ROOT / "tracking"))
+import tracking  # noqa: E402
 
-EVENTS_JSON = Path("events.json")
-PROMPT_FILE = Path("triage_prompt.md")
-OUTPUT_FILE = Path("TRIAGE.md")
+EVENTS_JSON = ROOT / "events.json"
+PROMPT_FILE = HERE / "triage_prompt.md"
+OUTPUT_FILE = ROOT / "TRIAGE.md"
 
 VENICE_BASE_URL = "https://api.venice.ai/api/v1"
 DEFAULT_MODEL = "deepseek-v4-1-flash-uncensored"

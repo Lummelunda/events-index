@@ -51,7 +51,7 @@ Record each answer in `notes.md` as: question number, answer, status, source lin
 - E3. Anything that contradicts the event's own description.
 
 ## 3. Human actions list
-Everything marked **Ask organiser**, **Blocked** or needing a login or form becomes a line in an "Actions for a human" list at the end of `notes.md`: what to do (email, fill in a form, phone, ask a colleague), who or where, what answer we need, and which question it fills. Claude does not send anything and does not draft emails unless asked. Record that an action was taken in `tracking.json`, and write the answer into the notes when it arrives.
+Everything marked **Ask organiser**, **Blocked** or needing a login or form becomes a line in an "Actions for a human" list at the end of `notes.md`: what to do (email, fill in a form, phone, ask a colleague), who or where, what answer we need, and which question it fills. Claude does not send anything and does not draft emails unless asked. Record that an action was taken in `tracking/tracking.json`, and write the answer into the notes when it arrives.
 
 ## 4. Decide with the rubric
 These are starting rules, meant to be tweaked.
@@ -73,7 +73,7 @@ The notes come first. We write the report only when the notes are good enough, b
 Claude reports the result of this check to you. A person says "create the report"; until then no Google Doc is made.
 
 ## 6. Write the one-page report
-Use the fixed format in [REPORT_TEMPLATE.md](REPORT_TEMPLATE.md): one page, about 400 words, honest for and against, built as a Google Doc and linked from the event's entry in `tracking.json` as `event_research`. Heavy material (PDFs) goes in the Drive folder next to the Doc.
+Use the fixed format in [REPORT_TEMPLATE.md](REPORT_TEMPLATE.md): one page, about 400 words, honest for and against, built as a Google Doc and linked from the event's entry in `tracking/tracking.json` as `event_research`. Heavy material (PDFs) goes in the Drive folder next to the Doc.
 
 ## Rules
 - Honest user agent only. Do not get past bot protection or logins; mark such pages **Blocked**.
