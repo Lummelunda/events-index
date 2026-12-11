@@ -204,13 +204,6 @@ def main():
             ])
 
     (ROOT / "SCREENING.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    (ROOT / "TRACKING.md").write_text(
-        tracking.tracked_page(
-            tracking.load(),
-            {filename.removesuffix(".json"): data for filename, data in items},
-        ),
-        encoding="utf-8",
-    )
     print(f"Generated SCREENING.md and events.json with {len(items)} upcoming event(s).")
 
 

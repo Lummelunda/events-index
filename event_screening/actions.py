@@ -5,7 +5,6 @@ import sys
 from datetime import date
 from pathlib import Path
 
-from openai import OpenAI
 
 HERE = Path(__file__).resolve().parent  # event_screening/
 ROOT = HERE.parent  # repo root
@@ -27,6 +26,7 @@ def strip_outer_fence(text: str) -> str:
 
 
 SCREENING_MD = ROOT / "SCREENING.md"
+BODY_FILE = HERE / "actions_body.md"  # the saved briefing text (tables and summary)
 
 
 def github_slug(text: str) -> str:
@@ -56,24 +56,35 @@ def norm_url(url: str) -> str:
     return re.sub(r"^https?://(www\.)?", "", url.strip().lower()).rstrip("/")
 
 
-def link_to_screening(body: str, events: list[dict]) -> str:
-    """Point each event link in the tables at its entry in SCREENING.md instead of the event site."""
+def link_to_screening(body: str, events: list[dict], tracked: dict | None = None) -> str:
+    """Point each event link in the tables at its entry in SCREENING.md instead of the event site,
+    and add our tracking status to the Action cell of events we follow."""
     anchors = heading_anchors()
+    tracked_events = (tracked or {}).get("events", {})
     by_url = {}
     for e in events:
         m = e.get("metadata", {})
         slug = anchors.get(m.get("name") or "Untitled")
+        entry = tracked_events.get(e.get("id"))
         if m.get("url") and slug:
-            by_url[norm_url(m["url"])] = slug
-
-    def swap(match: re.Match) -> str:
-        slug = by_url.get(norm_url(match.group(2)))
-        return f"[{match.group(1)}](SCREENING.md#{slug})" if slug else match.group(0)
+            by_url[norm_url(m["url"])] = (slug, tracking.status_label(entry) if entry else None)
 
     out = []
     for line in body.splitlines():
         if line.lstrip().startswith("|"):
+            status = None
+
+            def swap(match: re.Match) -> str:
+                nonlocal status
+                hit = by_url.get(norm_url(match.group(2)))
+                if not hit:
+                    return match.group(0)
+                status = hit[1]
+                return f"[{match.group(1)}](SCREENING.md#{hit[0]})"
+
             line = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", swap, line)
+            if status and line.rstrip().endswith("|"):
+                line = line.rstrip()[:-1].rstrip() + f" · *Tracked: {status}* |"
         out.append(line)
     return "\n".join(out)
 
@@ -88,33 +99,43 @@ def bullet_summary_lines(body: str) -> str:
     return head + "\n---\n\n" + "\n".join(lines)
 
 
+def assemble(events: list[dict], body: str) -> None:
+    """Write ACTIONS.md from the saved briefing text plus the live tracking notes (no LLM needed)."""
+    today = date.today().isoformat()
+    tracked = tracking.load()
+    events_by_id = {e["id"]: e for e in events}
+    out = f"# Event Actions\n\n<sub>Updated: {today} · {len(events)} active events</sub>\n\n"
+    # Deterministic sections from tracking.json (not LLM-generated)
+    for section in (
+        tracking.open_actions_markdown(tracked, events_by_id),
+        tracking.tracked_section(tracked, events_by_id),
+    ):
+        if section:
+            out += section + "\n"
+    body = bullet_summary_lines(link_to_screening(body, events, tracked))
+    OUTPUT_FILE.write_text(out + body.strip() + "\n", encoding="utf-8")
+
+
 def main() -> None:
     if not EVENTS_JSON.exists():
         raise FileNotFoundError(f"Missing {EVENTS_JSON}. Run build_view.py first.")
-    if not PROMPT_FILE.exists():
-        raise FileNotFoundError(f"Missing {PROMPT_FILE}.")
-
     data = json.loads(EVENTS_JSON.read_text(encoding="utf-8"))
     events = data.get("events", [])
+
+    # --assemble: rebuild ACTIONS.md from the saved briefing, e.g. after tracking.json changed
+    if "--assemble" in sys.argv:
+        body = BODY_FILE.read_text(encoding="utf-8") if BODY_FILE.exists() else ""
+        assemble(events, body)
+        print(f"Reassembled {OUTPUT_FILE} from {BODY_FILE.name}")
+        return
+
+    if not PROMPT_FILE.exists():
+        raise FileNotFoundError(f"Missing {PROMPT_FILE}.")
     today = date.today().isoformat()
 
-    header = (
-        "# Event Actions\n\n"
-        f"<sub>Updated: {today} · {len(events)} active events</sub>\n\n"
-    )
-
-    # Deterministic section from tracking.json (not LLM-generated)
-    open_actions = tracking.open_actions_markdown(
-        tracking.load(), {e["id"]: e for e in events}
-    )
-    if open_actions:
-        header += open_actions + "\n"
-
     if not events:
-        OUTPUT_FILE.write_text(
-            header + "_No active upcoming events._\n",
-            encoding="utf-8",
-        )
+        BODY_FILE.write_text("_No active upcoming events._\n", encoding="utf-8")
+        assemble(events, "_No active upcoming events._")
         print(f"Wrote empty {OUTPUT_FILE}")
         return
 
@@ -125,6 +146,8 @@ def main() -> None:
     model = os.environ.get("VENICE_MODEL", DEFAULT_MODEL)
     system_prompt = PROMPT_FILE.read_text(encoding="utf-8").strip()
     compact_payload = json.dumps(data, ensure_ascii=False)
+
+    from openai import OpenAI  # imported here so --assemble works without the package
 
     client = OpenAI(api_key=api_key, base_url=VENICE_BASE_URL)
     response = client.chat.completions.create(
@@ -147,9 +170,8 @@ def main() -> None:
     )
 
     body = strip_outer_fence(response.choices[0].message.content or "")
-    body = link_to_screening(body, events)
-    body = bullet_summary_lines(body)
-    OUTPUT_FILE.write_text(header + body + "\n", encoding="utf-8")
+    BODY_FILE.write_text(body + "\n", encoding="utf-8")  # saved so tracking edits can reassemble
+    assemble(events, body)
     print(f"Generated {OUTPUT_FILE} ({len(events)} active events)")
 
 

@@ -69,7 +69,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add event_screening/urls.txt event_screening/events/ SCREENING.md event_screening/events.json TRACKING.md ACTIONS.md
+          git add event_screening/urls.txt event_screening/events/ SCREENING.md event_screening/events.json event_screening/actions_body.md ACTIONS.md
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else

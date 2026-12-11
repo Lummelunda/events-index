@@ -1,4 +1,4 @@
-name: Build screening page
+name: Build screening and actions pages
 
 on:
   workflow_dispatch: # Adds a manual "Run workflow" button
@@ -23,10 +23,14 @@ jobs:
       - name: Generate SCREENING.md
         run: python event_screening/build_view.py
 
+      # Rebuild ACTIONS.md from the saved briefing plus the latest tracking notes (no LLM call)
+      - name: Reassemble ACTIONS.md
+        run: python event_screening/actions.py --assemble
+
       - name: Commit updated screening page
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add SCREENING.md event_screening/events.json TRACKING.md
-          git diff --staged --quiet || git commit -m "Update event screening page"
+          git add SCREENING.md ACTIONS.md event_screening/events.json
+          git diff --staged --quiet || git commit -m "Update screening and actions pages"
           git push
