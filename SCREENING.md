@@ -10,7 +10,7 @@
 
 ### Digitalisation and automation of the UK border
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-01-12** · **United Kingdom**
 
@@ -45,7 +45,7 @@ Free; a free techUK website account is required to book, and sign-in is needed t
 
 ### From Frontline to Growth Engine
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-01-14** · **Lithuania**
 
@@ -84,7 +84,7 @@ Registration via the event's Microsoft Forms link; B2B matchmaking interest dead
 
 ### International Armoured Vehicles 2027
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-01-19** · **United Kingdom**
 
@@ -119,7 +119,7 @@ Industry 3-day pass £2,299 + 20% VAT if paid by 18 Dec 2026, rising to £2,599 
 
 ### Maritime Reconnaissance and Surveillance Technology
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-01-26** · **United Kingdom**
 
@@ -154,7 +154,7 @@ Paid registration required; industry rate £2,498 early-bird by 18 Dec 2026 (£2
 
 ### 2027 Digital Policing Summit
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-01-27** · **United Kingdom**
 
@@ -189,7 +189,7 @@ Public-sector places are complimentary by email to Rachel Wilson; limited indust
 
 ### AI and digitalisation for defence: AVM Ola Fashade, Cyber and Specialist Operations Command
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-01-28** · **United Kingdom**
 
@@ -224,7 +224,7 @@ techUK member-only booking; free; registration via techUK member booking. Exact 
 
 ### Dark Drones 2027
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-01-28** · **Norway**
 
@@ -259,7 +259,7 @@ Registration required; event is open to Ocean Autonomy Cluster members/partners 
 
 ### EDA Annual Conference 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-01-28** · **Belgium**
 
@@ -294,7 +294,7 @@ Registration required via b2match; in-person places reportedly close 18 December
 
 ### Försvarsentreprenörsdagen 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-01-28** · **Sweden**
 
@@ -329,7 +329,7 @@ Registration required via InvitePeople; SEK 1,700 excl. VAT for SOFF members, SE
 
 ### Home Office Digital quarterly session
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-01-29** · **United Kingdom**
 
@@ -366,7 +366,7 @@ techUK member booking; public-sector attendees can request an access code. Agend
 
 ### Arctic Defence Week
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-02-01** · **Finland**
 
@@ -406,7 +406,7 @@ Invitation only; register interest by Monday 14 December 2026. Selection is base
 
 ### Navy Tech & Seabed Defence 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-02-02** · **Sweden**
 
@@ -445,7 +445,7 @@ Registration required via the Navy Leaders event page; delegate fees and pass ty
 
 ### SecD-Day Conference & Exhibition 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-02-02** · **Finland**
 
@@ -485,7 +485,7 @@ Registration required. Ticket €200 early bird until 31 Oct 2026, regular €25
 
 ### Defence inWest 2027
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-02-03** · **Sweden**
 
@@ -525,7 +525,7 @@ Open registration via Trippus. Conference fees: SEK 695 (1 day), SEK 1,195 (2 da
 
 ### SDSC-UK 2027
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-02-09** · **United Kingdom**
 
@@ -560,7 +560,7 @@ Trade/industry only; advance registration required, no on-site admission. Day 2 
 
 ### Munich Security Conference 2027 (MSC 2027)
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-02-12** · **Germany**
 
@@ -595,7 +595,7 @@ Main conference attendance is invitation-based rather than open registration. Me
 
 ### Future Indirect Fires Conference 2027
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-02-16** · **United Kingdom**
 
@@ -630,7 +630,7 @@ Paid registration required: industry delegate £1,650 + VAT; mil/govt free but v
 
 ### International Military Helicopter 2027 (IMH 2027)
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-02-23** · **United Kingdom**
 
@@ -665,7 +665,7 @@ Paid industry conference pass £2,849 (early-bird £2,449 + 20% UK VAT if paid b
 
 ### CDAO Defence UK 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-02-24** · **United Kingdom**
 
@@ -700,7 +700,7 @@ Registration required via official Register link; one registration covers four s
 
 ### Space-Comm Expo Europe 2027
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-02-24** · **United Kingdom**
 
@@ -737,7 +737,7 @@ Free Expo Pass (registration opens November/December); Conference Pass £399+VAT
 
 ### Enforce Tac 2027
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-03-01** · **Germany**
 
@@ -772,7 +772,7 @@ Trade-only, restricted access; every visitor must upload their own legitimation 
 
 ### DSEI Germany 2027
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-03-09** · **Germany**
 
@@ -807,7 +807,7 @@ Paid visitor pass required; Expo Pass €220/day early bird until 14 Dec 2026 (�
 
 ### BALTDEFSEC 2027 (Baltic Defence and Security 2027)
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-03-10** · **Latvia**
 
@@ -842,7 +842,7 @@ Professionals-only industry event; registration portal not yet open ('will be op
 
 ### Security & Policing 2027
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-03-16** · **United Kingdom**
 
@@ -877,7 +877,7 @@ Free to register, but there is no general admittance: all visitors need Home Off
 
 ### XPONENTIAL Europe 2027
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-03-16** · **Germany**
 
@@ -912,7 +912,7 @@ Open ticket shop; visitor ticket required. Keynotes are open to everyone; confer
 
 ### DPRTE 2027 Expo
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-03-23** · **United Kingdom**
 
@@ -949,7 +949,7 @@ Registration open; private-sector tickets £295 + VAT (two days) or £225 + VAT 
 
 ### Military Robotics & Autonomous Systems 2027
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-04-06** · **United Kingdom**
 
@@ -984,7 +984,7 @@ Paid registration required; early-bird £3,197 by 8 Jan 2027, standard £3,597; 
 
 ### Ocean Business 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-04-06** · **United Kingdom**
 
@@ -1019,7 +1019,7 @@ Free visitor registration via the online 'Register your interest' form; the two-
 
 ### UDT Europe 2027
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-04-06** · **United Kingdom**
 
@@ -1054,7 +1054,7 @@ Register interest via the official form; 2027 delegate fees and pass types are n
 
 ### Nordic Space & Defence Summit 2027 (NSDS27)
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-04-07** · **Sweden**
 
@@ -1089,7 +1089,7 @@ Paid ticket required; early-bird registration open via Confetti signup with tier
 
 ### BEDEX – Brussels European Defence Exhibition & Conference 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-04-12** · **Belgium**
 
@@ -1124,7 +1124,7 @@ Professional days 12–13 Apr require defence/security professional justificatio
 
 ### Counter UAS Technology Europe 2027
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-04-13** · **United Kingdom**
 
@@ -1159,7 +1159,7 @@ Paid registration; all registrations subject to SAE Media Group approval; milita
 
 ### Defence Expo Sweden 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-04-13** · **Sweden**
 
@@ -1194,7 +1194,7 @@ Free for representatives of defence-related government authorities; advance regi
 
 ### WindEurope Annual Event 2027
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-04-20** · **Denmark**
 
@@ -1229,7 +1229,7 @@ Paid registration required; no onsite registration; Visa/MasterCard only; pre-ev
 
 ### Adriatic Sea Defense & Aerospace (ASDA) 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-04-27** · **Croatia**
 
@@ -1264,7 +1264,7 @@ Free visitor registration via online form for a voucher or onsite from 10:00; bu
 
 ### GAIA Conference 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-04-27** · **Sweden**
 
@@ -1299,7 +1299,7 @@ Paid ticket required: early-bird 1,200 SEK excl. VAT until 25 December 2026, the
 
 ### Defence AI Conference and Defence AI Awards & Networking Dinner 2027 (DAIC Connect 2027)
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-04-28** · **United Kingdom**
 
@@ -1336,7 +1336,7 @@ Registration required; early-bird tickets are available via the event page. Exhi
 
 ### IDEF 2027 – 18th International Defence Industry Fair
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-05-03** · **Türkiye**
 
@@ -1371,7 +1371,7 @@ Trade-only, 18+, free entry but mandatory online visitor pre-registration and co
 
 ### Military Space Situational Awareness
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-05-04** · **United Kingdom**
 
@@ -1406,7 +1406,7 @@ Paid registration required; early-bird rate ends 29 Jan 2027 (£3,197 industry /
 
 ### ITEC 2027
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-05-11** · **United Kingdom**
 
@@ -1441,7 +1441,7 @@ Visitor registration required via [1](https://www.itec.co.uk/register-interest);
 
 ### DEFEA – Defence Exhibition Athens 2027
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-05-18** · **Greece**
 
@@ -1476,7 +1476,7 @@ Visitor pre-registration for 2027 is not yet open; an interest form is available
 
 ### FEINDEF 27 (International Defence and Security Fair)
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-05-18** · **Spain**
 
@@ -1511,7 +1511,7 @@ Professional trade fair at IFEMA; exhibitor space is booked via [1](https://fein
 
 ### Future Artillery 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-05-18** · **Germany**
 
@@ -1546,7 +1546,7 @@ Industry pass €3,199 early-bird until 29 January 2027 (standard €3,599) plus
 
 ### Träffpunkt: Internationell samverkan 2027
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-05-20** · **Sweden**
 
@@ -1581,7 +1581,7 @@ Registration required; physical-only event in the Stockholm area, exact venue di
 
 ### IDET 2027 – International Defence and Security Technologies Fair
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-05-26** · **Czech Republic**
 
@@ -1618,7 +1618,7 @@ Trade-visitor registration required; 2027 ticket fees and opening hours are not 
 
 ### International Drone Show 2027
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-06-02** · **Denmark**
 
@@ -1653,7 +1653,7 @@ Registration/ticket required via [1](https://internationaldroneshow.com/tickets/
 
 ### Paris Air Show 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-06-14** · **France**
 
@@ -1688,7 +1688,7 @@ Trade days 14–17 June 2027 are restricted to visitors aged 16+ and require tra
 
 ### Supply Security & Defence Expo 2027
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-06-16** · **Latvia**
 
@@ -1725,7 +1725,7 @@ Invite-only visitor registration with pre-approval and personal QR code; valid I
 
 ### DALO Industry Days 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-08-24** · **Denmark**
 
@@ -1762,7 +1762,7 @@ The event is unclassified and requires no security clearance. New-exhibitor regi
 
 ### DSEI UK 2027
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-09-07** · **United Kingdom**
 
@@ -1797,7 +1797,7 @@ Registration required via the official Register Interest form; trade attendance 
 
 ### UAV Technology 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-09-20** · **United Kingdom**
 
@@ -1832,7 +1832,7 @@ Paid registration required; industry £2,498 early bird by 11 Jun 2027 (standard
 
 ### Forsvarskonferansen – Nordic Defence and Security Conference 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-09-21** · **Norway**
 
@@ -1867,7 +1867,7 @@ Open participant registration via the official Cognito form; exhibitor registrat
 
 ### Counter UAS Homeland Security Europe 2027
 
-![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-09-22** · **United Kingdom**
 
@@ -1904,7 +1904,7 @@ Paid registration required; early-bird £2198 by 25 Jun 2027, standard £2598; m
 
 ### SEAS 2027
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-10-13** · **Portugal**
 
@@ -1939,7 +1939,7 @@ Industry pass €2,199 early-bird by 25 Jun 2027 or €2,599 standard, plus 23% 
 
 ### Total Defence Expo 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-10-26** · **Sweden**
 
@@ -1976,7 +1976,7 @@ The organisers report approximately 15,000 attendees and 400 exhibitors in 2026,
 
 ### Space Tech Expo Europe 2027
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 **2027-11-30** · **Germany**
 
@@ -2013,7 +2013,7 @@ The exhibitor list spans satellite operators/developers, ground systems, softwar
 
 ### London Defence Conference
 
-![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **TBD** · **United Kingdom**
 

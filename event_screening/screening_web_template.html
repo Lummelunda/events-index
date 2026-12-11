@@ -60,7 +60,7 @@
 <script>
 (function () {
   var events = JSON.parse(document.getElementById("data").textContent);
-  var VERDICT_CLASS = {"Worth attending":"v-attend","Worth considering for sponsorship":"v-sponsor","Possible":"v-possible","Pass for now":"v-pass"};
+  var VERDICT_CLASS = {"Go":"v-attend","Go, maybe sponsor":"v-sponsor","Maybe: check first":"v-possible","Pass":"v-pass"};
   var COLS = [
     {key:"start", label:"Date", cls:"date"}, {key:"name", label:"Event"}, {key:"tags", label:"Tags", nosort:true},
     {key:"place", label:"Country"}, {key:"verdict", label:"Verdict"}, {key:"biz", label:"Biz"},
@@ -125,7 +125,7 @@
     return true;
   }
 
-  function pill(text, cls) { return el("span", "pill " + cls, text || "Unassessed"); }
+  function pill(text, cls) { return el("span", "pill " + cls, text || "Not enough info"); }
 
   function render() {
     saveState();

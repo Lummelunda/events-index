@@ -8,6 +8,7 @@ import time
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
+import verdicts
 from firecrawl import Firecrawl
 from openai import OpenAI
 
@@ -421,7 +422,7 @@ def upcoming_recheck_due(existing: dict) -> bool:
     end_or_start = (meta.get("end") or meta.get("start") or "")[:10]
     if end_or_start and end_or_start < today:
         return False  # past event: the evergreen annual check handles it
-    if att.get("verdict") == "Pass for now":
+    if verdicts.normalize(att.get("verdict")) == verdicts.PASS:
         return False
 
     recheck = att.get("recheck_after")
@@ -460,8 +461,8 @@ def is_due(existing: dict) -> tuple[bool, str]:
             return True, f"evergreen annual check ({EVERGREEN_RECHECK_DAYS}d since {last_checked})"
         return False, f"past event ({end_or_start}); next annual check {next_wake}"
 
-    if att.get("verdict") == "Pass for now":
-        return False, "verdict is Pass for now"
+    if verdicts.normalize(att.get("verdict")) == verdicts.PASS:
+        return False, f"verdict is {verdicts.PASS}"
 
     recheck = att.get("recheck_after")
     if not recheck:
@@ -559,6 +560,8 @@ def process_url(
 
     record = evaluate_event(llm, criteria, base_scrape_url, pages, existing, existing_records)
     matched_id = record.pop("matched_event_id", None)
+    if isinstance(record.get("attendance"), dict) and record["attendance"].get("verdict"):
+        record["attendance"]["verdict"] = verdicts.normalize(record["attendance"]["verdict"])
     new_meta = record.setdefault("metadata", {})
     new_start = new_meta.get("start")
 
