@@ -22,3 +22,5 @@ event_research/    deep and manual: a few events studied properly, ending in a o
 ```
 
 Each folder has its own README that explains its files and how to run them.
+
+<sub>Our private working log (what we did and why, ideas, context for new sessions) is kept outside the repo: [events-index: personal log](https://docs.google.com/document/d/1qTNLftmZYUQNdXVWCKZ6DU6CHEcvZ6xcyulv_C4QkEc/edit).</sub>
