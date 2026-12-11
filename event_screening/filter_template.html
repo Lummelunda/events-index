@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event Index: filter</title>
+<style>
+  :root { color-scheme: light dark; --bg:#fff; --fg:#1f2328; --muted:#59636e; --line:#d1d9e0; --soft:#f6f8fa; --link:#0969da; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0d1117; --fg:#e6edf3; --muted:#9198a1; --line:#3d444d; --soft:#151b23; --link:#4493f8; } }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px; background:var(--bg); color:var(--fg); font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
+  h1 { margin:0 0 4px; font-size:24px; }
+  a { color:var(--link); text-decoration:none; } a:hover { text-decoration:underline; }
+  .sub { color:var(--muted); margin:0 0 16px; }
+  .filters { display:flex; flex-wrap:wrap; gap:12px; align-items:flex-end; margin-bottom:12px; }
+  .filters label { display:flex; flex-direction:column; font-size:12px; color:var(--muted); gap:2px; }
+  select, input[type=search] { font:inherit; color:var(--fg); background:var(--bg); border:1px solid var(--line); border-radius:6px; padding:5px 8px; min-width:130px; }
+  input[type=search] { min-width:200px; }
+  button { font:inherit; color:var(--fg); background:var(--soft); border:1px solid var(--line); border-radius:6px; padding:5px 12px; cursor:pointer; }
+  #count { margin:8px 0; color:var(--muted); }
+  .wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; }
+  table { border-collapse:collapse; width:100%; min-width:900px; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:var(--soft); cursor:pointer; white-space:nowrap; user-select:none; font-weight:600; }
+  th[aria-sort=ascending]::after { content:" \25B2"; font-size:10px; } th[aria-sort=descending]::after { content:" \25BC"; font-size:10px; }
+  tr:last-child td { border-bottom:none; }
+  td.date { white-space:nowrap; }
+  .pill { display:inline-block; padding:1px 8px; border-radius:10px; font-size:12px; color:#fff; white-space:nowrap; }
+  .v-attend { background:#1a7f37; } .v-sponsor { background:#0969da; } .v-possible { background:#9a6700; } .v-pass { background:#cf222e; } .v-none { background:#59636e; }
+  .f-high { background:#1a7f37; } .f-medium { background:#9a6700; } .f-low { background:#cf222e; } .f-none { background:#59636e; }
+  .tag { font-size:12px; border:1px solid var(--line); border-radius:10px; padding:0 7px; color:var(--muted); white-space:nowrap; }
+  .small { color:var(--muted); font-size:12px; }
+  .empty { padding:24px; text-align:center; color:var(--muted); }
+</style>
+</head>
+<body>
+<h1>Event Index: filter</h1>
+<p class="sub">Updated __UPDATED__ · the same events as <a href="__SCREENING_URL__">SCREENING.md</a>, with filters. Click a column heading to sort.</p>
+<div class="filters">
+  <label>Search<input type="search" id="q" placeholder="name, city, tags"></label>
+  <label>Verdict<select id="verdict"></select></label>
+  <label>Business fit<select id="biz"></select></label>
+  <label>Technical fit<select id="tech"></select></label>
+  <label>Country<select id="country"></select></label>
+  <label>Month<select id="month"></select></label>
+  <label>Type<select id="type"></select></label>
+  <label>Tracking<select id="tracked"></select></label>
+  <button type="button" id="reset">Reset</button>
+</div>
+<div id="count"></div>
+<div class="wrap"><table>
+  <thead><tr id="head"></tr></thead>
+  <tbody id="rows"></tbody>
+</table><div class="empty" id="empty" hidden>No events match these filters.</div></div>
+
+<script type="application/json" id="data">__DATA__</script>
+<script>
+(function () {
+  var events = JSON.parse(document.getElementById("data").textContent);
+  var VERDICT_CLASS = {"Worth attending":"v-attend","Worth considering for sponsorship":"v-sponsor","Possible":"v-possible","Pass for now":"v-pass"};
+  var COLS = [
+    {key:"start", label:"Date"}, {key:"name", label:"Event"}, {key:"place", label:"Place"},
+    {key:"verdict", label:"Verdict"}, {key:"biz", label:"Biz"}, {key:"tech", label:"Tech"},
+    {key:"type", label:"Type"}, {key:"tracked", label:"Tracking"}
+  ];
+  var FILTERS = ["verdict","biz","tech","country","month","type","tracked"];
+  var ORDER = {high:0, medium:1, low:2};
+  var sortKey = "start", sortDir = 1;
+  var $ = function (id) { return document.getElementById(id); };
+
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function safeUrl(u) { return /^https?:\/\//i.test(u || "") ? u : null; }
+
+  function fill(id, label, values) {
+    var sel = $(id); sel.textContent = "";
+    var all = el("option", null, "All"); all.value = ""; sel.appendChild(all);
+    values.forEach(function (v) { var o = el("option", null, v); o.value = v; sel.appendChild(o); });
+  }
+  function uniq(key, sorter) {
+    var s = {}; events.forEach(function (e) { if (e[key]) s[e[key]] = 1; });
+    var out = Object.keys(s); return sorter ? out.sort(sorter) : out.sort();
+  }
+
+  fill("verdict", "Verdict", uniq("verdict"));
+  fill("biz", "Business fit", uniq("biz", function (a, b) { return (ORDER[a.toLowerCase()] ?? 9) - (ORDER[b.toLowerCase()] ?? 9); }));
+  fill("tech", "Technical fit", uniq("tech", function (a, b) { return (ORDER[a.toLowerCase()] ?? 9) - (ORDER[b.toLowerCase()] ?? 9); }));
+  fill("country", "Country", uniq("country"));
+  var months = []; events.forEach(function (e) { if (e.month && months.indexOf(e.month) < 0) months.push(e.month); });
+  fill("month", "Month", months);   // events arrive in date order, so months do too
+  fill("type", "Type", uniq("type"));
+  fill("tracked", "Tracking", ["Tracked", "Not tracked"]);
+
+  var head = $("head");
+  COLS.forEach(function (c) {
+    var th = el("th", null, c.label); th.dataset.key = c.key; th.tabIndex = 0;
+    function go() { if (sortKey === c.key) sortDir = -sortDir; else { sortKey = c.key; sortDir = 1; } render(); }
+    th.addEventListener("click", go);
+    th.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); go(); } });
+    head.appendChild(th);
+  });
+
+  function sortVal(e, key) {
+    if (key === "biz" || key === "tech") { var v = ORDER[(e[key] || "").toLowerCase()]; return v == null ? 9 : v; }
+    if (key === "start") return e.start || "9999-99-99";
+    return (e[key] || "").toString().toLowerCase();
+  }
+
+  function matches(e) {
+    var f = {}; FILTERS.forEach(function (k) { f[k] = $(k).value; });
+    if (f.verdict && e.verdict !== f.verdict) return false;
+    if (f.biz && e.biz !== f.biz) return false;
+    if (f.tech && e.tech !== f.tech) return false;
+    if (f.country && e.country !== f.country) return false;
+    if (f.month && e.month !== f.month) return false;
+    if (f.type && e.type !== f.type) return false;
+    if (f.tracked === "Tracked" && !e.tracked) return false;
+    if (f.tracked === "Not tracked" && e.tracked) return false;
+    var q = $("q").value.trim().toLowerCase();
+    if (q && e.search.indexOf(q) < 0) return false;
+    return true;
+  }
+
+  function pill(text, cls) { return el("span", "pill " + cls, text || "Unassessed"); }
+
+  function render() {
+    saveState();
+    var list = events.filter(matches).sort(function (a, b) {
+      var x = sortVal(a, sortKey), y = sortVal(b, sortKey);
+      var r = x < y ? -1 : x > y ? 1 : 0;
+      if (r === 0) r = sortVal(a, "start") < sortVal(b, "start") ? -1 : 1;
+      return r * sortDir;
+    });
+    Array.prototype.forEach.call(head.children, function (th) {
+      if (th.dataset.key === sortKey) th.setAttribute("aria-sort", sortDir > 0 ? "ascending" : "descending"); else th.removeAttribute("aria-sort");
+    });
+    $("count").textContent = "Showing " + list.length + " of " + events.length + " events";
+    $("empty").hidden = list.length > 0;
+    var body = $("rows"); body.textContent = "";
+    list.forEach(function (e) {
+      var tr = el("tr");
+      tr.appendChild(el("td", "date", e.dates));
+      var tdName = el("td");
+      var site = safeUrl(e.url);
+      if (site) { var a = el("a", null, e.name); a.href = site; a.target = "_blank"; a.rel = "noopener"; tdName.appendChild(a); } else tdName.appendChild(el("span", null, e.name));
+      var more = el("div", "small");
+      var det = el("a", null, "Details"); det.href = e.details; det.target = "_blank"; det.rel = "noopener";
+      more.appendChild(det);
+      if (e.mode) more.appendChild(document.createTextNode(" · " + e.mode));
+      tdName.appendChild(more);
+      tr.appendChild(tdName);
+      tr.appendChild(el("td", null, e.place));
+      var tdV = el("td"); tdV.appendChild(pill(e.verdict, VERDICT_CLASS[e.verdict] || "v-none")); tr.appendChild(tdV);
+      var tdB = el("td"); tdB.appendChild(pill(e.biz, "f-" + ((e.biz || "none").toLowerCase()))); tr.appendChild(tdB);
+      var tdT = el("td"); tdT.appendChild(pill(e.tech, "f-" + ((e.tech || "none").toLowerCase()))); tr.appendChild(tdT);
+      tr.appendChild(el("td", null, e.type));
+      var tdK = el("td"); if (e.tracked) tdK.appendChild(el("span", "tag", e.tracked)); tr.appendChild(tdK);
+      body.appendChild(tr);
+    });
+  }
+
+  function saveState() {
+    var p = new URLSearchParams();
+    FILTERS.forEach(function (k) { if ($(k).value) p.set(k, $(k).value); });
+    if ($("q").value.trim()) p.set("q", $("q").value.trim());
+    if (sortKey !== "start" || sortDir !== 1) { p.set("sort", sortKey); p.set("dir", sortDir > 0 ? "asc" : "desc"); }
+    var s = p.toString();
+    history.replaceState(null, "", s ? "#" + s : location.pathname + location.search);
+  }
+  function loadState() {
+    var p = new URLSearchParams(location.hash.slice(1));
+    FILTERS.forEach(function (k) { var v = p.get(k); if (v) { $(k).value = v; if ($(k).value !== v) $(k).value = ""; } });
+    if (p.get("q")) $("q").value = p.get("q");
+    if (p.get("sort") && COLS.some(function (c) { return c.key === p.get("sort"); })) { sortKey = p.get("sort"); sortDir = p.get("dir") === "desc" ? -1 : 1; }
+  }
+
+  FILTERS.forEach(function (k) { $(k).addEventListener("change", render); });
+  $("q").addEventListener("input", render);
+  $("reset").addEventListener("click", function () {
+    FILTERS.forEach(function (k) { $(k).value = ""; }); $("q").value = ""; sortKey = "start"; sortDir = 1; render();
+  });
+  loadState();
+  render();
+})();
+</script>
+</body>
+</html>

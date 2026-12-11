@@ -10,7 +10,8 @@ The automated first pass: take every vetted event URL, read it, and give each ev
 | `criteria.md` | what we care about; the system prompt for the evaluation |
 | `refresh.py` | reads each URL (Firecrawl) and evaluates it (LLM); writes `events/<id>.json` |
 | `events/` | one JSON per event: metadata plus the attendance assessment and verdict |
-| `build_view.py` | builds `events.json` (all screened events in one file) and `../SCREENING.md` from `events/` and `tracking.json` |
+| `filter_template.html` | the layout of the filter page (edit this to change how it looks) |
+| `build_view.py` | builds `events.json` (all screened events in one file), `../SCREENING.md` and the filter page `../FILTER.html` from `events/` and `tracking.json` |
 | `actions.py`, `actions_prompt.md` | writes `../ACTIONS.md`: the Tracked events table from `tracking.json`, the Deadlines table (the LLM finds deadlines and next steps; the code filters to the next 90 days and sorts them) and the Changed table |
 | `events_snapshot.json`, `actions_changes.json` | the screened events as of the last full run, and what changed since the run before; they feed the "Changed since last run" table |
 | `actions_items.json` | the LLM's saved findings per event (deadline, next step), so `actions.py --assemble` can rebuild ACTIONS.md, with the 90-day window moved to today, without calling the LLM |

@@ -47,11 +47,11 @@ Free; a free techUK website account is required to book, and sign-in is needed t
 
 ![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
+**2027-01-14** · **Lithuania**
+
 > **Your tracking: Declined**
 > - [Research notes](event_research/www-eurochambres-eu-event-from-frontline-to-growth-engine-2027/notes.md)
 > - 2026-12-11: Decided not to go: no list of B2B companies, no clear contact and thin evidence of business value.
-
-**2027-01-14** · **Lithuania**
 
 High-level policy and business conference on strategic dual-use investment, economic resilience and security, with dedicated B2B matchmaking for dual-use sectors. It is held in Vilnius during the start of Lithuania's 2027 EU Council Presidency.
 
@@ -368,12 +368,12 @@ techUK member booking; public-sector attendees can request an access code. Agend
 
 ![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
+**2027-02-01** · **Finland**
+
 > **Your tracking: Interested**
 > - [Research notes](event_research/arctic-defence-week-secd-day-2027/notes.md)
 > - 2026-12-11: Research done together with SecD-Day. Lean: apply by 14 Dec, travel only if selected (ticket and hotel covered). ([link](https://github.com/Lummelunda/events-index/blob/main/event_research/arctic-defence-week-secd-day-2027/notes.md))
 > - ☐ Who can go? It is invite only, so register interest if someone can ([link](https://www.myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week/))
-
-**2027-02-01** · **Finland**
 
 Invitation-only curated programme of company visits and matchmaking in Helsinki for international defence and dual-use technology companies, built around the SecD-Day Conference & Exhibition. It targets local R&D partners and ecosystem players in space, sensing, connectivity, cybersecurity, quantum, autonomy and advanced materials.
 
@@ -408,11 +408,11 @@ Invitation only; register interest by Monday 14 December 2026. Selection is base
 
 ![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
+**2027-02-02** · **Sweden**
+
 > **Your tracking: Info requested**
 > - 2026-12-10: Requested exhibitor information (brochure) for exhibiting. ([link](https://navyleaders.com/exhibit-at-navy-tech-seabed-defence/))
 > - ☐ Apply for a speaking slot. Who can go? (due 2026-12-14) ([link](https://navyleaders.com/speak-at-navy-tech-seabed-defence/))
-
-**2027-02-02** · **Sweden**
 
 Three-day naval technology conference and exhibition in Gothenburg with a dedicated Seabed Defence programme covering uncrewed systems, AI, maritime domain awareness and protection of critical undersea infrastructure. Audience includes senior military leaders, government, industry, engineers and academics.
 
@@ -447,12 +447,12 @@ Industry delegate pass £2,950 + VAT; free for active military, government and a
 
 ![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
+**2027-02-02** · **Finland**
+
 > **Your tracking: Interested**
 > - [Research notes](event_research/arctic-defence-week-secd-day-2027/notes.md)
 > - 2026-12-11: Research done together with Arctic Defence Week. Programme not published yet; recheck for the Technology Stage. ([link](https://github.com/Lummelunda/events-index/blob/main/event_research/arctic-defence-week-secd-day-2027/notes.md))
 > - 2026-12-11: Declined a shared stand with SOFF.
-
-**2027-02-02** · **Finland**
 
 SecD-Day is a Finnish defence, security, space and aviation conference and exhibition organised on behalf of Finnish Defence and Aerospace Industries (PIA). The 2027 edition, themed “Northern Flank”, combines a high-level conference with a sold-out exhibition of over 300 companies and public authorities.
 
@@ -487,12 +487,12 @@ Registration required. Ticket €200 early bird until 31 Oct 2026, regular €25
 
 ![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
+**2027-02-03** · **Sweden**
+
 > **Your tracking: Interested**
 > - [Research report](https://docs.google.com/document/d/1xjReDLzicEEBJE9gYZUvvjGqRRAUevkrfTR4XSYbAhw/edit)
 > - 2026-12-11: First research done (draft one-page report). Matchmaking interest due 22 Dec.
 > - ☐ Who can go? The event has matchmaking ([link](https://defenceinwest.se/defence-inwest/matchmaking/))
-
-**2027-02-03** · **Sweden**
 
 Defence inWest 2027 is a Swedish defence conference and exhibition in Trollhättan connecting defence, industry, academia and the public sector around production capability, advanced manufacturing, autonomous systems and operational innovation. It includes plenary sessions, Challenge Rooms, a hackathon and structured matchmaking.
 
