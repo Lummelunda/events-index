@@ -281,6 +281,16 @@
    "technical_fit": "high",
    "business_fit": "high"
   },
+  "thingstockholm-confetti-events-nordic-space-defence-summit-2027": {
+   "name": "Nordic Space & Defence Summit 2027 (NSDS27)",
+   "start": "2027-04-07",
+   "end": "2027-04-08",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "verdict": "Worth attending",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
   "bedex-brussels-en-2027": {
    "name": "BEDEX – Brussels European Defence Exhibition & Conference 2027",
    "start": "2027-04-12",

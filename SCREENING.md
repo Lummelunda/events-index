@@ -1,6 +1,6 @@
 # Event Screening
 
-*48 upcoming events*
+*49 upcoming events*
 
 [January](#january-2027) · [February](#february-2027) · [March](#march-2027) · [April](#april-2027) · [May](#may-2027) · [June](#june-2027) · [August](#august-2027) · [September](#september-2027) · [October](#october-2027) · [Date TBD](#date-tbd)
 
@@ -1014,6 +1014,41 @@ Register interest via the official form; 2027 delegate fees and pass types are n
 </details>
 
 <sub>Last checked: 2026-12-10 · Recheck after: 2027-03-09 · [JSON](event_screening/events/udt-europe-com-2027.json)</sub>
+
+---
+
+### Nordic Space & Defence Summit 2027 (NSDS27)
+
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-04-07** · **Sweden**
+
+Curated, startup-style Nordic-Baltic summit on space and defence technology, organised by THINGS with Kista Science City, covering Earth Observation, secure space communication, defence technologies and civil/military resilience. Audience is startups, primes, investors, public agencies and media, with pitches, panels, matchmaking and side events.
+
+[Event website](https://thingstockholm.confetti.events/nordic-space-defence-summit-2027)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-04-07 to 2027-04-08 · Stockholm, Sweden · Type: summit · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The programme is built around three regional collaboration domains — Earth Observation, Secure Space Communication and Defence Technologies — with confirmed 2027 speaker Tobias Menne (VP Global Sales, constellr) and prior-edition speakers from Unibap Space Solutions (space onboard compute) and Six Robotics (autonomous systems), mapping to onboard inference and EO analytics needs ([1](https://thingstockholm.confetti.events/nordic-space-defence-summit-2027)). Format is short pitches, keynotes and fireside panels rather than deep technical tracks, so DDIL/ModelOps specifics would need to be raised in conversations.
+
+#### Business fit — High
+
+Confirmed 2027 speaker Manuel Kliese, VP Head of Business Development, International Division Digital Systems at Rheinmetall, alongside Nordic Air Defence's Tobias Billström and investors PSV Hafnium and Expansion Ventures; the organiser runs curated rendez-vous/matchmaking and explicitly invites partnership, exhibiting and workshop contacts via magnus@thingstockholm.com ([1](https://thingstockholm.confetti.events/nordic-space-defence-summit-2027)). Prior edition drew 277 guests from 23 countries and ~100 companies, with 350 targeted for 2027 ([2](https://www.clavister.com/event/nordic-space-defence-summit-2027/)).
+
+#### Access
+
+Paid ticket required; early-bird registration open via Confetti signup with tiered tickets (fees not published on the page) and capacity intentionally limited — 2026 sold out. On-site only at Kista Science Tower, Stockholm; no livestream mentioned. Side events (Kista Space & Defence tour, 6 April dinner) are separate/optional.
+
+> **Next step to verify:** Confirm ticket price/tier eligibility and whether Rheinmetall, Nordic Air Defence and Swedish Armed Forces representatives are actually attending the 2027 edition (several named speakers are 2025/2026 alumni), plus sponsorship/demo package cost and deliverables from the organiser.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-03-10 · [JSON](event_screening/events/thingstockholm-confetti-events-nordic-space-defence-summit-2027.json)</sub>
 
 ---
 
