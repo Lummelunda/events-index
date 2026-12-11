@@ -2,8 +2,7 @@
 
     python event_screening/tracking.py        # validate tracking.json and print a summary
 
-Used by build_view.py (notes under each event in SCREENING.md) and actions.py (the tracked-events part of ACTIONS.md)
-(an "Open actions" section in ACTIONS.md, which is also emailed).
+Used by build_view.py (notes under each event in SCREENING.md) and actions.py (the 'Tracked events' table in ACTIONS.md)
 """
 import datetime
 import json
@@ -25,6 +24,7 @@ STATUS_LABELS = {
     "declined": "Declined",
 }
 WAITING_STATUSES = {"info_requested", "in_discussion"}
+CHASE_AFTER_DAYS = 7  # a waiting item with no reply this many days after it was asked is flagged
 
 
 def load(path: Path = TRACKING_JSON) -> dict:
@@ -79,6 +79,15 @@ def validate(data: dict, event_ids: set[str] | None = None) -> tuple[list[str], 
                 errors.append(f"{eid}: todo[{i}] due must be null or YYYY-MM-DD")
             if item.get("link") and not _is_url(item["link"]):
                 errors.append(f"{eid}: todo[{i}] link is not a valid URL")
+        for i, item in enumerate(entry.get("waiting", [])):
+            if not str(item.get("what", "")).strip():
+                errors.append(f"{eid}: waiting[{i}] needs 'what' (what you are waiting for)")
+            if not _is_date(item.get("asked")):
+                errors.append(f"{eid}: waiting[{i}] needs asked as YYYY-MM-DD")
+            if not isinstance(item.get("done"), bool):
+                errors.append(f"{eid}: waiting[{i}] needs done: true or false (true once the answer is logged)")
+            if item.get("link") and not _is_url(item["link"]):
+                errors.append(f"{eid}: waiting[{i}] link is not a valid URL")
     return errors, warnings
 
 
@@ -104,63 +113,76 @@ def readme_block(entry: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
-def open_actions_markdown(data: dict, events_by_id: dict[str, dict]) -> str:
-    """The 'Open actions' section for ACTIONS.md: events waiting on a reply plus unfinished todos.
-    Returns an empty string when there is nothing open."""
-    rows: list[tuple[str, str]] = []  # (sort key, markdown line)
+def _cell(text: str) -> str:
+    return " ".join(str(text).split()).replace("|", "/")
+
+
+def tracked_events_markdown(data: dict, events_by_id: dict[str, dict], anchors: dict[str, str] | None = None,
+                        today: datetime.date | None = None) -> str:
+    """The 'Tracked events' table for ACTIONS.md: one row per tracked event with status, next step
+    (open to-dos and things we are waiting for) and the latest note. Rows are ordered by event date.
+    Overdue to-dos, and waiting items with no reply after a week, carry a visible tag."""
+    anchors = anchors or {}
+    today = today or datetime.date.today()
+    rows: list[tuple[str, str]] = []  # (event start, markdown row)
     for eid, entry in data.get("events", {}).items():
         ev = events_by_id.get(eid)
         if ev is None:
             continue
         meta = ev.get("metadata", {})
-        place = ", ".join(x for x in [meta.get("city")] if x)
-        when = meta.get("start") and _short_date(meta["start"]) or "TBD"
-        label = f"**{meta.get('name') or eid}** ({when}{' · ' + place if place else ''})"
+        name = _cell(meta.get("name") or eid)
+        slug = anchors.get(meta.get("name") or "Untitled")
+        name_md = f"[{name}](SCREENING.md#{slug})" if slug else name
+        start = meta.get("start")
+        when = f"{_short_date(start)} · {meta['city']}" if start and meta.get("city") else (
+            _short_date(start) if start else "TBD")
 
-        if entry.get("status") in WAITING_STATUSES:
-            last = max(entry.get("log", []), key=lambda x: x["date"], default=None)
-            detail = f"{last['note']} ({_short_date(last['date'])})" if last else STATUS_LABELS[entry["status"]]
-            rows.append(("9999-99-99", f"- {label}: waiting. {STATUS_LABELS[entry['status']]}: {detail}"))
+        steps = []
         for item in entry.get("todo", []):
             if item.get("done"):
                 continue
             link = f" ([link]({item['link']}))" if item.get("link") else ""
-            due = f" (due {_short_date(item['due'])})" if item.get("due") else ""
-            rows.append((item.get("due") or "9999-99-99", f"- {label}: {item['task']}{due}{link}"))
+            due = item.get("due")
+            tag, due_txt = "", ""
+            if due:
+                due_txt = f" (due {_short_date(due)})"
+                d = datetime.date.fromisoformat(due)
+                if d < today:
+                    tag = "**⚠️ Overdue** "
+                elif d == today:
+                    tag = "**⏰ Due today** "
+            steps.append(f"{tag}{_cell(item['task'])}{due_txt}{link}")
+        for item in entry.get("waiting", []):
+            if item.get("done"):
+                continue
+            asked = datetime.date.fromisoformat(item["asked"])
+            who = f" from {_cell(item['from'])}" if item.get("from") else ""
+            link = f" ([link]({item['link']}))" if item.get("link") else ""
+            overdue = today >= asked + datetime.timedelta(days=CHASE_AFTER_DAYS)
+            tag = "**⚠️** " if overdue else ""
+            tail = f" (asked {_short_date(item['asked'])}, no reply after a week)" if overdue else f" (asked {_short_date(item['asked'])})"
+            steps.append(f"{tag}Waiting for {_cell(item['what'])}{who}{tail}{link}")
+        if not steps and entry.get("status") in WAITING_STATUSES:
+            steps.append("Waiting for a reply")
+        next_step = "<br>".join(steps) if steps else "–"
+
+        last = max(entry.get("log", []), key=lambda x: x["date"], default=None)
+        note = f"{_short_date(last['date'])}: {_cell(last['note'])}" if last else ""
+        if entry.get("event_research"):
+            note = (note + " · " if note else "") + f"[Report]({entry['event_research']})"
+        note = note or "–"
+
+        rows.append((start or "9999-99-99",
+                     f"| {name_md} | {when} | {STATUS_LABELS.get(entry.get('status'), entry.get('status'))} "
+                     f"| {next_step} | {note} |"))
     if not rows:
         return ""
     rows.sort(key=lambda r: r[0])
-    return "## Open actions\n" + "\n".join(r[1] for r in rows) + "\n"
-
-
-def tracked_section(data: dict, events_by_id: dict[str, dict]) -> str:
-    """The 'Tracked events' section for ACTIONS.md: every tracked event, soonest first, with its
-    status, log and finished to-dos. Open to-dos are listed in 'Open actions', so not repeated here."""
-    rows = []
-    for eid, entry in data.get("events", {}).items():
-        ev = events_by_id.get(eid)
-        if ev is not None:
-            rows.append((ev["metadata"].get("start") or "9999-99-99", eid, entry, ev))
-    if not rows:
-        return ""
-    rows.sort(key=lambda r: (r[0], r[1]))
-    out = ["## Tracked events\n"]
-    for _, eid, entry, ev in rows:
-        m = ev["metadata"]
-        loc = ", ".join(x for x in [m.get("city"), m.get("country")] if x) or "TBD"
-        out.append(f"### {m.get('name') or eid}\n")
-        out.append(f"**{STATUS_LABELS.get(entry.get('status'), entry.get('status'))}** · "
-                   f"{m.get('start') or 'TBD'} · {loc} · [Event website]({m.get('url') or '#'})\n")
-        if entry.get("event_research"):
-            out.append(f"- [Research report]({entry['event_research']})")
-        for item in sorted(entry.get("log", []), key=lambda x: x["date"]):
-            link = f" ([link]({item['link']}))" if item.get("link") else ""
-            out.append(f"- {item['date']}: {item['note']}{link}")
-        for item in entry.get("todo", []):
-            if item.get("done"):
-                out.append(f"- ☑ {item['task']}")
-        out.append("")
-    return "\n".join(out) + "\n"
+    head = ("## Tracked events\n\nThe events we follow, kept in [`event_screening/tracking.json`]"
+            "(event_screening/tracking.json). Add or update them there.\n\n"
+            "| Event | Date & City | Status | Next step | Latest note |\n"
+            "| :--- | :--- | :--- | :--- | :--- |\n")
+    return head + "\n".join(r[1] for r in rows) + "\n"
 
 
 def status_label(entry: dict) -> str:
@@ -180,7 +202,8 @@ def main() -> int:
         return 1
     events = data.get("events", {})
     open_todos = sum(1 for e in events.values() for t in e.get("todo", []) if not t.get("done"))
-    print(f"{TRACKING_JSON}: {len(events)} tracked event(s), {open_todos} open todo(s).")
+    waiting = sum(1 for e in events.values() for t in e.get("waiting", []) if not t.get("done"))
+    print(f"{TRACKING_JSON}: {len(events)} tracked event(s), {open_todos} open todo(s), {waiting} waiting item(s).")
     return 0
 
 

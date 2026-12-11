@@ -20,12 +20,31 @@ DEFAULT_MODEL = "deepseek-v4-1-flash-uncensored"
 
 def strip_outer_fence(text: str) -> str:
     cleaned = text.strip()
-    match = re.match(r"^```(?:markdown|md)?\s*\n(.*?)\n```$", cleaned, re.DOTALL)
+    match = re.match(r"^```(?:json|markdown|md)?\s*\n(.*?)\n```$", cleaned, re.DOTALL)
     return match.group(1).strip() if match else cleaned
 
 
+def parse_items(text: str, valid_ids: set[str]) -> list[dict]:
+    """Check the LLM's JSON answer: a list of {id, deadline (YYYY-MM-DD or null), action}."""
+    items = json.loads(strip_outer_fence(text))
+    if not isinstance(items, list):
+        raise ValueError("The LLM answer must be a JSON list.")
+    clean = []
+    for it in items:
+        if it.get("id") not in valid_ids:
+            continue
+        dl = it.get("deadline")
+        if dl is not None:
+            date.fromisoformat(dl)  # raises on a malformed date
+        clean.append({"id": it["id"], "deadline": dl, "action": " ".join(str(it.get("action", "")).split())})
+    return clean
+
+
 SCREENING_MD = ROOT / "SCREENING.md"
-BODY_FILE = HERE / "actions_body.md"  # the saved briefing text (tables and summary)
+ITEMS_FILE = HERE / "actions_items.json"  # saved LLM findings per event (deadline, next step)
+WINDOW_DAYS = 90  # the Deadlines table looks this far ahead, rolling from today
+SNAPSHOT_FILE = HERE / "events_snapshot.json"  # the screened events as of the last full run
+CHANGES_FILE = HERE / "actions_changes.json"  # what changed between the last two full runs
 
 
 def github_slug(text: str) -> str:
@@ -55,64 +74,159 @@ def norm_url(url: str) -> str:
     return re.sub(r"^https?://(www\.)?", "", url.strip().lower()).rstrip("/")
 
 
-def link_to_screening(body: str, events: list[dict], tracked: dict | None = None) -> str:
-    """Point each event link in the tables at its entry in SCREENING.md instead of the event site,
-    and add our tracking status to the Action cell of events we follow."""
-    anchors = heading_anchors()
-    tracked_events = (tracked or {}).get("events", {})
-    by_url = {}
+def _day(iso: str | None) -> str:
+    if not iso:
+        return "TBD"
+    d = date.fromisoformat(iso)
+    return f"{d.day} {d.strftime('%b')}"
+
+
+def _when(start: str | None, end: str | None) -> str:
+    if start and end and start != end:
+        a, b = date.fromisoformat(start), date.fromisoformat(end)
+        if a.month == b.month and a.year == b.year:
+            return f"{a.day}–{b.day} {b.strftime('%b')}"
+        return f"{_day(start)} – {_day(end)}"
+    return _day(start or end)
+
+
+def snapshot_of(events: list[dict]) -> dict:
+    """The few fields we compare from one run to the next."""
+    out = {}
     for e in events:
-        m = e.get("metadata", {})
-        slug = anchors.get(m.get("name") or "Untitled")
-        entry = tracked_events.get(e.get("id"))
-        if m.get("url") and slug:
-            by_url[norm_url(m["url"])] = (slug, tracking.status_label(entry) if entry else None)
-
-    out = []
-    for line in body.splitlines():
-        if line.lstrip().startswith("|"):
-            status = None
-
-            def swap(match: re.Match) -> str:
-                nonlocal status
-                hit = by_url.get(norm_url(match.group(2)))
-                if not hit:
-                    return match.group(0)
-                status = hit[1]
-                return f"[{match.group(1)}](SCREENING.md#{hit[0]})"
-
-            line = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", swap, line)
-            if status and line.rstrip().endswith("|"):
-                line = line.rstrip()[:-1].rstrip() + f" · *Tracked: {status}* |"
-        out.append(line)
-    return "\n".join(out)
+        m, a = e.get("metadata", {}), e.get("attendance", {})
+        out[e["id"]] = {
+            "name": m.get("name"), "start": m.get("start"), "end": m.get("end"),
+            "city": m.get("city"), "country": m.get("country"),
+            "verdict": a.get("verdict"), "technical_fit": a.get("technical_fit"),
+            "business_fit": a.get("business_fit"),
+        }
+    return out
 
 
-def bullet_summary_lines(body: str) -> str:
-    """Make each line after the closing '---' its own bullet, so they do not run together."""
-    head, sep, tail = body.rpartition("\n---")
-    if not sep:
-        return body
-    lines = [ln.strip() for ln in tail.splitlines() if ln.strip()]
-    lines = [ln if ln.startswith("- ") else f"- {ln}" for ln in lines]
-    return head + "\n---\n\n" + "\n".join(lines)
+def diff_snapshots(old: dict, new: dict, today: str) -> list[dict]:
+    """Changes worth a look: new events, events that disappeared before they ended, moved
+    dates or places, and changed verdicts or fit."""
+    items = []
+    for eid, n in new.items():
+        o = old.get(eid)
+        name = n.get("name") or eid
+        if o is None:
+            where = ", ".join(x for x in [n.get("city"), n.get("country")] if x) or "TBD"
+            items.append({"name": name, "change": f"**New:** {_when(n['start'], n['end'])} · {where} · {n.get('verdict')}"})
+            continue
+        if (o["start"], o["end"]) != (n["start"], n["end"]):
+            items.append({"name": name, "change": f"**Date:** {_when(o['start'], o['end'])} → {_when(n['start'], n['end'])}"})
+        if (o["city"], o["country"]) != (n["city"], n["country"]):
+            items.append({"name": name, "change": f"**Place:** {o['city'] or o['country'] or 'TBD'} → {n['city'] or n['country'] or 'TBD'}"})
+        if o["verdict"] != n["verdict"]:
+            items.append({"name": name, "change": f"**Verdict:** {o['verdict']} → {n['verdict']}"})
+        for key, label in (("technical_fit", "Technical fit"), ("business_fit", "Business fit")):
+            if o[key] != n[key]:
+                items.append({"name": name, "change": f"**{label}:** {o[key] or 'unassessed'} → {n[key] or 'unassessed'}"})
+    for eid, o in old.items():
+        if eid not in new and (o.get("end") or o.get("start") or "9999") >= today:
+            items.append({"name": o.get("name") or eid, "change": "**No longer listed** (cancelled, renamed or moved to a new edition?)"})
+    return items
 
 
-def assemble(events: list[dict], body: str) -> None:
-    """Write ACTIONS.md from the saved briefing text plus the live tracking notes (no LLM needed)."""
+def changes_markdown(anchors: dict[str, str]) -> str:
+    """The 'Changed since last run' section, from the saved comparison."""
+    if not CHANGES_FILE.exists():
+        return ""
+    data = json.loads(CHANGES_FILE.read_text(encoding="utf-8"))
+    since = data.get("since")
+    if not since:
+        return (f"## Changed since last run\n\n_First snapshot taken on {_day(data.get('ran'))}. "
+                "Changes show from the next run._\n")
+    head = f"## Changed since last run ({_day(since)})\n\n"
+    if not data.get("items"):
+        return head + "_No changes._\n"
+    rows = []
+    for it in data["items"]:
+        slug = anchors.get(it["name"])
+        name = f"[{it['name']}](SCREENING.md#{slug})" if slug else it["name"]
+        rows.append(f"| {name} | {it['change'].replace('|', '/')} |")
+    return head + "| Event | Change |\n| :--- | :--- |\n" + "\n".join(rows) + "\n"
+
+
+def record_changes(events: list[dict]) -> None:
+    """Compare with the snapshot from the previous full run, save the result, then replace the snapshot."""
     today = date.today().isoformat()
+    new = snapshot_of(events)
+    if SNAPSHOT_FILE.exists():
+        prev = json.loads(SNAPSHOT_FILE.read_text(encoding="utf-8"))
+        result = {"since": prev["date"], "ran": today, "items": diff_snapshots(prev["events"], new, today)}
+    else:
+        result = {"since": None, "ran": today, "items": []}
+    CHANGES_FILE.write_text(json.dumps(result, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    SNAPSHOT_FILE.write_text(json.dumps({"date": today, "events": new}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+REC = {"Worth attending": "**Attend**", "Worth considering for sponsorship": "**Sponsor**", "Possible": "Possible"}
+
+
+def deadlines_markdown(events: list[dict], items: list[dict], tracked: dict, anchors: dict[str, str],
+                       today: date) -> str:
+    """The Deadlines table, built here so the window is rolling and the order is exact.
+    A row is shown if its deadline falls in the next 90 days, or if it is an Attend/Sponsor event
+    starting in the next 90 days with no deadline. Sorted by deadline, else by event start."""
+    by_id = {e["id"]: e for e in events}
+    limit = date.fromordinal(today.toordinal() + WINDOW_DAYS)
+    rows = []
+    for it in items:
+        ev = by_id.get(it["id"])
+        if ev is None:
+            continue
+        m, a = ev.get("metadata", {}), ev.get("attendance", {})
+        rec = REC.get(a.get("verdict"))
+        if rec is None:
+            continue
+        start = m.get("start")
+        dl = date.fromisoformat(it["deadline"]) if it.get("deadline") else None
+        s_date = date.fromisoformat(start) if start else None
+        if dl is not None:
+            if not (today <= dl <= limit):
+                continue
+            when = dl
+        else:
+            if rec == "Possible" or s_date is None or not (today <= s_date <= limit):
+                continue
+            when = s_date
+        slug = anchors.get(m.get("name") or "Untitled")
+        name = (m.get("name") or it["id"]).replace("|", "/")
+        tag = " · `Tracked`" if tracked.get("events", {}).get(it["id"]) else ""
+        name_md = (f"[{name}](SCREENING.md#{slug})" if slug else name) + tag
+        place = f" · {m['city']}" if m.get("city") else ""
+        rows.append((when, s_date or limit,
+                     f"| {name_md} | {_when(start, m.get('end'))}{place} | {rec} | "
+                     f"{_day(dl.isoformat()) if dl else '–'} | {it['action'].replace('|', '/')} |"))
+    head = (f"## Deadlines and next steps (next {WINDOW_DAYS} days)\n\n"
+            "Found automatically in the screened events, soonest first: sorted by deadline, or by event date "
+            f"where there is no deadline. Rolling {WINDOW_DAYS} days from today.\n\n")
+    if not rows:
+        return head + "_Nothing due or coming up in this period._\n"
+    rows.sort(key=lambda r: (r[0], r[1]))
+    return (head + "| Event | Date & City | Rec | Deadline | Action |\n| :--- | :--- | :--- | :--- | :--- |\n"
+            + "\n".join(r[2] for r in rows) + "\n")
+
+
+def assemble(events: list[dict], items: list[dict]) -> None:
+    """Write ACTIONS.md from the saved findings plus the live tracking notes (no LLM needed)."""
+    today = date.today()
     tracked = tracking.load()
     events_by_id = {e["id"]: e for e in events}
-    out = f"# Event Actions\n\n<sub>Updated: {today} · {len(events)} active events</sub>\n\n"
-    # Deterministic sections from tracking.json (not LLM-generated)
+    anchors = heading_anchors()
+    out = (f"# Event Actions\n\n<sub>Updated: {today.isoformat()} · checked {len(events)} screened events; "
+           "only those needing attention are listed (all are in SCREENING.md)</sub>\n\n")
     for section in (
-        tracking.open_actions_markdown(tracked, events_by_id),
-        tracking.tracked_section(tracked, events_by_id),
+        tracking.tracked_events_markdown(tracked, events_by_id, anchors, today),
+        deadlines_markdown(events, items, tracked, anchors, today),
+        changes_markdown(anchors),
     ):
         if section:
             out += section + "\n"
-    body = bullet_summary_lines(link_to_screening(body, events, tracked))
-    OUTPUT_FILE.write_text(out + body.strip() + "\n", encoding="utf-8")
+    OUTPUT_FILE.write_text(out.rstrip() + "\n", encoding="utf-8")
 
 
 def main() -> None:
@@ -123,9 +237,9 @@ def main() -> None:
 
     # --assemble: rebuild ACTIONS.md from the saved briefing, e.g. after tracking.json changed
     if "--assemble" in sys.argv:
-        body = BODY_FILE.read_text(encoding="utf-8") if BODY_FILE.exists() else ""
-        assemble(events, body)
-        print(f"Reassembled {OUTPUT_FILE} from {BODY_FILE.name}")
+        items = json.loads(ITEMS_FILE.read_text(encoding="utf-8")) if ITEMS_FILE.exists() else []
+        assemble(events, items)
+        print(f"Reassembled {OUTPUT_FILE} from {ITEMS_FILE.name}")
         return
 
     if not PROMPT_FILE.exists():
@@ -133,8 +247,9 @@ def main() -> None:
     today = date.today().isoformat()
 
     if not events:
-        BODY_FILE.write_text("_No active upcoming events._\n", encoding="utf-8")
-        assemble(events, "_No active upcoming events._")
+        ITEMS_FILE.write_text("[]\n", encoding="utf-8")
+        record_changes(events)
+        assemble(events, [])
         print(f"Wrote empty {OUTPUT_FILE}")
         return
 
@@ -168,9 +283,10 @@ def main() -> None:
         },
     )
 
-    body = strip_outer_fence(response.choices[0].message.content or "")
-    BODY_FILE.write_text(body + "\n", encoding="utf-8")  # saved so tracking edits can reassemble
-    assemble(events, body)
+    items = parse_items(response.choices[0].message.content or "", {e["id"] for e in events})
+    ITEMS_FILE.write_text(json.dumps(items, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")  # saved so tracking edits can reassemble
+    record_changes(events)  # compare with the previous full run, then update the snapshot
+    assemble(events, items)
     print(f"Generated {OUTPUT_FILE} ({len(events)} active events)")
 
 

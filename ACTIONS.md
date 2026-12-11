@@ -1,73 +1,38 @@
 # Event Actions
 
-<sub>Updated: 2026-12-11 · 40 active events</sub>
-
-## Open actions
-- **Navy Tech & Seabed Defence 2027** (2 Feb · Gothenburg): Apply for a speaking slot. Who can go? (due 14 Dec) ([link](https://navyleaders.com/speak-at-navy-tech-seabed-defence/))
-- **Navy Tech & Seabed Defence 2027** (2 Feb · Gothenburg): waiting. Info requested: Requested exhibitor information (brochure) for exhibiting. (10 Dec)
-- **From Frontline to Growth Engine** (14 Jan · Vilnius): Check if someone can go (drones and counter-drone protection topic). Matchmaking form: ([link](https://forms.cloud.microsoft/pages/responsepage.aspx?id=aKWdZWLi3UeUWksxOnhuUKIRkYSTiQBKsWjQn4BBPJBUM05GMFQ5VkpaTDMxVjQ0UE5NOVREWURMOC4u&route=shorturl))
-- **Arctic Defence Week** (1 Feb · Helsinki): Who can go? It is invite only, so register interest if someone can ([link](https://www.myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week/))
-- **Defence inWest 2027** (3 Feb · Trollhättan): Who can go? The event has matchmaking ([link](https://defenceinwest.se/defence-inwest/matchmaking/))
+<sub>Updated: 2026-12-11 · checked 40 screened events; only those needing attention are listed (all are in SCREENING.md)</sub>
 
 ## Tracked events
 
-### From Frontline to Growth Engine
+The events we follow, kept in [`event_screening/tracking.json`](event_screening/tracking.json). Add or update them there.
 
-**Interested** · 2027-01-14 · Vilnius, Lithuania · [Event website](https://www.eurochambres.eu/event/from-frontline-to-growth-engine/)
+| Event | Date & City | Status | Next step | Latest note |
+| :--- | :--- | :--- | :--- | :--- |
+| [From Frontline to Growth Engine](SCREENING.md#from-frontline-to-growth-engine) | 14 Jan · Vilnius | Interested | Check if someone can go (drones and counter-drone protection topic). Matchmaking form: ([link](https://forms.cloud.microsoft/pages/responsepage.aspx?id=aKWdZWLi3UeUWksxOnhuUKIRkYSTiQBKsWjQn4BBPJBUM05GMFQ5VkpaTDMxVjQ0UE5NOVREWURMOC4u&route=shorturl)) | 11 Dec: Asked EK if she wants to go. Matchmaking interest deadline: 16 Dec. |
+| [Arctic Defence Week](SCREENING.md#arctic-defence-week) | 1 Feb · Helsinki | Interested | Who can go? It is invite only, so register interest if someone can ([link](https://www.myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week/)) | – |
+| [Navy Tech & Seabed Defence 2027](SCREENING.md#navy-tech--seabed-defence-2027) | 2 Feb · Gothenburg | Info requested | Apply for a speaking slot. Who can go? (due 14 Dec) ([link](https://navyleaders.com/speak-at-navy-tech-seabed-defence/))<br>Waiting for exhibitor information (brochure) from the organiser (asked 10 Dec) ([link](https://navyleaders.com/exhibit-at-navy-tech-seabed-defence/)) | 10 Dec: Requested exhibitor information (brochure) for exhibiting. |
+| [Defence inWest 2027](SCREENING.md#defence-inwest-2027) | 3 Feb · Trollhättan | Interested | Who can go? The event has matchmaking ([link](https://defenceinwest.se/defence-inwest/matchmaking/)) | 11 Dec: First research done (draft one-page report). Matchmaking interest due 22 Dec. · [Report](https://docs.google.com/document/d/1xjReDLzicEEBJE9gYZUvvjGqRRAUevkrfTR4XSYbAhw/edit) |
 
+## Deadlines and next steps (next 90 days)
 
-### Arctic Defence Week
+Found automatically in the screened events, soonest first: sorted by deadline, or by event date where there is no deadline. Rolling 90 days from today.
 
-**Interested** · 2027-02-01 · Helsinki, Finland · [Event website](https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week)
+| Event | Date & City | Rec | Deadline | Action |
+| :--- | :--- | :--- | :--- | :--- |
+| [Arctic Defence Week](SCREENING.md#arctic-defence-week) · `Tracked` | 1–4 Feb · Helsinki | Possible | 14 Dec | Register interest for invitation (invite only). |
+| [DSEI Germany 2027](SCREENING.md#dsei-germany-2027) | 9–12 Mar · Hanover | **Attend** | 14 Dec | Book early-bird Expo Pass (€220/day). |
+| [From Frontline to Growth Engine](SCREENING.md#from-frontline-to-growth-engine) · `Tracked` | 14 Jan · Vilnius | Possible | 16 Dec | Register B2B matchmaking interest (fee applies). |
+| [International Armoured Vehicles 2027](SCREENING.md#international-armoured-vehicles-2027) | 19–21 Jan · Farnborough | **Sponsor** | 18 Dec | Book early-bird industry pass (£2,299+VAT). |
+| [Maritime Reconnaissance and Surveillance Technology](SCREENING.md#maritime-reconnaissance-and-surveillance-technology) | 26–27 Jan · London | **Attend** | 18 Dec | Book early-bird industry rate (£2,498). |
+| [EDA Annual Conference 2027](SCREENING.md#eda-annual-conference-2027) | 28 Jan · Brussels | Possible | 18 Dec | Register in-person via b2match (no fee published). |
+| [Defence inWest 2027](SCREENING.md#defence-inwest-2027) · `Tracked` | 3–5 Feb · Trollhättan | **Attend** | 22 Dec | Register for matchmaking (SEK 695–1,695). |
+| [Digitalisation and automation of the UK border](SCREENING.md#digitalisation-and-automation-of-the-uk-border) | 12 Jan · London | **Attend** | – | Confirm Q&A/attendee mix (free, techUK account). |
+| [2027 Digital Policing Summit](SCREENING.md#2027-digital-policing-summit) | 27 Jan · London | **Sponsor** | – | Request exhibitor/panellist package and industry ticket price (£3.5k+). |
+| [AI and digitalisation for defence: AVM Ola Fashade, Cyber and Specialist Operations Command](SCREENING.md#ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-and-specialist-operations-command) | 28 Jan · London | **Attend** | – | Confirm venue/format and member-host access (free, techUK member). |
+| [Dark Drones 2027](SCREENING.md#dark-drones-2027) | 28–29 Jan · Trondheim | **Attend** | – | Request invitation and demo-day/1:1 slot (invite only). |
+| [Navy Tech & Seabed Defence 2027](SCREENING.md#navy-tech--seabed-defence-2027) · `Tracked` | 2–4 Feb · Gothenburg | **Sponsor** | – | Request sponsorship prospectus and full agenda (£2,950+VAT). |
+| [Space-Comm Expo Europe 2027](SCREENING.md#space-comm-expo-europe-2027) | 24–25 Feb · London | **Attend** | – | Review Space Technology agenda (free expo; conference £399). |
 
+## Changed since last run
 
-### Navy Tech & Seabed Defence 2027
-
-**Info requested** · 2027-02-02 · Gothenburg, Sweden · [Event website](https://navyleaders.com/navy-tech-seabed-defence/)
-
-- 2026-12-10: Requested exhibitor information (brochure) for exhibiting. ([link](https://navyleaders.com/exhibit-at-navy-tech-seabed-defence/))
-
-### Defence inWest 2027
-
-**Interested** · 2027-02-03 · Trollhättan, Sweden · [Event website](https://defenceinwest.se)
-
-- [Research report](https://docs.google.com/document/d/1xjReDLzicEEBJE9gYZUvvjGqRRAUevkrfTR4XSYbAhw/edit)
-- 2026-12-11: First deep dive done (draft one-page report). Matchmaking interest due 22 Dec.
-
-
-## Act Now (Deadlines within 14 days)
-
-| Event | Date & City | Rec | Action |
-| :--- | :--- | :--- | :--- |
-| [IDET 2027](SCREENING.md#idet-2027--international-defence-and-security-technologies-fair) | 26–28 May · Brno | Possible | **Deadline 10 Dec:** exhibitor early-bird passed; check availability (trade registration) |
-| [Arctic Defence Week](SCREENING.md#arctic-defence-week) | 01–04 Feb · Helsinki | Possible | **Deadline 14 Dec:** register interest for invitation (invite only) · *Tracked: Interested* |
-| [DSEI Germany 2027](SCREENING.md#dsei-germany-2027) | 09–12 Mar · Hanover | Attend | **Deadline 14 Dec:** book Expo Pass early-bird (€220/day) |
-| [From Frontline to Growth Engine](SCREENING.md#from-frontline-to-growth-engine) | 14 Jan · Vilnius | Possible | **Deadline 16 Dec:** register B2B matchmaking interest (fee, chamber confirmation) · *Tracked: Interested* |
-| [International Armoured Vehicles 2027](SCREENING.md#international-armoured-vehicles-2027) | 19–21 Jan · Farnborough | Sponsor | **Deadline 18 Dec:** book industry pass early-bird (£2,299 + VAT) |
-| [Maritime Reconnaissance and Surveillance Technology](SCREENING.md#maritime-reconnaissance-and-surveillance-technology) | 26–27 Jan · London | Attend | **Deadline 18 Dec:** book industry early-bird (£2,498) |
-| [EDA Annual Conference 2027](SCREENING.md#eda-annual-conference-2027) | 28 Jan · Brussels | Possible | **Deadline 18 Dec:** register in-person via b2match (b2match, fee TBD) |
-| [Defence inWest 2027](SCREENING.md#defence-inwest-2027) | 03–05 Feb · Trollhättan | Attend | **Deadline 22 Dec:** register for matchmaking (SEK 695–1,695) · *Tracked: Interested* |
-| [International Drone Show 2027](SCREENING.md#international-drone-show-2027) | 02–03 Jun · Odense | Sponsor | **Re-check 17 Dec:** confirm stand/demo pricing before early-bird (exhibitor early-bird 31 Dec) |
-| [Home Office Digital quarterly session](SCREENING.md#home-office-digital-quarterly-session) | 29 Jan · London | Possible | **Re-check 18 Dec:** confirm AI/innovation agenda and speakers (techUK member) |
-| [Counter UAS Technology Europe 2027](SCREENING.md#counter-uas-technology-europe-2027) | 13–15 Apr · London | Sponsor | **Re-check 18 Dec:** confirm sponsor deliverables and agenda (paid, approval) |
-| [Space-Comm Expo Europe 2027](SCREENING.md#space-comm-expo-europe-2027) | 24–25 Feb · London | Attend | **Re-check 20 Dec:** check tech agenda for edge AI (free expo/£399 conf) |
-| [Digitalisation and automation of the UK border](SCREENING.md#digitalisation-and-automation-of-the-uk-border) | 12 Jan · London | Attend | **Re-check 22 Dec:** confirm Q&A and attendee mix (free, techUK account) |
-| [SecD-Day Conference & Exhibition 2027](SCREENING.md#secd-day-conference--exhibition-2027) | 02–03 Feb · Helsinki | Possible | **Re-check 22 Dec:** check Technology Stage and exhibitors (€200/€250, free authorities) |
-
-## Upcoming Shortlist (Next ~3 months)
-
-| Event | Date & City | Rec | Action |
-| :--- | :--- | :--- | :--- |
-| [2027 Digital Policing Summit](SCREENING.md#2027-digital-policing-summit) | 27 Jan · London | Sponsor | Confirm exhibitor/panellist package and industry ticket price (£3.5k–£18k) |
-| [AI and digitalisation for defence](SCREENING.md#ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-and-specialist-operations-command) | 28 Jan · London | Attend | Confirm venue/time and non-member access via host (free, techUK member) |
-| [Dark Drones 2027](SCREENING.md#dark-drones-2027) | 28–29 Jan · Trondheim | Attend | Request invitation and demo-day or 1:1 slot (invite req) |
-| [Navy Tech & Seabed Defence 2027](SCREENING.md#navy-tech--seabed-defence-2027) | 02–04 Feb · Gothenburg | Sponsor | Request sponsorship prospectus and confirm demo/speaking slots (£2,950) · *Tracked: Info requested* |
-| [Security & Policing 2027](SCREENING.md#security--policing-2027) | 16–18 Mar · Farnborough | Sponsor | Request sponsorship prospectus; confirm visitor approval route (free, approval) |
-| [XPONENTIAL Europe 2027](SCREENING.md#xponential-europe-2027) | 16–18 Mar · Düsseldorf | Attend | Check ticket price and conference access details (ticket TBD) |
-
----
-
-- **Trip bundles:** 26–29 Jan London (4 events) · 1–4 Feb Helsinki: Arctic Defence Week + SecD-Day · 2–5 Feb West Sweden: Gothenburg + Trollhättan
-- **Shared blockers:** techUK membership/account unlocks 3 events; invite/approval gates: Arctic Defence Week, Dark Drones, Security & Policing
-- **Clashes:** 28 Jan London vs Trondheim vs Brussels · 2–4 Feb Helsinki vs Gothenburg/Trollhättan · 16–18 Mar Farnborough vs Düsseldorf
-- **Skipped:** 2 Possible, 0 Pass, 0 Unassessed, 18 beyond 3m/TBD
+_First snapshot taken on 11 Dec. Changes show from the next run._

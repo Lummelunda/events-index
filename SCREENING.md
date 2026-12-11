@@ -48,6 +48,7 @@ Free; a free techUK website account is required to book, and sign-in is needed t
 ![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 > **Your tracking: Interested**
+> - 2026-12-11: Asked EK if she wants to go. Matchmaking interest deadline: 16 Dec.
 > - ☐ Check if someone can go (drones and counter-drone protection topic). Matchmaking form: ([link](https://forms.cloud.microsoft/pages/responsepage.aspx?id=aKWdZWLi3UeUWksxOnhuUKIRkYSTiQBKsWjQn4BBPJBUM05GMFQ5VkpaTDMxVjQ0UE5NOVREWURMOC4u&route=shorturl))
 
 **2027-01-14** · **Lithuania**
@@ -481,7 +482,7 @@ Registration required. Ticket €200 early bird until 31 Oct 2026, regular €25
 
 > **Your tracking: Interested**
 > - [Research report](https://docs.google.com/document/d/1xjReDLzicEEBJE9gYZUvvjGqRRAUevkrfTR4XSYbAhw/edit)
-> - 2026-12-11: First deep dive done (draft one-page report). Matchmaking interest due 22 Dec.
+> - 2026-12-11: First research done (draft one-page report). Matchmaking interest due 22 Dec.
 > - ☐ Who can go? The event has matchmaking ([link](https://defenceinwest.se/defence-inwest/matchmaking/))
 
 **2027-02-03** · **Sweden**

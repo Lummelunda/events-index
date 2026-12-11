@@ -1,0 +1,405 @@
+{
+ "date": "2026-12-11",
+ "events": {
+  "www-techuk-org-events-digitalisation-and-automation-of-the-uk-border-2027": {
+   "name": "Digitalisation and automation of the UK border",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Worth attending",
+   "technical_fit": "medium",
+   "business_fit": "medium"
+  },
+  "www-eurochambres-eu-event-from-frontline-to-growth-engine-2027": {
+   "name": "From Frontline to Growth Engine",
+   "start": "2027-01-14",
+   "end": "2027-01-14",
+   "city": "Vilnius",
+   "country": "Lithuania",
+   "verdict": "Possible",
+   "technical_fit": "low",
+   "business_fit": "medium"
+  },
+  "www-defenceiq-com-events-internationalarmouredvehicles-2027": {
+   "name": "International Armoured Vehicles 2027",
+   "start": "2027-01-19",
+   "end": "2027-01-21",
+   "city": "Farnborough",
+   "country": "United Kingdom",
+   "verdict": "Worth considering for sponsorship",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "www-smgconferences-com-defence-uk-conference-maritime-reconnaissance-2027": {
+   "name": "Maritime Reconnaissance and Surveillance Technology",
+   "start": "2027-01-26",
+   "end": "2027-01-27",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Worth attending",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "www-cityforum-co-uk-event-2027-digital-policing-summit-2027": {
+   "name": "2027 Digital Policing Summit",
+   "start": "2027-01-27",
+   "end": "2027-01-27",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Worth considering for sponsorship",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "www-techuk-org-events-ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-an-2027": {
+   "name": "AI and digitalisation for defence: AVM Ola Fashade, Cyber and Specialist Operations Command",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Worth attending",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "oceanautonomy-no-dark-drones-2027": {
+   "name": "Dark Drones 2027",
+   "start": "2027-01-28",
+   "end": "2027-01-29",
+   "city": "Trondheim",
+   "country": "Norway",
+   "verdict": "Worth attending",
+   "technical_fit": "high",
+   "business_fit": "high"
+  },
+  "www-eda-europa-eu-news-and-events-events-2027-01-28-default-calendar-eda-annual-2027": {
+   "name": "EDA Annual Conference 2027",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "city": "Brussels",
+   "country": "Belgium",
+   "verdict": "Possible",
+   "technical_fit": "low",
+   "business_fit": "medium"
+  },
+  "soff-se-event-forsvarsentreprenorsdagen-2027": {
+   "name": "Försvarsentreprenörsdagen 2027",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "verdict": "Possible",
+   "technical_fit": "low",
+   "business_fit": "medium"
+  },
+  "www-techuk-org-events-home-office-digital-quarterly-session-2027": {
+   "name": "Home Office Digital quarterly session",
+   "start": "2027-01-29",
+   "end": "2027-01-29",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Possible",
+   "technical_fit": "low",
+   "business_fit": "medium"
+  },
+  "myhelsinki-fi-business-key-business-sectors-dual-use-helsinki-arctic-defenc-2027": {
+   "name": "Arctic Defence Week",
+   "start": "2027-02-01",
+   "end": "2027-02-04",
+   "city": "Helsinki",
+   "country": "Finland",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "medium"
+  },
+  "navyleaders-com-navy-tech-seabed-defence-2027": {
+   "name": "Navy Tech & Seabed Defence 2027",
+   "start": "2027-02-02",
+   "end": "2027-02-04",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "verdict": "Worth considering for sponsorship",
+   "technical_fit": "high",
+   "business_fit": "high"
+  },
+  "secd-day-messukeskus-com-2027": {
+   "name": "SecD-Day Conference & Exhibition 2027",
+   "start": "2027-02-02",
+   "end": "2027-02-03",
+   "city": "Helsinki",
+   "country": "Finland",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "defenceinwest-se-2027": {
+   "name": "Defence inWest 2027",
+   "start": "2027-02-03",
+   "end": "2027-02-05",
+   "city": "Trollhättan",
+   "country": "Sweden",
+   "verdict": "Worth attending",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "space-comm-com-2027": {
+   "name": "Space-Comm Expo Europe 2027",
+   "start": "2027-02-24",
+   "end": "2027-02-25",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Worth attending",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "dsei-germany-com-2027": {
+   "name": "DSEI Germany 2027",
+   "start": "2027-03-09",
+   "end": "2027-03-12",
+   "city": "Hanover",
+   "country": "Germany",
+   "verdict": "Worth attending",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "nato-int-en-work-with-us-business-and-project-opportunities-events-2027-03-2027": {
+   "name": "BALTDEFSEC 2027 (Baltic Defence and Security 2027)",
+   "start": "2027-03-10",
+   "end": "2027-03-12",
+   "city": "Riga",
+   "country": "Latvia",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "medium"
+  },
+  "securityandpolicing-co-uk-2027": {
+   "name": "Security & Policing 2027",
+   "start": "2027-03-16",
+   "end": "2027-03-18",
+   "city": "Farnborough",
+   "country": "United Kingdom",
+   "verdict": "Worth considering for sponsorship",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "xponential-europe-com-2027": {
+   "name": "XPONENTIAL Europe 2027",
+   "start": "2027-03-16",
+   "end": "2027-03-18",
+   "city": "Düsseldorf",
+   "country": "Germany",
+   "verdict": "Worth attending",
+   "technical_fit": "high",
+   "business_fit": "high"
+  },
+  "dprte-co-uk-2027": {
+   "name": "DPRTE 2027 Expo",
+   "start": "2027-03-23",
+   "end": "2027-03-24",
+   "city": "Farnborough",
+   "country": "United Kingdom",
+   "verdict": "Worth considering for sponsorship",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "smgconferences-com-defence-uk-conference-robotic-autonomous-systems-2027": {
+   "name": "Military Robotics & Autonomous Systems 2027",
+   "start": "2027-04-06",
+   "end": "2027-04-08",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Worth attending",
+   "technical_fit": "high",
+   "business_fit": "high"
+  },
+  "oceanbusiness-com-2027": {
+   "name": "Ocean Business 2027",
+   "start": "2027-04-06",
+   "end": "2027-04-08",
+   "city": "Southampton",
+   "country": "United Kingdom",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "medium"
+  },
+  "udt-europe-com-2027": {
+   "name": "UDT Europe 2027",
+   "start": "2027-04-06",
+   "end": "2027-04-08",
+   "city": "Glasgow",
+   "country": "United Kingdom",
+   "verdict": "Worth considering for sponsorship",
+   "technical_fit": "high",
+   "business_fit": "high"
+  },
+  "bedex-brussels-en-2027": {
+   "name": "BEDEX – Brussels European Defence Exhibition & Conference 2027",
+   "start": "2027-04-12",
+   "end": "2027-04-14",
+   "city": "Brussels",
+   "country": "Belgium",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "smgconferences-com-defence-uk-conference-counter-uas-europe-2027": {
+   "name": "Counter UAS Technology Europe 2027",
+   "start": "2027-04-13",
+   "end": "2027-04-15",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Worth considering for sponsorship",
+   "technical_fit": "high",
+   "business_fit": "high"
+  },
+  "windeurope-org-annual2027-2027": {
+   "name": "WindEurope Annual Event 2027",
+   "start": "2027-04-20",
+   "end": "2027-04-22",
+   "city": "Copenhagen",
+   "country": "Denmark",
+   "verdict": "Worth attending",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "adriaticseadefense-com-2027": {
+   "name": "Adriatic Sea Defense & Aerospace (ASDA) 2027",
+   "start": "2027-04-27",
+   "end": "2027-04-29",
+   "city": "Zagreb",
+   "country": "Croatia",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "medium"
+  },
+  "idef-com-tr-2027": {
+   "name": "IDEF 2027 – 18th International Defence Industry Fair",
+   "start": "2027-05-03",
+   "end": "2027-05-09",
+   "city": "Istanbul",
+   "country": "Türkiye",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "defea-gr-2027": {
+   "name": "DEFEA – Defence Exhibition Athens 2027",
+   "start": "2027-05-18",
+   "end": "2027-05-20",
+   "city": "Athens",
+   "country": "Greece",
+   "verdict": "Worth attending",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "feindef-com-2027": {
+   "name": "FEINDEF 27 (International Defence and Security Fair)",
+   "start": "2027-05-18",
+   "end": "2027-05-20",
+   "city": "Madrid",
+   "country": "Spain",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "bvv-cz-en-idet-2027": {
+   "name": "IDET 2027 – International Defence and Security Technologies Fair",
+   "start": "2027-05-26",
+   "end": "2027-05-28",
+   "city": "Brno",
+   "country": "Czech Republic",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "internationaldroneshow-com-2027": {
+   "name": "International Drone Show 2027",
+   "start": "2027-06-02",
+   "end": "2027-06-03",
+   "city": "Odense",
+   "country": "Denmark",
+   "verdict": "Worth considering for sponsorship",
+   "technical_fit": "high",
+   "business_fit": "high"
+  },
+  "ssdexpo-com-2027": {
+   "name": "Supply Security & Defence Expo 2027",
+   "start": "2027-06-16",
+   "end": "2027-06-17",
+   "city": "Riga",
+   "country": "Latvia",
+   "verdict": "Worth considering for sponsorship",
+   "technical_fit": "high",
+   "business_fit": "high"
+  },
+  "daloindustrydays-com-2027": {
+   "name": "DALO Industry Days 2027",
+   "start": "2027-08-24",
+   "end": "2027-08-26",
+   "city": "Herning",
+   "country": "Denmark",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "dsei-co-uk-2027": {
+   "name": "DSEI UK 2027",
+   "start": "2027-09-07",
+   "end": "2027-09-10",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Worth considering for sponsorship",
+   "technical_fit": "high",
+   "business_fit": "high"
+  },
+  "smgconferences-com-defence-uk-conference-uav-technology-2027": {
+   "name": "UAV Technology 2027",
+   "start": "2027-09-20",
+   "end": "2027-09-21",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "nordsec-conference-no-2027": {
+   "name": "Forsvarskonferansen – Nordic Defence and Security Conference 2027",
+   "start": "2027-09-21",
+   "end": "2027-09-22",
+   "city": "Stjørdal",
+   "country": "Norway",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "smgconferences-com-defence-uk-conference-counter-uas-homeland-security-eu-2027": {
+   "name": "Counter UAS Homeland Security Europe 2027",
+   "start": "2027-09-22",
+   "end": "2027-09-23",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Worth attending",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "defenceiq-com-events-seas-2027": {
+   "name": "SEAS 2027",
+   "start": "2027-10-13",
+   "end": "2027-10-14",
+   "city": "Lisbon",
+   "country": "Portugal",
+   "verdict": "Worth considering for sponsorship",
+   "technical_fit": "high",
+   "business_fit": "high"
+  },
+  "totalforsvarsmassan-se-en-2027": {
+   "name": "Total Defence Expo 2027",
+   "start": "2027-10-26",
+   "end": "2027-10-28",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  }
+ }
+}

@@ -5,16 +5,17 @@ The automated first pass: take every vetted event URL, read it, and give each ev
 | File | Purpose |
 |---|---|
 | `urls.txt` | the vetted event URLs to screen (events only; where to look for events is in `../event_sources/`) |
-| `tracking.json` | **our own notes**: per event a status, dated log, to-dos and the research-report link. Edit this one by hand or ask Claude. Keys are the file names in `events/` without `.json` |
+| `tracking.json` | **our own notes**: per event a status, dated log, to-dos, things we are waiting for (`waiting`: what, from, asked; flagged after 7 days with no reply) and the research-report link. Edit this one by hand or ask Claude. Keys are the file names in `events/` without `.json` |
 | `tracking.py` | validates `tracking.json` (`python event_screening/tracking.py`) and renders the notes used by `../SCREENING.md` and `../ACTIONS.md` |
 | `criteria.md` | what we care about; the system prompt for the evaluation |
 | `refresh.py` | reads each URL (Firecrawl) and evaluates it (LLM); writes `events/<id>.json` |
 | `events/` | one JSON per event: metadata plus the attendance assessment and verdict |
 | `build_view.py` | builds `events.json` (all screened events in one file) and `../SCREENING.md` from `events/` and `tracking.json` |
-| `actions.py`, `actions_prompt.md` | writes `../ACTIONS.md`: our open to-dos and tracked events, then the LLM-made deadline tables and summary |
-| `actions_body.md` | the saved deadline tables and summary, so `actions.py --assemble` can rebuild ACTIONS.md after a tracking edit without calling the LLM |
+| `actions.py`, `actions_prompt.md` | writes `../ACTIONS.md`: the Tracked events table from `tracking.json`, the Deadlines table (the LLM finds deadlines and next steps; the code filters to the next 90 days and sorts them) and the Changed table |
+| `events_snapshot.json`, `actions_changes.json` | the screened events as of the last full run, and what changed since the run before; they feed the "Changed since last run" table |
+| `actions_items.json` | the LLM's saved findings per event (deadline, next step), so `actions.py --assemble` can rebuild ACTIONS.md, with the 90-day window moved to today, without calling the LLM |
 
-Hand-edited: `urls.txt`, `criteria.md`, `actions_prompt.md`, `tracking.json`. Generated, do not edit: `events/`, `events.json`, `actions_body.md`.
+Hand-edited: `urls.txt`, `criteria.md`, `actions_prompt.md`, `tracking.json`. Generated, do not edit: `events/`, `events.json`, `actions_items.json`, `events_snapshot.json`, `actions_changes.json`.
 
 Run from anywhere; the scripts find their own folder.
 ```
