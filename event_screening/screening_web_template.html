@@ -31,6 +31,7 @@
   .f-high { background:#1a7f37; } .f-medium { background:#9a6700; } .f-low { background:#cf222e; } .f-none { background:#59636e; }
   .tag { font-size:12px; border:1px solid var(--line); border-radius:10px; padding:0 7px; color:var(--muted); white-space:nowrap; }
   .small { color:var(--muted); font-size:12px; }
+  td.date .small { font-size:inherit; }
   .small a { color:var(--muted); } .small a:hover { color:var(--link); text-decoration:underline; }
   .empty { padding:24px; text-align:center; color:var(--muted); }
 </style>
@@ -144,7 +145,7 @@
       var tr = el("tr");
       var tdD = el("td", "date");
       tdD.appendChild(document.createTextNode(e.start || "TBD"));
-      if (e.end) { tdD.appendChild(document.createElement("br")); tdD.appendChild(document.createTextNode("to " + e.end)); }
+      if (e.end) { tdD.appendChild(document.createElement("br")); tdD.appendChild(el("span", "small", "to " + e.end)); }
       tr.appendChild(tdD);
       var tdName = el("td");
       var site = safeUrl(e.url);
