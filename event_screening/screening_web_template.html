@@ -152,7 +152,6 @@
       var more = el("div", "small");
       var det = el("a", null, "Details"); det.href = e.details; det.target = "_blank"; det.rel = "noopener";
       more.appendChild(det);
-      if (e.mode) more.appendChild(document.createTextNode(" · " + e.mode));
       tdName.appendChild(more);
       tr.appendChild(tdName);
       var tdG = el("td", "tags"); e.tags.forEach(function (t) { tdG.appendChild(el("span", "tag", t)); }); tr.appendChild(tdG);
