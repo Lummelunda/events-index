@@ -23,7 +23,7 @@ The notes (`notes.md`) are the working material and live in this public repo; th
 | `<event-id>/notes.md` | answers, evidence, human actions and ready check for one event |
 | `<event-id>/_raw/` | the collector's output; git-ignored, recreated on demand |
 
-The only thing outside this folder is the `deep_dive` link on the event's entry in `tracking.json`.
+The only thing outside this folder is the `event_research` link on the event's entry in `tracking.json`.
 
 ## Process
 The full process, the question checklist, the decision rubric and the collector are in [PLAYBOOK.md](PLAYBOOK.md). Change the questions or the rubric there and the next deep dive follows. The collector is `collect.py` in this folder.

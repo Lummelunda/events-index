@@ -33,7 +33,7 @@
 
 **Interested** · 2027-02-03 · Trollhättan, Sweden · [Event website](https://defenceinwest.se)
 
-- [Deep dive report](https://docs.google.com/document/d/1xjReDLzicEEBJE9gYZUvvjGqRRAUevkrfTR4XSYbAhw/edit)
+- [Research report](https://docs.google.com/document/d/1xjReDLzicEEBJE9gYZUvvjGqRRAUevkrfTR4XSYbAhw/edit)
 - 2026-12-11: First deep dive done (draft one-page report). Matchmaking interest due 22 Dec.
 - ☐ Who can go? The event has matchmaking ([link](https://defenceinwest.se/defence-inwest/matchmaking/))
 

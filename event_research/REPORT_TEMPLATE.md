@@ -25,7 +25,7 @@ Arial. Body 10 pt, title 16 pt bold (heading 1), section headings 11 pt bold (he
 1. Create the Doc by uploading the HTML below as `text/html` with the Drive connector (it converts to a Google Doc). Title: `<Event> <year>: one-page assessment`.
 2. Make later changes **in the same Doc** with the Docs connector so the link stays the same: `replaceAllText` for rewording; `deleteContentRange` for removing a paragraph (do these first, back to front); a link with `updateTextStyle`. Send each batch with the revision id from a fresh read.
 3. Read the Doc back and count words. If over about 420, cut.
-4. Add the Doc link to the event's entry in `tracking.json` as `deep_dive`.
+4. Add the Doc link to the event's entry in `tracking.json` as `event_research`.
 
 ## HTML skeleton
 ```html

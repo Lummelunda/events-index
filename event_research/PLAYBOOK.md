@@ -73,7 +73,7 @@ The notes come first. We write the report only when the notes are good enough, b
 Claude reports the result of this check to you. A person says "create the report"; until then no Google Doc is made.
 
 ## 6. Write the one-page report
-Use the fixed format in [REPORT_TEMPLATE.md](REPORT_TEMPLATE.md): one page, about 400 words, honest for and against, built as a Google Doc and linked from the event's entry in `tracking.json` as `deep_dive`. Heavy material (PDFs) goes in the Drive folder next to the Doc.
+Use the fixed format in [REPORT_TEMPLATE.md](REPORT_TEMPLATE.md): one page, about 400 words, honest for and against, built as a Google Doc and linked from the event's entry in `tracking.json` as `event_research`. Heavy material (PDFs) goes in the Drive folder next to the Doc.
 
 ## Rules
 - Honest user agent only. Do not get past bot protection or logins; mark such pages **Blocked**.
