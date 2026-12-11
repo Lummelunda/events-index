@@ -188,7 +188,7 @@ def tracked_events_markdown(data: dict, events_by_id: dict[str, dict], anchors: 
             steps.append("None (decided not to go)")
         next_step = "<br>".join(steps) if steps else "–"
 
-        last = max(entry.get("log", []), key=lambda x: x["date"], default=None)
+        last = max(reversed(entry.get("log", [])), key=lambda x: x["date"], default=None)  # on a date tie the later entry wins
         note = f"{_short_date(last['date'])}: {_cell(last['note'])}" if last else ""
         for label, url in research_links(entry):
             note = (note + " · " if note else "") + f"[{label}]({url})"
