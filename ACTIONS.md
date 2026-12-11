@@ -1,6 +1,6 @@
 # Event Actions
 
-<sub>Updated: 2026-12-10 · 40 active events · [Full Event Index](README.md) · [Actions](https://github.com/Lummelunda/events-index/blob/main/ACTIONS.md)</sub>
+<sub>Updated: 2026-12-10 · 40 active events · [Screening](SCREENING.md) · [Actions](https://github.com/Lummelunda/events-index/blob/main/ACTIONS.md)</sub>
 
 ## Act Now (Deadlines within 14 days)
 

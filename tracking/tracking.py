@@ -2,7 +2,7 @@
 
     python tracking.py        # validate tracking.json and print a summary
 
-Used by build_view.py (notes under each event in README.md) and triage.py
+Used by build_view.py (notes under each event in SCREENING.md) and actions.py
 (an "Open actions" section in ACTIONS.md, which is also emailed).
 """
 import datetime
@@ -88,7 +88,7 @@ def _short_date(iso: str) -> str:
 
 
 def readme_block(entry: dict) -> str:
-    """Markdown shown under an event in README.md."""
+    """Markdown shown under an event in SCREENING.md."""
     lines = [f"> **Your tracking: {STATUS_LABELS.get(entry.get('status'), entry.get('status'))}**"]
     if entry.get("event_research"):
         lines.append(f"> - [Research report]({entry['event_research']})")
@@ -144,7 +144,7 @@ def tracked_page(data: dict, events_by_id: dict[str, dict]) -> str:
     n = len(rows)
     out = [
         "# Tracked events\n",
-        f"*{n} tracked {'event' if n == 1 else 'events'}* · [Full Event Index](README.md)\n",
+        f"*{n} tracked {'event' if n == 1 else 'events'}* · [Screening](SCREENING.md)\n",
         "---\n",
     ]
     if not rows:

@@ -139,7 +139,7 @@ def main():
     tracked = tracking.load().get("events", {})
 
     lines = [
-        "# Event Index\n",
+        "# Event Screening\n",
         f"*{len(items)} upcoming {'event' if len(items) == 1 else 'events'}*\n",
     ]
 
@@ -203,7 +203,7 @@ def main():
                 "---\n",
             ])
 
-    (ROOT / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (ROOT / "SCREENING.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     (ROOT / "TRACKING.md").write_text(
         tracking.tracked_page(
             tracking.load(),
@@ -211,7 +211,7 @@ def main():
         ),
         encoding="utf-8",
     )
-    print(f"Generated README.md and events.json with {len(items)} upcoming event(s).")
+    print(f"Generated SCREENING.md and events.json with {len(items)} upcoming event(s).")
 
 
 if __name__ == "__main__":

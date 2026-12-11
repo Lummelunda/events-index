@@ -5,6 +5,6 @@ Our own actions and notes per event: what we asked for, what we must remember, a
 | File | Purpose |
 |---|---|
 | `tracking.json` | one entry per event id: status, dated log, to-dos, and optional `event_research` link |
-| `tracking.py` | validates the file (`python tracking/tracking.py`) and renders the tracking notes used by the README, `../TRACKING.md` and the "Open actions" section of `../ACTIONS.md` |
+| `tracking.py` | validates the file (`python tracking/tracking.py`) and renders the tracking notes used by `../SCREENING.md`, `../TRACKING.md` and the "Open actions" section of `../ACTIONS.md` |
 
-Edit `tracking.json` on GitHub or ask Claude. The README and `TRACKING.md` rebuild automatically. The repo is public, so keep third parties' contact details, prices and internal discussions out of it.
+Edit `tracking.json` on GitHub or ask Claude. `SCREENING.md` and `TRACKING.md` rebuild automatically. The repo is public, so keep third parties' contact details, prices and internal discussions out of it.

@@ -13,7 +13,7 @@ sys.path.insert(0, str(ROOT / "tracking"))
 import tracking  # noqa: E402
 
 EVENTS_JSON = ROOT / "events.json"
-PROMPT_FILE = HERE / "triage_prompt.md"
+PROMPT_FILE = HERE / "actions_prompt.md"
 OUTPUT_FILE = ROOT / "ACTIONS.md"
 
 VENICE_BASE_URL = "https://api.venice.ai/api/v1"
@@ -39,7 +39,7 @@ def main() -> None:
     header = (
         "# Event Actions\n\n"
         f"<sub>Updated: {today} · {len(events)} active events · "
-        "[Full Event Index](README.md) · "
+        "[Screening](SCREENING.md) · "
         "[Actions](https://github.com/Lummelunda/events-index/blob/main/ACTIONS.md)</sub>\n\n"
     )
 
@@ -52,7 +52,7 @@ def main() -> None:
 
     if not events:
         OUTPUT_FILE.write_text(
-            header + "_No active upcoming events to triage._\n",
+            header + "_No active upcoming events._\n",
             encoding="utf-8",
         )
         print(f"Wrote empty {OUTPUT_FILE}")

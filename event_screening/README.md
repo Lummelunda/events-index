@@ -8,16 +8,16 @@ The automated first pass: take every vetted event URL, read it, and give each ev
 | `criteria.md` | what we care about; the system prompt for the evaluation |
 | `refresh.py` | reads each URL (Firecrawl) and evaluates it (LLM); writes `events/<id>.json` |
 | `events/` | one JSON per event: metadata plus the attendance assessment and verdict |
-| `build_view.py` | builds `../README.md`, `../events.json` and `../TRACKING.md` from `events/` and `../tracking/` |
-| `triage.py`, `triage_prompt.md` | turns the screened events into `../ACTIONS.md` (what needs attention) |
+| `build_view.py` | builds `../SCREENING.md`, `../events.json` and `../TRACKING.md` from `events/` and `../tracking/` |
+| `actions.py`, `actions_prompt.md` | turns the screened events into `../ACTIONS.md` (what needs attention) |
 
 Run from anywhere; the scripts find their own folder.
 ```
 python event_screening/refresh.py <event_url> [--force]
 python event_screening/refresh.py --batch [urls.txt] [--limit N] [--force]
 python event_screening/build_view.py
-python event_screening/triage.py
+python event_screening/actions.py
 ```
-The Monday batch, the single-event run and the README build are GitHub workflows in `.github/workflows/`. `events/*.json` is overwritten on every re-evaluation, so never put notes in it (use `../tracking/`).
+The Monday batch, the single-event run and the screening-page build are GitHub workflows in `.github/workflows/`. `events/*.json` is overwritten on every re-evaluation, so never put notes in it (use `../tracking/`).
 
-The generated pages stay at the repo root so their addresses do not change: `README.md` (the front page), `ACTIONS.md`, `TRACKING.md`, `events.json`.
+The generated pages stay at the repo root so their addresses do not change: `SCREENING.md`, `ACTIONS.md`, `TRACKING.md`, `events.json`.

@@ -1,6 +1,6 @@
 # Tracked events
 
-*4 tracked events* · [Full Event Index](README.md)
+*4 tracked events* · [Screening](SCREENING.md)
 
 ---
 
