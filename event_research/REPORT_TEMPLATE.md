@@ -39,4 +39,4 @@ Arial. Body 10 pt, title 16 pt bold (heading 1), section headings 11 pt bold (he
 <h2>Decide by, and open questions</h2><p>...</p>
 </body></html>
 ```
-After upload, set the "Notes" word as a link to `https://github.com/Lummelunda/events-index/blob/main/deep-dives/<event-id>/notes.md`.
+After upload, set the "Notes" word as a link to `https://github.com/Lummelunda/events-index/blob/main/event_research/<event-id>/notes.md`.

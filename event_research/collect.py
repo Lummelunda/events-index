@@ -1,10 +1,10 @@
 """Collect a whole event site for a deep dive (see PLAYBOOK.md in this folder).
 
-    python deep-dives/collect.py https://example.org/ --id <event-id> [--max-pages 120]
+    python event_research/collect.py https://example.org/ --id <event-id> [--max-pages 120]
 
 Run it from anywhere; output goes next to this script.
 Polite: honest user agent, obeys robots.txt, 1 request per second, same site only.
-Writes deep-dives/<id>/_raw/ (git-ignored): one .txt per page, downloaded documents
+Writes event_research/<id>/_raw/ (git-ignored): one .txt per page, downloaded documents
 (converted to text with pdftotext when installed), and index.md summarising the run.
 """
 import argparse

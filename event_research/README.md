@@ -6,7 +6,7 @@ A deep dive is a thorough, on-demand analysis of one event, done when it looks p
 |---|---|---|
 | `events/*.json` | quick automated verdict | pipeline (overwritten on refresh) |
 | `tracking.json` | what we did and must remember | us |
-| `deep-dives/<event-id>/notes.md` | **answers to the checklist questions**, evidence and a human-actions list for one event | Claude, with us |
+| `event_research/<event-id>/notes.md` | **answers to the checklist questions**, evidence and a human-actions list for one event | Claude, with us |
 | Google Doc (linked from `tracking.json`) | **the one-page report**, made only when the notes are ready: honest for and against, recommendation, budget | Claude, with us |
 
 `<event-id>` is the file name of the event in `events/`, without `.json`.

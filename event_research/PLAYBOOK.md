@@ -10,10 +10,10 @@ Status words: **Found** (with source link and date), **Not published** (we looke
 Run the collector, which reads a site the way a polite visitor would (honest user agent, obeys robots.txt, one request per second, same site only, capped number of pages):
 
 ```
-python deep-dives/collect.py https://example.org/ --id <event-id> [--max-pages 120]
+python event_research/collect.py https://example.org/ --id <event-id> [--max-pages 120]
 ```
 
-It writes, under `deep-dives/<event-id>/_raw/` (not committed): one text file per page, every linked PDF or document downloaded and converted to text where possible, and `index.md` listing what was read, what failed and what was skipped. Then, by hand or with Claude:
+It writes, under `event_research/<event-id>/_raw/` (not committed): one text file per page, every linked PDF or document downloaded and converted to text where possible, and `index.md` listing what was read, what failed and what was skipped. Then, by hand or with Claude:
 - read `_raw/index.md` and the pages that matter;
 - do a few searches for third-party material (organiser's past edition, press, sponsor announcements, LinkedIn posts), noting each source;
 - check the **previous edition** for a baseline (size, exhibitors, speakers).
