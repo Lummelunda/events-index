@@ -19,7 +19,7 @@ It writes, under `deep-dives/<event-id>/_raw/` (not committed): one text file pe
 - check the **previous edition** for a baseline (size, exhibitors, speakers).
 
 ## 2. Answer the checklist
-Record each answer in `notes.md` as: question number, answer, status, source link. Only public facts go in `notes.md`, and no contact details.
+Record each answer in `notes.md` as: question number, answer, status, source link.
 
 **A. Substance and fit**
 - A1. Which sessions, tracks or exhibitor themes touch our field (edge AI, offline or DDIL inference, federated learning, ModelOps; defence, security, space, industrial)?
@@ -50,8 +50,8 @@ Record each answer in `notes.md` as: question number, answer, status, source lin
 - E2. Who organises, and their track record.
 - E3. Anything that contradicts the event's own description.
 
-## 3. Gaps become requests
-Everything marked **Ask organiser** is turned into a short email, written as a Gmail draft. A person reads and sends it. Never sent automatically. Record that a request went out in `tracking.json`.
+## 3. Human actions list
+Everything marked **Ask organiser**, **Blocked** or needing a login or form becomes a line in an "Actions for a human" list at the end of `notes.md`: what to do (email, fill in a form, phone, ask a colleague), who or where, what answer we need, and which question it fills. Claude does not send anything and does not draft emails unless asked. Record that an action was taken in `tracking.json`, and write the answer into the notes when it arrives.
 
 ## 4. Decide with the rubric
 These are starting rules, meant to be tweaked.
@@ -63,10 +63,19 @@ These are starting rules, meant to be tweaked.
 - **Sponsor** only if a package buys a speaking slot or access to named buyers (C3, C4).
 - State **confidence** (low, medium, high) and **what would change the answer**.
 
-## 5. Write the one-page report
+## 5. Ready check (gate before any report)
+The notes come first. We write the report only when the notes are good enough, because an incomplete report wastes everyone's time. Ready means:
+- every question in A, B, C and D has a status other than **Not checked**, and E is either done or deliberately skipped (say why);
+- the unanswered ones are few and none of them decides the outcome (a decisive gap is resolved first, or the verdict says "cannot decide until X");
+- the Human actions list is written;
+- the rubric in step 4 can be applied and a confidence level stated.
+
+Claude reports the result of this check to you. A person says "create the report"; until then no Google Doc is made.
+
+## 6. Write the one-page report
 Google Doc, one page, honest for and against. Sections: verdict and confidence; for; against (including what we could not verify); recommendation (who, which days, expo, demo, rough cost); decide by; open questions. Link it from the event's entry in `tracking.json` as `deep_dive`. Heavy material (PDFs) goes in the Drive folder next to the Doc.
 
 ## Rules
 - Honest user agent only. Do not get past bot protection or logins; mark such pages **Blocked**.
-- No secrets, contact details or quoted private prices in the repo.
+- The notes live in this public repo. They may name Scaleout people and facts. They must not contain third parties' personal contact details (organiser staff emails, phone numbers), secrets or credentials.
 - Say plainly what was not checked.

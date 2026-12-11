@@ -1,6 +1,6 @@
 # Defence inWest 2027, working notes
 
-Follows the questions in [PLAYBOOK.md](../PLAYBOOK.md); the coverage table at the end shows each answer's status. Facts only; judgment lives in the one-page report (see `deep_dive` in `tracking.json`). Everything below was read on 2026-12-11 from the event site (https://defenceinwest.se/) unless another source is named. Organiser contact details are on the site and deliberately not copied here.
+Follows the questions in [PLAYBOOK.md](../PLAYBOOK.md); the coverage table at the end shows each answer's status. Status: not ready for a final report (see the ready check in the playbook). A draft one-page Doc was made early; treat it as a draft until the notes are complete. Everything below was read on 2026-12-11 from the event site (https://defenceinwest.se/) unless another source is named. Organiser contact details are on the site and deliberately not copied here.
 
 ## Snapshot
 - 3–5 Feb 2027, Nova Arena / Innovatum District, Trollhättan, Sweden. Co-located with the free Space Sweden Summit on 2 Feb, with a joint reception that evening.

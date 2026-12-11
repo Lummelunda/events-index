@@ -6,13 +6,13 @@ A deep dive is a thorough, on-demand analysis of one event, done when it looks p
 |---|---|---|
 | `events/*.json` | quick automated verdict | pipeline (overwritten on refresh) |
 | `tracking.json` | what we did and must remember | us |
-| `deep-dives/<event-id>/notes.md` | **public facts and evidence** gathered for one event | Claude, with us |
-| Google Doc (linked from `tracking.json`) | **the one-page report**: honest for/against, recommendation, budget | Claude, with us |
+| `deep-dives/<event-id>/notes.md` | **answers to the checklist questions**, evidence and a human-actions list for one event | Claude, with us |
+| Google Doc (linked from `tracking.json`) | **the one-page report**, made only when the notes are ready: honest for and against, recommendation, budget | Claude, with us |
 
 `<event-id>` is the file name of the event in `events/`, without `.json`.
 
 ## Why the split
-This repository is public. `notes.md` therefore holds only what the organiser publishes. Our judgment, budget and headcount go in the Google Doc, which the management group can read and comment on. Neither file contains contact details (names of organiser staff, emails, phone numbers); those stay on the event's own site. PDFs and other bulky material go in the Google Drive folder, not here.
+The notes (`notes.md`) are the working material and live in this public repo; they may name Scaleout people and facts but never third parties' personal contact details, secrets or credentials. The Google Doc is the one-page report for the management group to read and comment on, and it is created only after the notes pass the ready check in the playbook. PDFs and other bulky material go in the Google Drive folder, not here.
 
 ## Process
 The full process, the question checklist, the decision rubric and the collector are in [PLAYBOOK.md](PLAYBOOK.md). Change the questions or the rubric there and the next deep dive follows. The collector is `deep_dive_collect.py` in the repo root.
