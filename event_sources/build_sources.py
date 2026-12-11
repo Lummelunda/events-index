@@ -15,7 +15,7 @@ from urllib.parse import urlparse
 
 HERE = Path(__file__).resolve().parent  # event_sources/
 SOURCES_JSON = HERE / "sources.json"
-SOURCES_MD = HERE.parent / "SOURCES.md"  # generated view, kept at the repo root
+SOURCES_MD = HERE / "SOURCES.md"  # generated view
 
 REQUIRED = [
     "id", "name", "kind", "operator", "url", "lookup", "status", "url_verified",
@@ -96,7 +96,7 @@ def build_markdown(doc: dict) -> str:
         "# Event Sources\n",
         f"*{len(sources)} sources. Master list for event discovery, not a list of events to evaluate "
         "(those go in `event_screening/urls.txt`).*\n",
-        "Generated from [`sources.json`](event_sources/sources.json) by `event_sources/build_sources.py`. Edit the JSON, not this file.\n",
+        "Generated from [`sources.json`](sources.json) by `event_sources/build_sources.py`. Edit the JSON, not this file.\n",
         "## How to select sources\n",
         "Filter by **kind**, **region** and **topic**. Values within one filter are OR-ed, different filters are AND-ed:\n",
         "```bash",

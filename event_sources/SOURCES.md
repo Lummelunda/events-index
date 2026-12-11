@@ -2,7 +2,7 @@
 
 *98 sources. Master list for event discovery, not a list of events to evaluate (those go in `event_screening/urls.txt`).*
 
-Generated from [`sources.json`](event_sources/sources.json) by `event_sources/build_sources.py`. Edit the JSON, not this file.
+Generated from [`sources.json`](sources.json) by `event_sources/build_sources.py`. Edit the JSON, not this file.
 
 ## How to select sources
 
