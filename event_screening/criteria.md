@@ -42,7 +42,7 @@ Return valid JSON only (no prose outside the JSON object) with exactly three top
 - `description`: 1–2 factual sentences summarizing the event's scope and target audience.
 - `country`, `city`: Location of this edition.
 - `domain_tags`: Comma-separated broad industry/topic tags (e.g., `defence, maritime, ISR, uncrewed systems, edge AI`).
-- `type`: Short label (e.g., `conference`, `trade show`, `summit`, `symposium`, `workshop`).
+- `type`: Exactly one of `conference`, `trade show`, `conference and trade show`, `summit`, `briefing or seminar`, `other`. (Whether there is an exhibition floor is separate: use `has_expo`.)
 - `has_expo`: `true`, `false`, or `null`.
 
 ### `attendance`

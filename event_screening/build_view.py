@@ -90,6 +90,26 @@ def is_past(record: dict, today: str) -> bool:
 GITHUB_BLOB = "https://github.com/Lummelunda/events-index/blob/main"
 
 
+def type_label(raw: str | None) -> str:
+    """Fold the AI's free-text event type into a short, fixed set of labels."""
+    t = (raw or "").lower()
+    if not t:
+        return ""
+    show = any(w in t for w in ("trade show", "trade fair", "expo", "exhibition"))
+    talks = any(w in t for w in ("conference", "congress", "symposium", "forum"))
+    if show and talks:
+        return "conference and trade show"
+    if show:
+        return "trade show"
+    if "summit" in t and "conference" not in t:
+        return "summit"
+    if talks or "summit" in t:
+        return "conference"
+    if any(w in t for w in ("briefing", "seminar", "workshop", "webinar", "roundtable")):
+        return "briefing or seminar"
+    return "other"
+
+
 def write_filter_page(items: list, tracked: dict, today: str) -> None:
     """Write screening-web.html: the events of SCREENING.md as a filterable table (needs no server)."""
     rows = []
@@ -109,7 +129,7 @@ def write_filter_page(items: list, tracked: dict, today: str) -> None:
             "place": m.get("country") or "TBD",
             "country": m.get("country") or "",
             "tags": [t.strip() for t in (m.get("domain_tags") or "").split(",") if t.strip()],
-            "type": m.get("type") or "",
+            "type": type_label(m.get("type")),
             "verdict": verdict,
             "biz": (a.get("business_fit") or "").capitalize(),
             "tech": (a.get("technical_fit") or "").capitalize(),
@@ -197,7 +217,7 @@ def main():
             verdict = a.get("verdict") or "Unassessed"
             start_only = m.get("start") or "TBD"
             full_dates = format_dates(m.get("start"), m.get("end"))
-            event_type = m.get("type") or "-"
+            event_type = type_label(m.get("type")) or "-"
             country = m.get("country") or "TBD"
             loc = ", ".join(x for x in [m.get("city"), m.get("country")] if x) or "TBD"
             tech_raw = a.get("technical_fit")
