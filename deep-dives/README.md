@@ -14,15 +14,11 @@ A deep dive is a thorough, on-demand analysis of one event, done when it looks p
 ## Why the split
 This repository is public. `notes.md` therefore holds only what the organiser publishes. Our judgment, budget and headcount go in the Google Doc, which the management group can read and comment on. Neither file contains contact details (names of organiser staff, emails, phone numbers); those stay on the event's own site. PDFs and other bulky material go in the Google Drive folder, not here.
 
-## Steps
-1. **Collect.** Read every page of the event site and every document it links, plus the previous edition for a baseline. Use an honest user agent, never get past logins or bot protection, and note what is blocked.
-2. **Record facts** in `notes.md` using the headings below, each fact with its source link and date read.
-3. **Find the gaps**, meaning what only the organiser can tell us (sponsor packages, attendee mix, who owns the challenges). Draft the request as a Gmail draft. A person sends it.
-4. **Write the one-page report** in Google Doc form (template below), link it from the event's entry in `tracking.json` as `deep_dive`, and record open questions as to-dos.
-5. **Update** `notes.md` and the report when answers arrive.
+## Process
+The full process, the question checklist, the decision rubric and the collector are in [PLAYBOOK.md](PLAYBOOK.md). Change the questions or the rubric there and the next deep dive follows. The collector is `deep_dive_collect.py` in the repo root.
 
-## `notes.md` headings
-Snapshot (dates, venue, size, baseline) · Programme and topics · Speakers · Sponsors and partners · Exhibitors and expo · Attendees and matchmaking · Costs and packages · Deadlines · Gaps and requests · Sources read
+## `notes.md` layout
+Facts grouped under headings, and a table at the end that gives each PLAYBOOK question a status (Found, Not published, Blocked, Ask organiser, Not checked) with where to look.
 
 ## One-page report template
 1. **Verdict and confidence**: skip, attend, sponsor or exhibit, in one or two sentences.
