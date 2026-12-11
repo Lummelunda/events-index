@@ -1,15 +1,15 @@
 # Event Sources
 
-*98 sources. Master list for event discovery, not a list of events to evaluate (those go in `urls.txt`).*
+*98 sources. Master list for event discovery, not a list of events to evaluate (those go in `event_screening/urls.txt`).*
 
-Generated from [`sources.json`](sources.json) by `build_sources.py`. Edit the JSON, not this file.
+Generated from [`sources.json`](sources.json) by `event_sources/build_sources.py`. Edit the JSON, not this file.
 
 ## How to select sources
 
 Filter by **kind**, **region** and **topic**. Values within one filter are OR-ed, different filters are AND-ed:
 
 ```bash
-python build_sources.py --list --kind organizer,association --region se,uk,nordic --topic unmanned,space
+python event_sources/build_sources.py --list --kind organizer,association --region se,uk,nordic --topic unmanned,space
 ```
 
 **Priority:** Sweden and UK first, then Nordics, then Baltics, rest of Europe, NATO and the US. `global` sources list events worldwide, so filter their results by region when checking.

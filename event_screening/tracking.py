@@ -1,9 +1,9 @@
 """Your own per-event actions and notes (tracking.json).
 
-    python tracking.py        # validate tracking.json and print a summary
+    python event_screening/tracking.py        # validate tracking.json and print a summary
 
-Used by build_view.py (notes under each event in README.md) and triage.py
-(an "Open actions" section in TRIAGE.md, which is also emailed).
+Used by build_view.py (notes under each event in SCREENING.md) and actions.py (the tracked-events part of ACTIONS.md)
+(an "Open actions" section in ACTIONS.md, which is also emailed).
 """
 import datetime
 import json
@@ -12,8 +12,9 @@ import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
-TRACKING_JSON = Path("tracking.json")
-EVENTS_DIR = Path("events")
+HERE = Path(__file__).resolve().parent  # event_screening/
+TRACKING_JSON = HERE / "tracking.json"
+EVENTS_DIR = HERE / "events"
 
 STATUS_LABELS = {
     "interested": "Interested",
@@ -87,7 +88,7 @@ def _short_date(iso: str) -> str:
 
 
 def readme_block(entry: dict) -> str:
-    """Markdown shown under an event in README.md."""
+    """Markdown shown under an event in SCREENING.md."""
     lines = [f"> **Your tracking: {STATUS_LABELS.get(entry.get('status'), entry.get('status'))}**"]
     if entry.get("event_research"):
         lines.append(f"> - [Research report]({entry['event_research']})")
@@ -104,7 +105,7 @@ def readme_block(entry: dict) -> str:
 
 
 def open_actions_markdown(data: dict, events_by_id: dict[str, dict]) -> str:
-    """The 'Open actions' section for TRIAGE.md: events waiting on a reply plus unfinished todos.
+    """The 'Open actions' section for ACTIONS.md: events waiting on a reply plus unfinished todos.
     Returns an empty string when there is nothing open."""
     rows: list[tuple[str, str]] = []  # (sort key, markdown line)
     for eid, entry in data.get("events", {}).items():
@@ -132,26 +133,22 @@ def open_actions_markdown(data: dict, events_by_id: dict[str, dict]) -> str:
     return "## Open actions\n" + "\n".join(r[1] for r in rows) + "\n"
 
 
-def tracked_page(data: dict, events_by_id: dict[str, dict]) -> str:
-    """Contents of TRACKED.md: every tracked event, soonest first."""
+def tracked_section(data: dict, events_by_id: dict[str, dict]) -> str:
+    """The 'Tracked events' section for ACTIONS.md: every tracked event, soonest first, with its
+    status, log and finished to-dos. Open to-dos are listed in 'Open actions', so not repeated here."""
     rows = []
     for eid, entry in data.get("events", {}).items():
         ev = events_by_id.get(eid)
         if ev is not None:
             rows.append((ev["metadata"].get("start") or "9999-99-99", eid, entry, ev))
-    rows.sort(key=lambda r: (r[0], r[1]))
-    n = len(rows)
-    out = [
-        "# Tracked events\n",
-        f"*{n} tracked {'event' if n == 1 else 'events'}* · [Full Event Index](README.md)\n",
-        "---\n",
-    ]
     if not rows:
-        out.append("_No events are tracked yet. Add them in tracking.json._\n")
+        return ""
+    rows.sort(key=lambda r: (r[0], r[1]))
+    out = ["## Tracked events\n"]
     for _, eid, entry, ev in rows:
         m = ev["metadata"]
         loc = ", ".join(x for x in [m.get("city"), m.get("country")] if x) or "TBD"
-        out.append(f"## {m.get('name') or eid}\n")
+        out.append(f"### {m.get('name') or eid}\n")
         out.append(f"**{STATUS_LABELS.get(entry.get('status'), entry.get('status'))}** · "
                    f"{m.get('start') or 'TBD'} · {loc} · [Event website]({m.get('url') or '#'})\n")
         if entry.get("event_research"):
@@ -160,12 +157,14 @@ def tracked_page(data: dict, events_by_id: dict[str, dict]) -> str:
             link = f" ([link]({item['link']}))" if item.get("link") else ""
             out.append(f"- {item['date']}: {item['note']}{link}")
         for item in entry.get("todo", []):
-            box = "☑" if item.get("done") else "☐"
-            link = f" ([link]({item['link']}))" if item.get("link") else ""
-            due = f" (due {item['due']})" if item.get("due") else ""
-            out.append(f"- {box} {item['task']}{due}{link}")
-        out.append("\n---\n")
+            if item.get("done"):
+                out.append(f"- ☑ {item['task']}")
+        out.append("")
     return "\n".join(out) + "\n"
+
+
+def status_label(entry: dict) -> str:
+    return STATUS_LABELS.get(entry.get("status"), entry.get("status") or "")
 
 
 def main() -> int:

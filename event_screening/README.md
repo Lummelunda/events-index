@@ -1,0 +1,29 @@
+# Event screening
+
+The automated first pass: take every vetted event URL, read it, and give each event a quick verdict. Wide and shallow, so we can look at 40 or more events and see which deserve a closer look (that closer look is in [`../event_research/`](../event_research/README.md)).
+
+| File | Purpose |
+|---|---|
+| `urls.txt` | the vetted event URLs to screen (events only; where to look for events is in `../event_sources/`) |
+| `tracking.json` | **our own notes**: per event a status, dated log, to-dos and the research-report link. Edit this one by hand or ask Claude. Keys are the file names in `events/` without `.json` |
+| `tracking.py` | validates `tracking.json` (`python event_screening/tracking.py`) and renders the notes used by `../SCREENING.md` and `../ACTIONS.md` |
+| `criteria.md` | what we care about; the system prompt for the evaluation |
+| `refresh.py` | reads each URL (Firecrawl) and evaluates it (LLM); writes `events/<id>.json` |
+| `events/` | one JSON per event: metadata plus the attendance assessment and verdict |
+| `build_view.py` | builds `events.json` (all screened events in one file) and `../SCREENING.md` from `events/` and `tracking.json` |
+| `actions.py`, `actions_prompt.md` | writes `../ACTIONS.md`: our open to-dos and tracked events, then the LLM-made deadline tables and summary |
+| `actions_body.md` | the saved deadline tables and summary, so `actions.py --assemble` can rebuild ACTIONS.md after a tracking edit without calling the LLM |
+
+Hand-edited: `urls.txt`, `criteria.md`, `actions_prompt.md`, `tracking.json`. Generated, do not edit: `events/`, `events.json`, `actions_body.md`.
+
+Run from anywhere; the scripts find their own folder.
+```
+python event_screening/refresh.py <event_url> [--force]
+python event_screening/refresh.py --batch [urls.txt] [--limit N] [--force]
+python event_screening/build_view.py
+python event_screening/actions.py             # runs the LLM
+python event_screening/actions.py --assemble  # no LLM: re-read tracking notes
+```
+The Monday batch, the single-event run and the screening-page build are GitHub workflows in `.github/workflows/`. `events/*.json` is overwritten on every re-evaluation, so never put notes in it (use `tracking.json`).
+
+The generated pages stay at the repo root so their addresses do not change: `SCREENING.md` and `ACTIONS.md`.

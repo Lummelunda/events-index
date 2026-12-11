@@ -1,7 +1,3 @@
-# Event Triage
-
-<sub>Updated: 2026-12-10 · 40 active events · [Full Event Index](README.md) · [Triage View](https://github.com/Lummelunda/events-index/blob/main/TRIAGE.md)</sub>
-
 ## Act Now (Deadlines within 14 days)
 
 | Event | Date & City | Rec | Action |
@@ -28,7 +24,8 @@
 | [Navy Tech & Seabed Defence](https://navyleaders.com/navy-tech-seabed-defence/) | 2–4 Feb · Gothenburg | **Sponsor** | Request sponsorship prospectus and full agenda (£2,950+VAT). |
 
 ---
-**Trip bundles:** 26–29 Jan London (4 events) · 1–4 Feb Helsinki (2 events) · 2–5 Feb West Sweden: Gothenburg + Trollhättan
-**Shared blockers:** techUK membership/account gates 3 events; invite-only gates 2 events
-**Clashes:** 28 Jan London/Brussels/Trondheim; 1–4 Feb Helsinki vs 2–5 Feb West Sweden
-**Skipped:** 25 skipped: 12 Possible, 0 Pass, 0 Unassessed, 23 beyond 3m/TBD
+
+- **Trip bundles:** 26–29 Jan London (4 events) · 1–4 Feb Helsinki (2 events) · 2–5 Feb West Sweden: Gothenburg + Trollhättan
+- **Shared blockers:** techUK membership/account gates 3 events; invite-only gates 2 events
+- **Clashes:** 28 Jan London/Brussels/Trondheim; 1–4 Feb Helsinki vs 2–5 Feb West Sweden
+- **Skipped:** 25 skipped: 12 Possible, 0 Pass, 0 Unassessed, 23 beyond 3m/TBD

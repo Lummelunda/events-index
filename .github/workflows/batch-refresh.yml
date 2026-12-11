@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - "urls.txt"
+      - "event_screening/urls.txt"
   schedule:
     - cron: "17 6 * * 1" # Every Monday at 06:17 UTC
   workflow_dispatch:
@@ -49,19 +49,19 @@ jobs:
         run: |
           LIMIT="${{ inputs.limit || '10' }}"
           if [ "${{ inputs.force }}" = "true" ]; then
-            python refresh.py --batch urls.txt --limit "$LIMIT" --force
+            python event_screening/refresh.py --batch event_screening/urls.txt --limit "$LIMIT" --force
           else
-            python refresh.py --batch urls.txt --limit "$LIMIT"
+            python event_screening/refresh.py --batch event_screening/urls.txt --limit "$LIMIT"
           fi
 
-      # Triage is a nice-to-have: if it fails, the refreshed events must still be committed.
-      - name: Generate TRIAGE.md
-        id: triage
+      # The actions page is a nice-to-have: if it fails, the refreshed events must still be committed.
+      - name: Generate ACTIONS.md
+        id: actions
         if: ${{ !cancelled() }}
         continue-on-error: true
         env:
           VENICE_INFERENCE_KEY: ${{ secrets.VENICE_INFERENCE_KEY }}
-        run: python triage.py
+        run: python event_screening/actions.py
 
       - name: Commit updated events and views
         id: commit_step
@@ -69,7 +69,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add urls.txt events/ README.md events.json TRACKED.md TRIAGE.md
+          git add event_screening/urls.txt event_screening/events/ SCREENING.md event_screening/events.json event_screening/actions_body.md ACTIONS.md
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
@@ -79,19 +79,19 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Email TRIAGE.md
+      - name: Email ACTIONS.md
         if: >-
           ${{ !cancelled() && (
           steps.commit_step.outputs.changed == 'true' ||
           github.event_name == 'workflow_dispatch' ||
           steps.refresh.outcome == 'failure' ||
-          steps.triage.outcome == 'failure' ||
+          steps.actions.outcome == 'failure' ||
           hashFiles('refresh_errors.txt') != '') }}
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           REFRESH_OUTCOME: ${{ steps.refresh.outcome }}
-          TRIAGE_OUTCOME: ${{ steps.triage.outcome }}
+          ACTIONS_OUTCOME: ${{ steps.actions.outcome }}
         run: |
           python - <<'EOF'
           import os
@@ -101,8 +101,8 @@ jobs:
           from email.message import EmailMessage
           from pathlib import Path
 
-          triage_url = "https://github.com/Lummelunda/events-index/blob/main/TRIAGE.md"
-          lines = Path("TRIAGE.md").read_text(encoding="utf-8").splitlines()
+          actions_url = "https://github.com/Lummelunda/events-index/blob/main/ACTIONS.md"
+          lines = Path("ACTIONS.md").read_text(encoding="utf-8").splitlines()
 
           section = None
           groups: dict[str, list[str]] = {"Open actions": [], "Act Now": [], "Upcoming": []}
@@ -141,8 +141,8 @@ jobs:
           if errors_file.exists():
               problems.append("These URLs failed and were not updated:")
               problems.extend(f"  - {e}" for e in errors_file.read_text(encoding="utf-8").splitlines() if e.strip())
-          if os.environ.get("TRIAGE_OUTCOME") == "failure":
-              problems.append("Triage failed; the lists below come from the previous TRIAGE.md and may be stale.")
+          if os.environ.get("ACTIONS_OUTCOME") == "failure":
+              problems.append("Generating ACTIONS.md failed; the lists below come from the previous ACTIONS.md and may be stale.")
 
           parts: list[str] = []
           if problems:
@@ -156,11 +156,11 @@ jobs:
               parts.extend(groups[title] if groups[title] else ["- None"])
               parts.append("")
 
-          parts.append(f"Full triage: {triage_url}")
+          parts.append(f"Full list: {actions_url}")
           body = "\n".join(parts).strip()
 
           msg = EmailMessage()
-          msg["Subject"] = f"Event Triage — {date.today().isoformat()}"
+          msg["Subject"] = f"Event Actions — {date.today().isoformat()}"
           msg["From"] = os.environ["GMAIL_USER"]
           msg["To"] = os.environ["GMAIL_USER"]
           msg.set_content(body)
@@ -176,7 +176,7 @@ jobs:
         if: >-
           ${{ !cancelled() && (
           steps.refresh.outcome == 'failure' ||
-          steps.triage.outcome == 'failure' ||
+          steps.actions.outcome == 'failure' ||
           hashFiles('refresh_errors.txt') != '') }}
         run: |
           echo "::error::Batch refresh finished with problems (see earlier steps and the email)."

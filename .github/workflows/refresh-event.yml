@@ -33,22 +33,22 @@ jobs:
       - name: Install dependencies
         run: pip install firecrawl-py openai
 
-      - name: Scrape, evaluate, and rebuild README
+      - name: Scrape, evaluate, and rebuild SCREENING.md
         env:
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
           VENICE_INFERENCE_KEY: ${{ secrets.VENICE_INFERENCE_KEY }}
           VENICE_MODEL: ${{ inputs.model }}
         run: |
           if [ "${{ inputs.force }}" = "true" ]; then
-            python refresh.py "${{ inputs.url }}" --force
+            python event_screening/refresh.py "${{ inputs.url }}" --force
           else
-            python refresh.py "${{ inputs.url }}"
+            python event_screening/refresh.py "${{ inputs.url }}"
           fi
 
-      - name: Commit updated event and README
+      - name: Commit updated event and screening page
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add events/ README.md events.json TRACKED.md
+          git add event_screening/events/ SCREENING.md event_screening/events.json
           git diff --staged --quiet || git commit -m "Evaluate event: ${{ inputs.url }}"
           git push

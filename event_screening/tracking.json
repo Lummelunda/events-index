@@ -1,6 +1,6 @@
 {
   "meta": {
-    "description": "Your own actions and notes per event, kept separate from events/*.json because the evaluator rewrites those files on every re-evaluation. Keyed by event id (the file name in events/ without .json). NOTE: this repository is public, so keep contacts, quoted prices and internal discussions out of here.",
+    "description": "Your own actions and notes per event, kept separate from event_screening/events/*.json because the evaluator rewrites those files on every re-evaluation. Keyed by event id (the file name in event_screening/events/ without .json). NOTE: this repository is public, so keep contacts, quoted prices and internal discussions out of here.",
     "statuses": {
       "interested": "On the radar, nothing done yet",
       "info_requested": "Asked the organiser for information (e.g. a brochure); waiting for a reply",

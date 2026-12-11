@@ -4,6 +4,8 @@ import re
 from pathlib import Path
 from urllib.parse import urlencode
 
+HERE = Path(__file__).resolve().parent  # event_screening/
+ROOT = HERE.parent  # repo root
 import tracking
 
 VERDICT_COLOR = {
@@ -87,7 +89,7 @@ def is_past(record: dict, today: str) -> bool:
 
 def main():
     today = datetime.date.today().isoformat()
-    events_dir = Path("events")
+    events_dir = HERE / "events"
     items = []
     for p in sorted(events_dir.glob("*.json")):
         data = json.loads(p.read_text(encoding="utf-8"))
@@ -111,7 +113,7 @@ def main():
             for filename, data in items
         ],
     }
-    Path("events.json").write_text(
+    (HERE / "events.json").write_text(
         json.dumps(combined, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
@@ -135,7 +137,7 @@ def main():
     tracked = tracking.load().get("events", {})
 
     lines = [
-        "# Event Index\n",
+        "# Event Screening\n",
         f"*{len(items)} upcoming {'event' if len(items) == 1 else 'events'}*\n",
     ]
 
@@ -195,19 +197,12 @@ def main():
                 f"{linkify(a.get('access'))}\n",
                 f"> **Next step to verify:** {next_step}\n",
                 "</details>\n",
-                f"<sub>Last checked: {a.get('last_checked') or '-'} · Recheck after: {a.get('recheck_after') or '-'} · [JSON](events/{filename})</sub>\n",
+                f"<sub>Last checked: {a.get('last_checked') or '-'} · Recheck after: {a.get('recheck_after') or '-'} · [JSON](event_screening/events/{filename})</sub>\n",
                 "---\n",
             ])
 
-    Path("README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    Path("TRACKED.md").write_text(
-        tracking.tracked_page(
-            tracking.load(),
-            {filename.removesuffix(".json"): data for filename, data in items},
-        ),
-        encoding="utf-8",
-    )
-    print(f"Generated README.md and events.json with {len(items)} upcoming event(s).")
+    (ROOT / "SCREENING.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"Generated SCREENING.md and events.json with {len(items)} upcoming event(s).")
 
 
 if __name__ == "__main__":
