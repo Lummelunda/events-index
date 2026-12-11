@@ -1,20 +1,25 @@
-## Act Now (Deadlines within 14 days)
+## Deadlines (next 14 days)
 
 | Event | Date & City | Rec | Action |
 | :--- | :--- | :--- | :--- |
-| [Arctic Defence Week](https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week) | 1–4 Feb · Helsinki | Possible | **Deadline 14 Dec:** Register interest for invitation (invite only). |
-| [DSEI Germany](https://dsei-germany.com) | 9–12 Mar · Hanover | **Attend** | **Deadline 14 Dec:** Book early-bird Expo Pass (€220/day). |
-| [Frontline to Growth](https://www.eurochambres.eu/event/from-frontline-to-growth-engine/) | 14 Jan · Vilnius | Possible | **Deadline 16 Dec:** Register B2B matchmaking interest (fee applies). |
-| [International Armoured Vehicles](https://www.defenceiq.com/events-internationalarmouredvehicles) | 19–21 Jan · Farnborough | **Sponsor** | **Deadline 18 Dec:** Book early-bird industry pass (£2,299+VAT). |
-| [Maritime Reconnaissance](https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance) | 26–27 Jan · London | **Attend** | **Deadline 18 Dec:** Book early-bird industry rate (£2,498). |
-| [EDA Annual Conference](https://www.eda.europa.eu/news-and-events/events/2027/01/28/default-calendar/eda-annual-conference) | 28 Jan · Brussels | Possible | **Deadline 18 Dec:** Register in-person via b2match (no fee published). |
-| [Defence inWest](https://defenceinwest.se) | 3–5 Feb · Trollhättan | **Attend** | **Deadline 22 Dec:** Register for matchmaking (SEK 695–1,695). |
-| [Home Office Digital](https://www.techuk.org/events/home-office-digital-quarterly-session) | 29 Jan · London | Possible | **Re-check 18 Dec:** Confirm agenda/speakers (techUK member booking). |
-| [Space-Comm Expo](https://space-comm.com) | 24–25 Feb · London | **Attend** | **Re-check 20 Dec:** Review Space Technology agenda (free expo; conference £399). |
-| [UK Border briefing](https://www.techuk.org/events/digitalisation-and-automation-of-the-uk-border) | 12 Jan · London | **Attend** | **Re-check 22 Dec:** Confirm Q&A/attendee mix (free, techUK account). |
-| [SecD-Day](https://secd-day.messukeskus.com) | 2–3 Feb · Helsinki | Possible | **Re-check 22 Dec:** Check Technology Stage/exhibitors (€200–250; free public authorities). |
+| [Arctic Defence Week](https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week) | 1–4 Feb · Helsinki | Possible | **14 Dec:** Register interest for invitation (invite only). |
+| [DSEI Germany](https://dsei-germany.com) | 9–12 Mar · Hanover | **Attend** | **14 Dec:** Book early-bird Expo Pass (€220/day). |
+| [Frontline to Growth](https://www.eurochambres.eu/event/from-frontline-to-growth-engine/) | 14 Jan · Vilnius | Possible | **16 Dec:** Register B2B matchmaking interest (fee applies). |
+| [International Armoured Vehicles](https://www.defenceiq.com/events-internationalarmouredvehicles) | 19–21 Jan · Farnborough | **Sponsor** | **18 Dec:** Book early-bird industry pass (£2,299+VAT). |
+| [Maritime Reconnaissance](https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance) | 26–27 Jan · London | **Attend** | **18 Dec:** Book early-bird industry rate (£2,498). |
+| [EDA Annual Conference](https://www.eda.europa.eu/news-and-events/events/2027/01/28/default-calendar/eda-annual-conference) | 28 Jan · Brussels | Possible | **18 Dec:** Register in-person via b2match (no fee published). |
+| [Defence inWest](https://defenceinwest.se) | 3–5 Feb · Trollhättan | **Attend** | **22 Dec:** Register for matchmaking (SEK 695–1,695). |
 
-## Upcoming Shortlist (Next ~3 months)
+## Re-checks (next 14 days)
+
+| Event | Date & City | Rec | Action |
+| :--- | :--- | :--- | :--- |
+| [Home Office Digital](https://www.techuk.org/events/home-office-digital-quarterly-session) | 29 Jan · London | Possible | **18 Dec:** Confirm agenda/speakers (techUK member booking). |
+| [Space-Comm Expo](https://space-comm.com) | 24–25 Feb · London | **Attend** | **20 Dec:** Review Space Technology agenda (free expo; conference £399). |
+| [UK Border briefing](https://www.techuk.org/events/digitalisation-and-automation-of-the-uk-border) | 12 Jan · London | **Attend** | **22 Dec:** Confirm Q&A/attendee mix (free, techUK account). |
+| [SecD-Day](https://secd-day.messukeskus.com) | 2–3 Feb · Helsinki | Possible | **22 Dec:** Check Technology Stage/exhibitors (€200–250; free public authorities). |
+
+## Later (next ~3 months, nothing due yet)
 
 | Event | Date & City | Rec | Action |
 | :--- | :--- | :--- | :--- |

@@ -11,7 +11,7 @@ The automated first pass: take every vetted event URL, read it, and give each ev
 | `refresh.py` | reads each URL (Firecrawl) and evaluates it (LLM); writes `events/<id>.json` |
 | `events/` | one JSON per event: metadata plus the attendance assessment and verdict |
 | `build_view.py` | builds `events.json` (all screened events in one file) and `../SCREENING.md` from `events/` and `tracking.json` |
-| `actions.py`, `actions_prompt.md` | writes `../ACTIONS.md`: our open to-dos and tracked events, then the LLM-made deadline tables and summary |
+| `actions.py`, `actions_prompt.md` | writes `../ACTIONS.md`: the "Our events" table from `tracking.json`, then the LLM-made Deadlines, Re-checks and Later tables and summary |
 | `actions_body.md` | the saved deadline tables and summary, so `actions.py --assemble` can rebuild ACTIONS.md after a tracking edit without calling the LLM |
 
 Hand-edited: `urls.txt`, `criteria.md`, `actions_prompt.md`, `tracking.json`. Generated, do not edit: `events/`, `events.json`, `actions_body.md`.

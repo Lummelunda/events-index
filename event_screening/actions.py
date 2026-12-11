@@ -104,13 +104,10 @@ def assemble(events: list[dict], body: str) -> None:
     tracked = tracking.load()
     events_by_id = {e["id"]: e for e in events}
     out = f"# Event Actions\n\n<sub>Updated: {today} · {len(events)} active events</sub>\n\n"
-    # Deterministic sections from tracking.json (not LLM-generated)
-    for section in (
-        tracking.open_actions_markdown(tracked, events_by_id),
-        tracking.tracked_section(tracked, events_by_id),
-    ):
-        if section:
-            out += section + "\n"
+    # Deterministic section from tracking.json (not LLM-generated)
+    section = tracking.our_events_markdown(tracked, events_by_id, heading_anchors())
+    if section:
+        out += section + "\n"
     body = bullet_summary_lines(link_to_screening(body, events, tracked))
     OUTPUT_FILE.write_text(out + body.strip() + "\n", encoding="utf-8")
 

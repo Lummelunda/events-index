@@ -2,8 +2,7 @@
 
     python event_screening/tracking.py        # validate tracking.json and print a summary
 
-Used by build_view.py (notes under each event in SCREENING.md) and actions.py (the tracked-events part of ACTIONS.md)
-(an "Open actions" section in ACTIONS.md, which is also emailed).
+Used by build_view.py (notes under each event in SCREENING.md) and actions.py (the 'Our events' table in ACTIONS.md)
 """
 import datetime
 import json
@@ -104,63 +103,54 @@ def readme_block(entry: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
-def open_actions_markdown(data: dict, events_by_id: dict[str, dict]) -> str:
-    """The 'Open actions' section for ACTIONS.md: events waiting on a reply plus unfinished todos.
-    Returns an empty string when there is nothing open."""
-    rows: list[tuple[str, str]] = []  # (sort key, markdown line)
+def _cell(text: str) -> str:
+    return " ".join(str(text).split()).replace("|", "/")
+
+
+def our_events_markdown(data: dict, events_by_id: dict[str, dict], anchors: dict[str, str] | None = None) -> str:
+    """The 'Our events' table for ACTIONS.md: one row per tracked event with status, next step
+    (its open to-dos) and the latest note. Soonest due to-do first. Empty string if none tracked."""
+    anchors = anchors or {}
+    rows: list[tuple[str, str, str]] = []  # (earliest due, start, markdown row)
     for eid, entry in data.get("events", {}).items():
         ev = events_by_id.get(eid)
         if ev is None:
             continue
         meta = ev.get("metadata", {})
-        place = ", ".join(x for x in [meta.get("city")] if x)
-        when = meta.get("start") and _short_date(meta["start"]) or "TBD"
-        label = f"**{meta.get('name') or eid}** ({when}{' · ' + place if place else ''})"
+        name = _cell(meta.get("name") or eid)
+        slug = anchors.get(meta.get("name") or "Untitled")
+        name_md = f"[{name}](SCREENING.md#{slug})" if slug else name
+        if entry.get("event_research"):
+            name_md += f" · [Report]({entry['event_research']})"
+        start = meta.get("start")
+        when = f"{_short_date(start)} · {meta['city']}" if start and meta.get("city") else (
+            _short_date(start) if start else "TBD")
 
-        if entry.get("status") in WAITING_STATUSES:
-            last = max(entry.get("log", []), key=lambda x: x["date"], default=None)
-            detail = f"{last['note']} ({_short_date(last['date'])})" if last else STATUS_LABELS[entry["status"]]
-            rows.append(("9999-99-99", f"- {label}: waiting. {STATUS_LABELS[entry['status']]}: {detail}"))
+        steps, dues = [], []
         for item in entry.get("todo", []):
             if item.get("done"):
                 continue
             link = f" ([link]({item['link']}))" if item.get("link") else ""
             due = f" (due {_short_date(item['due'])})" if item.get("due") else ""
-            rows.append((item.get("due") or "9999-99-99", f"- {label}: {item['task']}{due}{link}"))
-    if not rows:
-        return ""
-    rows.sort(key=lambda r: r[0])
-    return "## Open actions\n" + "\n".join(r[1] for r in rows) + "\n"
+            steps.append(f"{_cell(item['task'])}{due}{link}")
+            if item.get("due"):
+                dues.append(item["due"])
+        if not steps and entry.get("status") in WAITING_STATUSES:
+            steps.append("Waiting for a reply")
+        next_step = "<br>".join(steps) if steps else "–"
 
+        last = max(entry.get("log", []), key=lambda x: x["date"], default=None)
+        note = f"{_short_date(last['date'])}: {_cell(last['note'])}" if last else "–"
 
-def tracked_section(data: dict, events_by_id: dict[str, dict]) -> str:
-    """The 'Tracked events' section for ACTIONS.md: every tracked event, soonest first, with its
-    status, log and finished to-dos. Open to-dos are listed in 'Open actions', so not repeated here."""
-    rows = []
-    for eid, entry in data.get("events", {}).items():
-        ev = events_by_id.get(eid)
-        if ev is not None:
-            rows.append((ev["metadata"].get("start") or "9999-99-99", eid, entry, ev))
+        rows.append((min(dues) if dues else "9999-99-99", start or "9999-99-99",
+                     f"| {name_md} | {when} | {STATUS_LABELS.get(entry.get('status'), entry.get('status'))} "
+                     f"| {next_step} | {note} |"))
     if not rows:
         return ""
     rows.sort(key=lambda r: (r[0], r[1]))
-    out = ["## Tracked events\n"]
-    for _, eid, entry, ev in rows:
-        m = ev["metadata"]
-        loc = ", ".join(x for x in [m.get("city"), m.get("country")] if x) or "TBD"
-        out.append(f"### {m.get('name') or eid}\n")
-        out.append(f"**{STATUS_LABELS.get(entry.get('status'), entry.get('status'))}** · "
-                   f"{m.get('start') or 'TBD'} · {loc} · [Event website]({m.get('url') or '#'})\n")
-        if entry.get("event_research"):
-            out.append(f"- [Research report]({entry['event_research']})")
-        for item in sorted(entry.get("log", []), key=lambda x: x["date"]):
-            link = f" ([link]({item['link']}))" if item.get("link") else ""
-            out.append(f"- {item['date']}: {item['note']}{link}")
-        for item in entry.get("todo", []):
-            if item.get("done"):
-                out.append(f"- ☑ {item['task']}")
-        out.append("")
-    return "\n".join(out) + "\n"
+    head = ("## Our events\n\n| Event | Date & City | Status | Next step | Latest note |\n"
+            "| :--- | :--- | :--- | :--- | :--- |\n")
+    return head + "\n".join(r[2] for r in rows) + "\n"
 
 
 def status_label(entry: dict) -> str:
