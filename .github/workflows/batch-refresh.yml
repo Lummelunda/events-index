@@ -69,7 +69,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add event_screening/urls.txt event_screening/events/ SCREENING.md event_screening/events.json event_screening/actions_items.json event_screening/events_snapshot.json event_screening/actions_changes.json ACTIONS.md
+          git add event_screening/urls.txt event_screening/events/ SCREENING.md FILTER.html event_screening/events.json event_screening/actions_items.json event_screening/events_snapshot.json event_screening/actions_changes.json ACTIONS.md
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
@@ -86,7 +86,7 @@ jobs:
               fi
               python event_screening/build_view.py
               python event_screening/actions.py --assemble
-              git add SCREENING.md ACTIONS.md event_screening/events.json
+              git add SCREENING.md FILTER.html ACTIONS.md event_screening/events.json
               git diff --cached --quiet || git commit -m "Rebuild pages after merge [skip ci]"
               if git push; then
                 break

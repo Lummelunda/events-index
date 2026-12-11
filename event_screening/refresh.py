@@ -380,23 +380,31 @@ def evaluate_event(
     for page_url, md in pages:
         user_msg += f"=== PAGE: {page_url} ===\n{md[:20000]}\n\n"
 
-    resp = llm.chat.completions.create(
-        model=VENICE_MODEL,
-        temperature=0.1,
-        response_format={"type": "json_object"},
-        extra_body={
-            "venice_parameters": {
-                "include_venice_system_prompt": False,
-                "strip_thinking_response": True,
-                "enable_web_search": "auto",
-            }
-        },
-        messages=[
-            {"role": "system", "content": criteria},
-            {"role": "user", "content": user_msg},
-        ],
-    )
-    return extract_json(resp.choices[0].message.content)
+    last_error: Exception | None = None
+    for attempt in range(1, 4):
+        try:
+            resp = llm.chat.completions.create(
+                model=VENICE_MODEL,
+                temperature=0.1,
+                response_format={"type": "json_object"},
+                extra_body={
+                    "venice_parameters": {
+                        "include_venice_system_prompt": False,
+                        "strip_thinking_response": True,
+                        "enable_web_search": "auto",
+                    }
+                },
+                messages=[
+                    {"role": "system", "content": criteria},
+                    {"role": "user", "content": user_msg},
+                ],
+            )
+            return extract_json(resp.choices[0].message.content)
+        except ValueError as e:  # empty or unreadable answer: usually a one-off, so try again
+            last_error = e
+            print(f"  Attempt {attempt}/3 failed: {e}")
+            time.sleep(5)
+    raise last_error
 
 
 def upcoming_recheck_due(existing: dict) -> bool:
