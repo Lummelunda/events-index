@@ -3,7 +3,7 @@
     python tracking.py        # validate tracking.json and print a summary
 
 Used by build_view.py (notes under each event in README.md) and triage.py
-(an "Open actions" section in TRIAGE.md, which is also emailed).
+(an "Open actions" section in ACTIONS.md, which is also emailed).
 """
 import datetime
 import json
@@ -105,7 +105,7 @@ def readme_block(entry: dict) -> str:
 
 
 def open_actions_markdown(data: dict, events_by_id: dict[str, dict]) -> str:
-    """The 'Open actions' section for TRIAGE.md: events waiting on a reply plus unfinished todos.
+    """The 'Open actions' section for ACTIONS.md: events waiting on a reply plus unfinished todos.
     Returns an empty string when there is nothing open."""
     rows: list[tuple[str, str]] = []  # (sort key, markdown line)
     for eid, entry in data.get("events", {}).items():
@@ -134,7 +134,7 @@ def open_actions_markdown(data: dict, events_by_id: dict[str, dict]) -> str:
 
 
 def tracked_page(data: dict, events_by_id: dict[str, dict]) -> str:
-    """Contents of TRACKED.md: every tracked event, soonest first."""
+    """Contents of TRACKING.md: every tracked event, soonest first."""
     rows = []
     for eid, entry in data.get("events", {}).items():
         ev = events_by_id.get(eid)

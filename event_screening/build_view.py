@@ -204,7 +204,7 @@ def main():
             ])
 
     (ROOT / "README.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
-    (ROOT / "TRACKED.md").write_text(
+    (ROOT / "TRACKING.md").write_text(
         tracking.tracked_page(
             tracking.load(),
             {filename.removesuffix(".json"): data for filename, data in items},

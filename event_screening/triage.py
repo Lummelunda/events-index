@@ -14,7 +14,7 @@ import tracking  # noqa: E402
 
 EVENTS_JSON = ROOT / "events.json"
 PROMPT_FILE = HERE / "triage_prompt.md"
-OUTPUT_FILE = ROOT / "TRIAGE.md"
+OUTPUT_FILE = ROOT / "ACTIONS.md"
 
 VENICE_BASE_URL = "https://api.venice.ai/api/v1"
 DEFAULT_MODEL = "deepseek-v4-1-flash-uncensored"
@@ -37,10 +37,10 @@ def main() -> None:
     today = date.today().isoformat()
 
     header = (
-        "# Event Triage\n\n"
+        "# Event Actions\n\n"
         f"<sub>Updated: {today} · {len(events)} active events · "
         "[Full Event Index](README.md) · "
-        "[Triage View](https://github.com/Lummelunda/events-index/blob/main/TRIAGE.md)</sub>\n\n"
+        "[Actions](https://github.com/Lummelunda/events-index/blob/main/ACTIONS.md)</sub>\n\n"
     )
 
     # Deterministic section from tracking.json (not LLM-generated)
