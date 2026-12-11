@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://defenceiq.com/events-militaryhelicopter",
+    "name": "International Military Helicopter 2027 (IMH 2027)",
+    "start": "2027-02-23",
+    "end": "2027-02-25",
+    "description": "26th edition of Defence IQ's flagship rotary-wing conference, bringing senior military aviation commanders, procurement heads and industry primes together to discuss crewed-uncrewed teaming, fleet modernisation, survivability in contested environments and MRO/readiness. Aimed at air arms, MoD procurement bodies and rotorcraft OEMs/suppliers.",
+    "country": "United Kingdom",
+    "city": "London",
+    "domain_tags": "defence, rotary-wing aviation, uncrewed systems, autonomy, crewed-uncrewed teaming, ISR, MRO, electronic warfare, edge AI",
+    "type": "conference",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://defenceiq.com/events-militaryhelicopter",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The 2027 agenda explicitly covers 'crewed-uncrewed teaming and autonomous systems', survivability/EW in contested operations and digital-engineering/MRO sustainment, with a dedicated Day 3 Track B on 'Integrating Crewed and Uncrewed Aviation' (https://www.defenceiq.com/events-militaryhelicopter/agenda-mc; https://www.defenceiq.com/events-militaryhelicopter/agenda/day-3). Software-side relevance is signalled by SME/partner HAT.tec, a platform-independent mission-management software house for aircraft, helicopters and drones (https://www.defenceiq.com/events-militaryhelicopter/sponsors), though the programme remains airframe- and platform-centric rather than model-ops-centric.",
+    "business_fit": "high",
+    "business_fit_evidence": "Confirmed UK MoD procurement speakers include Commodore Nick Sargent (Head of Helicopters 1, National Armaments – Materiel) and Commodore Steve Jose (Head of Air Enablers Portfolio), alongside AVM Lee Turner (Commander, Joint Aviation Command) and Col Niklas Blomberg (Swedish Armed Forces), with 500+ decision-makers expected and primes Airbus, Leonardo, Lockheed Martin, Northrop Grumman, Thales, L3Harris and QinetiQ as partners (https://www.defenceiq.com/events-militaryhelicopter; https://www.defenceiq.com/events-militaryhelicopter/sponsors). Conversations could target onboard autonomy, crewed-uncrewed teaming and predictive-maintenance analytics for helicopter fleets.",
+    "access": "Paid industry conference pass £2,849 (early-bird £2,449 + 20% UK VAT if paid by 18 Dec 2026); serving military/government delegates free but pre-registration and internal approval required (contractors, ex-military and universities not eligible); SME/startup discounts on application (https://www.defenceiq.com/events-militaryhelicopter/srspricing).",
+    "verdict": "Worth attending",
+    "next_step_to_verify": "Download the full 2027 agenda and early attendee snapshot to confirm whether any session covers onboard autonomy/edge compute or predictive-maintenance analytics, and whether UK DE&S/Joint Aviation Command programme offices and NATO aviation bodies are on the delegate list.",
+    "last_checked": "2026-12-11",
+    "recheck_after": "2027-01-26"
+  }
+}

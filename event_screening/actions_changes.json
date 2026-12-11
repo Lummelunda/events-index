@@ -3,36 +3,44 @@
   "ran": "2026-12-11",
   "items": [
     {
-      "name": "SDSC-UK 2027",
-      "change": "**New:** 9–10 Feb · Birmingham, United Kingdom · Worth attending"
+      "name": "Navy Tech & Seabed Defence 2027",
+      "change": "**Verdict:** Worth considering for sponsorship → Possible"
     },
     {
-      "name": "Munich Security Conference 2027 (MSC 2027)",
-      "change": "**New:** 12–14 Feb · Munich, Germany · Possible"
+      "name": "Navy Tech & Seabed Defence 2027",
+      "change": "**Technical fit:** high → medium"
     },
     {
-      "name": "Future Indirect Fires Conference 2027",
-      "change": "**New:** 16–17 Feb · Bristol, United Kingdom · Worth considering for sponsorship"
+      "name": "International Military Helicopter 2027 (IMH 2027)",
+      "change": "**New:** 23–25 Feb · London, United Kingdom · Worth attending"
     },
     {
-      "name": "CDAO Defence UK 2027",
-      "change": "**New:** 24 Feb · London, United Kingdom · Possible"
+      "name": "GAIA Conference 2027",
+      "change": "**New:** 27–28 Apr · Gothenburg, Sweden · Possible"
     },
     {
-      "name": "Enforce Tac 2027",
-      "change": "**New:** 1–3 Mar · Nuremberg, Germany · Worth considering for sponsorship"
+      "name": "Military Space Situational Awareness",
+      "change": "**New:** 4–6 May · London, United Kingdom · Worth attending"
     },
     {
-      "name": "Defence Expo Sweden 2027",
-      "change": "**New:** 13–14 Apr · Stockholm, Sweden · Possible"
+      "name": "ITEC 2027",
+      "change": "**New:** 11–13 May · London, United Kingdom · Worth attending"
     },
     {
-      "name": "Defence AI Conference and Defence AI Awards & Networking Dinner 2027 (DAIC Connect 2027)",
-      "change": "**New:** 28 Apr · London, United Kingdom · Worth considering for sponsorship"
+      "name": "Future Artillery 2027",
+      "change": "**New:** 18–20 May · Germany · Possible"
     },
     {
-      "name": "London Defence Conference",
-      "change": "**New:** TBD · London, United Kingdom · Possible"
+      "name": "Träffpunkt: Internationell samverkan 2027",
+      "change": "**New:** 20 May · Stockholm, Sweden · Worth attending"
+    },
+    {
+      "name": "Paris Air Show 2027",
+      "change": "**New:** 14–20 Jun · Paris, France · Possible"
+    },
+    {
+      "name": "Space Tech Expo Europe 2027",
+      "change": "**New:** 30 Nov – 2 Dec · Frankfurt, Germany · Possible"
     }
   ]
 }

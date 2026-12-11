@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://gaia.fish",
+    "name": "GAIA Conference 2027",
+    "start": "2027-04-27",
+    "end": "2027-04-28",
+    "description": "GAIA Conference 2027 is the annual applied-AI conference of the Gothenburg Artificial Intelligence Alliance, with a conference day and separate workshop day at Svenska Mässan. It targets AI, machine learning, data science and data engineering practitioners across industry, academia and the public sector.",
+    "country": "Sweden",
+    "city": "Gothenburg",
+    "domain_tags": "artificial intelligence, machine learning, data science, data engineering, applied AI, edge AI, autonomous systems, defence AI",
+    "type": "conference",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://gaia.fish",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "No 2027 agenda is published yet; the 2026 partner roster included Stream Analyze (edge analytics), Embedl (model optimisation), Scaleout Systems (federated/distributed ML) and Saab, indicating relevant edge-deployment and defence-adjacent practitioner content, but sessions are unconfirmed. Source: https://www.gaia.fish/get-involved.",
+    "business_fit": "medium",
+    "business_fit_evidence": "The conference expects 1,400 attendees, with 70% practitioners in 2026, and partner exhibition access to Saab, Zenseact, Ericsson, AI Sweden and public-sector bodies; conversations could explore edge deployment, model assurance and industrial/defence pilot partnerships. Source: https://www.gaia.fish/get-involved.",
+    "access": "Paid ticket required: early-bird 1,200 SEK excl. VAT until 25 December 2026, then 1,800 SEK regular and 2,800 SEK late-bird; student admission 400 SEK. Conference and workshops are ticketed separately; in-person at Svenska Mässan. Call for speakers/workshops closes 14 December 2026.",
+    "verdict": "Possible",
+    "next_step_to_verify": "Review the published 2027 programme and partner list after the 14 December 2026 CfP close for confirmed edge AI, federated learning, defence or autonomous-systems sessions and relevant exhibitors.",
+    "last_checked": "2026-12-11",
+    "recheck_after": "2027-03-02"
+  }
+}

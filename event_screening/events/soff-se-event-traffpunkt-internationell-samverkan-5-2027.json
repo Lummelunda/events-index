@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://soff.se/event/traffpunkt-internationell-samverkan-5",
+    "name": "Träffpunkt: Internationell samverkan 2027",
+    "start": "2027-05-20",
+    "end": "2027-05-20",
+    "description": "A one-day SOFF conference in Stockholm on international defence collaboration, export and the state's role in promoting Swedish capabilities, combining plenary sessions with thematic offer workshops.",
+    "country": "Sweden",
+    "city": "Stockholm",
+    "domain_tags": "defence, export promotion, international collaboration, system integration, counter-UAS, autonomous systems, AI decision support, digital platforms",
+    "type": "conference",
+    "has_expo": false
+  },
+  "attendance": {
+    "url": "https://soff.se/event/traffpunkt-internationell-samverkan-5",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The preliminary programme includes an 'Autonoma system i störd miljö' workshop on enabling uncrewed/autonomous systems when navigation, communications and data links are contested, plus an 'AI, beslutsstöd och digitala plattformar' track for secure AI/data/software for platforms and operational decisions (https://soff.se/event/traffpunkt-internationell-samverkan-5).",
+    "business_fit": "high",
+    "business_fit_evidence": "SOFF is convening Swedish defence companies, authorities and public actors, with structured 'erbjudandeverkstäder' where members present needs, contributions, sought partners and target markets; this is a direct route to Swedish primes/integrators and export-support bodies for teaming around edge AI in international bids (https://soff.se/event/traffpunkt-internationell-samverkan-5).",
+    "access": "Registration required; physical-only event in the Stockholm area, exact venue disclosed to registered participants; SOFF member companies can pitch in workshops; fee/eligibility not published.",
+    "verdict": "Worth attending",
+    "next_step_to_verify": "Confirm registration fee/eligibility and whether non-member edge AI firms can join the AI/digital platforms or contested-autonomy workshops, and check the attendee mix of primes/integrators and public buyers.",
+    "last_checked": "2026-12-11",
+    "recheck_after": "2027-04-08"
+  }
+}

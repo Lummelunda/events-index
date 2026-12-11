@@ -4,24 +4,27 @@
     "name": "Navy Tech & Seabed Defence 2027",
     "start": "2027-02-02",
     "end": "2027-02-04",
-    "description": "Three-day naval technology conference and exhibition in Gothenburg with a dedicated Seabed Defence programme covering uncrewed systems, AI, maritime domain awareness and protection of critical undersea infrastructure. Audience includes senior military leaders, government, industry, engineers and academics.",
+    "description": "Navy Tech & Seabed Defence 2027 is a naval and undersea-security event in Gothenburg focused on digital integration, multi-domain operations, subsea surveillance and protection of critical underwater infrastructure. It targets naval personnel, undersea security professionals and industry experts.",
     "country": "Sweden",
     "city": "Gothenburg",
-    "domain_tags": "defence, maritime, naval, seabed security, critical undersea infrastructure, uncrewed systems, autonomous systems, maritime domain awareness, edge AI",
+    "domain_tags": "defence, naval, maritime, seabed defence, subsea surveillance, critical infrastructure, multi-domain operations, edge AI",
     "type": "conference & exhibition",
-    "has_expo": true
+    "has_expo": true,
+    "aliases": [
+      "https://navyleaders.com/"
+    ]
   },
   "attendance": {
-    "url": "https://navyleaders.com/navy-tech-seabed-defence/",
-    "participation_mode": "sponsor/exhibit",
-    "technical_fit": "high",
-    "technical_fit_evidence": "The 2027 programme has four streams including Seabed Defence and sessions on uncrewed/autonomous systems, AI, maritime domain awareness and operational experimentation, directly matching onboard inference, sensor fusion and local adaptation for DDIL maritime/seabed operations (https://navyleaders.com/attend-ntsd/; https://www.investingothenburg.com/events/navy-tech-and-seabed-defence-2027).",
+    "url": "https://navyleaders.com",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The homepage says Navy Tech & Seabed Defence 2027 explores digital integration, multi-domain operations, subsea surveillance and protection of critical underwater infrastructure, which maps to edge inference and local model assurance for undersea sensors and UUVs in DDIL settings (https://navyleaders.com).",
     "business_fit": "high",
-    "business_fit_evidence": "Organiser expects 1,200+ attendees from 40+ nations and 150+ exhibitors, with official support from the Swedish Navy, FMV and Northern Naval Capability Cooperation; senior military, government and programme-management buyers are the stated audience, reachable through the exhibition or paid industry delegation (https://navyleaders.com/attend-ntsd/; https://www.investingothenburg.com/events/navy-tech-and-seabed-defence-2027).",
-    "access": "Industry delegate pass £2,950 + VAT; free for active military, government and academia within reason; media by official partnership; registration deadline 2 Feb 2027; venue Swedish Exhibition & Congress Centre/Gothia Towers.",
-    "verdict": "Worth considering for sponsorship",
-    "next_step_to_verify": "Request the 2027 sponsorship/exhibitor prospectus and full agenda to confirm demo/speaking slots, cost and named Swedish Navy/FMV/prime attendance.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-01-05"
+    "business_fit_evidence": "The homepage says the Gothenburg event unites naval personnel, undersea security professionals and industry experts, giving access to Swedish/Nordic naval and seabed-security stakeholders; conversations could explore sovereign federated learning and staged model deployment across undersea sensor fleets (https://navyleaders.com).",
+    "access": "Registration required via the Navy Leaders event page; delegate fees and pass types are not published on the homepage.",
+    "verdict": "Possible",
+    "next_step_to_verify": "Confirm the published 2027 agenda and named Swedish/Nordic naval or undersea-ISR speakers, plus delegate fees.",
+    "last_checked": "2026-12-11",
+    "recheck_after": "2026-12-22"
   }
 }

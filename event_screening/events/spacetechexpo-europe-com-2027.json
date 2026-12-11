@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://spacetechexpo-europe.com",
+    "name": "Space Tech Expo Europe 2027",
+    "start": "2027-11-30",
+    "end": "2027-12-02",
+    "description": "Europe's largest B2B space event, covering launch services, satellite operations, communications and ground systems, materials, subsystems, engineering services, components and software. It combines a large exhibition with multiple conferences for space engineers, operators, suppliers, agencies and programme leads.",
+    "country": "Germany",
+    "city": "Frankfurt",
+    "domain_tags": "space, satellite operations, ground systems, onboard AI, defence space, edge computing, supply chain",
+    "type": "trade show and conference",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://spacetechexpo-europe.com",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "Prior-edition baseline: the 2025 agenda included 'On-orbit AI is not ready – Act Now!' from Xiphos on radiation-tolerant onboard compute and autonomy, plus AWS generative AI for space and cloud-native constellation management; the 2027 agenda is not yet published. This supports onboard inference and ground-segment software relevance, though the show is broad and component-heavy (https://www.spacetechexpo-europe.com/conference/conference-agenda-2025).",
+    "business_fit": "medium",
+    "business_fit_evidence": "The exhibitor list spans satellite operators/developers, ground systems, software suppliers and agencies such as AAC Clyde Space, Aerospacelab and 4iG Space and Defence Technologies, and the free B2B matchmaking platform reported over 1,600 participants; conversations could target onboard compute, ground-segment ModelOps and multi-site fleet deployment (https://www.spacetechexpo-europe.com/exhibitor-list; https://www.spacetechexpo-europe.com/whatson/b2b-matchmaking-platform). The 2027 exhibitor list is not yet published.",
+    "access": "2027 visitor registration is not yet open; register interest via the official site. Prior 2026 baseline: free advance passes for technical/engineering/manufacturing professionals, with EUR 99 early-bird and EUR 129 onsite fees for commercial/sales/business-development roles; B2B matchmaking is free but requires event registration (https://www.spacetechexpo-europe.com/plan-your-visit; https://www.spacetechexpo-europe.com/register-your-interest-2027).",
+    "verdict": "Possible",
+    "next_step_to_verify": "Check the published 2027 conference agenda and exhibitor list for confirmed onboard AI/edge compute, ground-segment software and target prime/operator attendance.",
+    "last_checked": "2026-12-11",
+    "recheck_after": "2027-10-05"
+  }
+}

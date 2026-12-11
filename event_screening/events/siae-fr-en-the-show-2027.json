@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://siae.fr/en/the-show",
+    "name": "Paris Air Show 2027",
+    "start": "2027-06-14",
+    "end": "2027-06-20",
+    "description": "The Paris Air Show is a biennial international aerospace and defence trade show at Paris-Le Bourget, covering civil and military aviation, space, drones and industrial innovation. It combines trade-only days with public days and attracts global manufacturers, delegations and media.",
+    "country": "France",
+    "city": "Paris",
+    "domain_tags": "aerospace, defence, aviation, space, drones, uncrewed systems, edge AI",
+    "type": "trade show",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://siae.fr/en/the-show",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The official show page positions it as the world’s leading event for civil and defence aviation and space and highlights defence, drones and future-focused sectors; the 2025 edition drew 2,400 exhibitors and 155 aircraft, giving broad exposure to airborne and space platforms that host edge inference. Source: https://siae.fr/en/the-show",
+    "business_fit": "high",
+    "business_fit_evidence": "The official page says the show brings together manufacturers, decision-makers and official/institutional delegations, with 305,000 visitors and 2,200 journalists in 2025; this provides access to aerospace/defence primes, OEMs and government delegations for conversations on onboard AI, ISR and sovereign edge deployment. Source: https://siae.fr/en/the-show",
+    "access": "Trade days 14–17 June 2027 are restricted to visitors aged 16+ and require trade visitor registration/badge; general public days 18–20 June use paid tickets (€20–€35). See https://www.siae.fr/en/useful-info/ and https://www.siae.fr/en/tickets-and-pricing/.",
+    "verdict": "Possible",
+    "next_step_to_verify": "Check whether the 2027 conference programme and exhibitor list confirm edge-AI, autonomy, ISR and onboard-compute exhibitors or sessions, and confirm trade-visitor registration cost.",
+    "last_checked": "2026-12-11",
+    "recheck_after": "2027-04-19"
+  }
+}
