@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://smgconferences.com/defence/uk/conference/counter-uas-maritime",
+    "name": "Counter UAS Maritime",
+    "start": "2025-10-20",
+    "end": "2025-10-21",
+    "description": "Inaugural two-day SAE Media Group conference in London on protecting maritime vessels and infrastructure from drone threats, aimed at naval, commercial shipping and C-UAS stakeholders.",
+    "country": "United Kingdom",
+    "city": "London",
+    "domain_tags": "defence, maritime, counter-UAS, naval, ISR, edge AI, C2",
+    "type": "conference",
+    "has_expo": null
+  },
+  "attendance": {
+    "url": "https://smgconferences.com/defence/uk/conference/counter-uas-maritime",
+    "participation_mode": "attend",
+    "technical_fit": "high",
+    "technical_fit_evidence": "The programme addresses maritime C-UAS operational gaps, with NATO NCI Agency scientist Dr Florin Chiper speaking on AI-enhanced C-UAS/EW/SIGINT and Royal Navy UKMTO staff covering maritime domain awareness. Source: https://smgconferences.com/defence/uk/conference/counter-uas-maritime",
+    "business_fit": "high",
+    "business_fit_evidence": "The speaker roster includes acquisition and operational buyers such as Commodore (Ret'd) Steve Prest, former Royal Navy Deputy Director Navy Acquisition, plus Turkish MARSECCOE, Danish Navy and EU Military Staff C-UAS experts; sponsor/exhibit access is offered. Source: https://smgconferences.com/defence/uk/conference/counter-uas-maritime",
+    "access": "Paid conference registration required; exact venue is withheld until booking confirmation. Non-attendee conference papers are £699 for a single-user licence or £1,497 for a site licence.",
+    "verdict": "Worth attending",
+    "next_step_to_verify": "Check whether a 2027 edition is confirmed and request the delegate fee and sponsor/exhibit pack; the official page still displays the 2025 edition.",
+    "last_checked": "2026-12-11",
+    "recheck_after": null
+  }
+}
