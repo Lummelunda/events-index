@@ -1,0 +1,50 @@
+# Defence inWest 2027, working notes
+
+Facts only; judgment lives in the one-page report (see `deep_dive` in `tracking.json`). Everything below was read on 2026-12-11 from the event site (https://defenceinwest.se/) unless another source is named. Organiser contact details are on the site and deliberately not copied here.
+
+## Snapshot
+- 3–5 Feb 2027, Nova Arena / Innovatum District, Trollhättan, Sweden. Co-located with the free Space Sweden Summit on 2 Feb, with a joint reception that evening.
+- Organisers: Business Region Väst, Trollhättans Stad, Innovatum Science Park, IUC Väst.
+- Baseline: the first edition (Mar 2026) had 286 participants, 42 exhibitors and 35 speakers ([Business Region Väst, 28 Oct 2026](https://businessregionvast.se/en/defence-inwest-2027/)). No 2026 attendee, exhibitor or speaker list was found publicly.
+- Stated aim: connect defence needs with Swedish and West Swedish industrial capability (suppliers, subcontractors, production capacity). Business Sweden is working to bring a Polish delegation of defence companies looking for suppliers, technology and development partners.
+
+## Programme and topics ([programme](https://defenceinwest.se/program/), preliminary)
+- Day 1, 3 Feb, Understand: security landscape, Nordic capabilities (unmanned systems, Norwegian example), operational lessons from Ukraine, EU defence and space programmes, critical minerals. Hackathon teams start.
+- Day 2, 4 Feb, Build: Sweden's defence priorities and business opportunities (defence authorities and procurement experts); prototype to production panel (additive manufacturing, AMCC); additive manufacturing talk; **"Autonomous Systems: From Research to Real-World Applications"** (AI, sensor fusion, navigation, systems integration; Recas UGV "a potential basis for a future challenge"); parallel tracks: Supplier Qualification, Advanced Manufacturing, Paths to Procurement, **Autonomous Systems**.
+- Day 3, 5 Feb, Deliver: pre-arranged matchmaking 09:25–11:45; hackathon results; Challenge Rooms outcomes.
+- Evenings: welcome reception 2 Feb, gala dinner 3 Feb (Saab Car Museum), dine-around 4 Feb. Dinners cost extra.
+- Challenge Rooms ([page](https://defenceinwest.se/defence-inwest/challenge-rooms/)): a requirement owner defines a concrete challenge, companies apply with technology or capacity, selected teams work with the owner before, during and ideally after the event. The page does not say how or until when to apply.
+
+## Speakers ([page](https://defenceinwest.se/defence-inwest/speakers-defence-2027/), "more to be announced")
+Six listed: Alvier Mechatronics (CEO), WAAMLABZ (CEO), Precision Technic Defence AB (business development), Recas AB (CEO), Volvo Group (Head of Total Defense), Innovatum Science Park (senior project manager). Programme also names European Commission representatives, defence authorities and procurement experts, and Norwegian and armed-forces perspectives, without names.
+
+## Sponsors and partners
+No sponsors or partner organisations are named on the site (the Partners section is empty in the page text). The only commercial packages are the exhibitor packages below.
+
+## Exhibitors and expo ([page](https://defenceinwest.se/exhibitors/))
+- About 40 spaces; **all packages fully booked**. The 2027 exhibitor list is "to be updated shortly" (empty).
+- Bronze SEK 5,000 (2×2 m, one registration), Silver SEK 10,000 (4×2 m, one registration plus receptions, a plenary company pitch), Gold SEK 15,000 (6×2 m, two registrations, a plenary or parallel-session slot). Excl. VAT.
+
+## Attendees and matchmaking ([page](https://defenceinwest.se/defence-inwest/matchmaking/), [registration](https://defenceinwest.se/program/registration/))
+- Relevant participants listed: requirement owners, buyers, prime contractors, SMEs, technology partners, international partners. No attendee list is published.
+- Three matchmaking tracks: requirement owners and suppliers; suppliers and subcontractors; company to company.
+- Organised matchmaking is on 5 Feb. **Register interest by 22 Dec 2026**; the organisers follow up in January. An event app offers self-arranged meetings (profile visibility is opt-in).
+- Registration categories: conference participant, speaker, politics, students, press, exhibitor.
+
+## Costs
+Conference: SEK 695 (1 day), 1,195 (2 days), 1,695 (3 days) per person, excl. VAT. Social events extra (prices not published). Travel and accommodation: not yet researched.
+
+## Deadlines
+- 22 Dec 2026: matchmaking interest.
+- 27 Jan 2027: press accreditation (not relevant).
+
+## Gaps and requests (only the organiser can answer)
+1. Participant mix by category for 2026 and registered so far (requirement owners and buyers versus suppliers).
+2. Challenge Rooms: which owners and challenges, how to apply, deadline.
+3. Any sponsorship or programme-slot route now that exhibitor packages are sold out.
+4. Whether the Recas UGV challenge is open to outside software and AI providers.
+5. Social-event prices.
+6. The 2026 exhibitor and speaker lists, as a baseline.
+
+## Sources read
+All pages of defenceinwest.se (home, about, programme, speakers, exhibitors, matchmaking, challenge rooms, registration, social events, Space Sweden Summit, press page; no PDFs or downloadable documents were linked) and the Business Region Väst article above.
