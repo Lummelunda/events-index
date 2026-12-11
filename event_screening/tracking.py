@@ -103,13 +103,12 @@ def validate(data: dict, event_ids: set[str] | None = None) -> tuple[list[str], 
 
 
 def research_links(entry: dict) -> list[tuple[str, str]]:
-    """Links to this event's research: the working notes in the repo and the one-page report (a Google Doc)."""
-    links = []
-    if entry.get("research_notes"):
-        links.append(("Notes", entry["research_notes"]))
+    """Link to this event's research: the one-page report (a Google Doc) if there is one, otherwise the working notes in the repo."""
     if entry.get("event_research"):
-        links.append(("Report", entry["event_research"]))
-    return links
+        return [("Research report", entry["event_research"])]  # the report links to its notes, so show only the report
+    if entry.get("research_notes"):
+        return [("Research notes", entry["research_notes"])]
+    return []
 
 
 def _short_date(iso: str) -> str:
@@ -121,7 +120,7 @@ def readme_block(entry: dict) -> str:
     """Markdown shown under an event in SCREENING.md."""
     lines = [f"> **Your tracking: {STATUS_LABELS.get(entry.get('status'), entry.get('status'))}**"]
     for label, url in research_links(entry):
-        lines.append(f"> - [Research {label.lower()}]({url})")
+        lines.append(f"> - [{label}]({url})")
     for item in sorted(entry.get("log", []), key=lambda x: x["date"]):
         link = f" ([link]({item['link']}))" if item.get("link") else ""
         lines.append(f"> - {item['date']}: {item['note']}{link}")

@@ -23,7 +23,7 @@ The notes (`notes.md`) are the working material and live in this public repo; th
 | `<event-id>/notes.md` | answers, evidence, human actions and ready check for one event |
 | `<event-id>/_raw/` | the collector's output; git-ignored, recreated on demand |
 
-What lives outside this folder is the link from the event: `research_notes` (the notes path) and, when there is a report, `event_research` (the Google Doc), both on the event's entry in `event_screening/tracking.json`. Always add the link when notes exist, even if no report is made; `ACTIONS.md` and `SCREENING.md` then show it and the tracking validator warns about unlinked notes. One notes file can serve several events (for example Arctic Defence Week and SecD-Day): link it from each.
+What lives outside this folder is the link from the event: `research_notes` (the notes path) and, when there is a report, `event_research` (the Google Doc), both on the event's entry in `event_screening/tracking.json`. Always add the link when notes exist, even if no report is made; `ACTIONS.md` and `SCREENING.md` then show a "Research notes" link (or "Research report" once a report exists, since the report links to the notes) and the tracking validator warns about unlinked notes. One notes file can serve several events (for example Arctic Defence Week and SecD-Day): link it from each.
 
 ## Process
 The full process, the question checklist, the decision rubric and the collector are in [PLAYBOOK.md](PLAYBOOK.md). Change the questions or the rubric there and the next deep dive follows. The collector is `collect.py` in this folder.

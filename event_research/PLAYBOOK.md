@@ -80,7 +80,7 @@ Whenever there are research notes, even if no report is ever made, link them fro
 - put the notes path in `research_notes` on the event's entry in `event_screening/tracking.json` (for a combined run, on each event it covers);
 - if there is a Google Doc report, put its URL in `event_research`.
 
-`ACTIONS.md` (Tracked events) and `SCREENING.md` (under the event) then show a "Notes" link and, if there is one, a "Report" link. `python event_screening/tracking.py` warns about any `notes.md` that no event links to, and the build workflow shows that warning on its run page.
+`ACTIONS.md` (Tracked events) and `SCREENING.md` (under the event) then show a "Research notes" link, or a "Research report" link instead once a report exists (the report links to the notes). `python event_screening/tracking.py` warns about any `notes.md` that no event links to, and the build workflow shows that warning on its run page.
 
 ## Rules
 - Honest user agent only. Do not get past bot protection or logins; mark such pages **Blocked**.
