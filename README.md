@@ -9,8 +9,6 @@ A small system for finding, screening and following conferences and events that 
 | [SCREENING.md](SCREENING.md) | All screened upcoming events with a verdict, a fit assessment and the evidence behind it. |
 | [ACTIONS.md](ACTIONS.md) | What needs attention now: deadlines, upcoming events and open to-dos. Updated every Monday and emailed. |
 | [TRACKING.md](TRACKING.md) | Only the events we are actively following, with status, log and to-dos. |
-| [event_screening/events.json](event_screening/events.json) | The screened events as data. |
-| [event_sources/SOURCES.md](event_sources/SOURCES.md) | Reference: where we look for events (aggregators, organisers, associations). |
 
 ## How it fits together
 
