@@ -12,7 +12,7 @@ ROOT = HERE.parent  # repo root
 sys.path.insert(0, str(ROOT / "tracking"))
 import tracking  # noqa: E402
 
-EVENTS_JSON = ROOT / "events.json"
+EVENTS_JSON = HERE / "events.json"
 PROMPT_FILE = HERE / "actions_prompt.md"
 OUTPUT_FILE = ROOT / "ACTIONS.md"
 

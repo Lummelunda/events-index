@@ -115,7 +115,7 @@ def main():
             for filename, data in items
         ],
     }
-    (ROOT / "events.json").write_text(
+    (HERE / "events.json").write_text(
         json.dumps(combined, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )

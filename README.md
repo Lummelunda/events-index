@@ -10,14 +10,14 @@ A small system for finding, screening and following conferences and events that 
 | [SCREENING.md](SCREENING.md) | All screened upcoming events with a verdict, a fit assessment and the evidence behind it. |
 | [TRACKING.md](TRACKING.md) | Only the events we are actively following, with status, log and to-dos. |
 | [SOURCES.md](SOURCES.md) | Where we look for events: aggregators, organisers, associations. |
-| [events.json](events.json) | The screened events as data. |
+| [event_screening/events.json](event_screening/events.json) | The screened events as data. |
 
 ## How it fits together
 
 ```
 event_sources/     where to look                  ->  SOURCES.md
 event_screening/   wide and automated: read every vetted URL, give a verdict
-                                                  ->  SCREENING.md, events.json, ACTIONS.md
+                                                  ->  SCREENING.md, ACTIONS.md, events.json
 tracking/          our notes and to-dos per event ->  TRACKING.md
 event_research/    deep and manual: a few events studied properly, ending in a one-page report
 ```
