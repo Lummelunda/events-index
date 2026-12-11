@@ -450,6 +450,7 @@ Industry delegate pass £2,950 + VAT; free for active military, government and a
 > **Your tracking: Interested**
 > - [Research notes](event_research/arctic-defence-week-secd-day-2027/notes.md)
 > - 2026-12-11: Research done together with Arctic Defence Week. Programme not published yet; recheck for the Technology Stage. ([link](https://github.com/Lummelunda/events-index/blob/main/event_research/arctic-defence-week-secd-day-2027/notes.md))
+> - 2026-12-11: Declined a shared stand with SOFF.
 
 **2027-02-02** · **Finland**
 
