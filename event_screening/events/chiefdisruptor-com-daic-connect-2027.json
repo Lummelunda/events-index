@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://chiefdisruptor.com/daic-connect-2027",
+    "name": "Defence AI Conference and Defence AI Awards & Networking Dinner 2027 (DAIC Connect 2027)",
+    "start": "2027-04-28",
+    "end": "2027-04-28",
+    "description": "A UK Defence AI conference delivered with the Ministry of Defence and Defence AI Centre, bringing together government, defence, industry and academia around operational AI adoption. The fourth edition includes keynote and MOD updates, industry-MOD panels, an exhibition/networking area, and the Defence AI Awards & Networking Dinner.",
+    "country": "United Kingdom",
+    "city": "London",
+    "domain_tags": "defence, AI, national security, autonomy, C2, model assurance, federated learning, edge AI",
+    "type": "conference",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://chiefdisruptor.com/daic-connect-2027",
+    "participation_mode": "sponsor/exhibit",
+    "technical_fit": "high",
+    "technical_fit_evidence": "The programme is explicitly structured around Accelerate (innovation to operational capability), Federate (connecting Defence for AI-enabled operations) and Scale, with confirmed speakers including the MOD Chief Digital and Information Officer, MOD Chief Data and AI Officer and Head of the Defence AI Centre, plus partners such as BAE Systems, Leonardo, Quantum Systems, Mind Foundry and Adarga. This maps directly to federated learning, model assurance and edge deployment conversations (https://www.chiefdisruptor.com/daic-connect-2027).",
+    "business_fit": "high",
+    "business_fit_evidence": "The organisers project 1,000 attendees including 330 government/defence leaders and 80 industry partners, and state that companies can meet and brief UK MOD teams and international delegations during the event and at the networking drinks and dinner. A sponsor/exhibitor conversation could target DAIC, MOD digital/data leaders, primes and integrators (https://www.chiefdisruptor.com/daic-connect-2027).",
+    "access": "Registration required; early-bird tickets are available via the event page. Exhibition, speaking and partnership enquiries go via defence@chiefdisruptor.com; no public fee is listed on the page.",
+    "verdict": "Worth considering for sponsorship",
+    "next_step_to_verify": "Request the sponsorship/exhibition pack and confirm cost, stand/demo or speaking slot, and which MOD teams and international delegations are confirmed to attend.",
+    "last_checked": "2026-12-11",
+    "recheck_after": "2027-03-31"
+  }
+}

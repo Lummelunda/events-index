@@ -9,7 +9,10 @@
     "city": "Glasgow",
     "domain_tags": "defence, maritime, undersea warfare, naval, autonomous systems, sensors, edge AI, ISR",
     "type": "conference and exhibition",
-    "has_expo": true
+    "has_expo": true,
+    "aliases": [
+      "https://www.udt-global.com/"
+    ]
   },
   "attendance": {
     "url": "https://udt-europe.com",

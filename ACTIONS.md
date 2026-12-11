@@ -1,6 +1,6 @@
 # Event Actions
 
-<sub>Updated: 2026-12-11 · checked 40 screened events; only those needing attention are listed (all are in SCREENING.md)</sub>
+<sub>Updated: 2026-12-11 · checked 48 screened events; only those needing attention are listed (all are in SCREENING.md)</sub>
 
 ## Tracked events
 
@@ -21,23 +21,36 @@ Found automatically in the screened events, soonest first: sorted by deadline, o
 | Event | Date & City | Rec | Deadline | Action |
 | :--- | :--- | :--- | :--- | :--- |
 | [Arctic Defence Week](SCREENING.md#arctic-defence-week) · `Tracked` | 1–4 Feb · Helsinki | Possible | 14 Dec | Register interest for invitation (invite only) |
-| [DSEI Germany 2027](SCREENING.md#dsei-germany-2027) | 9–12 Mar · Hanover | **Attend** | 14 Dec | Book early-bird Expo Pass (€220/day) |
-| [International Armoured Vehicles 2027](SCREENING.md#international-armoured-vehicles-2027) | 19–21 Jan · Farnborough | **Sponsor** | 18 Dec | Book early-bird industry pass (£2,299 + VAT) |
+| [DSEI Germany 2027](SCREENING.md#dsei-germany-2027) | 9–12 Mar · Hanover | **Attend** | 14 Dec | Book early-bird expo pass (€220/day) |
+| [International Armoured Vehicles 2027](SCREENING.md#international-armoured-vehicles-2027) | 19–21 Jan · Farnborough | **Sponsor** | 18 Dec | Request sponsorship prospectus and book early-bird pass (£2,299) |
 | [Maritime Reconnaissance and Surveillance Technology](SCREENING.md#maritime-reconnaissance-and-surveillance-technology) | 26–27 Jan · London | **Attend** | 18 Dec | Book early-bird industry pass (£2,498) |
-| [EDA Annual Conference 2027](SCREENING.md#eda-annual-conference-2027) | 28 Jan · Brussels | Possible | 18 Dec | Register via b2match for in-person place (b2match) |
-| [Defence inWest 2027](SCREENING.md#defence-inwest-2027) · `Tracked` | 3–5 Feb · Trollhättan | **Attend** | 22 Dec | Register and book matchmaking (SEK 695–1,695) |
-| [International Drone Show 2027](SCREENING.md#international-drone-show-2027) | 2–3 Jun · Odense | **Sponsor** | 31 Dec | Book exhibitor early-bird stand |
-| [Total Defence Expo 2027](SCREENING.md#total-defence-expo-2027) | 26–28 Oct · Stockholm | Possible | 31 Dec | Submit exhibitor expression of interest |
+| [EDA Annual Conference 2027](SCREENING.md#eda-annual-conference-2027) | 28 Jan · Brussels | Possible | 18 Dec | Register via b2match for in-person place |
+| [Defence inWest 2027](SCREENING.md#defence-inwest-2027) · `Tracked` | 3–5 Feb · Trollhättan | **Attend** | 22 Dec | Register and book matchmaking by deadline (SEK 1,695) |
+| [International Drone Show 2027](SCREENING.md#international-drone-show-2027) | 2–3 Jun · Odense | **Sponsor** | 31 Dec | Book exhibitor early-bird stand or demo flight |
+| [Total Defence Expo 2027](SCREENING.md#total-defence-expo-2027) | 26–28 Oct · Stockholm | Possible | 31 Dec | Book exhibitor early-booking space (discount) |
 | [Military Robotics & Autonomous Systems 2027](SCREENING.md#military-robotics--autonomous-systems-2027) | 6–8 Apr · London | **Attend** | 8 Jan | Book early-bird industry pass (£3,197) |
-| [Counter UAS Technology Europe 2027](SCREENING.md#counter-uas-technology-europe-2027) | 13–15 Apr · London | **Sponsor** | 8 Jan | Book early-bird commercial pass (£3,197) |
-| [Digitalisation and automation of the UK border](SCREENING.md#digitalisation-and-automation-of-the-uk-border) | 12 Jan · London | **Attend** | – | Book free place with techUK account (free, techUK account) |
+| [Counter UAS Technology Europe 2027](SCREENING.md#counter-uas-technology-europe-2027) | 13–15 Apr · London | **Sponsor** | 8 Jan | Request sponsorship pack; book early-bird pass (£3,197) |
+| [Digitalisation and automation of the UK border](SCREENING.md#digitalisation-and-automation-of-the-uk-border) | 12 Jan · London | **Attend** | – | Book free briefing place (free, techUK account) |
 | [Space-Comm Expo Europe 2027](SCREENING.md#space-comm-expo-europe-2027) | 24–25 Feb · London | **Attend** | 13 Jan | Book early-bird conference pass (£399 + VAT) |
-| [2027 Digital Policing Summit](SCREENING.md#2027-digital-policing-summit) | 27 Jan · London | **Sponsor** | – | Confirm exhibitor or panellist package availability (£3.5k–£18k) |
-| [AI and digitalisation for defence: AVM Ola Fashade, Cyber and Specialist Operations Command](SCREENING.md#ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-and-specialist-operations-command) | 28 Jan · London | **Attend** | – | Confirm venue, format and member access (free, techUK member) |
+| [SDSC-UK 2027](SCREENING.md#sdsc-uk-2027) | 9–10 Feb · Birmingham | **Attend** | 22 Jan | Register for Day 1 by deadline (£425 + VAT, SECRET) |
+| [Munich Security Conference 2027 (MSC 2027)](SCREENING.md#munich-security-conference-2027-msc-2027) | 12–14 Feb · Munich | Possible | 22 Jan | Check side events; apply for accreditation (invite only) |
+| [2027 Digital Policing Summit](SCREENING.md#2027-digital-policing-summit) | 27 Jan · London | **Sponsor** | – | Request exhibitor or panellist package details (£3.5k–£18k) |
+| [AI and digitalisation for defence: AVM Ola Fashade, Cyber and Specialist Operations Command](SCREENING.md#ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-and-specialist-operations-command) | 28 Jan · London | **Attend** | – | Book free member place (free, techUK member) |
 | [Dark Drones 2027](SCREENING.md#dark-drones-2027) | 28–29 Jan · Trondheim | **Attend** | – | Request invitation and demo-day slot (invite only) |
 | [BEDEX – Brussels European Defence Exhibition & Conference 2027](SCREENING.md#bedex--brussels-european-defence-exhibition--conference-2027) | 12–14 Apr · Brussels | Possible | 31 Jan | Book early-bird PRO Pass (€99 + VAT) |
-| [Navy Tech & Seabed Defence 2027](SCREENING.md#navy-tech--seabed-defence-2027) · `Tracked` | 2–4 Feb · Gothenburg | **Sponsor** | 2 Feb | Book industry delegate pass (£2,950 + VAT) |
+| [Navy Tech & Seabed Defence 2027](SCREENING.md#navy-tech--seabed-defence-2027) · `Tracked` | 2–4 Feb · Gothenburg | **Sponsor** | 2 Feb | Request sponsorship prospectus; register by deadline (£2,950) |
+| [Future Indirect Fires Conference 2027](SCREENING.md#future-indirect-fires-conference-2027) | 16–17 Feb · Bristol | **Sponsor** | – | Request sponsorship and exhibit package details (£1,650) |
+| [Enforce Tac 2027](SCREENING.md#enforce-tac-2027) | 1–3 Mar · Nuremberg | **Sponsor** | – | Request stand availability and sponsorship costs (trade only) |
 
 ## Changed since last run (11 Dec)
 
-_No changes._
+| Event | Change |
+| :--- | :--- |
+| [SDSC-UK 2027](SCREENING.md#sdsc-uk-2027) | **New:** 9–10 Feb · Birmingham, United Kingdom · Worth attending |
+| [Munich Security Conference 2027 (MSC 2027)](SCREENING.md#munich-security-conference-2027-msc-2027) | **New:** 12–14 Feb · Munich, Germany · Possible |
+| [Future Indirect Fires Conference 2027](SCREENING.md#future-indirect-fires-conference-2027) | **New:** 16–17 Feb · Bristol, United Kingdom · Worth considering for sponsorship |
+| [CDAO Defence UK 2027](SCREENING.md#cdao-defence-uk-2027) | **New:** 24 Feb · London, United Kingdom · Possible |
+| [Enforce Tac 2027](SCREENING.md#enforce-tac-2027) | **New:** 1–3 Mar · Nuremberg, Germany · Worth considering for sponsorship |
+| [Defence Expo Sweden 2027](SCREENING.md#defence-expo-sweden-2027) | **New:** 13–14 Apr · Stockholm, Sweden · Possible |
+| [Defence AI Conference and Defence AI Awards & Networking Dinner 2027 (DAIC Connect 2027)](SCREENING.md#defence-ai-conference-and-defence-ai-awards--networking-dinner-2027-daic-connect-2027) | **New:** 28 Apr · London, United Kingdom · Worth considering for sponsorship |
+| [London Defence Conference](SCREENING.md#london-defence-conference) | **New:** TBD · London, United Kingdom · Possible |

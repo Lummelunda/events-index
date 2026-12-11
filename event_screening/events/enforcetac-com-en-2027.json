@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://enforcetac.com/en",
+    "name": "Enforce Tac 2027",
+    "start": "2027-03-01",
+    "end": "2027-03-03",
+    "description": "Enforce Tac is Germany's leading trade fair for security and defence, structured around firepower/target acquisition, C4ISR/critical infrastructure, and land/naval/aerospace. It is a restricted-access event for authorities, armed forces, procurement, industry and research.",
+    "country": "Germany",
+    "city": "Nuremberg",
+    "domain_tags": "defence, security, C4ISR, sensors, uncrewed systems, critical infrastructure, edge AI",
+    "type": "trade fair",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://enforcetac.com/en",
+    "participation_mode": "sponsor/exhibit",
+    "technical_fit": "high",
+    "technical_fit_evidence": "The 2027 topic clusters explicitly cover C4ISR, cyber/EW, critical infrastructure, sensors/optronics and unmanned systems, while the conference programme includes an AI round table and PNT/resilience sessions (https://www.enforcetac.com/en; https://www.enforcetac.com/en/programme/find-sessions). This maps directly to offline edge inference, sensor fusion and model assurance for DDIL/ISR deployments.",
+    "business_fit": "high",
+    "business_fit_evidence": "The event is access-controlled for armed forces, police/military authorities, ministries, procurement/budget holders and industry, with 26,500 professional visitors and 1,400 exhibitors reported for the 2026 edition (https://www.enforcetac.com/en/visit; https://www.enforcetac.com/en). Conversations can target German/NATO primes and integrators plus operational buyers on edge AI for C4ISR, uncrewed systems and critical-infrastructure protection.",
+    "access": "Trade-only, restricted access; every visitor must upload their own legitimation document and be approved, with review taking up to 10 days. Ticket required; primarily NATO/EU/EEA audiences, no under-18/private visitors; separate conference ticket; photography/filming ban.",
+    "verdict": "Worth considering for sponsorship",
+    "next_step_to_verify": "Confirm 2027 stand availability, cost and sponsorship deliverables, since the organiser is currently waitlisting new exhibitors due to high demand.",
+    "last_checked": "2026-12-11",
+    "recheck_after": "2027-02-01"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://londondefenceconference.com",
+    "name": "London Defence Conference",
+    "start": null,
+    "end": null,
+    "description": "Invitation-only annual geopolitical defence and security conference in London bringing together allied leaders, policymakers, military, industry, academia and select media. It is a strategic policy forum rather than a technical expo, organised with King's College London and think-tank/media partners.",
+    "country": "United Kingdom",
+    "city": "London",
+    "domain_tags": "defence, security, geopolitics, policy, industry, dual-use",
+    "type": "conference",
+    "has_expo": false
+  },
+  "attendance": {
+    "url": "https://londondefenceconference.com",
+    "participation_mode": "attend",
+    "technical_fit": "low",
+    "technical_fit_evidence": "No 2027 technical programme is published; the format is keynote and panel geopolitics rather than technical workshops or demos, with prior speakers including defence secretaries and chiefs of defence (https://londondefenceconference.com). Emerging technology is discussed at the margins, but not at an edge-AI engineering level.",
+    "business_fit": "high",
+    "business_fit_evidence": "Headline sponsors include Palantir, AWS, BAE Systems, MBDA, Rolls-Royce, Shield AI and Volvo Defense, with NATO StratCom and RAND Europe in the partner network; sponsorship or the SME Network is the route into a closed audience of ministers, chiefs of defence and industry (https://londondefenceconference.com). A conversation could explore edge inference, sovereign model governance and deployment with primes/integrators and MoD innovation stakeholders.",
+    "access": "Invitation only; no public registration page or published ticket fee. Sponsorship tiers are handled via Georgie Krone, and an SME Network route exists. 2027 dates and agenda are not yet published.",
+    "verdict": "Possible",
+    "next_step_to_verify": "Confirm the 2027 dates, published agenda, and whether SME Network or sponsorship access includes the London conference and delegate-list visibility.",
+    "last_checked": "2026-12-11",
+    "recheck_after": "2027-01-10"
+  }
+}

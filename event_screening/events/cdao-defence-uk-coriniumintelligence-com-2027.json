@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://cdao-defence-uk.coriniumintelligence.com",
+    "name": "CDAO Defence UK 2027",
+    "start": "2027-02-24",
+    "end": "2027-02-24",
+    "description": "A government-focused data and AI summit stage in London, co-located within the Data, AI & Security Summit UK, aimed at public-sector data/AI leaders and covering AI governance, digital sovereignty, and scaling AI in government.",
+    "country": "United Kingdom",
+    "city": "London",
+    "domain_tags": "defence, government, public sector, data, AI governance, digital sovereignty, AI adoption",
+    "type": "conference/summit",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://cdao-defence-uk.coriniumintelligence.com",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The Government UK stage lists sessions on 'Governing Data and AI: Transparency, Accountability and Sovereignty' and 'From AI Ambition to Public Service Delivery', which map to sovereign AI governance, assurance and scaling but not explicitly to offline/DDIL edge inference (https://cdao-defence-uk.coriniumintelligence.com).",
+    "business_fit": "medium",
+    "business_fit_evidence": "The speaker roster includes Estonia's Ambassador-at-Large for Cyber Diplomacy, Estonia's former Government CDO, Reykjavik's CDO and the former UK AI minister, with 500+ attendees and 50+ exhibits claimed; this gives access to public-sector AI/data leaders, though MoD/defence-prime attendance is not confirmed (https://cdao-defence-uk.coriniumintelligence.com).",
+    "access": "Registration required via official Register link; one registration covers four stages; fee/deadline not published; no security clearance stated.",
+    "verdict": "Possible",
+    "next_step_to_verify": "Confirm the CDAO Defence UK agenda/speaker list for MoD or defence-prime participation and edge/DDIL or ModelOps content.",
+    "last_checked": "2026-12-11",
+    "recheck_after": "2027-01-05"
+  }
+}

@@ -1,8 +1,8 @@
 # Event Screening
 
-*40 upcoming events*
+*48 upcoming events*
 
-[January](#january-2027) · [February](#february-2027) · [March](#march-2027) · [April](#april-2027) · [May](#may-2027) · [June](#june-2027) · [August](#august-2027) · [September](#september-2027) · [October](#october-2027)
+[January](#january-2027) · [February](#february-2027) · [March](#march-2027) · [April](#april-2027) · [May](#may-2027) · [June](#june-2027) · [August](#august-2027) · [September](#september-2027) · [October](#october-2027) · [Date TBD](#date-tbd)
 
 ---
 
@@ -523,6 +523,146 @@ Open registration via Trippus. Conference fees: SEK 695 (1 day), SEK 1,195 (2 da
 
 ---
 
+### SDSC-UK 2027
+
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-02-09** · **United Kingdom**
+
+SDSC-UK is a UK defence and security convention and exhibition convening senior military, government, intelligence, law-enforcement and industry leaders. The 2027 edition includes an MOD Special Projects Industry Day with CSOC/NAD Group and a two-day exhibition at the NEC Birmingham.
+
+[Event website](https://sdsc-uk.co.uk)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-02-09 to 2027-02-10 · Birmingham, United Kingdom · Type: conference & exhibition · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The 2027 programme includes a Day 1 MOD Special Projects Industry Day with CSOC and NAD Group Delivery Teams and an exhibition spanning AI-enabled operations, cyber, autonomous systems and multi-domain capability, though no edge-AI-specific agenda is yet published ([1](https://www.sdsc-uk.co.uk/when--where); [2](https://www.sdsc-uk.co.uk/welcome)).
+
+#### Business fit — High
+
+Direct access is built in: MOD procurement teams, CSOC/NAD Group team leaders at structured networking drinks, MOD one-to-one procurement meetings (SECRET, application only) and a US Dept of War 'Meet the Buyer' by invitation ([1](https://www.sdsc-uk.co.uk/when--where); [2](https://www.sdsc-uk.co.uk/exhibiting)). A conversation could cover accredited edge inference/adaptation for DDIL and autonomous systems, with model assurance for SECRET environments.
+
+#### Access
+
+Trade/industry only; advance registration required, no on-site admission. Day 2 exhibition is £59.50 + VAT for trade/industry visitors (FOC military); Day 1 MOD Special Projects Industry Day is £425 + VAT for industry visitors or £381 + VAT for exhibitors, requires minimum SECRET clearance, UK/5EYES and NATO case-by-case. Day 1 registration closes 22 January 2027. MOD one-to-one meetings are by application; US DoW Meet the Buyer is by invitation. Sources: [1](https://www.sdsc-uk.co.uk/admission-policy); [2](https://www.sdsc-uk.co.uk/when--where).
+
+> **Next step to verify:** Confirm the published 2027 agenda/exhibitor list for edge-AI, autonomy and prime/integrator presence, plus the Day 1 clearance and MOD one-to-one application windows.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2026-12-29 · [JSON](event_screening/events/sdsc-uk-co-uk-2027.json)</sub>
+
+---
+
+### Munich Security Conference 2027 (MSC 2027)
+
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+
+**2027-02-12** · **Germany**
+
+The 63rd Munich Security Conference is a high-level international security policy forum assembling heads of state, ministers, international organizations, business, media, and academia. The 2027 main programme focuses on geopolitics, transatlantic relations, Europe and Germany's global security role, regional conflicts, and the security implications of technology.
+
+[Event website](https://securityconference.org/en/msc)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-02-12 to 2027-02-14 · Munich, Germany · Type: conference · Exhibition: No
+
+#### Technical fit — Low
+
+MSC 2027 is primarily a senior policy forum; the published outline centres on geopolitics, transatlantic relations, regional conflicts, and broad technology-security implications rather than technical tracks or edge-AI demonstrations. The full main programme is not due until February 2027, so technical depth remains unconfirmed ([1](https://securityconference.org/en/events/msc-2027)).
+
+#### Business fit — Medium
+
+The MSC assembles more than 800 senior decision-makers, including heads of state, ministers, international organisations, and business leaders, giving unusually high-level access if attendance is secured. Official side events are positioned as direct-access formats to decision-makers and experts, though access is curated rather than open ([1](https://securityconference.org/en/msc/); [2](https://securityconference.org/en/msc/side-events/)).
+
+#### Access
+
+Main conference attendance is invitation-based rather than open registration. Media accreditation runs via the Press Portal from 2026-12-01 to 2027-01-22; selected panels are livestreamed and public side events are planned.
+
+> **Next step to verify:** Check the MSC 2027 programme and side-event list when published in February 2027 for edge-AI, cyber, and defence-tech sessions, and confirm whether an invitation or partner-hosted side event is feasible.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-01-01 · [JSON](event_screening/events/securityconference-org-en-msc-2027.json)</sub>
+
+---
+
+### Future Indirect Fires Conference 2027
+
+![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-02-16** · **United Kingdom**
+
+UK-based defence conference on artillery and indirect fires, covering C4ISR, survivability, precision/range, loitering munitions and mortar systems, with dedicated Strike Drones and Mortar Systems study days plus a large exhibition area. Audience includes land-systems procurement officials, senior military officers and defence industry primes.
+
+[Event website](https://omconf.com/future-indirect-fires)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-02-16 to 2027-02-17 · Bristol, United Kingdom · Type: conference · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The Strike Drones Study Day explicitly covers C4ISR integration and 'AI, autonomy and challenges' for integrating loitering munitions/one-way effectors into the indirect-fires kill chain, relevant to onboard inference, sensor-to-shooter C2 and local autonomy in contested environments ([1](https://omconf.com/loitering-munitions)). The Mortar Systems Study Day also addresses integration into indirect-fires C4ISR ([2](https://omconf.com/mortar-systems-stream)).
+
+#### Business fit — High
+
+The organiser states attendees include requirements and acquisition officials from national Land Systems procurement bodies, senior international officers and senior executives of leading contractors; 2027 sponsors include Saab, CGI, D3A and Fuchs Electronics ([1](https://omconf.com/future-indirect-fires)). ASDEvents reports 550+ attendees in 2026, free vetted mil/gov tickets and proximity to UK MOD procurement and Army HQ, making exhibition/study-day conversations useful for edge inference, model assurance and C2/TAK integration ([2](https://www.asdevents.com/event.asp?id=26364)).
+
+#### Access
+
+Paid registration required: industry delegate £1,650 + VAT; mil/govt free but vetted; study days £895/£940 + VAT; 10% discount for 3+ delegates. Use an official government or company email; exact venue is disclosed only after registration approval. The registration page currently lists 2027 delegate tickets as sold out, so check waitlist/extra allocation.
+
+> **Next step to verify:** Confirm whether 2027 delegate registration is genuinely sold out and what sponsorship/exhibit packages include (speaking/demo slot, exhibit position, cost).
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-01-05 · [JSON](event_screening/events/omconf-com-future-indirect-fires-2027.json)</sub>
+
+---
+
+### CDAO Defence UK 2027
+
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+
+**2027-02-24** · **United Kingdom**
+
+A government-focused data and AI summit stage in London, co-located within the Data, AI & Security Summit UK, aimed at public-sector data/AI leaders and covering AI governance, digital sovereignty, and scaling AI in government.
+
+[Event website](https://cdao-defence-uk.coriniumintelligence.com)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-02-24 · London, United Kingdom · Type: conference/summit · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The Government UK stage lists sessions on 'Governing Data and AI: Transparency, Accountability and Sovereignty' and 'From AI Ambition to Public Service Delivery', which map to sovereign AI governance, assurance and scaling but not explicitly to offline/DDIL edge inference ([1](https://cdao-defence-uk.coriniumintelligence.com)).
+
+#### Business fit — Medium
+
+The speaker roster includes Estonia's Ambassador-at-Large for Cyber Diplomacy, Estonia's former Government CDO, Reykjavik's CDO and the former UK AI minister, with 500+ attendees and 50+ exhibits claimed; this gives access to public-sector AI/data leaders, though MoD/defence-prime attendance is not confirmed ([1](https://cdao-defence-uk.coriniumintelligence.com)).
+
+#### Access
+
+Registration required via official Register link; one registration covers four stages; fee/deadline not published; no security clearance stated.
+
+> **Next step to verify:** Confirm the CDAO Defence UK agenda/speaker list for MoD or defence-prime participation and edge/DDIL or ModelOps content.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-01-05 · [JSON](event_screening/events/cdao-defence-uk-coriniumintelligence-com-2027.json)</sub>
+
+---
+
 ### Space-Comm Expo Europe 2027
 
 ![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
@@ -559,6 +699,41 @@ Free Expo Pass (registration opens November/December); Conference Pass £399+VAT
 ---
 
 ## March 2027
+
+### Enforce Tac 2027
+
+![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-03-01** · **Germany**
+
+Enforce Tac is Germany's leading trade fair for security and defence, structured around firepower/target acquisition, C4ISR/critical infrastructure, and land/naval/aerospace. It is a restricted-access event for authorities, armed forces, procurement, industry and research.
+
+[Event website](https://enforcetac.com/en)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-03-01 to 2027-03-03 · Nuremberg, Germany · Type: trade fair · Exhibition: Yes
+
+#### Technical fit — High
+
+The 2027 topic clusters explicitly cover C4ISR, cyber/EW, critical infrastructure, sensors/optronics and unmanned systems, while the conference programme includes an AI round table and PNT/resilience sessions ([1](https://www.enforcetac.com/en); [2](https://www.enforcetac.com/en/programme/find-sessions)). This maps directly to offline edge inference, sensor fusion and model assurance for DDIL/ISR deployments.
+
+#### Business fit — High
+
+The event is access-controlled for armed forces, police/military authorities, ministries, procurement/budget holders and industry, with 26,500 professional visitors and 1,400 exhibitors reported for the 2026 edition ([1](https://www.enforcetac.com/en/visit); [2](https://www.enforcetac.com/en)). Conversations can target German/NATO primes and integrators plus operational buyers on edge AI for C4ISR, uncrewed systems and critical-infrastructure protection.
+
+#### Access
+
+Trade-only, restricted access; every visitor must upload their own legitimation document and be approved, with review taking up to 10 days. Ticket required; primarily NATO/EU/EEA audiences, no under-18/private visitors; separate conference ticket; photography/filming ban.
+
+> **Next step to verify:** Confirm 2027 stand availability, cost and sponsorship deliverables, since the organiser is currently waitlisting new exhibitors due to high demand.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-02-01 · [JSON](event_screening/events/enforcetac-com-en-2027.json)</sub>
+
+---
 
 ### DSEI Germany 2027
 
@@ -912,6 +1087,41 @@ Paid registration; all registrations subject to SAE Media Group approval; milita
 
 ---
 
+### Defence Expo Sweden 2027
+
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-04-13** · **Sweden**
+
+A Swedish defence exhibition organised by SOFF that brings the Swedish Armed Forces, FMV and other relevant authorities together with leading defence companies across all defence domains. It is a closed, dialogue-focused meeting place rather than a public trade fair.
+
+[Event website](https://defenceexpo.se)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-04-13 to 2027-04-14 · Stockholm, Sweden · Type: exhibition · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The 2027 site says the exhibition covers products, systems, services and technologies across all defence domains, but no 2027 session agenda or exhibitor list is published, so edge-AI relevance is broad rather than confirmed. [1](https://www.defenceexpo.se/)
+
+#### Business fit — High
+
+Organised by SOFF, it explicitly brings the Swedish Armed Forces, FMV and other relevant authorities together with leading defence companies for face-to-face requirements and future-capability dialogue, giving direct access to Swedish procurement and operational stakeholders. A conversation could explore DDIL edge inference, model assurance/audit and TAK/C2 integration with FMV, the Armed Forces and Swedish primes. [1](https://www.defenceexpo.se/)
+
+#### Access
+
+Free for representatives of defence-related government authorities; advance registration required; not open to the general public. Exhibitor registration is open with limited spaces and small/medium/large packages. [1](https://www.defenceexpo.se/) ; [2](https://www.defenceexpo.se/agenda/)
+
+> **Next step to verify:** Check whether the 2027 exhibitor list/programme is published and includes edge-AI, C2/TAK or autonomy integrators, and confirm whether non-exhibiting industry can register.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-02-16 · [JSON](event_screening/events/defenceexpo-se-2027.json)</sub>
+
+---
+
 ### WindEurope Annual Event 2027
 
 ![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
@@ -979,6 +1189,41 @@ Free visitor registration via online form for a voucher or onsite from 10:00; bu
 </details>
 
 <sub>Last checked: 2026-12-10 · Recheck after: 2027-03-02 · [JSON](event_screening/events/adriaticseadefense-com-2027.json)</sub>
+
+---
+
+### Defence AI Conference and Defence AI Awards & Networking Dinner 2027 (DAIC Connect 2027)
+
+![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-04-28** · **United Kingdom**
+
+A UK Defence AI conference delivered with the Ministry of Defence and Defence AI Centre, bringing together government, defence, industry and academia around operational AI adoption. The fourth edition includes keynote and MOD updates, industry-MOD panels, an exhibition/networking area, and the Defence AI Awards & Networking Dinner.
+
+[Event website](https://chiefdisruptor.com/daic-connect-2027)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-04-28 · London, United Kingdom · Type: conference · Exhibition: Yes
+
+#### Technical fit — High
+
+The programme is explicitly structured around Accelerate (innovation to operational capability), Federate (connecting Defence for AI-enabled operations) and Scale, with confirmed speakers including the MOD Chief Digital and Information Officer, MOD Chief Data and AI Officer and Head of the Defence AI Centre, plus partners such as BAE Systems, Leonardo, Quantum Systems, Mind Foundry and Adarga. This maps directly to federated learning, model assurance and edge deployment conversations ([1](https://www.chiefdisruptor.com/daic-connect-2027)).
+
+#### Business fit — High
+
+The organisers project 1,000 attendees including 330 government/defence leaders and 80 industry partners, and state that companies can meet and brief UK MOD teams and international delegations during the event and at the networking drinks and dinner. A sponsor/exhibitor conversation could target DAIC, MOD digital/data leaders, primes and integrators ([1](https://www.chiefdisruptor.com/daic-connect-2027)).
+
+#### Access
+
+Registration required; early-bird tickets are available via the event page. Exhibition, speaking and partnership enquiries go via defence@chiefdisruptor.com; no public fee is listed on the page.
+
+> **Next step to verify:** Request the sponsorship/exhibition pack and confirm cost, stand/demo or speaking slot, and which MOD teams and international delegations are confirmed to attend.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-03-31 · [JSON](event_screening/events/chiefdisruptor-com-daic-connect-2027.json)</sub>
 
 ---
 
@@ -1444,6 +1689,43 @@ The organisers report approximately 15,000 attendees and 400 exhibitors in 2026,
 </details>
 
 <sub>Last checked: 2026-12-10 · Recheck after: 2027-09-01 · [JSON](event_screening/events/totalforsvarsmassan-se-en-2027.json)</sub>
+
+---
+
+## Date TBD
+
+### London Defence Conference
+
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**TBD** · **United Kingdom**
+
+Invitation-only annual geopolitical defence and security conference in London bringing together allied leaders, policymakers, military, industry, academia and select media. It is a strategic policy forum rather than a technical expo, organised with King's College London and think-tank/media partners.
+
+[Event website](https://londondefenceconference.com)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+TBD · London, United Kingdom · Type: conference · Exhibition: No
+
+#### Technical fit — Low
+
+No 2027 technical programme is published; the format is keynote and panel geopolitics rather than technical workshops or demos, with prior speakers including defence secretaries and chiefs of defence ([1](https://londondefenceconference.com)). Emerging technology is discussed at the margins, but not at an edge-AI engineering level.
+
+#### Business fit — High
+
+Headline sponsors include Palantir, AWS, BAE Systems, MBDA, Rolls-Royce, Shield AI and Volvo Defense, with NATO StratCom and RAND Europe in the partner network; sponsorship or the SME Network is the route into a closed audience of ministers, chiefs of defence and industry ([1](https://londondefenceconference.com)). A conversation could explore edge inference, sovereign model governance and deployment with primes/integrators and MoD innovation stakeholders.
+
+#### Access
+
+Invitation only; no public registration page or published ticket fee. Sponsorship tiers are handled via Georgie Krone, and an SME Network route exists. 2027 dates and agenda are not yet published.
+
+> **Next step to verify:** Confirm the 2027 dates, published agenda, and whether SME Network or sponsorship access includes the London conference and delegate-list visibility.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-01-10 · [JSON](event_screening/events/londondefenceconference-com-tbd.json)</sub>
 
 ---
 

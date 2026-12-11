@@ -141,6 +141,46 @@
    "technical_fit": "medium",
    "business_fit": "high"
   },
+  "sdsc-uk-co-uk-2027": {
+   "name": "SDSC-UK 2027",
+   "start": "2027-02-09",
+   "end": "2027-02-10",
+   "city": "Birmingham",
+   "country": "United Kingdom",
+   "verdict": "Worth attending",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "securityconference-org-en-msc-2027": {
+   "name": "Munich Security Conference 2027 (MSC 2027)",
+   "start": "2027-02-12",
+   "end": "2027-02-14",
+   "city": "Munich",
+   "country": "Germany",
+   "verdict": "Possible",
+   "technical_fit": "low",
+   "business_fit": "medium"
+  },
+  "omconf-com-future-indirect-fires-2027": {
+   "name": "Future Indirect Fires Conference 2027",
+   "start": "2027-02-16",
+   "end": "2027-02-17",
+   "city": "Bristol",
+   "country": "United Kingdom",
+   "verdict": "Worth considering for sponsorship",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "cdao-defence-uk-coriniumintelligence-com-2027": {
+   "name": "CDAO Defence UK 2027",
+   "start": "2027-02-24",
+   "end": "2027-02-24",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "medium"
+  },
   "space-comm-com-2027": {
    "name": "Space-Comm Expo Europe 2027",
    "start": "2027-02-24",
@@ -149,6 +189,16 @@
    "country": "United Kingdom",
    "verdict": "Worth attending",
    "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "enforcetac-com-en-2027": {
+   "name": "Enforce Tac 2027",
+   "start": "2027-03-01",
+   "end": "2027-03-03",
+   "city": "Nuremberg",
+   "country": "Germany",
+   "verdict": "Worth considering for sponsorship",
+   "technical_fit": "high",
    "business_fit": "high"
   },
   "dsei-germany-com-2027": {
@@ -251,6 +301,16 @@
    "technical_fit": "high",
    "business_fit": "high"
   },
+  "defenceexpo-se-2027": {
+   "name": "Defence Expo Sweden 2027",
+   "start": "2027-04-13",
+   "end": "2027-04-14",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
   "windeurope-org-annual2027-2027": {
    "name": "WindEurope Annual Event 2027",
    "start": "2027-04-20",
@@ -270,6 +330,16 @@
    "verdict": "Possible",
    "technical_fit": "medium",
    "business_fit": "medium"
+  },
+  "chiefdisruptor-com-daic-connect-2027": {
+   "name": "Defence AI Conference and Defence AI Awards & Networking Dinner 2027 (DAIC Connect 2027)",
+   "start": "2027-04-28",
+   "end": "2027-04-28",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Worth considering for sponsorship",
+   "technical_fit": "high",
+   "business_fit": "high"
   },
   "idef-com-tr-2027": {
    "name": "IDEF 2027 – 18th International Defence Industry Fair",
@@ -399,6 +469,16 @@
    "country": "Sweden",
    "verdict": "Possible",
    "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "londondefenceconference-com-tbd": {
+   "name": "London Defence Conference",
+   "start": null,
+   "end": null,
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Possible",
+   "technical_fit": "low",
    "business_fit": "high"
   }
  }
