@@ -60,6 +60,8 @@ def validate(data: dict, event_ids: set[str] | None = None) -> tuple[list[str], 
             warnings.append(f"{eid}: no matching file in events/ (renamed or past event?)")
         if entry.get("status") not in STATUS_LABELS:
             errors.append(f"{eid}: unknown status {entry.get('status')!r} (use one of {sorted(STATUS_LABELS)})")
+        if entry.get("event_research") and not _is_url(entry["event_research"]):
+            errors.append(f"{eid}: event_research must be a URL (the one-page report)")
         for i, item in enumerate(entry.get("log", [])):
             if not _is_date(item.get("date")):
                 errors.append(f"{eid}: log[{i}] needs a date as YYYY-MM-DD")
@@ -87,6 +89,8 @@ def _short_date(iso: str) -> str:
 def readme_block(entry: dict) -> str:
     """Markdown shown under an event in README.md."""
     lines = [f"> **Your tracking: {STATUS_LABELS.get(entry.get('status'), entry.get('status'))}**"]
+    if entry.get("event_research"):
+        lines.append(f"> - [Research report]({entry['event_research']})")
     for item in sorted(entry.get("log", []), key=lambda x: x["date"]):
         link = f" ([link]({item['link']}))" if item.get("link") else ""
         lines.append(f"> - {item['date']}: {item['note']}{link}")
@@ -150,6 +154,8 @@ def tracked_page(data: dict, events_by_id: dict[str, dict]) -> str:
         out.append(f"## {m.get('name') or eid}\n")
         out.append(f"**{STATUS_LABELS.get(entry.get('status'), entry.get('status'))}** · "
                    f"{m.get('start') or 'TBD'} · {loc} · [Event website]({m.get('url') or '#'})\n")
+        if entry.get("event_research"):
+            out.append(f"- [Research report]({entry['event_research']})")
         for item in sorted(entry.get("log", []), key=lambda x: x["date"]):
             link = f" ([link]({item['link']}))" if item.get("link") else ""
             out.append(f"- {item['date']}: {item['note']}{link}")

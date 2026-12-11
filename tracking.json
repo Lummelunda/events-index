@@ -56,7 +56,12 @@
     },
     "defenceinwest-se-2027": {
       "status": "interested",
-      "log": [],
+      "log": [
+        {
+          "date": "2026-12-11",
+          "note": "First deep dive done (draft one-page report). Matchmaking interest due 22 Dec."
+        }
+      ],
       "todo": [
         {
           "task": "Who can go? The event has matchmaking",
@@ -64,7 +69,8 @@
           "due": null,
           "done": false
         }
-      ]
+      ],
+      "event_research": "https://docs.google.com/document/d/1xjReDLzicEEBJE9gYZUvvjGqRRAUevkrfTR4XSYbAhw/edit"
     }
   }
 }
