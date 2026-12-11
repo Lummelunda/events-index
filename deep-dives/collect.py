@@ -1,7 +1,8 @@
-"""Collect a whole event site for a deep dive (see deep-dives/PLAYBOOK.md).
+"""Collect a whole event site for a deep dive (see PLAYBOOK.md in this folder).
 
-    python deep_dive_collect.py https://example.org/ --id <event-id> [--max-pages 60]
+    python deep-dives/collect.py https://example.org/ --id <event-id> [--max-pages 120]
 
+Run it from anywhere; output goes next to this script.
 Polite: honest user agent, obeys robots.txt, 1 request per second, same site only.
 Writes deep-dives/<id>/_raw/ (git-ignored): one .txt per page, downloaded documents
 (converted to text with pdftotext when installed), and index.md summarising the run.
@@ -66,7 +67,7 @@ def main() -> int:
 
     start = a.url if a.url.endswith("/") or "." in a.url.rsplit("/", 1)[-1] else a.url + "/"
     host = urllib.parse.urlparse(start).netloc
-    out = Path("deep-dives") / a.id / "_raw"
+    out = Path(__file__).resolve().parent / a.id / "_raw"
     out.mkdir(parents=True, exist_ok=True)
 
     rp = urllib.robotparser.RobotFileParser(f"{urllib.parse.urlparse(start).scheme}://{host}/robots.txt")

@@ -14,8 +14,19 @@ A deep dive is a thorough, on-demand analysis of one event, done when it looks p
 ## Why the split
 The notes (`notes.md`) are the working material and live in this public repo; they may name Scaleout people and facts but never third parties' personal contact details, secrets or credentials. The Google Doc is the one-page report for the management group to read and comment on, and it is created only after the notes pass the ready check in the playbook. PDFs and other bulky material go in the Google Drive folder, not here.
 
+## What is in this folder
+| File | Purpose |
+|---|---|
+| `PLAYBOOK.md` | the process, question checklist and decision rubric |
+| `REPORT_TEMPLATE.md` | format of the one-page Google Doc report |
+| `collect.py` | reads a whole event site politely (standard library only) |
+| `<event-id>/notes.md` | answers, evidence, human actions and ready check for one event |
+| `<event-id>/_raw/` | the collector's output; git-ignored, recreated on demand |
+
+The only thing outside this folder is the `deep_dive` link on the event's entry in `tracking.json`.
+
 ## Process
-The full process, the question checklist, the decision rubric and the collector are in [PLAYBOOK.md](PLAYBOOK.md). Change the questions or the rubric there and the next deep dive follows. The collector is `deep_dive_collect.py` in the repo root.
+The full process, the question checklist, the decision rubric and the collector are in [PLAYBOOK.md](PLAYBOOK.md). Change the questions or the rubric there and the next deep dive follows. The collector is `collect.py` in this folder.
 
 ## `notes.md` layout
 Facts grouped under headings, and a table at the end that gives each PLAYBOOK question a status (Found, Not published, Blocked, Ask organiser, Not checked) with where to look.

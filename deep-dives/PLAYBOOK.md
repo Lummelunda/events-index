@@ -10,7 +10,7 @@ Status words: **Found** (with source link and date), **Not published** (we looke
 Run the collector, which reads a site the way a polite visitor would (honest user agent, obeys robots.txt, one request per second, same site only, capped number of pages):
 
 ```
-python deep_dive_collect.py https://example.org/ --id <event-id> [--max-pages 60]
+python deep-dives/collect.py https://example.org/ --id <event-id> [--max-pages 120]
 ```
 
 It writes, under `deep-dives/<event-id>/_raw/` (not committed): one text file per page, every linked PDF or document downloaded and converted to text where possible, and `index.md` listing what was read, what failed and what was skipped. Then, by hand or with Claude:
