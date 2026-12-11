@@ -6,7 +6,7 @@ on:
     paths:
       - "event_screening/events/*.json"
       - "event_screening/build_view.py"
-      - "event_screening/filter_template.html"
+      - "event_screening/screening_web_template.html"
       - "event_screening/tracking.json"
       - "event_screening/tracking.py"
 
@@ -37,6 +37,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add SCREENING.md FILTER.html ACTIONS.md event_screening/events.json
+          git add SCREENING.md screening-web.html ACTIONS.md event_screening/events.json
           git diff --staged --quiet || git commit -m "Update screening and actions pages"
           git push

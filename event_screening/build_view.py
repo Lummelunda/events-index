@@ -91,7 +91,7 @@ GITHUB_BLOB = "https://github.com/Lummelunda/events-index/blob/main"
 
 
 def write_filter_page(items: list, tracked: dict, today: str) -> None:
-    """Write FILTER.html: the same events as SCREENING.md, with filters (needs no server)."""
+    """Write screening-web.html: the events of SCREENING.md as a filterable table (needs no server)."""
     rows = []
     for filename, r in items:
         m, a = r["metadata"], r["attendance"]
@@ -104,28 +104,28 @@ def write_filter_page(items: list, tracked: dict, today: str) -> None:
             "url": m.get("url") or "",
             "details": f"{GITHUB_BLOB}/SCREENING.md#{heading_anchor(name)}",
             "start": m.get("start") or "",
-            "dates": format_dates(m.get("start"), m.get("end")),
+            "end": m.get("end") if m.get("end") and m.get("end") != m.get("start") else "",
             "month": month_label(m.get("start")),
-            "place": place,
+            "place": m.get("country") or "TBD",
             "country": m.get("country") or "",
+            "tags": [t.strip() for t in (m.get("domain_tags") or "").split(",") if t.strip()],
             "type": m.get("type") or "",
             "verdict": verdict,
             "biz": (a.get("business_fit") or "").capitalize(),
             "tech": (a.get("technical_fit") or "").capitalize(),
-            "mode": a.get("participation_mode") or "",
             "tracked": tracking.status_label(track) if track else "",
             "search": " ".join(
-                str(x) for x in [name, place, m.get("type"), m.get("domain_tags"), m.get("description")] if x
+                str(x) for x in [name, place, m.get("country"), m.get("type"), m.get("domain_tags"), m.get("description")] if x
             ).lower(),
         })
     data = json.dumps(rows, ensure_ascii=False).replace("</", "<\\/")
-    html = (HERE / "filter_template.html").read_text(encoding="utf-8")
+    html = (HERE / "screening_web_template.html").read_text(encoding="utf-8")
     html = (
         html.replace("__UPDATED__", today)
         .replace("__SCREENING_URL__", f"{GITHUB_BLOB}/SCREENING.md")
         .replace("__DATA__", data)
     )
-    (ROOT / "FILTER.html").write_text(html, encoding="utf-8")
+    (ROOT / "screening-web.html").write_text(html, encoding="utf-8")
 
 
 def main():
@@ -244,7 +244,7 @@ def main():
 
     (ROOT / "SCREENING.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     write_filter_page(items, tracked, today)
-    print(f"Generated SCREENING.md, FILTER.html and events.json with {len(items)} upcoming event(s).")
+    print(f"Generated SCREENING.md, screening-web.html and events.json with {len(items)} upcoming event(s).")
 
 
 if __name__ == "__main__":
