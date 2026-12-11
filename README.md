@@ -23,4 +23,4 @@ event_research/    deep and manual: a few events studied properly, ending in a o
 
 Each folder has its own README that explains its files and how to run them.
 
-<sub>Repo log (private, outside the repo): [events-index log](https://docs.google.com/document/d/1qTNLftmZYUQNdXVWCKZ6DU6CHEcvZ6xcyulv_C4QkEc/edit).</sub>
+<sub>Repo log: [events-index log](https://docs.google.com/document/d/1qTNLftmZYUQNdXVWCKZ6DU6CHEcvZ6xcyulv_C4QkEc/edit).</sub>
