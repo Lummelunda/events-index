@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://defenceiq.com/events-futureartillery",
+    "name": "Future Artillery 2027",
+    "start": "2027-05-18",
+    "end": "2027-05-20",
+    "description": "Defence iQ's premier global fires conference for senior military leaders, government decision-makers and industry, covering artillery modernisation, long-range strike, autonomous systems, targeting and sustainment. The 2027 edition relocates to Germany and adds focus on AI, digital targeting and human-machine teaming.",
+    "country": "Germany",
+    "city": null,
+    "domain_tags": "defence, artillery, indirect fires, targeting, autonomous systems, edge AI, C2",
+    "type": "conference",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://defenceiq.com/events-futureartillery",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The 2027 programme highlights AI-enabled targeting, battlefield data fusion, autonomous systems and digital fires networks to accelerate sensor-to-shooter, with human-machine teaming relevant to local inference and sensor fusion at the edge (https://defenceiq.com/events-futureartillery).",
+    "business_fit": "high",
+    "business_fit_evidence": "Senior artillery commanders and programme owners from NATO, the UK, Sweden, Finland, Poland, Ukraine and other allies are confirmed, alongside primes and integrators including Lockheed Martin, General Dynamics, Saab, Kongsberg, HENSOLDT and Northrop Grumman; the event claims 785+ attendees and 60+ nations. Conversations could target edge AI for fires C2, local targeting and federated model updates (https://defenceiq.com/events-futureartillery/speakers; https://defenceiq.com/events-futureartillery/sponsors).",
+    "access": "Industry pass €3,199 early-bird until 29 January 2027 (standard €3,599) plus 20% UK VAT; complimentary military/government passes via enquire@defenceiq.com (https://defenceiq.com/events-futureartillery/srspricing).",
+    "verdict": "Possible",
+    "next_step_to_verify": "Confirm the 2027 agenda/session schedule and venue city, and check whether edge AI, targeting or autonomous-fires demo slots are included.",
+    "last_checked": "2026-12-11",
+    "recheck_after": "2027-03-23"
+  }
+}

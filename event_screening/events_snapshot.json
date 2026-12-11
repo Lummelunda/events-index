@@ -117,8 +117,8 @@
    "end": "2027-02-04",
    "city": "Gothenburg",
    "country": "Sweden",
-   "verdict": "Worth considering for sponsorship",
-   "technical_fit": "high",
+   "verdict": "Possible",
+   "technical_fit": "medium",
    "business_fit": "high"
   },
   "secd-day-messukeskus-com-2027": {
@@ -168,6 +168,16 @@
    "city": "Bristol",
    "country": "United Kingdom",
    "verdict": "Worth considering for sponsorship",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "defenceiq-com-events-militaryhelicopter-2027": {
+   "name": "International Military Helicopter 2027 (IMH 2027)",
+   "start": "2027-02-23",
+   "end": "2027-02-25",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Worth attending",
    "technical_fit": "medium",
    "business_fit": "high"
   },
@@ -341,6 +351,16 @@
    "technical_fit": "medium",
    "business_fit": "medium"
   },
+  "gaia-fish-2027": {
+   "name": "GAIA Conference 2027",
+   "start": "2027-04-27",
+   "end": "2027-04-28",
+   "city": "Gothenburg",
+   "country": "Sweden",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "medium"
+  },
   "chiefdisruptor-com-daic-connect-2027": {
    "name": "Defence AI Conference and Defence AI Awards & Networking Dinner 2027 (DAIC Connect 2027)",
    "start": "2027-04-28",
@@ -360,6 +380,26 @@
    "verdict": "Possible",
    "technical_fit": "medium",
    "business_fit": "high"
+  },
+  "smgconferences-com-defence-uk-conference-milspace-2027": {
+   "name": "Military Space Situational Awareness",
+   "start": "2027-05-04",
+   "end": "2027-05-06",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Worth attending",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "itec-co-uk-2027": {
+   "name": "ITEC 2027",
+   "start": "2027-05-11",
+   "end": "2027-05-13",
+   "city": "London",
+   "country": "United Kingdom",
+   "verdict": "Worth attending",
+   "technical_fit": "medium",
+   "business_fit": "medium"
   },
   "defea-gr-2027": {
    "name": "DEFEA – Defence Exhibition Athens 2027",
@@ -381,6 +421,26 @@
    "technical_fit": "medium",
    "business_fit": "high"
   },
+  "defenceiq-com-events-futureartillery-2027": {
+   "name": "Future Artillery 2027",
+   "start": "2027-05-18",
+   "end": "2027-05-20",
+   "city": null,
+   "country": "Germany",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
+  "soff-se-event-traffpunkt-internationell-samverkan-5-2027": {
+   "name": "Träffpunkt: Internationell samverkan 2027",
+   "start": "2027-05-20",
+   "end": "2027-05-20",
+   "city": "Stockholm",
+   "country": "Sweden",
+   "verdict": "Worth attending",
+   "technical_fit": "medium",
+   "business_fit": "high"
+  },
   "bvv-cz-en-idet-2027": {
    "name": "IDET 2027 – International Defence and Security Technologies Fair",
    "start": "2027-05-26",
@@ -399,6 +459,16 @@
    "country": "Denmark",
    "verdict": "Worth considering for sponsorship",
    "technical_fit": "high",
+   "business_fit": "high"
+  },
+  "siae-fr-en-the-show-2027": {
+   "name": "Paris Air Show 2027",
+   "start": "2027-06-14",
+   "end": "2027-06-20",
+   "city": "Paris",
+   "country": "France",
+   "verdict": "Possible",
+   "technical_fit": "medium",
    "business_fit": "high"
   },
   "ssdexpo-com-2027": {
@@ -480,6 +550,16 @@
    "verdict": "Possible",
    "technical_fit": "medium",
    "business_fit": "high"
+  },
+  "spacetechexpo-europe-com-2027": {
+   "name": "Space Tech Expo Europe 2027",
+   "start": "2027-11-30",
+   "end": "2027-12-02",
+   "city": "Frankfurt",
+   "country": "Germany",
+   "verdict": "Possible",
+   "technical_fit": "medium",
+   "business_fit": "medium"
   },
   "londondefenceconference-com-tbd": {
    "name": "London Defence Conference",

@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "url": "https://itec.co.uk",
+    "name": "ITEC 2027",
+    "start": "2027-05-11",
+    "end": "2027-05-13",
+    "description": "ITEC 2027 is a defence training technology exhibition and technical conference focused on military simulation, training systems, XR, AI and readiness. It targets defence training communities, MOD/government, NATO and industry primes.",
+    "country": "United Kingdom",
+    "city": "London",
+    "domain_tags": "defence, military training, simulation, XR, AI, C2 interoperability, uncrewed systems",
+    "type": "conference and exhibition",
+    "has_expo": true
+  },
+  "attendance": {
+    "url": "https://itec.co.uk",
+    "participation_mode": "attend",
+    "technical_fit": "medium",
+    "technical_fit_evidence": "The 2027 preliminary agenda includes 'INFOPLAY: Local Generative AI for Adaptive Information Environment Simulation' and 'Connected by Design: Interoperability Across Simulation, C2 and Exercise Management', plus an 'Outpacing Autonomous and Uncrewed System Threats' pillar, showing local AI and C2 integration themes, though mostly in a training/simulation context (https://www.itec.co.uk/conference/agenda).",
+    "business_fit": "medium",
+    "business_fit_evidence": "The exhibitor page, still labelled 2026 as a prior-edition baseline, lists UK MOD (NAD Group/DMSC), NATO, BAE Systems/OneArc, Thales, Saab, Babcock, Leonardo and Raytheon UK; stand and roundtable contact could explore governed edge inference and model assurance for training and deployed synthetic environments (https://www.itec.co.uk/exhibit/who-attends/exhibiting-companies).",
+    "access": "Visitor registration required via https://www.itec.co.uk/register-interest; admission policy restricts attendance to defence/government/trade and related organisations (https://www.itec.co.uk/contact-us/policies/admission-policy). Fee and deadline are not published.",
+    "verdict": "Worth attending",
+    "next_step_to_verify": "Confirm visitor registration fee/deadline and trade-visitor approval requirements.",
+    "last_checked": "2026-12-11",
+    "recheck_after": "2027-04-13"
+  }
+}

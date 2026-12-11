@@ -1,8 +1,8 @@
 # Event Screening
 
-*49 upcoming events*
+*57 upcoming events*
 
-[January](#january-2027) · [February](#february-2027) · [March](#march-2027) · [April](#april-2027) · [May](#may-2027) · [June](#june-2027) · [August](#august-2027) · [September](#september-2027) · [October](#october-2027) · [Date TBD](#date-tbd)
+[January](#january-2027) · [February](#february-2027) · [March](#march-2027) · [April](#april-2027) · [May](#may-2027) · [June](#june-2027) · [August](#august-2027) · [September](#september-2027) · [October](#october-2027) · [November](#november-2027) · [Date TBD](#date-tbd)
 
 ---
 
@@ -406,7 +406,7 @@ Invitation only; register interest by Monday 14 December 2026. Selection is base
 
 ### Navy Tech & Seabed Defence 2027
 
-![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
 **2027-02-02** · **Sweden**
 
@@ -414,7 +414,7 @@ Invitation only; register interest by Monday 14 December 2026. Selection is base
 > - 2026-12-10: Requested exhibitor information (brochure) for exhibiting. ([link](https://navyleaders.com/exhibit-at-navy-tech-seabed-defence/))
 > - ☐ Apply for a speaking slot. Who can go? (due 2026-12-14) ([link](https://navyleaders.com/speak-at-navy-tech-seabed-defence/))
 
-Three-day naval technology conference and exhibition in Gothenburg with a dedicated Seabed Defence programme covering uncrewed systems, AI, maritime domain awareness and protection of critical undersea infrastructure. Audience includes senior military leaders, government, industry, engineers and academics.
+Navy Tech & Seabed Defence 2027 is a naval and undersea-security event in Gothenburg focused on digital integration, multi-domain operations, subsea surveillance and protection of critical underwater infrastructure. It targets naval personnel, undersea security professionals and industry experts.
 
 [Event website](https://navyleaders.com/navy-tech-seabed-defence/)
 
@@ -423,23 +423,23 @@ Three-day naval technology conference and exhibition in Gothenburg with a dedica
 
 2027-02-02 to 2027-02-04 · Gothenburg, Sweden · Type: conference & exhibition · Exhibition: Yes
 
-#### Technical fit — High
+#### Technical fit — Medium
 
-The 2027 programme has four streams including Seabed Defence and sessions on uncrewed/autonomous systems, AI, maritime domain awareness and operational experimentation, directly matching onboard inference, sensor fusion and local adaptation for DDIL maritime/seabed operations ([1](https://navyleaders.com/attend-ntsd/); [2](https://www.investingothenburg.com/events/navy-tech-and-seabed-defence-2027)).
+The homepage says Navy Tech & Seabed Defence 2027 explores digital integration, multi-domain operations, subsea surveillance and protection of critical underwater infrastructure, which maps to edge inference and local model assurance for undersea sensors and UUVs in DDIL settings ([1](https://navyleaders.com)).
 
 #### Business fit — High
 
-Organiser expects 1,200+ attendees from 40+ nations and 150+ exhibitors, with official support from the Swedish Navy, FMV and Northern Naval Capability Cooperation; senior military, government and programme-management buyers are the stated audience, reachable through the exhibition or paid industry delegation ([1](https://navyleaders.com/attend-ntsd/); [2](https://www.investingothenburg.com/events/navy-tech-and-seabed-defence-2027)).
+The homepage says the Gothenburg event unites naval personnel, undersea security professionals and industry experts, giving access to Swedish/Nordic naval and seabed-security stakeholders; conversations could explore sovereign federated learning and staged model deployment across undersea sensor fleets ([1](https://navyleaders.com)).
 
 #### Access
 
-Industry delegate pass £2,950 + VAT; free for active military, government and academia within reason; media by official partnership; registration deadline 2 Feb 2027; venue Swedish Exhibition & Congress Centre/Gothia Towers.
+Registration required via the Navy Leaders event page; delegate fees and pass types are not published on the homepage.
 
-> **Next step to verify:** Request the 2027 sponsorship/exhibitor prospectus and full agenda to confirm demo/speaking slots, cost and named Swedish Navy/FMV/prime attendance.
+> **Next step to verify:** Confirm the published 2027 agenda and named Swedish/Nordic naval or undersea-ISR speakers, plus delegate fees.
 
 </details>
 
-<sub>Last checked: 2026-12-10 · Recheck after: 2027-01-05 · [JSON](event_screening/events/navyleaders-com-navy-tech-seabed-defence-2027.json)</sub>
+<sub>Last checked: 2026-12-11 · Recheck after: 2026-12-22 · [JSON](event_screening/events/navyleaders-com-navy-tech-seabed-defence-2027.json)</sub>
 
 ---
 
@@ -625,6 +625,41 @@ Paid registration required: industry delegate £1,650 + VAT; mil/govt free but v
 </details>
 
 <sub>Last checked: 2026-12-11 · Recheck after: 2027-01-05 · [JSON](event_screening/events/omconf-com-future-indirect-fires-2027.json)</sub>
+
+---
+
+### International Military Helicopter 2027 (IMH 2027)
+
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-02-23** · **United Kingdom**
+
+26th edition of Defence IQ's flagship rotary-wing conference, bringing senior military aviation commanders, procurement heads and industry primes together to discuss crewed-uncrewed teaming, fleet modernisation, survivability in contested environments and MRO/readiness. Aimed at air arms, MoD procurement bodies and rotorcraft OEMs/suppliers.
+
+[Event website](https://defenceiq.com/events-militaryhelicopter)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-02-23 to 2027-02-25 · London, United Kingdom · Type: conference · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The 2027 agenda explicitly covers 'crewed-uncrewed teaming and autonomous systems', survivability/EW in contested operations and digital-engineering/MRO sustainment, with a dedicated Day 3 Track B on 'Integrating Crewed and Uncrewed Aviation' ([1](https://www.defenceiq.com/events-militaryhelicopter/agenda-mc); [2](https://www.defenceiq.com/events-militaryhelicopter/agenda/day-3)). Software-side relevance is signalled by SME/partner HAT.tec, a platform-independent mission-management software house for aircraft, helicopters and drones ([3](https://www.defenceiq.com/events-militaryhelicopter/sponsors)), though the programme remains airframe- and platform-centric rather than model-ops-centric.
+
+#### Business fit — High
+
+Confirmed UK MoD procurement speakers include Commodore Nick Sargent (Head of Helicopters 1, National Armaments – Materiel) and Commodore Steve Jose (Head of Air Enablers Portfolio), alongside AVM Lee Turner (Commander, Joint Aviation Command) and Col Niklas Blomberg (Swedish Armed Forces), with 500+ decision-makers expected and primes Airbus, Leonardo, Lockheed Martin, Northrop Grumman, Thales, L3Harris and QinetiQ as partners ([1](https://www.defenceiq.com/events-militaryhelicopter); [2](https://www.defenceiq.com/events-militaryhelicopter/sponsors)). Conversations could target onboard autonomy, crewed-uncrewed teaming and predictive-maintenance analytics for helicopter fleets.
+
+#### Access
+
+Paid industry conference pass £2,849 (early-bird £2,449 + 20% UK VAT if paid by 18 Dec 2026); serving military/government delegates free but pre-registration and internal approval required (contractors, ex-military and universities not eligible); SME/startup discounts on application ([1](https://www.defenceiq.com/events-militaryhelicopter/srspricing)).
+
+> **Next step to verify:** Download the full 2027 agenda and early attendee snapshot to confirm whether any session covers onboard autonomy/edge compute or predictive-maintenance analytics, and whether UK DE&S/Joint Aviation Command programme offices and NATO aviation bodies are on the delegate list.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-01-26 · [JSON](event_screening/events/defenceiq-com-events-militaryhelicopter-2027.json)</sub>
 
 ---
 
@@ -1227,6 +1262,41 @@ Free visitor registration via online form for a voucher or onsite from 10:00; bu
 
 ---
 
+### GAIA Conference 2027
+
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+
+**2027-04-27** · **Sweden**
+
+GAIA Conference 2027 is the annual applied-AI conference of the Gothenburg Artificial Intelligence Alliance, with a conference day and separate workshop day at Svenska Mässan. It targets AI, machine learning, data science and data engineering practitioners across industry, academia and the public sector.
+
+[Event website](https://gaia.fish)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-04-27 to 2027-04-28 · Gothenburg, Sweden · Type: conference · Exhibition: Yes
+
+#### Technical fit — Medium
+
+No 2027 agenda is published yet; the 2026 partner roster included Stream Analyze (edge analytics), Embedl (model optimisation), Scaleout Systems (federated/distributed ML) and Saab, indicating relevant edge-deployment and defence-adjacent practitioner content, but sessions are unconfirmed. Source: [1](https://www.gaia.fish/get-involved).
+
+#### Business fit — Medium
+
+The conference expects 1,400 attendees, with 70% practitioners in 2026, and partner exhibition access to Saab, Zenseact, Ericsson, AI Sweden and public-sector bodies; conversations could explore edge deployment, model assurance and industrial/defence pilot partnerships. Source: [1](https://www.gaia.fish/get-involved).
+
+#### Access
+
+Paid ticket required: early-bird 1,200 SEK excl. VAT until 25 December 2026, then 1,800 SEK regular and 2,800 SEK late-bird; student admission 400 SEK. Conference and workshops are ticketed separately; in-person at Svenska Mässan. Call for speakers/workshops closes 14 December 2026.
+
+> **Next step to verify:** Review the published 2027 programme and partner list after the 14 December 2026 CfP close for confirmed edge AI, federated learning, defence or autonomous-systems sessions and relevant exhibitors.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-03-02 · [JSON](event_screening/events/gaia-fish-2027.json)</sub>
+
+---
+
 ### Defence AI Conference and Defence AI Awards & Networking Dinner 2027 (DAIC Connect 2027)
 
 ![Verdict: Worth considering for sponsorship](https://img.shields.io/static/v1?label=Verdict&message=Worth+considering+for+sponsorship&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
@@ -1296,6 +1366,76 @@ Trade-only, 18+, free entry but mandatory online visitor pre-registration and co
 </details>
 
 <sub>Last checked: 2026-12-10 · Recheck after: 2027-03-08 · [JSON](event_screening/events/idef-com-tr-2027.json)</sub>
+
+---
+
+### Military Space Situational Awareness
+
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-05-04** · **United Kingdom**
+
+The 22nd annual Military Space Situational Awareness conference is a London-based defence and space event focused on space domain awareness, space control, surveillance and resilience. It convenes UK Space Command, allied forces, government agencies and industry for strategic and operational dialogue.
+
+[Event website](https://smgconferences.com/defence/uk/conference/milspace)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-05-04 to 2027-05-06 · London, United Kingdom · Type: conference · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The programme centres on space surveillance and tracking, ground-based optical space sensors, space weather, space debris and congested-space operations, with a Focus Day on space control, threats and hazards. These provide a clear operational context for local sensor-data processing, onboard or ground-segment inference and model assurance, though AI/ML is not the headline theme. Source: [1](https://www.smgconferences.com/defence/uk/conference/milspace/event.ics)
+
+#### Business fit — High
+
+Confirmed speakers include the Interim Commander of UK Space Command, a US Space Force Joint Commercial Operations integrator, the Commander of 3 Canadian Space Division and an Italian Air Force JAPCC C5ISR & Space Branch chief, with 250+ space professionals and 20+ nations represented. Conversations could target ground-segment analytics, sovereign model deployment and edge inference with allied space commands and government agencies. Source: [1](https://www.smgconferences.com/defence/uk/conference/milspace)
+
+#### Access
+
+Paid registration required; early-bird rate ends 29 Jan 2027 (£3,197 industry / £1,297 military-government), standard industry rate £3,597. Military/government rate requires a working military/government email and approval; host-nation military/government VIP ticket is free. Exact venue is released after booking approval.
+
+> **Next step to verify:** Download the full agenda/brochure and confirm whether any sessions cover AI/ML, onboard compute, ground-segment analytics or federated data sharing, and check sponsor/exhibit deliverables before the 29 Jan 2027 early-bird deadline.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-01-08 · [JSON](event_screening/events/smgconferences-com-defence-uk-conference-milspace-2027.json)</sub>
+
+---
+
+### ITEC 2027
+
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+
+**2027-05-11** · **United Kingdom**
+
+ITEC 2027 is a defence training technology exhibition and technical conference focused on military simulation, training systems, XR, AI and readiness. It targets defence training communities, MOD/government, NATO and industry primes.
+
+[Event website](https://itec.co.uk)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-05-11 to 2027-05-13 · London, United Kingdom · Type: conference and exhibition · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The 2027 preliminary agenda includes 'INFOPLAY: Local Generative AI for Adaptive Information Environment Simulation' and 'Connected by Design: Interoperability Across Simulation, C2 and Exercise Management', plus an 'Outpacing Autonomous and Uncrewed System Threats' pillar, showing local AI and C2 integration themes, though mostly in a training/simulation context ([1](https://www.itec.co.uk/conference/agenda)).
+
+#### Business fit — Medium
+
+The exhibitor page, still labelled 2026 as a prior-edition baseline, lists UK MOD (NAD Group/DMSC), NATO, BAE Systems/OneArc, Thales, Saab, Babcock, Leonardo and Raytheon UK; stand and roundtable contact could explore governed edge inference and model assurance for training and deployed synthetic environments ([1](https://www.itec.co.uk/exhibit/who-attends/exhibiting-companies)).
+
+#### Access
+
+Visitor registration required via [1](https://www.itec.co.uk/register-interest); admission policy restricts attendance to defence/government/trade and related organisations ([2](https://www.itec.co.uk/contact-us/policies/admission-policy)). Fee and deadline are not published.
+
+> **Next step to verify:** Confirm visitor registration fee/deadline and trade-visitor approval requirements.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-04-13 · [JSON](event_screening/events/itec-co-uk-2027.json)</sub>
 
 ---
 
@@ -1369,6 +1509,76 @@ Professional trade fair at IFEMA; exhibitor space is booked via [1](https://fein
 
 ---
 
+### Future Artillery 2027
+
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-05-18** · **Germany**
+
+Defence iQ's premier global fires conference for senior military leaders, government decision-makers and industry, covering artillery modernisation, long-range strike, autonomous systems, targeting and sustainment. The 2027 edition relocates to Germany and adds focus on AI, digital targeting and human-machine teaming.
+
+[Event website](https://defenceiq.com/events-futureartillery)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-05-18 to 2027-05-20 · Germany · Type: conference · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The 2027 programme highlights AI-enabled targeting, battlefield data fusion, autonomous systems and digital fires networks to accelerate sensor-to-shooter, with human-machine teaming relevant to local inference and sensor fusion at the edge ([1](https://defenceiq.com/events-futureartillery)).
+
+#### Business fit — High
+
+Senior artillery commanders and programme owners from NATO, the UK, Sweden, Finland, Poland, Ukraine and other allies are confirmed, alongside primes and integrators including Lockheed Martin, General Dynamics, Saab, Kongsberg, HENSOLDT and Northrop Grumman; the event claims 785+ attendees and 60+ nations. Conversations could target edge AI for fires C2, local targeting and federated model updates ([1](https://defenceiq.com/events-futureartillery/speakers); [2](https://defenceiq.com/events-futureartillery/sponsors)).
+
+#### Access
+
+Industry pass €3,199 early-bird until 29 January 2027 (standard €3,599) plus 20% UK VAT; complimentary military/government passes via enquire@defenceiq.com ([1](https://defenceiq.com/events-futureartillery/srspricing)).
+
+> **Next step to verify:** Confirm the 2027 agenda/session schedule and venue city, and check whether edge AI, targeting or autonomous-fires demo slots are included.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-03-23 · [JSON](event_screening/events/defenceiq-com-events-futureartillery-2027.json)</sub>
+
+---
+
+### Träffpunkt: Internationell samverkan 2027
+
+![Verdict: Worth attending](https://img.shields.io/static/v1?label=Verdict&message=Worth+attending&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-05-20** · **Sweden**
+
+A one-day SOFF conference in Stockholm on international defence collaboration, export and the state's role in promoting Swedish capabilities, combining plenary sessions with thematic offer workshops.
+
+[Event website](https://soff.se/event/traffpunkt-internationell-samverkan-5)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-05-20 · Stockholm, Sweden · Type: conference · Exhibition: No
+
+#### Technical fit — Medium
+
+The preliminary programme includes an 'Autonoma system i störd miljö' workshop on enabling uncrewed/autonomous systems when navigation, communications and data links are contested, plus an 'AI, beslutsstöd och digitala plattformar' track for secure AI/data/software for platforms and operational decisions ([1](https://soff.se/event/traffpunkt-internationell-samverkan-5)).
+
+#### Business fit — High
+
+SOFF is convening Swedish defence companies, authorities and public actors, with structured 'erbjudandeverkstäder' where members present needs, contributions, sought partners and target markets; this is a direct route to Swedish primes/integrators and export-support bodies for teaming around edge AI in international bids ([1](https://soff.se/event/traffpunkt-internationell-samverkan-5)).
+
+#### Access
+
+Registration required; physical-only event in the Stockholm area, exact venue disclosed to registered participants; SOFF member companies can pitch in workshops; fee/eligibility not published.
+
+> **Next step to verify:** Confirm registration fee/eligibility and whether non-member edge AI firms can join the AI/digital platforms or contested-autonomy workshops, and check the attendee mix of primes/integrators and public buyers.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-04-08 · [JSON](event_screening/events/soff-se-event-traffpunkt-internationell-samverkan-5-2027.json)</sub>
+
+---
+
 ### IDET 2027 – International Defence and Security Technologies Fair
 
 ![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
@@ -1438,6 +1648,41 @@ Registration/ticket required via [1](https://internationaldroneshow.com/tickets/
 </details>
 
 <sub>Last checked: 2026-12-10 · Recheck after: 2026-12-17 · [JSON](event_screening/events/internationaldroneshow-com-2027.json)</sub>
+
+---
+
+### Paris Air Show 2027
+
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+**2027-06-14** · **France**
+
+The Paris Air Show is a biennial international aerospace and defence trade show at Paris-Le Bourget, covering civil and military aviation, space, drones and industrial innovation. It combines trade-only days with public days and attracts global manufacturers, delegations and media.
+
+[Event website](https://siae.fr/en/the-show)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-06-14 to 2027-06-20 · Paris, France · Type: trade show · Exhibition: Yes
+
+#### Technical fit — Medium
+
+The official show page positions it as the world’s leading event for civil and defence aviation and space and highlights defence, drones and future-focused sectors; the 2025 edition drew 2,400 exhibitors and 155 aircraft, giving broad exposure to airborne and space platforms that host edge inference. Source: [1](https://siae.fr/en/the-show)
+
+#### Business fit — High
+
+The official page says the show brings together manufacturers, decision-makers and official/institutional delegations, with 305,000 visitors and 2,200 journalists in 2025; this provides access to aerospace/defence primes, OEMs and government delegations for conversations on onboard AI, ISR and sovereign edge deployment. Source: [1](https://siae.fr/en/the-show)
+
+#### Access
+
+Trade days 14–17 June 2027 are restricted to visitors aged 16+ and require trade visitor registration/badge; general public days 18–20 June use paid tickets (€20–€35). See [1](https://www.siae.fr/en/useful-info/) and [2](https://www.siae.fr/en/tickets-and-pricing/).
+
+> **Next step to verify:** Check whether the 2027 conference programme and exhibitor list confirm edge-AI, autonomy, ISR and onboard-compute exhibitors or sessions, and confirm trade-visitor registration cost.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-04-19 · [JSON](event_screening/events/siae-fr-en-the-show-2027.json)</sub>
 
 ---
 
@@ -1724,6 +1969,43 @@ The organisers report approximately 15,000 attendees and 400 exhibitors in 2026,
 </details>
 
 <sub>Last checked: 2026-12-10 · Recheck after: 2027-09-01 · [JSON](event_screening/events/totalforsvarsmassan-se-en-2027.json)</sub>
+
+---
+
+## November 2027
+
+### Space Tech Expo Europe 2027
+
+![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
+
+**2027-11-30** · **Germany**
+
+Europe's largest B2B space event, covering launch services, satellite operations, communications and ground systems, materials, subsystems, engineering services, components and software. It combines a large exhibition with multiple conferences for space engineers, operators, suppliers, agencies and programme leads.
+
+[Event website](https://spacetechexpo-europe.com)
+
+<details>
+<summary><strong>Full event details &amp; attendance assessment</strong></summary>
+
+2027-11-30 to 2027-12-02 · Frankfurt, Germany · Type: trade show and conference · Exhibition: Yes
+
+#### Technical fit — Medium
+
+Prior-edition baseline: the 2025 agenda included 'On-orbit AI is not ready – Act Now!' from Xiphos on radiation-tolerant onboard compute and autonomy, plus AWS generative AI for space and cloud-native constellation management; the 2027 agenda is not yet published. This supports onboard inference and ground-segment software relevance, though the show is broad and component-heavy ([1](https://www.spacetechexpo-europe.com/conference/conference-agenda-2025)).
+
+#### Business fit — Medium
+
+The exhibitor list spans satellite operators/developers, ground systems, software suppliers and agencies such as AAC Clyde Space, Aerospacelab and 4iG Space and Defence Technologies, and the free B2B matchmaking platform reported over 1,600 participants; conversations could target onboard compute, ground-segment ModelOps and multi-site fleet deployment ([1](https://www.spacetechexpo-europe.com/exhibitor-list); [2](https://www.spacetechexpo-europe.com/whatson/b2b-matchmaking-platform)). The 2027 exhibitor list is not yet published.
+
+#### Access
+
+2027 visitor registration is not yet open; register interest via the official site. Prior 2026 baseline: free advance passes for technical/engineering/manufacturing professionals, with EUR 99 early-bird and EUR 129 onsite fees for commercial/sales/business-development roles; B2B matchmaking is free but requires event registration ([1](https://www.spacetechexpo-europe.com/plan-your-visit); [2](https://www.spacetechexpo-europe.com/register-your-interest-2027)).
+
+> **Next step to verify:** Check the published 2027 conference agenda and exhibitor list for confirmed onboard AI/edge compute, ground-segment software and target prime/operator attendance.
+
+</details>
+
+<sub>Last checked: 2026-12-11 · Recheck after: 2027-10-05 · [JSON](event_screening/events/spacetechexpo-europe-com-2027.json)</sub>
 
 ---
 
