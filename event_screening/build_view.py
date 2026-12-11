@@ -7,13 +7,14 @@ from urllib.parse import urlencode
 HERE = Path(__file__).resolve().parent  # event_screening/
 ROOT = HERE.parent  # repo root
 import tracking
+import verdicts
 
 VERDICT_COLOR = {
-    "Worth attending": "1a7f37",
-    "Worth considering for sponsorship": "0969da",
-    "Possible": "9a6700",
-    "Unassessed": "57606a",
-    "Pass for now": "cf222e",
+    verdicts.GO: "1a7f37",
+    verdicts.GO_SPONSOR: "0969da",
+    verdicts.MAYBE: "9a6700",
+    verdicts.NO_INFO: "57606a",
+    verdicts.PASS: "cf222e",
 }
 
 FIT_COLOR = {
@@ -118,7 +119,7 @@ def write_filter_page(items: list, tracked: dict, today: str) -> None:
         track = tracked.get(filename.removesuffix(".json"))
         name = m.get("name") or "Untitled"
         place = ", ".join(x for x in [m.get("city"), m.get("country")] if x) or "TBD"
-        verdict = a.get("verdict") or "Unassessed"
+        verdict = verdicts.normalize(a.get("verdict"))
         rows.append({
             "name": name,
             "url": m.get("url") or "",
@@ -214,7 +215,7 @@ def main():
             m, a = r["metadata"], r["attendance"]
             name = m.get("name") or "Untitled"
             url = m.get("url") or "#"
-            verdict = a.get("verdict") or "Unassessed"
+            verdict = verdicts.normalize(a.get("verdict"))
             start_only = m.get("start") or "TBD"
             full_dates = format_dates(m.get("start"), m.get("end"))
             event_type = type_label(m.get("type")) or "-"

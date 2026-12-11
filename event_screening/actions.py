@@ -9,6 +9,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent  # event_screening/
 ROOT = HERE.parent  # repo root
 import tracking
+import verdicts
 
 EVENTS_JSON = HERE / "events.json"
 PROMPT_FILE = HERE / "actions_prompt.md"
@@ -98,7 +99,7 @@ def snapshot_of(events: list[dict]) -> dict:
         out[e["id"]] = {
             "name": m.get("name"), "start": m.get("start"), "end": m.get("end"),
             "city": m.get("city"), "country": m.get("country"),
-            "verdict": a.get("verdict"), "technical_fit": a.get("technical_fit"),
+            "verdict": verdicts.normalize(a.get("verdict")), "technical_fit": a.get("technical_fit"),
             "business_fit": a.get("business_fit"),
         }
     return out
@@ -163,13 +164,13 @@ def record_changes(events: list[dict]) -> None:
     SNAPSHOT_FILE.write_text(json.dumps({"date": today, "events": new}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-REC = {"Worth attending": "**Attend**", "Worth considering for sponsorship": "**Sponsor**", "Possible": "Possible"}
+REC = {verdicts.GO: f"**{verdicts.GO}**", verdicts.GO_SPONSOR: f"**{verdicts.GO_SPONSOR}**", verdicts.MAYBE: verdicts.MAYBE}
 
 
 def deadlines_markdown(events: list[dict], items: list[dict], tracked: dict, anchors: dict[str, str],
                        today: date) -> str:
     """The Deadlines table, built here so the window is rolling and the order is exact.
-    A row is shown if its deadline falls in the next 90 days, or if it is an Attend/Sponsor event
+    A row is shown if its deadline falls in the next 90 days, or if it is a Go or Go, maybe sponsor event
     starting in the next 90 days with no deadline. Sorted by deadline, else by event start."""
     by_id = {e["id"]: e for e in events}
     limit = date.fromordinal(today.toordinal() + WINDOW_DAYS)
@@ -181,7 +182,7 @@ def deadlines_markdown(events: list[dict], items: list[dict], tracked: dict, anc
         m, a = ev.get("metadata", {}), ev.get("attendance", {})
         if tracked.get("events", {}).get(it["id"], {}).get("status") == "declined":
             continue  # we decided not to go, so no deadline to chase
-        rec = REC.get(a.get("verdict"))
+        rec = REC.get(verdicts.normalize(a.get("verdict")))
         if rec is None:
             continue
         start = m.get("start")
@@ -192,7 +193,7 @@ def deadlines_markdown(events: list[dict], items: list[dict], tracked: dict, anc
                 continue
             when = dl
         else:
-            if rec == "Possible" or s_date is None or not (today <= s_date <= limit):
+            if rec == verdicts.MAYBE or s_date is None or not (today <= s_date <= limit):
                 continue
             when = s_date
         slug = anchors.get(m.get("name") or "Untitled")
