@@ -114,7 +114,8 @@ jobs:
 
           def plain(text: str, keep_urls: bool = False) -> str:
               text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r"\1: \2" if keep_urls else r"\1", text)
-              return re.sub(r"\*+", "", text).replace("<br>", "; ").strip()
+              text = re.sub(r"`([^`]+)`", r"[\1]", text)
+              return text.replace("*", "").replace("<br>", "; ").strip()
 
           for line in lines:
               s = line.strip()

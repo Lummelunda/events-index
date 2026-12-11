@@ -198,10 +198,10 @@ def deadlines_markdown(events: list[dict], items: list[dict], tracked: dict, anc
         name_md = f"[{name}](SCREENING.md#{slug})" if slug else name
         place = f" · {m['city']}" if m.get("city") else ""
         entry = tracked.get("events", {}).get(it["id"])
-        tag = f" · *Tracked: {tracking.status_label(entry)}*" if entry else ""
+        tag = f"`Tracked: {tracking.status_label(entry)}` " if entry else ""
         rows.append((when, s_date or limit,
                      f"| {name_md} | {_when(start, m.get('end'))}{place} | {rec} | "
-                     f"{_day(dl.isoformat()) if dl else '–'} | {it['action'].replace('|', '/')}{tag} |"))
+                     f"{_day(dl.isoformat()) if dl else '–'} | {tag}{it['action'].replace('|', '/')} |"))
     head = (f"## Deadlines and next steps (next {WINDOW_DAYS} days)\n\n"
             "Found automatically in the screened events, soonest first: sorted by deadline, or by event date "
             f"where there is no deadline. Rolling {WINDOW_DAYS} days from today.\n\n")
