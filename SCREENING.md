@@ -47,9 +47,9 @@ Free; a free techUK website account is required to book, and sign-in is needed t
 
 ![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
-> **Your tracking: Interested**
-> - 2026-12-11: Asked EK if she wants to go. Matchmaking interest deadline: 16 Dec.
-> - ☐ Check if someone can go (drones and counter-drone protection topic). Matchmaking form: ([link](https://forms.cloud.microsoft/pages/responsepage.aspx?id=aKWdZWLi3UeUWksxOnhuUKIRkYSTiQBKsWjQn4BBPJBUM05GMFQ5VkpaTDMxVjQ0UE5NOVREWURMOC4u&route=shorturl))
+> **Your tracking: Declined**
+> - [Research notes](event_research/www-eurochambres-eu-event-from-frontline-to-growth-engine-2027/notes.md)
+> - 2026-12-11: Decided not to go: no list of B2B companies, no clear contact and thin evidence of business value.
 
 **2027-01-14** · **Lithuania**
 
@@ -369,6 +369,8 @@ techUK member booking; public-sector attendees can request an access code. Agend
 ![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
 > **Your tracking: Interested**
+> - [Research notes](event_research/arctic-defence-week-secd-day-2027/notes.md)
+> - 2026-12-11: Research done together with SecD-Day. Lean: apply by 14 Dec, travel only if selected (ticket and hotel covered). ([link](https://github.com/Lummelunda/events-index/blob/main/event_research/arctic-defence-week-secd-day-2027/notes.md))
 > - ☐ Who can go? It is invite only, so register interest if someone can ([link](https://www.myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week/))
 
 **2027-02-01** · **Finland**
@@ -444,6 +446,10 @@ Industry delegate pass £2,950 + VAT; free for active military, government and a
 ### SecD-Day Conference & Exhibition 2027
 
 ![Verdict: Possible](https://img.shields.io/static/v1?label=Verdict&message=Possible&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
+
+> **Your tracking: Interested**
+> - [Research notes](event_research/arctic-defence-week-secd-day-2027/notes.md)
+> - 2026-12-11: Research done together with Arctic Defence Week. Programme not published yet; recheck for the Technology Stage. ([link](https://github.com/Lummelunda/events-index/blob/main/event_research/arctic-defence-week-secd-day-2027/notes.md))
 
 **2027-02-02** · **Finland**
 

@@ -11,6 +11,7 @@ import argparse
 import re
 import subprocess
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import urllib.robotparser
@@ -70,9 +71,18 @@ def main() -> int:
     out = Path(__file__).resolve().parent / a.id / "_raw"
     out.mkdir(parents=True, exist_ok=True)
 
-    rp = urllib.robotparser.RobotFileParser(f"{urllib.parse.urlparse(start).scheme}://{host}/robots.txt")
+    # Read robots.txt with our own honest user agent (the library default is refused by some sites,
+    # which would wrongly read as "everything disallowed"). 404 means no rules; a refusal (401/403)
+    # is respected as "do not crawl".
+    rp = urllib.robotparser.RobotFileParser()
     try:
-        rp.read()
+        body, _ = fetch(f"{urllib.parse.urlparse(start).scheme}://{host}/robots.txt")
+        rp.parse(body.decode("utf-8", errors="ignore").splitlines())
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403):
+            rp.disallow_all = True
+        else:
+            rp = None  # 404 and similar: no robots.txt, nothing to obey
     except Exception:
         rp = None
 

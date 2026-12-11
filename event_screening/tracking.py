@@ -6,12 +6,14 @@ Used by build_view.py (notes under each event in SCREENING.md) and actions.py (t
 """
 import datetime
 import json
+import os
 import re
 import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
 HERE = Path(__file__).resolve().parent  # event_screening/
+ROOT = HERE.parent  # repo root
 TRACKING_JSON = HERE / "tracking.json"
 EVENTS_DIR = HERE / "events"
 
@@ -63,6 +65,9 @@ def validate(data: dict, event_ids: set[str] | None = None) -> tuple[list[str], 
             errors.append(f"{eid}: unknown status {entry.get('status')!r} (use one of {sorted(STATUS_LABELS)})")
         if entry.get("event_research") and not _is_url(entry["event_research"]):
             errors.append(f"{eid}: event_research must be a URL (the one-page report)")
+        notes = entry.get("research_notes")
+        if notes and not (str(notes).startswith("event_research/") and (ROOT / notes).is_file()):
+            errors.append(f"{eid}: research_notes must be the path of an existing notes file under event_research/")
         for i, item in enumerate(entry.get("log", [])):
             if not _is_date(item.get("date")):
                 errors.append(f"{eid}: log[{i}] needs a date as YYYY-MM-DD")
@@ -88,7 +93,22 @@ def validate(data: dict, event_ids: set[str] | None = None) -> tuple[list[str], 
                 errors.append(f"{eid}: waiting[{i}] needs done: true or false (true once the answer is logged)")
             if item.get("link") and not _is_url(item["link"]):
                 errors.append(f"{eid}: waiting[{i}] link is not a valid URL")
+    # The habit: research notes must be linked from the event listing.
+    linked = {e.get("research_notes") for e in events.values()}
+    for notes in sorted((ROOT / "event_research").glob("*/notes.md")):
+        rel = notes.relative_to(ROOT).as_posix()
+        if rel not in linked:
+            warnings.append(f"{rel} is not linked from any event: add research_notes to the event's entry in tracking.json")
     return errors, warnings
+
+
+def research_links(entry: dict) -> list[tuple[str, str]]:
+    """Link to this event's research: the one-page report (a Google Doc) if there is one, otherwise the working notes in the repo."""
+    if entry.get("event_research"):
+        return [("Research report", entry["event_research"])]  # the report links to its notes, so show only the report
+    if entry.get("research_notes"):
+        return [("Research notes", entry["research_notes"])]
+    return []
 
 
 def _short_date(iso: str) -> str:
@@ -99,8 +119,8 @@ def _short_date(iso: str) -> str:
 def readme_block(entry: dict) -> str:
     """Markdown shown under an event in SCREENING.md."""
     lines = [f"> **Your tracking: {STATUS_LABELS.get(entry.get('status'), entry.get('status'))}**"]
-    if entry.get("event_research"):
-        lines.append(f"> - [Research report]({entry['event_research']})")
+    for label, url in research_links(entry):
+        lines.append(f"> - [{label}]({url})")
     for item in sorted(entry.get("log", []), key=lambda x: x["date"]):
         link = f" ([link]({item['link']}))" if item.get("link") else ""
         lines.append(f"> - {item['date']}: {item['note']}{link}")
@@ -164,12 +184,14 @@ def tracked_events_markdown(data: dict, events_by_id: dict[str, dict], anchors: 
             steps.append(f"{tag}Waiting for {_cell(item['what'])}{who}{tail}{link}")
         if not steps and entry.get("status") in WAITING_STATUSES:
             steps.append("Waiting for a reply")
+        if not steps and entry.get("status") == "declined":
+            steps.append("None (decided not to go)")
         next_step = "<br>".join(steps) if steps else "–"
 
         last = max(entry.get("log", []), key=lambda x: x["date"], default=None)
         note = f"{_short_date(last['date'])}: {_cell(last['note'])}" if last else ""
-        if entry.get("event_research"):
-            note = (note + " · " if note else "") + f"[Report]({entry['event_research']})"
+        for label, url in research_links(entry):
+            note = (note + " · " if note else "") + f"[{label}]({url})"
         note = note or "–"
 
         rows.append((start or "9999-99-99",
@@ -194,7 +216,7 @@ def main() -> int:
     ids = {p.stem for p in EVENTS_DIR.glob("*.json")}
     errors, warnings = validate(data, ids)
     for w in warnings:
-        print(f"warning: {w}")
+        print(f"::warning::{w}" if os.environ.get("GITHUB_ACTIONS") else f"warning: {w}")
     if errors:
         print(f"{TRACKING_JSON} has {len(errors)} problem(s):", file=sys.stderr)
         for e in errors:

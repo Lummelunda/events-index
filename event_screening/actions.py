@@ -179,6 +179,8 @@ def deadlines_markdown(events: list[dict], items: list[dict], tracked: dict, anc
         if ev is None:
             continue
         m, a = ev.get("metadata", {}), ev.get("attendance", {})
+        if tracked.get("events", {}).get(it["id"], {}).get("status") == "declined":
+            continue  # we decided not to go, so no deadline to chase
         rec = REC.get(a.get("verdict"))
         if rec is None:
             continue
