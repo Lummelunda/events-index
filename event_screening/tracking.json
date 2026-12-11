@@ -9,7 +9,7 @@
       "confirmed": "Booked as sponsor, exhibitor or speaker",
       "declined": "Decided not to take part"
     },
-    "howto": "Add a log entry for what you did, a todo for what you must remember, and update status. When you ask someone for something (an email or a web form), add a 'waiting' item with what, from, asked (date) and optionally chase_by (default: 7 days after asked); when the answer arrives, log it and set done to true. Edit this file on GitHub or ask Claude to do it."
+    "howto": "Add a log entry for what you did, a todo for what you must remember, and update status. When you ask someone for something (an email or a web form), add a 'waiting' item with what, from and asked (date). It is flagged on the page if there is no reply after 7 days; when the answer arrives, log it and set done to true. Edit this file on GitHub or ask Claude to do it."
   },
   "events": {
     "navyleaders-com-navy-tech-seabed-defence-2027": {
@@ -34,7 +34,6 @@
           "what": "exhibitor information (brochure)",
           "from": "the organiser",
           "asked": "2026-12-10",
-          "chase_by": null,
           "link": "https://navyleaders.com/exhibit-at-navy-tech-seabed-defence/",
           "done": false
         }
@@ -69,7 +68,7 @@
       "log": [
         {
           "date": "2026-12-11",
-          "note": "First deep dive done (draft one-page report). Matchmaking interest due 22 Dec."
+          "note": "First research done (draft one-page report). Matchmaking interest due 22 Dec."
         }
       ],
       "todo": [

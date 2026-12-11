@@ -2,7 +2,7 @@
 
     python event_screening/tracking.py        # validate tracking.json and print a summary
 
-Used by build_view.py (notes under each event in SCREENING.md) and actions.py (the 'Our events' table in ACTIONS.md)
+Used by build_view.py (notes under each event in SCREENING.md) and actions.py (the 'Tracked events' table in ACTIONS.md)
 """
 import datetime
 import json
@@ -24,7 +24,7 @@ STATUS_LABELS = {
     "declined": "Declined",
 }
 WAITING_STATUSES = {"info_requested", "in_discussion"}
-CHASE_AFTER_DAYS = 7  # a waiting item with no chase_by date should be chased this many days after it was asked
+CHASE_AFTER_DAYS = 7  # a waiting item with no reply this many days after it was asked is flagged
 
 
 def load(path: Path = TRACKING_JSON) -> dict:
@@ -84,8 +84,6 @@ def validate(data: dict, event_ids: set[str] | None = None) -> tuple[list[str], 
                 errors.append(f"{eid}: waiting[{i}] needs 'what' (what you are waiting for)")
             if not _is_date(item.get("asked")):
                 errors.append(f"{eid}: waiting[{i}] needs asked as YYYY-MM-DD")
-            if item.get("chase_by") is not None and not _is_date(item["chase_by"]):
-                errors.append(f"{eid}: waiting[{i}] chase_by must be null or YYYY-MM-DD")
             if not isinstance(item.get("done"), bool):
                 errors.append(f"{eid}: waiting[{i}] needs done: true or false (true once the answer is logged)")
             if item.get("link") and not _is_url(item["link"]):
@@ -119,11 +117,11 @@ def _cell(text: str) -> str:
     return " ".join(str(text).split()).replace("|", "/")
 
 
-def our_events_markdown(data: dict, events_by_id: dict[str, dict], anchors: dict[str, str] | None = None,
+def tracked_events_markdown(data: dict, events_by_id: dict[str, dict], anchors: dict[str, str] | None = None,
                         today: datetime.date | None = None) -> str:
-    """The 'Our events' table for ACTIONS.md: one row per tracked event with status, next step
+    """The 'Tracked events' table for ACTIONS.md: one row per tracked event with status, next step
     (open to-dos and things we are waiting for) and the latest note. Rows are ordered by event date.
-    Overdue to-dos and waiting items that need chasing carry a visible tag. Empty if none tracked."""
+    Overdue to-dos, and waiting items with no reply after a week, carry a visible tag."""
     anchors = anchors or {}
     today = today or datetime.date.today()
     rows: list[tuple[str, str]] = []  # (event start, markdown row)
@@ -135,8 +133,6 @@ def our_events_markdown(data: dict, events_by_id: dict[str, dict], anchors: dict
         name = _cell(meta.get("name") or eid)
         slug = anchors.get(meta.get("name") or "Untitled")
         name_md = f"[{name}](SCREENING.md#{slug})" if slug else name
-        if entry.get("event_research"):
-            name_md += f" · [Report]({entry['event_research']})"
         start = meta.get("start")
         when = f"{_short_date(start)} · {meta['city']}" if start and meta.get("city") else (
             _short_date(start) if start else "TBD")
@@ -159,23 +155,22 @@ def our_events_markdown(data: dict, events_by_id: dict[str, dict], anchors: dict
         for item in entry.get("waiting", []):
             if item.get("done"):
                 continue
-            chase = item.get("chase_by") or str(
-                datetime.date.fromisoformat(item["asked"]) + datetime.timedelta(days=CHASE_AFTER_DAYS))
+            asked = datetime.date.fromisoformat(item["asked"])
             who = f" from {_cell(item['from'])}" if item.get("from") else ""
             link = f" ([link]({item['link']}))" if item.get("link") else ""
-            if datetime.date.fromisoformat(chase) <= today:
-                tag = "**⚠️ No reply, chase now** "
-                tail = f" (asked {_short_date(item['asked'])})"
-            else:
-                tag = ""
-                tail = f" (asked {_short_date(item['asked'])}, chase by {_short_date(chase)})"
-            steps.append(f"{tag}⏳ Waiting for {_cell(item['what'])}{who}{tail}{link}")
+            overdue = today >= asked + datetime.timedelta(days=CHASE_AFTER_DAYS)
+            tag = "**⚠️** " if overdue else ""
+            tail = f" (asked {_short_date(item['asked'])}, no reply after a week)" if overdue else f" (asked {_short_date(item['asked'])})"
+            steps.append(f"{tag}Waiting for {_cell(item['what'])}{who}{tail}{link}")
         if not steps and entry.get("status") in WAITING_STATUSES:
-            steps.append("⏳ Waiting for a reply")
+            steps.append("Waiting for a reply")
         next_step = "<br>".join(steps) if steps else "–"
 
         last = max(entry.get("log", []), key=lambda x: x["date"], default=None)
-        note = f"{_short_date(last['date'])}: {_cell(last['note'])}" if last else "–"
+        note = f"{_short_date(last['date'])}: {_cell(last['note'])}" if last else ""
+        if entry.get("event_research"):
+            note = (note + " · " if note else "") + f"[Report]({entry['event_research']})"
+        note = note or "–"
 
         rows.append((start or "9999-99-99",
                      f"| {name_md} | {when} | {STATUS_LABELS.get(entry.get('status'), entry.get('status'))} "
@@ -183,7 +178,9 @@ def our_events_markdown(data: dict, events_by_id: dict[str, dict], anchors: dict
     if not rows:
         return ""
     rows.sort(key=lambda r: r[0])
-    head = ("## Our events\n\n| Event | Date & City | Status | Next step | Latest note |\n"
+    head = ("## Tracked events\n\nThe events we follow, kept in [`event_screening/tracking.json`]"
+            "(event_screening/tracking.json). Add or update them there.\n\n"
+            "| Event | Date & City | Status | Next step | Latest note |\n"
             "| :--- | :--- | :--- | :--- | :--- |\n")
     return head + "\n".join(r[1] for r in rows) + "\n"
 
