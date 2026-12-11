@@ -65,7 +65,7 @@ Conference: SEK 695 (1 day), 1,195 (2 days), 1,695 (3 days) per person, excl. VA
 - 27 Jan 2027: press accreditation (not relevant).
 
 ## Sources read
-61 pages of defenceinwest.se read with the collector (home, about, programme and every session page, speakers and each speaker page, exhibitors and each exhibitor page, partners, matchmaking, challenge rooms, registration, social events, venue and travel pages, Space Sweden Summit, press page; 0 PDFs or downloadable documents linked) and the Business Region Väst article above.
+61 pages of defenceinwest.se read with the collector (home, about, programme and every session page, speakers and each speaker page, exhibitors and each exhibitor page, partners, matchmaking, challenge rooms, registration, social events, venue and travel pages, Space Sweden Summit, press page; 0 PDFs or downloadable documents linked) the Business Region Väst article, the 2026 day-two programme on the event platform and five 2026 press articles (links in the baseline section). Not read: LinkedIn, hotel pages, and the event's mobile app.
 
 ## Organiser reliability (E2, E3)
 - Organised by four regional bodies (Business Region Väst, Trollhättans Stad, Innovatum Science Park, IUC Väst) with partners including SOFF and Högskolan Väst. 2027 is the second edition.
