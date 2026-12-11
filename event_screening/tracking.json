@@ -40,19 +40,19 @@
       ]
     },
     "www-eurochambres-eu-event-from-frontline-to-growth-engine-2027": {
-      "status": "interested",
+      "status": "declined",
       "log": [
         {
           "date": "2026-12-11",
-          "note": "Asked EK if she wants to go. Matchmaking interest deadline: 16 Dec."
+          "note": "Decided not to go: no list of B2B companies, no clear contact and thin evidence of business value."
         }
       ],
       "todo": [
         {
-          "task": "Check if someone can go (drones and counter-drone protection topic). Matchmaking form:",
+          "task": "Decided not to go, nothing to do. Matchmaking form was:",
           "link": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=aKWdZWLi3UeUWksxOnhuUKIRkYSTiQBKsWjQn4BBPJBUM05GMFQ5VkpaTDMxVjQ0UE5NOVREWURMOC4u&route=shorturl",
           "due": null,
-          "done": false
+          "done": true
         }
       ]
     },

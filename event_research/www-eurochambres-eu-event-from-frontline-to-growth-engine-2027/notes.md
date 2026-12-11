@@ -1,6 +1,6 @@
 # From Frontline to Growth Engine 2027, working notes
 
-Follows the questions in [PLAYBOOK.md](../PLAYBOOK.md); the coverage table at the end shows each answer's status. Status: **not ready for a report.** The event page is short and says almost nothing about what the B2B matchmaking gives, who the companies are, or what it costs. Those are the questions that decide the outcome, and only the organiser or our national chamber can answer them. See Actions for a human. Research done 2026-12-11.
+Follows the questions in [PLAYBOOK.md](../PLAYBOOK.md); the coverage table at the end shows each answer's status. **Decision (11 Dec 2026): pass.** No list of B2B companies, no clear way to get in touch, and thin evidence that it leads to business. No report was written. Status of the research: **not ready for a report.** The event page is short and says almost nothing about what the B2B matchmaking gives, who the companies are, or what it costs. Those are the questions that decide the outcome, and only the organiser or our national chamber can answer them. See Actions for a human. Research done 2026-12-11.
 
 **The question that started this research:** what do you get for signing up to the B2B matchmaking, and who are the companies you meet?
 **Short answer:** the organiser publishes neither. What is published is in the "Matchmaking" section below.
