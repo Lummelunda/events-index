@@ -166,6 +166,59 @@ def find_existing_record(
     return None
 
 
+def clean_url(raw: str | None) -> str:
+    """Pull a plain http(s) URL out of pasted text.
+
+    Handles markdown links such as "[text](https://x.com/y)" and the broken
+    "x.com/y](https://x.com/y" you get when copying a link from a chat.
+    Returns "" if no URL can be found.
+    """
+    if not raw:
+        return ""
+    text = raw.strip()
+    m = re.search(r"\]\(\s*(https?://[^\s)]+)", text)
+    if m:
+        text = m.group(1)
+    m = re.search(r"https?://[^\s<>\"')\]]+", text)
+    if m:
+        return m.group(0).rstrip(".,;")
+    bare = text.strip("<>")
+    if re.match(r"^[\w.-]+\.[a-z]{2,}(/|$)", bare):
+        return "https://" + bare.split()[0].rstrip(".,;")
+    return ""
+
+
+def ensure_listed(
+    urls_path: Path | None,
+    chosen: str,
+    known: list[str],
+    announce_present: bool = False,
+) -> bool:
+    """Make sure the event is in urls.txt, once.
+
+    `chosen` is the URL to add (the event's main URL). `known` is every URL
+    that belongs to the same event (main URL, aliases, the URL we were given).
+    Nothing is added if any line in the list already matches one of them.
+    """
+    if not urls_path or not chosen:
+        return False
+    chosen = clean_url(chosen)
+    known_norm = {normalize_url(clean_url(u)) for u in [chosen, *known] if u}
+    known_norm.discard("")
+    lines = urls_path.read_text(encoding="utf-8").splitlines() if urls_path.exists() else []
+    for line in lines:
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        if normalize_url(clean_url(stripped) or stripped) in known_norm:
+            if announce_present:
+                print(f"  Already in {urls_path.name}: {stripped}")
+            return False
+    urls_path.write_text("\n".join([*lines, chosen]).rstrip("\n") + "\n", encoding="utf-8")
+    print(f"  Added {chosen} to {urls_path.name} so the Monday batch re-checks it.")
+    return True
+
+
 def load_unique_urls(urls_path: Path) -> list[str]:
     seen: set[str] = set()
     urls: list[str] = []
@@ -178,6 +231,10 @@ def load_unique_urls(urls_path: Path) -> list[str]:
             cleaned_lines.append(line)
             continue
 
+        cleaned = clean_url(stripped)
+        if cleaned and cleaned != stripped:
+            stripped = cleaned
+            changed = True
         norm = normalize_url(stripped)
         if norm in seen:
             changed = True
@@ -415,10 +472,15 @@ def process_url(
     url: str,
     force: bool = False,
     urls_path: Path | None = None,
+    announce_present: bool = False,
 ) -> bool:
+    url = clean_url(url) or url
     existing_records = load_existing_events()
     matched_rec = find_existing_record(existing_records, [url])
     existing = matched_rec["data"] if matched_rec else None
+    if matched_rec:
+        m = matched_rec["data"].get("metadata", {})
+        ensure_listed(urls_path, m.get("url") or url, [url, m.get("url"), *m.get("aliases", [])], announce_present)
 
     print(f"Scraping landing page: {url} ...")
     result = firecrawl.scrape(
@@ -437,6 +499,8 @@ def process_url(
             existing = matched_rec["data"]
             record_alias(matched_rec, url)
             prune_url_from_list(urls_path, url)
+            m = matched_rec["data"].get("metadata", {})
+            ensure_listed(urls_path, m.get("url") or url, [url, *resolved_urls, m.get("url"), *m.get("aliases", [])], announce_present)
             print(f"  Canonical/redirect matched existing event: {matched_rec['id']}")
             if not force:
                 due, reason = is_due(existing)
@@ -538,6 +602,12 @@ def process_url(
 
     target_path.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"  Saved {target_path} (verdict: {record['attendance'].get('verdict')})")
+    ensure_listed(
+        urls_path,
+        new_meta["url"],
+        [url, *resolved_urls, new_meta["url"], *new_meta.get("aliases", [])],
+        announce_present,
+    )
     return True
 
 
@@ -638,8 +708,10 @@ def main() -> None:
         process_batch(urls_file, limit=limit, force=force)
     else:
         firecrawl, llm, criteria = get_clients()
-        url = sys.argv[1].strip()
-        process_url(firecrawl, llm, criteria, url, force=force, urls_path=default_urls)
+        url = clean_url(sys.argv[1])
+        if not url:
+            sys.exit(f"Could not find a web address in: {sys.argv[1]!r}")
+        process_url(firecrawl, llm, criteria, url, force=force, urls_path=default_urls, announce_present=True)
 
     subprocess.run([sys.executable, str(HERE / "build_view.py")], check=True)
 
