@@ -21,6 +21,10 @@ jobs:
         with:
           python-version: "3.13"
 
+      # Warns (does not fail) when research notes exist that no event links to
+      - name: Check tracking.json
+        run: python event_screening/tracking.py
+
       - name: Generate SCREENING.md
         run: python event_screening/build_view.py
 

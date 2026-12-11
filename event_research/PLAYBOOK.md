@@ -75,6 +75,13 @@ Claude reports the result of this check to you. A person says "create the report
 ## 6. Write the one-page report
 Use the fixed format in [REPORT_TEMPLATE.md](REPORT_TEMPLATE.md): one page, about 400 words, honest for and against, built as a Google Doc and linked from the event's entry in `event_screening/tracking.json` as `event_research`. Heavy material (PDFs) goes in the Drive folder next to the Doc.
 
+## 7. Link the research from the event (always)
+Whenever there are research notes, even if no report is ever made, link them from the event listing, so the pages and the people reading them can find the research:
+- put the notes path in `research_notes` on the event's entry in `event_screening/tracking.json` (for a combined run, on each event it covers);
+- if there is a Google Doc report, put its URL in `event_research`.
+
+`ACTIONS.md` (Tracked events) and `SCREENING.md` (under the event) then show a "Notes" link and, if there is one, a "Report" link. `python event_screening/tracking.py` warns about any `notes.md` that no event links to, and the build workflow shows that warning on its run page.
+
 ## Rules
 - Honest user agent only. Do not get past bot protection or logins; mark such pages **Blocked**.
 - The notes live in this public repo. They may name Scaleout people and facts. They must not contain third parties' personal contact details (organiser staff emails, phone numbers), secrets or credentials.
