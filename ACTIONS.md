@@ -20,19 +20,24 @@ Found automatically in the screened events, soonest first: sorted by deadline, o
 
 | Event | Date & City | Rec | Deadline | Action |
 | :--- | :--- | :--- | :--- | :--- |
-| [Arctic Defence Week](SCREENING.md#arctic-defence-week) · `Tracked` | 1–4 Feb · Helsinki | Possible | 14 Dec | Register interest for invitation (invite only). |
-| [DSEI Germany 2027](SCREENING.md#dsei-germany-2027) | 9–12 Mar · Hanover | **Attend** | 14 Dec | Book early-bird Expo Pass (€220/day). |
-| [International Armoured Vehicles 2027](SCREENING.md#international-armoured-vehicles-2027) | 19–21 Jan · Farnborough | **Sponsor** | 18 Dec | Book early-bird industry pass (£2,299+VAT). |
-| [Maritime Reconnaissance and Surveillance Technology](SCREENING.md#maritime-reconnaissance-and-surveillance-technology) | 26–27 Jan · London | **Attend** | 18 Dec | Book early-bird industry rate (£2,498). |
-| [EDA Annual Conference 2027](SCREENING.md#eda-annual-conference-2027) | 28 Jan · Brussels | Possible | 18 Dec | Register in-person via b2match (no fee published). |
-| [Defence inWest 2027](SCREENING.md#defence-inwest-2027) · `Tracked` | 3–5 Feb · Trollhättan | **Attend** | 22 Dec | Register for matchmaking (SEK 695–1,695). |
-| [Digitalisation and automation of the UK border](SCREENING.md#digitalisation-and-automation-of-the-uk-border) | 12 Jan · London | **Attend** | – | Confirm Q&A/attendee mix (free, techUK account). |
-| [2027 Digital Policing Summit](SCREENING.md#2027-digital-policing-summit) | 27 Jan · London | **Sponsor** | – | Request exhibitor/panellist package and industry ticket price (£3.5k+). |
-| [AI and digitalisation for defence: AVM Ola Fashade, Cyber and Specialist Operations Command](SCREENING.md#ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-and-specialist-operations-command) | 28 Jan · London | **Attend** | – | Confirm venue/format and member-host access (free, techUK member). |
-| [Dark Drones 2027](SCREENING.md#dark-drones-2027) | 28–29 Jan · Trondheim | **Attend** | – | Request invitation and demo-day/1:1 slot (invite only). |
-| [Navy Tech & Seabed Defence 2027](SCREENING.md#navy-tech--seabed-defence-2027) · `Tracked` | 2–4 Feb · Gothenburg | **Sponsor** | – | Request sponsorship prospectus and full agenda (£2,950+VAT). |
-| [Space-Comm Expo Europe 2027](SCREENING.md#space-comm-expo-europe-2027) | 24–25 Feb · London | **Attend** | – | Review Space Technology agenda (free expo; conference £399). |
+| [Arctic Defence Week](SCREENING.md#arctic-defence-week) · `Tracked` | 1–4 Feb · Helsinki | Possible | 14 Dec | Register interest for invitation (invite only) |
+| [DSEI Germany 2027](SCREENING.md#dsei-germany-2027) | 9–12 Mar · Hanover | **Attend** | 14 Dec | Book early-bird Expo Pass (€220/day) |
+| [International Armoured Vehicles 2027](SCREENING.md#international-armoured-vehicles-2027) | 19–21 Jan · Farnborough | **Sponsor** | 18 Dec | Book early-bird industry pass (£2,299 + VAT) |
+| [Maritime Reconnaissance and Surveillance Technology](SCREENING.md#maritime-reconnaissance-and-surveillance-technology) | 26–27 Jan · London | **Attend** | 18 Dec | Book early-bird industry pass (£2,498) |
+| [EDA Annual Conference 2027](SCREENING.md#eda-annual-conference-2027) | 28 Jan · Brussels | Possible | 18 Dec | Register via b2match for in-person place (b2match) |
+| [Defence inWest 2027](SCREENING.md#defence-inwest-2027) · `Tracked` | 3–5 Feb · Trollhättan | **Attend** | 22 Dec | Register and book matchmaking (SEK 695–1,695) |
+| [International Drone Show 2027](SCREENING.md#international-drone-show-2027) | 2–3 Jun · Odense | **Sponsor** | 31 Dec | Book exhibitor early-bird stand |
+| [Total Defence Expo 2027](SCREENING.md#total-defence-expo-2027) | 26–28 Oct · Stockholm | Possible | 31 Dec | Submit exhibitor expression of interest |
+| [Military Robotics & Autonomous Systems 2027](SCREENING.md#military-robotics--autonomous-systems-2027) | 6–8 Apr · London | **Attend** | 8 Jan | Book early-bird industry pass (£3,197) |
+| [Counter UAS Technology Europe 2027](SCREENING.md#counter-uas-technology-europe-2027) | 13–15 Apr · London | **Sponsor** | 8 Jan | Book early-bird commercial pass (£3,197) |
+| [Digitalisation and automation of the UK border](SCREENING.md#digitalisation-and-automation-of-the-uk-border) | 12 Jan · London | **Attend** | – | Book free place with techUK account (free, techUK account) |
+| [Space-Comm Expo Europe 2027](SCREENING.md#space-comm-expo-europe-2027) | 24–25 Feb · London | **Attend** | 13 Jan | Book early-bird conference pass (£399 + VAT) |
+| [2027 Digital Policing Summit](SCREENING.md#2027-digital-policing-summit) | 27 Jan · London | **Sponsor** | – | Confirm exhibitor or panellist package availability (£3.5k–£18k) |
+| [AI and digitalisation for defence: AVM Ola Fashade, Cyber and Specialist Operations Command](SCREENING.md#ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-and-specialist-operations-command) | 28 Jan · London | **Attend** | – | Confirm venue, format and member access (free, techUK member) |
+| [Dark Drones 2027](SCREENING.md#dark-drones-2027) | 28–29 Jan · Trondheim | **Attend** | – | Request invitation and demo-day slot (invite only) |
+| [BEDEX – Brussels European Defence Exhibition & Conference 2027](SCREENING.md#bedex--brussels-european-defence-exhibition--conference-2027) | 12–14 Apr · Brussels | Possible | 31 Jan | Book early-bird PRO Pass (€99 + VAT) |
+| [Navy Tech & Seabed Defence 2027](SCREENING.md#navy-tech--seabed-defence-2027) · `Tracked` | 2–4 Feb · Gothenburg | **Sponsor** | 2 Feb | Book industry delegate pass (£2,950 + VAT) |
 
-## Changed since last run
+## Changed since last run (11 Dec)
 
-_First snapshot taken on 11 Dec. Changes show from the next run._
+_No changes._

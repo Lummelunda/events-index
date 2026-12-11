@@ -1,77 +1,157 @@
 [
  {
-  "id": "myhelsinki-fi-business-key-business-sectors-dual-use-helsinki-arctic-defenc-2027",
-  "deadline": "2026-12-14",
-  "action": "Register interest for invitation (invite only)."
- },
- {
-  "id": "dsei-germany-com-2027",
-  "deadline": "2026-12-14",
-  "action": "Book early-bird Expo Pass (€220/day)."
+  "id": "www-techuk-org-events-digitalisation-and-automation-of-the-uk-border-2027",
+  "deadline": null,
+  "action": "Book free place with techUK account (free, techUK account)"
  },
  {
   "id": "www-eurochambres-eu-event-from-frontline-to-growth-engine-2027",
   "deadline": "2026-12-16",
-  "action": "Register B2B matchmaking interest (fee applies)."
+  "action": "Register B2B matchmaking interest (fee if selected)"
  },
  {
   "id": "www-defenceiq-com-events-internationalarmouredvehicles-2027",
   "deadline": "2026-12-18",
-  "action": "Book early-bird industry pass (£2,299+VAT)."
+  "action": "Book early-bird industry pass (£2,299 + VAT)"
  },
  {
   "id": "www-smgconferences-com-defence-uk-conference-maritime-reconnaissance-2027",
   "deadline": "2026-12-18",
-  "action": "Book early-bird industry rate (£2,498)."
- },
- {
-  "id": "www-eda-europa-eu-news-and-events-events-2027-01-28-default-calendar-eda-annual-2027",
-  "deadline": "2026-12-18",
-  "action": "Register in-person via b2match (no fee published)."
- },
- {
-  "id": "defenceinwest-se-2027",
-  "deadline": "2026-12-22",
-  "action": "Register for matchmaking (SEK 695–1,695)."
- },
- {
-  "id": "www-techuk-org-events-home-office-digital-quarterly-session-2027",
-  "deadline": null,
-  "action": "Confirm agenda/speakers (techUK member booking)."
- },
- {
-  "id": "space-comm-com-2027",
-  "deadline": null,
-  "action": "Review Space Technology agenda (free expo; conference £399)."
- },
- {
-  "id": "www-techuk-org-events-digitalisation-and-automation-of-the-uk-border-2027",
-  "deadline": null,
-  "action": "Confirm Q&A/attendee mix (free, techUK account)."
- },
- {
-  "id": "secd-day-messukeskus-com-2027",
-  "deadline": null,
-  "action": "Check Technology Stage/exhibitors (€200–250; free public authorities)."
+  "action": "Book early-bird industry pass (£2,498)"
  },
  {
   "id": "www-cityforum-co-uk-event-2027-digital-policing-summit-2027",
   "deadline": null,
-  "action": "Request exhibitor/panellist package and industry ticket price (£3.5k+)."
+  "action": "Confirm exhibitor or panellist package availability (£3.5k–£18k)"
  },
  {
   "id": "www-techuk-org-events-ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-an-2027",
   "deadline": null,
-  "action": "Confirm venue/format and member-host access (free, techUK member)."
+  "action": "Confirm venue, format and member access (free, techUK member)"
  },
  {
   "id": "oceanautonomy-no-dark-drones-2027",
   "deadline": null,
-  "action": "Request invitation and demo-day/1:1 slot (invite only)."
+  "action": "Request invitation and demo-day slot (invite only)"
+ },
+ {
+  "id": "www-eda-europa-eu-news-and-events-events-2027-01-28-default-calendar-eda-annual-2027",
+  "deadline": "2026-12-18",
+  "action": "Register via b2match for in-person place (b2match)"
+ },
+ {
+  "id": "myhelsinki-fi-business-key-business-sectors-dual-use-helsinki-arctic-defenc-2027",
+  "deadline": "2026-12-14",
+  "action": "Register interest for invitation (invite only)"
  },
  {
   "id": "navyleaders-com-navy-tech-seabed-defence-2027",
+  "deadline": "2027-02-02",
+  "action": "Book industry delegate pass (£2,950 + VAT)"
+ },
+ {
+  "id": "secd-day-messukeskus-com-2027",
+  "deadline": "2026-10-31",
+  "action": "Book ticket and check Technology Stage (€250)"
+ },
+ {
+  "id": "defenceinwest-se-2027",
+  "deadline": "2026-12-22",
+  "action": "Register and book matchmaking (SEK 695–1,695)"
+ },
+ {
+  "id": "space-comm-com-2027",
+  "deadline": "2027-01-13",
+  "action": "Book early-bird conference pass (£399 + VAT)"
+ },
+ {
+  "id": "dsei-germany-com-2027",
+  "deadline": "2026-12-14",
+  "action": "Book early-bird Expo Pass (€220/day)"
+ },
+ {
+  "id": "securityandpolicing-co-uk-2027",
   "deadline": null,
-  "action": "Request sponsorship prospectus and full agenda (£2,950+VAT)."
+  "action": "Confirm exhibitor costs and visitor approval route (Home Office approval)"
+ },
+ {
+  "id": "xponential-europe-com-2027",
+  "deadline": null,
+  "action": "Confirm ticket price and session access"
+ },
+ {
+  "id": "dprte-co-uk-2027",
+  "deadline": null,
+  "action": "Confirm sponsor pricing and demo slot availability"
+ },
+ {
+  "id": "smgconferences-com-defence-uk-conference-robotic-autonomous-systems-2027",
+  "deadline": "2027-01-08",
+  "action": "Book early-bird industry pass (£3,197)"
+ },
+ {
+  "id": "udt-europe-com-2027",
+  "deadline": null,
+  "action": "Confirm delegate fees and sponsorship packages"
+ },
+ {
+  "id": "bedex-brussels-en-2027",
+  "deadline": "2027-01-31",
+  "action": "Book early-bird PRO Pass (€99 + VAT)"
+ },
+ {
+  "id": "smgconferences-com-defence-uk-conference-counter-uas-europe-2027",
+  "deadline": "2027-01-08",
+  "action": "Book early-bird commercial pass (£3,197)"
+ },
+ {
+  "id": "windeurope-org-annual2027-2027",
+  "deadline": "2027-04-19",
+  "action": "Book 3-day exhibition pass (€537.50)"
+ },
+ {
+  "id": "defea-gr-2027",
+  "deadline": null,
+  "action": "Check agenda and visitor accreditation details"
+ },
+ {
+  "id": "bvv-cz-en-idet-2027",
+  "deadline": "2026-12-10",
+  "action": "Submit exhibitor application for discount"
+ },
+ {
+  "id": "internationaldroneshow-com-2027",
+  "deadline": "2026-12-31",
+  "action": "Book exhibitor early-bird stand"
+ },
+ {
+  "id": "ssdexpo-com-2027",
+  "deadline": null,
+  "action": "Confirm sponsorship deliverables and visitor approval (invite only)"
+ },
+ {
+  "id": "dsei-co-uk-2027",
+  "deadline": null,
+  "action": "Confirm sponsorship costs and delegation access"
+ },
+ {
+  "id": "smgconferences-com-defence-uk-conference-uav-technology-2027",
+  "deadline": "2027-06-11",
+  "action": "Book early-bird industry pass (£2,498)"
+ },
+ {
+  "id": "smgconferences-com-defence-uk-conference-counter-uas-homeland-security-eu-2027",
+  "deadline": "2027-06-25",
+  "action": "Book early-bird industry pass (£2,198)"
+ },
+ {
+  "id": "defenceiq-com-events-seas-2027",
+  "deadline": "2027-06-25",
+  "action": "Book early-bird industry pass (€2,199 + VAT)"
+ },
+ {
+  "id": "totalforsvarsmassan-se-en-2027",
+  "deadline": "2026-12-31",
+  "action": "Submit exhibitor expression of interest"
  }
 ]
