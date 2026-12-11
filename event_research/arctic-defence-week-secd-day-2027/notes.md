@@ -29,6 +29,15 @@ Read 2026-12-11 with collect.py from [secd-day.messukeskus.com](https://secd-day
 - Visitor groups: police, local government, fire and rescue, Defence Forces, Defence Administration, customs, Border Guard, ministries. Top reasons for attending: networking 71 %, meeting exhibitors face to face 65 %, getting to know new products 61 %.
 - Our read: the audience is mainly public authorities, which is the buyer side. Only some of those groups (the Defence Forces, the Defence Administration and the Border Guard) are the buyers most relevant to us; police, fire and rescue and local government matter less for our offer. No split by group is published.
 
+## What the 2025 edition tells us (read 2026-12-11)
+Sources: the organiser's programme announcement ([Messukeskus, 20 Nov 2024](https://www.sttinfo.fi/tiedote/70688626/secd-day-conference-and-exhibition-programme-announced-a-comprehensive-platform-for-security-and-defence?publisherId=1811)) and results release ([Defence Industry Europe](https://defence-industry.eu/secd-day-grows-across-all-metrics-solidifying-its-position-as-a-key-nordic-event-for-the-defence-industry/)). Both are the organiser's own words; no independent coverage was read. The full 2025 programme page and 2025 exhibitor list were not retrievable (the site now shows 2027).
+- **Held:** 29–30 Jan 2025, theme "There is no security without industry". It was the second edition and "the largest defence industry exhibition ever held in Finland": 190 companies from 15 countries, 4,191 visitors "including prominent foreign delegations and media". The exhibition covered over 6,000 m². **2027 is a big step up:** over 17,000 m² and 300+ exhibitors, so 2025 understates the size, and we have no 2027 visitor target.
+- **Conference shape:** the opening and keynotes were the Finnish Minister of Defence, the General Manager of NATO's Support and Procurement Agency and a senior official of the European Commission's defence directorate; an all-Finnish panel on "no defence without industry" (NATO, the Commission, industry and the Finnish Ministry of Defence). Afternoon: international cooperation and **tech talks by exhibiting companies** (Ukraine and EU cooperation, European joint programmes, transatlantic cooperation), then simulation and arctic support.
+- **Day two:** a keynote by the Deputy Chief of Staff for Armaments and Logistics of Finland's Joint Command, then a **deep-tech block** "including insights from AI projects with the armed forces and how defence forces and traditional defence industry companies can benefit from dual-use technologies", a Nordic cooperation panel, and more company tech talks.
+- **Inference for 2027 (ours, not stated by the organiser):** the 2027 "Technology Stage" is probably the same format, mostly tech talks by exhibiting companies plus one or two deep-tech or dual-use sessions with Finnish defence authorities. Two consequences: (1) there is likely some AI and dual-use content, so it is not empty for us; (2) the company slots go to exhibitors, and 2027 exhibition space is sold out, so we would not get a speaking slot. The conference is led by policy and authorities (ministers, NATO, the Commission, the Defence Forces), the same pattern as in 2025.
+- **Visitors:** the only breakdown is the 2025 mediacard (authority groups listed, 76 % involved in acquisition). The 2025 press release gives no split by type. So visitor mix remains the weakest-known fact.
+- **Arctic Defence Week:** no earlier edition or coverage found, so there is no baseline for who the curated meetings involve.
+
 ## Who is there (exhibitors, from the [exhibitor list](https://secd-day.messukeskus.com/exhibitors/))
 Our tagging from the company descriptions, not confirmed with the companies. About 70 of the 292 mention software, C2, autonomy, drones, cyber or space. The relevant ones:
 | Type | Examples |
@@ -61,9 +70,9 @@ Our tagging from the company descriptions, not confirmed with the companies. Abo
 ## Coverage of the checklist
 | Q | Status | Notes |
 |---|---|---|
-| A1 sessions touching our field | Not published | SecD-Day programme "soon"; a Technology Stage exists |
+| A1 sessions touching our field | Not published (2027); 2025 as a guide | 2027 programme "soon"; in 2025 a deep-tech block covered AI projects with the armed forces and dual-use |
 | A2 who sets the agenda; calls, challenges | Found (partly) | PIA plans the programme; no calls found |
-| B1 speakers | Not published | |
+| B1 speakers | Not published (2027) | 2025 had the Defence Minister, a NATO agency head and a European Commission official |
 | B2 sponsors and partners | Not published | PIA and Messukeskus organise; a partner registration code exists |
 | B3 exhibitors | Found | 292 listed; Arctic Defence Week's local companies not named |
 | B4 attendee numbers and mix | Found (2025, organiser's figures) | 4,191 visitors; authority groups listed; no split by group |
@@ -77,7 +86,7 @@ Our tagging from the company descriptions, not confirmed with the companies. Abo
 | D1 dates, venue, travel | Found | Helsinki; schedule per day for Arctic not published |
 | D2 deadlines | Found | Arctic application by 14 Dec 2026 |
 | D3 access conditions | Found | Invitation only (Arctic); registration checked against target group (SecD-Day) |
-| E1 last edition and coverage | Found (partly) | 2025 key figures only; no independent coverage checked |
+| E1 last edition and coverage | Found (partly) | 2025 programme shape, key figures and results release (organiser's words); no independent coverage; no earlier Arctic Defence Week found |
 | E2 organiser and track record | Found (partly) | PIA, Messukeskus, Helsinki Partners; third edition of SecD-Day |
 | E3 contradictions | Not checked | The exhibitor count (292 listed, "over 300" stated) differs slightly; likely stakeholders are counted as well |
 
