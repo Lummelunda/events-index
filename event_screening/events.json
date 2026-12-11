@@ -322,14 +322,10 @@
         "city": "Gothenburg",
         "domain_tags": "defence, maritime, naval, seabed security, critical undersea infrastructure, uncrewed systems, autonomous systems, maritime domain awareness, edge AI",
         "type": "conference & exhibition",
-        "has_expo": true,
-        "aliases": [
-          "navyleaders.com/navy-tech-seabed-defence/](https://navyleaders.com/navy-tech-seabed-defence/",
-          "https://navyleaders.com/navy-tech-seabed-defence/%5D(https:/navyleaders.com/navy-tech-seabed-defence"
-        ]
+        "has_expo": true
       },
       "attendance": {
-        "url": "https:navyleaders.com/navy-tech-seabed-defence/](https://navyleaders.com/navy-tech-seabed-defence",
+        "url": "https://navyleaders.com/navy-tech-seabed-defence/",
         "participation_mode": "sponsor/exhibit",
         "technical_fit": "high",
         "technical_fit_evidence": "The 2027 programme has four streams including Seabed Defence and sessions on uncrewed/autonomous systems, AI, maritime domain awareness and operational experimentation, directly matching onboard inference, sensor fusion and local adaptation for DDIL maritime/seabed operations (https://navyleaders.com/attend-ntsd/; https://www.investingothenburg.com/events/navy-tech-and-seabed-defence-2027).",
