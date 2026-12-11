@@ -69,7 +69,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add event_screening/urls.txt event_screening/events/ SCREENING.md event_screening/events.json event_screening/actions_body.md ACTIONS.md
+          git add event_screening/urls.txt event_screening/events/ SCREENING.md event_screening/events.json event_screening/actions_body.md event_screening/events_snapshot.json event_screening/actions_changes.json ACTIONS.md
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
@@ -107,6 +107,7 @@ jobs:
           section = None
           titles = {
               "## Our events": "Our events",
+              "## Changed": "Changed",
               "## Deadlines": "Deadlines",
               "## Re-checks": "Re-checks",
               "## Later": "Later",
@@ -133,7 +134,9 @@ jobs:
                   if section == "Our events" and len(cols) >= 5:
                       name = plain(cols[0].split(" · [Report]")[0])
                       groups[section].append(f"- {name}: {plain(cols[3], keep_urls=True)} ({plain(cols[2])})")
-                  elif section != "Our events" and len(cols) >= 4:
+                  elif section == "Changed" and len(cols) >= 2:
+                      groups[section].append(f"- {plain(cols[0])}: {plain(cols[1])}")
+                  elif section not in ("Our events", "Changed") and len(cols) >= 4:
                       groups[section].append(f"- {plain(cols[0])}: {plain(cols[3])}")
 
           problems: list[str] = []
@@ -151,7 +154,7 @@ jobs:
               parts.append("PROBLEMS")
               parts.extend(problems)
               parts.append("")
-          for title in ("Our events", "Deadlines", "Re-checks", "Later"):
+          for title in ("Our events", "Changed", "Deadlines", "Re-checks", "Later"):
               if title == "Our events" and not groups[title]:
                   continue
               parts.append(title)

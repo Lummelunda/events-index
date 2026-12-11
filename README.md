@@ -7,7 +7,7 @@ A small system for finding, screening and following conferences and events that 
 | Page | What it answers |
 |---|---|
 | [SCREENING.md](SCREENING.md) | All screened upcoming events with a verdict, a fit assessment and the evidence behind it. |
-| [ACTIONS.md](ACTIONS.md) | What needs attention now: our tracked events with their next steps, then the deadlines, re-checks and later events found automatically. Updated every Monday and emailed. |
+| [ACTIONS.md](ACTIONS.md) | What needs attention now: our tracked events with next steps and what we are waiting for, what changed since the last run, then the deadlines, re-checks and later events found automatically. Updated every Monday and emailed. |
 
 These pages are generated, so do not edit them by hand. SCREENING comes from `event_screening/events/`. ACTIONS combines the automatic deadline list with our own notes from `event_screening/tracking.json`, which is the one place we write notes.
 

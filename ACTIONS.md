@@ -1,15 +1,19 @@
 # Event Actions
 
-<sub>Updated: 2026-12-11 · 40 active events</sub>
+<sub>Updated: 2026-12-11 · checked 40 screened events; only those needing attention are listed (all are in SCREENING.md)</sub>
 
 ## Our events
 
 | Event | Date & City | Status | Next step | Latest note |
 | :--- | :--- | :--- | :--- | :--- |
-| [Navy Tech & Seabed Defence 2027](SCREENING.md#navy-tech--seabed-defence-2027) | 2 Feb · Gothenburg | Info requested | Apply for a speaking slot. Who can go? (due 14 Dec) ([link](https://navyleaders.com/speak-at-navy-tech-seabed-defence/)) | 10 Dec: Requested exhibitor information (brochure) for exhibiting. |
 | [From Frontline to Growth Engine](SCREENING.md#from-frontline-to-growth-engine) | 14 Jan · Vilnius | Interested | Check if someone can go (drones and counter-drone protection topic). Matchmaking form: ([link](https://forms.cloud.microsoft/pages/responsepage.aspx?id=aKWdZWLi3UeUWksxOnhuUKIRkYSTiQBKsWjQn4BBPJBUM05GMFQ5VkpaTDMxVjQ0UE5NOVREWURMOC4u&route=shorturl)) | – |
 | [Arctic Defence Week](SCREENING.md#arctic-defence-week) | 1 Feb · Helsinki | Interested | Who can go? It is invite only, so register interest if someone can ([link](https://www.myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week/)) | – |
+| [Navy Tech & Seabed Defence 2027](SCREENING.md#navy-tech--seabed-defence-2027) | 2 Feb · Gothenburg | Info requested | Apply for a speaking slot. Who can go? (due 14 Dec) ([link](https://navyleaders.com/speak-at-navy-tech-seabed-defence/))<br>⏳ Waiting for exhibitor information (brochure) from the organiser (asked 10 Dec, chase by 17 Dec) ([link](https://navyleaders.com/exhibit-at-navy-tech-seabed-defence/)) | 10 Dec: Requested exhibitor information (brochure) for exhibiting. |
 | [Defence inWest 2027](SCREENING.md#defence-inwest-2027) · [Report](https://docs.google.com/document/d/1xjReDLzicEEBJE9gYZUvvjGqRRAUevkrfTR4XSYbAhw/edit) | 3 Feb · Trollhättan | Interested | Who can go? The event has matchmaking ([link](https://defenceinwest.se/defence-inwest/matchmaking/)) | 11 Dec: First deep dive done (draft one-page report). Matchmaking interest due 22 Dec. |
+
+## Changed since last run
+
+_First snapshot taken on 11 Dec. Changes show from the next run._
 
 ## Deadlines (next 14 days)
 
