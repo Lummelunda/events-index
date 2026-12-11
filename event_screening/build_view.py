@@ -1,14 +1,12 @@
 import datetime
 import json
 import re
-import sys
 from pathlib import Path
 from urllib.parse import urlencode
 
 HERE = Path(__file__).resolve().parent  # event_screening/
 ROOT = HERE.parent  # repo root
-sys.path.insert(0, str(ROOT / "tracking"))
-import tracking  # noqa: E402
+import tracking
 
 VERDICT_COLOR = {
     "Worth attending": "1a7f37",

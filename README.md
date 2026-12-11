@@ -9,15 +9,15 @@ A small system for finding, screening and following conferences and events that 
 | [SCREENING.md](SCREENING.md) | All screened upcoming events with a verdict, a fit assessment and the evidence behind it. |
 | [ACTIONS.md](ACTIONS.md) | What needs attention now: our open to-dos and tracked events, then the deadlines and upcoming events found automatically. Updated every Monday and emailed. |
 
-These pages are generated, so do not edit them by hand. SCREENING comes from `event_screening/events/`. ACTIONS combines the automatic deadline list with our own notes from `tracking/tracking.json`, which is the one place we write notes.
+These pages are generated, so do not edit them by hand. SCREENING comes from `event_screening/events/`. ACTIONS combines the automatic deadline list with our own notes from `event_screening/tracking.json`, which is the one place we write notes.
 
 ## How it fits together
 
 ```
 event_sources/     where to look                  ->  event_sources/SOURCES.md
-event_screening/   wide and automated: read every vetted URL, give a verdict
+event_screening/   wide and automated: read every vetted URL, give a verdict; also holds our
+                   own notes per event (tracking.json)
                                                   ->  SCREENING.md, ACTIONS.md, events.json
-tracking/          our notes and to-dos per event ->  the notes shown in ACTIONS.md
 event_research/    deep and manual: a few events studied properly, ending in a one-page report
 ```
 

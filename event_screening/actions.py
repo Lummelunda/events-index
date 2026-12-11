@@ -8,8 +8,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent  # event_screening/
 ROOT = HERE.parent  # repo root
-sys.path.insert(0, str(ROOT / "tracking"))
-import tracking  # noqa: E402
+import tracking
 
 EVENTS_JSON = HERE / "events.json"
 PROMPT_FILE = HERE / "actions_prompt.md"

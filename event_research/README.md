@@ -5,9 +5,9 @@ A deep dive is a thorough, on-demand analysis of one event, done when it looks p
 | Layer | Holds | Written by |
 |---|---|---|
 | `event_screening/events/*.json` | quick automated verdict | pipeline (overwritten on refresh) |
-| `tracking/tracking.json` | what we did and must remember | us |
+| `event_screening/tracking.json` | what we did and must remember | us |
 | `event_research/<event-id>/notes.md` | **answers to the checklist questions**, evidence and a human-actions list for one event | Claude, with us |
-| Google Doc (linked from `tracking/tracking.json`) | **the one-page report**, made only when the notes are ready: honest for and against, recommendation, budget | Claude, with us |
+| Google Doc (linked from `event_screening/tracking.json`) | **the one-page report**, made only when the notes are ready: honest for and against, recommendation, budget | Claude, with us |
 
 `<event-id>` is the file name of the event in `event_screening/events/`, without `.json`.
 
@@ -23,7 +23,7 @@ The notes (`notes.md`) are the working material and live in this public repo; th
 | `<event-id>/notes.md` | answers, evidence, human actions and ready check for one event |
 | `<event-id>/_raw/` | the collector's output; git-ignored, recreated on demand |
 
-The only thing outside this folder is the `event_research` link on the event's entry in `tracking/tracking.json`.
+The only thing outside this folder is the `event_research` link on the event's entry in `event_screening/tracking.json`.
 
 ## Process
 The full process, the question checklist, the decision rubric and the collector are in [PLAYBOOK.md](PLAYBOOK.md). Change the questions or the rubric there and the next deep dive follows. The collector is `collect.py` in this folder.

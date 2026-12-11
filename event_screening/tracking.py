@@ -1,6 +1,6 @@
 """Your own per-event actions and notes (tracking.json).
 
-    python tracking.py        # validate tracking.json and print a summary
+    python event_screening/tracking.py        # validate tracking.json and print a summary
 
 Used by build_view.py (notes under each event in SCREENING.md) and actions.py (the tracked-events part of ACTIONS.md)
 (an "Open actions" section in ACTIONS.md, which is also emailed).
@@ -12,9 +12,9 @@ import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
-HERE = Path(__file__).resolve().parent  # tracking/
+HERE = Path(__file__).resolve().parent  # event_screening/
 TRACKING_JSON = HERE / "tracking.json"
-EVENTS_DIR = HERE.parent / "event_screening" / "events"
+EVENTS_DIR = HERE / "events"
 
 STATUS_LABELS = {
     "interested": "Interested",
