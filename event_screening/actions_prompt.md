@@ -22,12 +22,12 @@ Column rules:
 - **Rec:** Map verdicts strictly to `**Sponsor**`, `**Attend**`, or `Possible`.
 - **Action:** Max 12 words. Start Act Now rows with `**Deadline DD Mon:**` for real deadlines or `**Re-check DD Mon:**` for re-check dates (DD Mon is the deadline or the `recheck_after` date). Append the key fee or access gate in parentheses at the end (e.g., `(£2.3k)`, `(free, techUK)`, `(invite req)`). Use `TBD` if unknown.
 
-Finish with a horizontal rule (`---`) followed by these compact portfolio lines (1 line each; omit `Trip bundles`, `Shared blockers`, or `Clashes` if none apply):
+Finish with a horizontal rule (`---`) followed by these compact portfolio lines (one bullet per line, each starting with `- `; omit `Trip bundles`, `Shared blockers`, or `Clashes` if none apply):
 
-**Trip bundles:** Nearby or same-city events within a few days that combine into one trip (e.g., `26–29 Jan London (4 events)` · `2–5 Feb West Sweden: Gothenburg + Trollhättan`).
-**Shared blockers:** Repeated membership, invite, or registration gates affecting 2+ events (e.g., `techUK membership unlocks 3 events`).
-**Clashes:** Overlapping dates across different, non-combinable cities among Act Now and Upcoming Shortlist events.
-**Skipped:** Count of omitted `Possible`, `Pass for now`, and `Unassessed` events plus events outside the ~3-month shortlist window or TBD (e.g., `2 Possible, 1 Pass, 0 Unassessed, 3 beyond 3m/TBD`).
+- **Trip bundles:** Nearby or same-city events within a few days that combine into one trip (e.g., `26–29 Jan London (4 events)` · `2–5 Feb West Sweden: Gothenburg + Trollhättan`).
+- **Shared blockers:** Repeated membership, invite, or registration gates affecting 2+ events (e.g., `techUK membership unlocks 3 events`).
+- **Clashes:** Overlapping dates across different, non-combinable cities among Act Now and Upcoming Shortlist events.
+- **Skipped:** Count of omitted `Possible`, `Pass for now`, and `Unassessed` events plus events outside the ~3-month shortlist window or TBD (e.g., `2 Possible, 1 Pass, 0 Unassessed, 3 beyond 3m/TBD`).
 
 Strict rules:
 - Raw Markdown only (no ```markdown code fences).

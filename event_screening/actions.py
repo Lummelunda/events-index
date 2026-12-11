@@ -26,6 +26,68 @@ def strip_outer_fence(text: str) -> str:
     return match.group(1).strip() if match else cleaned
 
 
+SCREENING_MD = ROOT / "SCREENING.md"
+
+
+def github_slug(text: str) -> str:
+    """Approximate GitHub's heading anchor: lowercase, drop punctuation, spaces to hyphens."""
+    text = re.sub(r"[^\w\- ]", "", text.strip().lower())
+    return text.replace(" ", "-")
+
+
+def heading_anchors() -> dict[str, str]:
+    """Map each heading text in SCREENING.md to its anchor (repeated headings get -1, -2 ...)."""
+    if not SCREENING_MD.exists():
+        return {}
+    seen: dict[str, int] = {}
+    anchors: dict[str, str] = {}
+    for line in SCREENING_MD.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"^#{1,6}\s+(.+?)\s*$", line)
+        if not m:
+            continue
+        slug = github_slug(m.group(1))
+        n = seen.get(slug, 0)
+        seen[slug] = n + 1
+        anchors.setdefault(m.group(1), slug if n == 0 else f"{slug}-{n}")
+    return anchors
+
+
+def norm_url(url: str) -> str:
+    return re.sub(r"^https?://(www\.)?", "", url.strip().lower()).rstrip("/")
+
+
+def link_to_screening(body: str, events: list[dict]) -> str:
+    """Point each event link in the tables at its entry in SCREENING.md instead of the event site."""
+    anchors = heading_anchors()
+    by_url = {}
+    for e in events:
+        m = e.get("metadata", {})
+        slug = anchors.get(m.get("name") or "Untitled")
+        if m.get("url") and slug:
+            by_url[norm_url(m["url"])] = slug
+
+    def swap(match: re.Match) -> str:
+        slug = by_url.get(norm_url(match.group(2)))
+        return f"[{match.group(1)}](SCREENING.md#{slug})" if slug else match.group(0)
+
+    out = []
+    for line in body.splitlines():
+        if line.lstrip().startswith("|"):
+            line = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", swap, line)
+        out.append(line)
+    return "\n".join(out)
+
+
+def bullet_summary_lines(body: str) -> str:
+    """Make each line after the closing '---' its own bullet, so they do not run together."""
+    head, sep, tail = body.rpartition("\n---")
+    if not sep:
+        return body
+    lines = [ln.strip() for ln in tail.splitlines() if ln.strip()]
+    lines = [ln if ln.startswith("- ") else f"- {ln}" for ln in lines]
+    return head + "\n---\n\n" + "\n".join(lines)
+
+
 def main() -> None:
     if not EVENTS_JSON.exists():
         raise FileNotFoundError(f"Missing {EVENTS_JSON}. Run build_view.py first.")
@@ -38,9 +100,7 @@ def main() -> None:
 
     header = (
         "# Event Actions\n\n"
-        f"<sub>Updated: {today} · {len(events)} active events · "
-        "[Screening](SCREENING.md) · "
-        "[Actions](https://github.com/Lummelunda/events-index/blob/main/ACTIONS.md)</sub>\n\n"
+        f"<sub>Updated: {today} · {len(events)} active events</sub>\n\n"
     )
 
     # Deterministic section from tracking.json (not LLM-generated)
@@ -87,6 +147,8 @@ def main() -> None:
     )
 
     body = strip_outer_fence(response.choices[0].message.content or "")
+    body = link_to_screening(body, events)
+    body = bullet_summary_lines(body)
     OUTPUT_FILE.write_text(header + body + "\n", encoding="utf-8")
     print(f"Generated {OUTPUT_FILE} ({len(events)} active events)")
 
