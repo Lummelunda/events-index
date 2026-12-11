@@ -7,7 +7,7 @@ A small system for finding, screening and following conferences and events that 
 | Page | What it answers |
 |---|---|
 | [SCREENING.md](SCREENING.md) | All screened upcoming events with a verdict, a fit assessment and the evidence behind it. |
-| [Filter page](https://lummelunda.github.io/events-index/FILTER.html) | The same events as SCREENING.md with filters (verdict, business fit, technical fit, country, month, type, tracked) and sorting. |
+| [Filter page](https://lummelunda.github.io/events-index/SCREENING.html) | The same events as SCREENING.md with filters (verdict, business fit, technical fit, country, month, type, tracked) and sorting. |
 | [ACTIONS.md](ACTIONS.md) | What needs attention now: the events we track (next steps, what we are waiting for), deadlines and next steps in the coming 90 days, and what changed since the last run. Updated every Monday and emailed. |
 
 These pages are generated, so do not edit them by hand. SCREENING and the filter page come from `event_screening/events/`. ACTIONS combines the automatic deadline list with our own notes from `event_screening/tracking.json`, which is the one place we write notes.
