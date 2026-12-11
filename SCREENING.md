@@ -21,7 +21,7 @@ A one-hour techUK industry briefing in London at which the Director General of U
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-01-12 · London, United Kingdom · Type: industry briefing · Exhibition: No
+2027-01-12 · London, United Kingdom · Type: briefing or seminar · Exhibition: No
 
 #### Technical fit — Medium
 
@@ -95,7 +95,7 @@ Registration via the event's Microsoft Forms link; B2B matchmaking interest dead
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-01-19 to 2027-01-21 · Farnborough, United Kingdom · Type: conference & exhibition · Exhibition: Yes
+2027-01-19 to 2027-01-21 · Farnborough, United Kingdom · Type: conference and trade show · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -200,7 +200,7 @@ A techUK market briefing in which Air Vice-Marshal Ola Fashade, Director Strateg
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-01-28 · London, United Kingdom · Type: market briefing · Exhibition: No
+2027-01-28 · London, United Kingdom · Type: briefing or seminar · Exhibition: No
 
 #### Technical fit — Medium
 
@@ -270,7 +270,7 @@ Annual high-level conference of the European Defence Agency, held under the 2027
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-01-28 · Brussels, Belgium · Type: policy conference · Exhibition: No
+2027-01-28 · Brussels, Belgium · Type: conference · Exhibition: No
 
 #### Technical fit — Low
 
@@ -305,7 +305,7 @@ SOFF's one-day Stockholm seminar for defence contractors, especially SMEs, focus
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-01-28 · Stockholm, Sweden · Type: seminar · Exhibition: No
+2027-01-28 · Stockholm, Sweden · Type: briefing or seminar · Exhibition: No
 
 #### Technical fit — Low
 
@@ -340,7 +340,7 @@ A techUK supplier-engagement session in which Home Office Digital sets out its d
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-01-29 · London, United Kingdom · Type: supplier engagement event · Exhibition: No
+2027-01-29 · London, United Kingdom · Type: other · Exhibition: No
 
 #### Technical fit — Low
 
@@ -382,7 +382,7 @@ Invitation-only curated programme of company visits and matchmaking in Helsinki 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-02-01 to 2027-02-04 · Helsinki, Finland · Type: curated business programme · Exhibition: Yes
+2027-02-01 to 2027-02-04 · Helsinki, Finland · Type: other · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -421,7 +421,7 @@ Navy Tech & Seabed Defence 2027 is a naval and undersea-security event in Gothen
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-02-02 to 2027-02-04 · Gothenburg, Sweden · Type: conference & exhibition · Exhibition: Yes
+2027-02-02 to 2027-02-04 · Gothenburg, Sweden · Type: conference and trade show · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -461,7 +461,7 @@ SecD-Day is a Finnish defence, security, space and aviation conference and exhib
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-02-02 to 2027-02-03 · Helsinki, Finland · Type: conference and exhibition · Exhibition: Yes
+2027-02-02 to 2027-02-03 · Helsinki, Finland · Type: conference and trade show · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -536,7 +536,7 @@ SDSC-UK is a UK defence and security convention and exhibition convening senior 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-02-09 to 2027-02-10 · Birmingham, United Kingdom · Type: conference & exhibition · Exhibition: Yes
+2027-02-09 to 2027-02-10 · Birmingham, United Kingdom · Type: conference and trade show · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -676,7 +676,7 @@ A government-focused data and AI summit stage in London, co-located within the D
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-02-24 · London, United Kingdom · Type: conference/summit · Exhibition: Yes
+2027-02-24 · London, United Kingdom · Type: conference · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -711,7 +711,7 @@ Space-Comm Expo Europe is a London trade show and conference connecting commerci
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-02-24 to 2027-02-25 · London, United Kingdom · Type: trade show and conference · Exhibition: Yes
+2027-02-24 to 2027-02-25 · London, United Kingdom · Type: conference and trade show · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -748,7 +748,7 @@ Enforce Tac is Germany's leading trade fair for security and defence, structured
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-03-01 to 2027-03-03 · Nuremberg, Germany · Type: trade fair · Exhibition: Yes
+2027-03-01 to 2027-03-03 · Nuremberg, Germany · Type: trade show · Exhibition: Yes
 
 #### Technical fit — High
 
@@ -818,7 +818,7 @@ Second edition of the Baltic defence and security industry event combining an ex
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-03-10 to 2027-03-12 · Riga, Latvia · Type: conference and trade show with live demonstrations · Exhibition: Yes
+2027-03-10 to 2027-03-12 · Riga, Latvia · Type: conference and trade show · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -888,7 +888,7 @@ XPONENTIAL Europe is a Düsseldorf trade fair and conference for uncrewed and au
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-03-16 to 2027-03-18 · Düsseldorf, Germany · Type: trade show and conference · Exhibition: Yes
+2027-03-16 to 2027-03-18 · Düsseldorf, Germany · Type: conference and trade show · Exhibition: Yes
 
 #### Technical fit — High
 
@@ -1030,7 +1030,7 @@ Undersea Defence Technology (UDT) Europe is a three-day conference and exhibitio
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-04-06 to 2027-04-08 · Glasgow, United Kingdom · Type: conference and exhibition · Exhibition: Yes
+2027-04-06 to 2027-04-08 · Glasgow, United Kingdom · Type: conference and trade show · Exhibition: Yes
 
 #### Technical fit — High
 
@@ -1100,7 +1100,7 @@ BEDEX is a Brussels defence exhibition and conference at Brussels Expo, with pro
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-04-12 to 2027-04-14 · Brussels, Belgium · Type: trade show & conference · Exhibition: Yes
+2027-04-12 to 2027-04-14 · Brussels, Belgium · Type: conference and trade show · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -1170,7 +1170,7 @@ A Swedish defence exhibition organised by SOFF that brings the Swedish Armed For
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-04-13 to 2027-04-14 · Stockholm, Sweden · Type: exhibition · Exhibition: Yes
+2027-04-13 to 2027-04-14 · Stockholm, Sweden · Type: trade show · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -1205,7 +1205,7 @@ WindEurope Annual Event 2027 is a large European wind-energy conference and trad
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-04-20 to 2027-04-22 · Copenhagen, Denmark · Type: trade show and conference · Exhibition: Yes
+2027-04-20 to 2027-04-22 · Copenhagen, Denmark · Type: conference and trade show · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -1417,7 +1417,7 @@ ITEC 2027 is a defence training technology exhibition and technical conference f
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-05-11 to 2027-05-13 · London, United Kingdom · Type: conference and exhibition · Exhibition: Yes
+2027-05-11 to 2027-05-13 · London, United Kingdom · Type: conference and trade show · Exhibition: Yes
 
 #### Technical fit — Medium
 
@@ -1629,7 +1629,7 @@ International Drone Show 2027 is a two-day expo and conference in Odense for the
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-06-02 to 2027-06-03 · Odense, Denmark · Type: expo & conference · Exhibition: Yes
+2027-06-02 to 2027-06-03 · Odense, Denmark · Type: conference and trade show · Exhibition: Yes
 
 #### Technical fit — High
 
@@ -1987,7 +1987,7 @@ Europe's largest B2B space event, covering launch services, satellite operations
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
 
-2027-11-30 to 2027-12-02 · Frankfurt, Germany · Type: trade show and conference · Exhibition: Yes
+2027-11-30 to 2027-12-02 · Frankfurt, Germany · Type: conference and trade show · Exhibition: Yes
 
 #### Technical fit — Medium
 
