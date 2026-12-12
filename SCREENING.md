@@ -468,7 +468,7 @@ Registration required. Ticket €200 early bird until 31 Oct 2026, regular €25
 > - 2026-12-11: First research done (draft one-page report). Matchmaking interest due 22 Dec.
 > - ☐ Who can go? The event has matchmaking ([link](https://defenceinwest.se/defence-inwest/matchmaking/))
 
-Swedish defence conference and exhibition in Trollhättan structured as a three-day progression from threat outlook to industrial capability to concrete collaboration, with plenary sessions, parallel tracks, Challenge Rooms, a hackathon and organised matchmaking. Audience is defence authorities, industry, SMEs, academia and the public sector.
+Swedish defence conference and exhibition in Trollhättan built as a three-day progression from threat outlook to industrial capability to concrete collaboration, with plenary sessions, parallel tracks, Challenge Rooms, a hackathon and organised matchmaking. Audience is defence authorities, industry, SMEs, academia and the public sector.
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -477,11 +477,11 @@ Swedish defence conference and exhibition in Trollhättan structured as a three-
 
 #### Technical fit — Medium
 
-The 4 Feb plenary 'Autonomous Systems: From Research to Real-World Applications' covers AI, sensor fusion, navigation and systems integration around Recas' UGV platform, followed by a parallel 'Autonomous Systems' track and a Ukraine/Nordic operational-lessons session on unmanned systems ([1](https://defenceinwest.se/program/)). The framing is defence-industrial and autonomy-focused rather than edge-AI specific, so it maps to onboard inference and fielded autonomy without naming model lifecycle, assurance or fleet management.
+The 4 Feb plenary 'Autonomous Systems: From Research to Real-World Applications' covers AI, sensor fusion, navigation and systems integration around Recas' UGV platform, followed by a parallel 'Autonomous Systems' track and a Ukraine/Nordic operational-lessons session on land operations and unmanned systems ([1](https://defenceinwest.se/program/)). The framing is defence-industrial and autonomy-focused rather than edge-AI specific, so it maps to onboard inference and fielded autonomy without naming model lifecycle, assurance or fleet management.
 
 #### Business fit — High
 
-Day 2 'Sweden's Defence Priorities & Business Opportunities' is built on input from defence authorities and procurement experts, and Day 3 runs pre-arranged matchmaking with defence stakeholders, major industry players and requirement owners ([1](https://defenceinwest.se/program/)). Registering before 22 Dec 2026 secures matchmaking slots to explore edge-AI deployment, assurance and integration with Swedish defence supply-chain actors; the 2026 debut drew 286 participants and 42 exhibitors as a prior-edition baseline.
+The event runs an explicit 'Solutions' route for requirement owners, buyers and defence companies seeking new suppliers, a Day 2 session on Sweden's defence priorities built on input from defence authorities and procurement experts, and Day 3 pre-arranged matchmaking with defence stakeholders and major industry players ([1](https://defenceinwest.se/program/)). Registering before 22 Dec 2026 secures matchmaking slots to explore edge-AI deployment, assurance and integration with Swedish defence supply-chain actors; the 2026 debut drew 286 participants and 42 exhibitors as a prior-edition baseline, but the 2027 exhibitor list is still unpublished.
 
 #### Access
 
@@ -491,12 +491,12 @@ Open registration via Trippus ([1](https://defenceinwest.se/program/registration
 
 - **Format:** Conference with exhibition
 - **Edition:** confirmed
-- **Evidence of fit:** demand signal
+- **Evidence of fit:** technical fit
 - **Commercial steps it could advance:** Discovery (confirmed), Qualification (confirmed), Reach (confirmed), Conversation (confirmed), Trust (inferred), Proof (inferred), Procurement (inferred)
 - **Published cost:** Conference fees: SEK 695 (1 day), SEK 1,195 (2 days), SEK 1,695 (3 days), excluding VAT; social events extra. Exhibition packages SEK 5,000 (Bronze), SEK 10,000 (Silver), SEK 15,000 (Gold), excluding VAT, all fully booked.
 - **Deadlines:** Registration deadline to secure a place in the organised matchmaking programme (2026-12-22)
 - **Target organisations seen:** Försvarsmakten: named as a collaboration partner in the Waamlabz additive-manufacturing session (mentioned, not confirmed attending); Saab: gala dinner held at the Saab Car Museum, Trollhättan (venue link only, not confirmed exhibitor)
-- **New candidates:** Recas AB (Trollhättan): UGV platform builder presenting its autonomy platform; potential OEM for onboard inference and field adaptation; Alvier Mechatronics: mechatronics engineering firm with a speaking slot; possible integration partner for ruggedised edge hardware; Combitech (Saab Group): defence and technology consultancy featured in 2026 participant testimonials; Waamlabz: additive manufacturing firm working with the Swedish Armed Forces and NATO; industrial edge use case; Innovatum Science Park: co-organiser and innovation environment, route into West Sweden SME and test-environment ecosystem
+- **New candidates:** Recas AB (Trollhättan): UGV platform builder; CEO Micael Lawson speaks and the platform is floated as the basis for a future challenge — potential OEM for onboard inference and field adaptation; Alvier Mechatronics: mechatronics engineering firm with a featured speaker (CEO Daniel Hervén); possible integration partner for ruggedised edge hardware; Waamlabz: additive manufacturing firm presenting work with the Swedish Armed Forces and NATO; industrial production-side use case
 - **Ways to engage:** Organised matchmaking with pre-arranged meetings on 5 Feb (registration by 22 Dec 2026); Challenge Rooms where solutions to stated defence needs are pitched to requirement owners; Hackathon running across the conference with team presentations and challenge-owner feedback; Exhibition area with ~40 stands (fully booked) and exhibitor pitch slots in Silver/Gold packages; Expert meetings and focused company dialogues on day 3; Event app with optional visible participant profiles for self-organised meetings; Space Sweden Summit side event on 2 Feb plus joint welcome reception, gala dinner and dine-around
 
 > **Next step to verify:** Before the 22 Dec 2026 matchmaking deadline, confirm the participant mix actually includes Swedish requirement owners, FMV/Försvarsmakten representatives or primes and integrators working on autonomy, ISR or edge AI — the 2027 exhibitor list is still unpublished.

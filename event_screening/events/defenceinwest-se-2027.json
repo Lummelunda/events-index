@@ -4,7 +4,7 @@
     "name": "Defence inWest 2027",
     "start": "2027-02-03",
     "end": "2027-02-05",
-    "description": "Swedish defence conference and exhibition in Trollhättan structured as a three-day progression from threat outlook to industrial capability to concrete collaboration, with plenary sessions, parallel tracks, Challenge Rooms, a hackathon and organised matchmaking. Audience is defence authorities, industry, SMEs, academia and the public sector.",
+    "description": "Swedish defence conference and exhibition in Trollhättan built as a three-day progression from threat outlook to industrial capability to concrete collaboration, with plenary sessions, parallel tracks, Challenge Rooms, a hackathon and organised matchmaking. Audience is defence authorities, industry, SMEs, academia and the public sector.",
     "country": "Sweden",
     "city": "Trollhättan",
     "domain_tags": "defence, autonomous systems, uncrewed ground vehicles, sensor fusion, supply chain resilience, advanced manufacturing, space, matchmaking",
@@ -17,15 +17,15 @@
     "url": "https://defenceinwest.se",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The 4 Feb plenary 'Autonomous Systems: From Research to Real-World Applications' covers AI, sensor fusion, navigation and systems integration around Recas' UGV platform, followed by a parallel 'Autonomous Systems' track and a Ukraine/Nordic operational-lessons session on unmanned systems (https://defenceinwest.se/program/). The framing is defence-industrial and autonomy-focused rather than edge-AI specific, so it maps to onboard inference and fielded autonomy without naming model lifecycle, assurance or fleet management.",
+    "technical_fit_evidence": "The 4 Feb plenary 'Autonomous Systems: From Research to Real-World Applications' covers AI, sensor fusion, navigation and systems integration around Recas' UGV platform, followed by a parallel 'Autonomous Systems' track and a Ukraine/Nordic operational-lessons session on land operations and unmanned systems (https://defenceinwest.se/program/). The framing is defence-industrial and autonomy-focused rather than edge-AI specific, so it maps to onboard inference and fielded autonomy without naming model lifecycle, assurance or fleet management.",
     "business_fit": "high",
-    "business_fit_evidence": "Day 2 'Sweden's Defence Priorities & Business Opportunities' is built on input from defence authorities and procurement experts, and Day 3 runs pre-arranged matchmaking with defence stakeholders, major industry players and requirement owners (https://defenceinwest.se/program/). Registering before 22 Dec 2026 secures matchmaking slots to explore edge-AI deployment, assurance and integration with Swedish defence supply-chain actors; the 2026 debut drew 286 participants and 42 exhibitors as a prior-edition baseline.",
+    "business_fit_evidence": "The event runs an explicit 'Solutions' route for requirement owners, buyers and defence companies seeking new suppliers, a Day 2 session on Sweden's defence priorities built on input from defence authorities and procurement experts, and Day 3 pre-arranged matchmaking with defence stakeholders and major industry players (https://defenceinwest.se/program/). Registering before 22 Dec 2026 secures matchmaking slots to explore edge-AI deployment, assurance and integration with Swedish defence supply-chain actors; the 2026 debut drew 286 participants and 42 exhibitors as a prior-edition baseline, but the 2027 exhibitor list is still unpublished.",
     "access": "Open registration via Trippus (https://defenceinwest.se/program/registration/). Conference fees SEK 695 (1 day), SEK 1,195 (2 days), SEK 1,695 (3 days), excluding VAT; social events cost extra. Matchmaking requires registration by 22 Dec 2026. All ~40 exhibition spaces and all Bronze/Silver/Gold packages are fully booked. No security clearance or eligibility requirement stated.",
     "verdict": "Go",
     "next_step_to_verify": "Before the 22 Dec 2026 matchmaking deadline, confirm the participant mix actually includes Swedish requirement owners, FMV/Försvarsmakten representatives or primes and integrators working on autonomy, ISR or edge AI — the 2027 exhibitor list is still unpublished.",
     "last_checked": "2026-12-12",
     "recheck_after": "2026-12-19",
-    "fit_evidence_level": "demand signal",
+    "fit_evidence_level": "technical fit",
     "steps_advanced": [
       "Discovery (confirmed)",
       "Qualification (confirmed)",
@@ -47,11 +47,9 @@
       "Saab: gala dinner held at the Saab Car Museum, Trollhättan (venue link only, not confirmed exhibitor)"
     ],
     "candidates_seen": [
-      "Recas AB (Trollhättan): UGV platform builder presenting its autonomy platform; potential OEM for onboard inference and field adaptation",
-      "Alvier Mechatronics: mechatronics engineering firm with a speaking slot; possible integration partner for ruggedised edge hardware",
-      "Combitech (Saab Group): defence and technology consultancy featured in 2026 participant testimonials",
-      "Waamlabz: additive manufacturing firm working with the Swedish Armed Forces and NATO; industrial edge use case",
-      "Innovatum Science Park: co-organiser and innovation environment, route into West Sweden SME and test-environment ecosystem"
+      "Recas AB (Trollhättan): UGV platform builder; CEO Micael Lawson speaks and the platform is floated as the basis for a future challenge — potential OEM for onboard inference and field adaptation",
+      "Alvier Mechatronics: mechatronics engineering firm with a featured speaker (CEO Daniel Hervén); possible integration partner for ruggedised edge hardware",
+      "Waamlabz: additive manufacturing firm presenting work with the Swedish Armed Forces and NATO; industrial production-side use case"
     ],
     "mechanisms_seen": [
       "Organised matchmaking with pre-arranged meetings on 5 Feb (registration by 22 Dec 2026)",
