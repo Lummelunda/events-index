@@ -251,10 +251,9 @@ def main():
             lines.extend([
                 f"### {name}\n",
                 f"{badges}\n",
-                f"**{start_only}** · **{country}**\n",
+                f"**{start_only}** · **{country}** · [Event website]({url})\n",
                 *([f"{track_md}"] if track_md else []),
                 f"{linkify(m.get('description'))}\n",
-                f"[Event website]({url})\n",
                 "<details>",
                 "<summary><strong>Full event details &amp; attendance assessment</strong></summary>\n",
                 f"{meta_line}\n",
