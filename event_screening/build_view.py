@@ -56,7 +56,8 @@ def month_label(start: str | None) -> str:
 
 
 def heading_anchor(text: str) -> str:
-    return re.sub(r"[^a-z0-9 -]", "", text.lower()).replace(" ", "-")
+    """GitHub's heading anchor: lowercase, keep letters (also å ä ö é), digits, hyphens and underscores."""
+    return re.sub(r"[^\w\- ]", "", text.strip().lower()).replace(" ", "-")
 
 
 def linkify(text: str | None) -> str:
@@ -114,16 +115,22 @@ def type_label(raw: str | None) -> str:
 def write_filter_page(items: list, tracked: dict, today: str) -> None:
     """Write screening-web.html: the events of SCREENING.md as a filterable table (needs no server)."""
     rows = []
+    seen_anchors: dict[str, int] = {}
     for filename, r in items:
         m, a = r["metadata"], r["attendance"]
         track = tracked.get(filename.removesuffix(".json"))
         name = m.get("name") or "Untitled"
+        anchor = heading_anchor(name)
+        n_seen = seen_anchors.get(anchor, 0)
+        seen_anchors[anchor] = n_seen + 1
+        if n_seen:
+            anchor = f"{anchor}-{n_seen}"
         place = ", ".join(x for x in [m.get("city"), m.get("country")] if x) or "TBD"
         verdict = verdicts.normalize(a.get("verdict"))
         rows.append({
             "name": name,
             "url": m.get("url") or "",
-            "details": f"{GITHUB_BLOB}/SCREENING.md#{heading_anchor(name)}",
+            "details": f"{GITHUB_BLOB}/SCREENING.md#{anchor}",
             "start": m.get("start") or "",
             "end": m.get("end") if m.get("end") and m.get("end") != m.get("start") else "",
             "month": month_label(m.get("start")),
