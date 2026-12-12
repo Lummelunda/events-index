@@ -1,30 +1,60 @@
-# Edge AI Event Evaluation Prompt
+# Edge AI Event Screening Prompt
 
-Research the supplied event URL to create or update an index record and assess whether this specific edition is worth attending or sponsoring for technical learning, business development, or market insight.
+Research the supplied event URL to create or update an index record. The question is: **is this specific edition worth researching further, and what would that research need to check?** This is triage, not the final decision to attend. Deep research and the decision come later.
+
+Scaleout's goal is a purchase. Events cannot make anyone buy, but they can advance commercial steps: Discovery, Qualification, Reach, Conversation, Trust, Proof, Procurement, Start. Judge an event by which steps it could advance, for whom, and through which route.
+
+## What you receive
+The user message contains, in this order:
+1. `Today's date` and `Supplied URL`: the event page to evaluate.
+2. `Previous JSON record` (only if this URL was evaluated before): the earlier result in the same format as your output. Use it as a baseline and update it; do not copy it blindly. It may use an older, shorter set of fields, in which case fill the new fields from the current evidence.
+3. `Already-tracked events index` (only if other events exist): a list of `{id, name, start, city, url}` for every event already in the index. It is used only to set `matched_event_id` (see Output format).
+4. `Scraped pages`: the text of the supplied page and a few of its subpages, each marked with its source URL (truncated if long).
+You may also use web search when something is missing. You cannot open links yourself, log in or fill in forms.
 
 ## Research rules
-- **Single-edition accuracy:** Evaluate the edition identified by the URL (or the latest announced edition if evergreen). Never mix dates, venues, or speakers across editions. If a previous JSON record from an *older* edition is provided and the site now shows a *newer* edition, replace all facts with the new edition and label any carried-over context as prior-edition baseline.
-- **Evidence first:** Start with the official scraped pages (programme, workshops, exhibitors, supplier briefings, matchmaking, registration, side events). Use web search when dates, venue/city, ticket fees, confirmed agendas, or attendee/buyer lists are missing.
-- **Semantic & multilingual search:** Match underlying operational needs, not just exact buzzwords. Combine capability + mission terms (e.g., `DDIL edge inference`, `maritime ISR onboard analytics`, `cUAS sensor fusion`, `offshore inspection computer vision`) and local-language synonyms (`datorseende`, `obemannade system`, `drönarförsvar`, `totalförsvar`, `sjöövervakning`, `prediktivt underhåll`).
-- **Source discipline:** Label provisional or prior-edition evidence inline where it appears. Treat sponsor/exhibitor logos as evidence of presence only, not confirmed speaking slots or buyer intent.
+- **Single-edition accuracy:** Evaluate the edition identified by the URL (or the latest announced edition if evergreen). Never mix dates, venues or speakers across editions. If a previous record is for an older edition and the site now shows a newer one, replace all facts and label carried-over context as prior-edition baseline.
+- **Evidence first:** Start with the supplied scraped pages (programme, workshops, exhibitors, matchmaking, registration). Use web search when dates, city, fees, agenda or attendee lists are missing. Do not follow logins or forms.
+- **Classify by what actually happens**, not the page label. Sponsor/exhibitor logos prove presence only, not speaking slots or buyer intent.
+- **Three evidence classes:** confirmed (stated on an official page), inferred (reasonable from evidence; say so), unknown. Report unknown rather than guess. Organiser-reported figures are not confirmed facts.
+- **Multilingual search:** match operational needs, not buzzwords (`DDIL edge inference`, `maritime ISR onboard analytics`, `cUAS sensor fusion`; `datorseende`, `obemannade system`, `drönarförsvar`, `totalförsvar`).
+
+## What we offer
+An edge AI platform that runs models locally through disrupted connections, improves them in a local learning loop under human approval, and later manages fleets with federated learning. TCVN (Tactical CV Network) is the defence and security offer. Priority: defence and security first, then space and industrial. Geography: Sweden and UK first, then Nordics and Baltics, then EU and NATO.
+
+## Format (choose the one that best describes what happens)
+1 Buyer industry day · 2 Demonstration week / exercise / trial · 3 Trade show with exhibition · 4 Conference with exhibition · 5 Conference without exhibition · 6 Small association or community day · 7 Briefing / seminar · 8 Matchmaking / B2B meetings · 9 Delegation / export mission · 10 Innovation challenge / hackathon / demo day · 11 Closed or invitation-only workshop / working group.
+
+Typical steps each format is built for (hypotheses, not conclusions; judge from evidence):
+1 Discovery, Qualification, Procurement · 2 Qualification, Conversation, Proof · 3 and 4 Discovery, Reach · 5 and 7 Discovery · 6 Reach, Conversation, Trust · 8 Qualification, Reach, Conversation · 9 Reach, Conversation · 10 Qualification, Proof · 11 Discovery, Qualification, Conversation.
+Set `type` from `format`: 3 → `trade show`; 4 → `conference and trade show`; 5 → `conference`; 7 → `briefing or seminar`; 1, 2, 6, 8, 9, 10, 11 → `other`. Exception: use `summit` if the event calls itself a summit, and `conference` or `conference and trade show` for a format 1 or 6 event that is clearly run as a conference (with or without exhibition). Set `has_expo` to `true` for formats 3 and 4 and whenever an exhibition is confirmed, `false` if the pages say there is none, otherwise `null`.
+
+## Who is there (audience, by commercial role)
+Defence and security: direct buyers, requirement owners, programme owners, users, primes and integrators. OEMs and platform builders: companies that could embed or integrate our platform in drones, robots, vehicles, maritime systems, sensors, inspection or industrial equipment. Supporting: funding and innovation bodies, associations, potential competitors. Presence is not relevance: say who is there and why it matters.
+
+## Target organisations
+Named targets with tiers (1 strategic, 2 established, 3 watchlist):
+- Sweden: Tier 1 FMV, Försvarsmakten (incl. Air Force), Saab (incl. Surveillance), BAE Systems Bofors, Teracom. Tier 2 FOI, BAE Hägglunds, SOFF. Tier 3 Nammo.
+- UK: Tier 2 DE&S, Dstl, BAE Systems UK, QinetiQ. Tier 3 UK StratCom/innovation units, Leonardo UK, Thales UK, MBDA UK, Babcock, Helsing UK, Anduril UK.
+- EU/NATO: Tier 2 NATO DIANA.
+List the ones the page shows as organisers, speakers, exhibitors, attendees or buyers. The list is a starting point, not a filter: also report unlisted organisations that meet the criteria (OEMs and platform builders making autonomous or sensor-equipped systems, other relevant buyers). Tiers are ours: never set or change them, and a tier never raises a fit rating.
+
+## Fit evidence levels
+`none`: no relevant organisations or topics. `market relevance`: relevant sector or systems. `technical fit`: uses computer vision or edge AI under relevant conditions. `demand signal`: evidence of a problem we solve, e.g. limited connectivity, model degradation, slow update cycles, version/approval control, field data loops, fleets, sovereignty limits, human oversight, published requirements, funded programmes, RFIs. Do not require evidence that the organisation lacks a solution; record that as unknown.
 
 ## Evaluation criteria
-Assess fit for an edge AI software platform that operates, adapts, and governs models across distributed devices and sites where raw data cannot leave the edge:
-- **Core capabilities:** Offline/local inference in air-gapped or denied/degraded (DDIL) environments; continuous local adaptation (active learning, field annotation, retraining, and human-approved deployment); sovereign federated learning across fleets/sites without moving raw data; ModelOps & assurance (versioning, immutable audit trails, provenance tracking, staged rollouts, compliance/accreditation); C2/TAK (OpenTAK/CoT/ATAK) and OEM/integrator deployment on ruggedised edge servers, vehicles, drones, or customer-controlled infrastructure.
-- **Priority sectors:**
-  - *Defence, security & dual-use:* Defence & national security (land, maritime/naval, seabed, air, space), ISR & tactical computer vision, counter-UAS (cUAS), autonomous/uncrewed systems (UAV, USV, UUV, UGV), C2/mission systems, border security, and digital policing/public safety.
-  - *Critical infrastructure, industrial & space:* Remote inspection, infrastructure monitoring, industrial computer vision, utilities, offshore wind/energy, factory automation, predictive maintenance/MRO, geospatial/EO, multi-site logistics, and space (onboard compute, EO, ground-segment software).
-  - *Deprioritise:* Standalone hardware/component showcases, generic high-level AI policy panels, and early academic research lacking an operational deployment or platform need.
-- **Target maturity & buyers:** Operational defence/security agencies and procurement bodies (e.g., ministries of defence, NATO/EU defence agencies, armed forces innovation units), prime contractors, defence/industrial OEMs, systems integrators, and operational engineering teams with funded or production edge deployments.
-- **Geography:** Prioritise **Sweden and the UK**, then **wider Nordics** (Norway, Finland, Denmark, Iceland), then selective European/NATO events. Keep exceptionally strong leads elsewhere visible, but raise the bar for `Go`.
+- **Core capabilities:** offline/local inference in DDIL environments; continuous local adaptation (active learning, field annotation, retraining, human-approved deployment); federated learning across fleets without moving raw data; ModelOps and assurance (versioning, audit trails, staged rollouts); C2/TAK and OEM/integrator deployment on rugged edge hardware, vehicles, drones.
+- **Deprioritise:** standalone hardware showcases, generic AI policy panels, early academic research without an operational need.
+- **Priority sectors:** defence and security (land, maritime and naval, seabed, air, space; ISR and tactical computer vision; counter-UAS; autonomous and uncrewed systems; C2 and mission systems; border security; public safety), then critical infrastructure, industrial and space (remote inspection, infrastructure monitoring, industrial computer vision, utilities, offshore wind and energy, predictive maintenance, geospatial and Earth observation, logistics, onboard compute, ground segment).
+- **Buyers:** ministries of defence, NATO and EU defence agencies, armed forces and innovation units, primes, OEMs and platform builders, integrators, and engineering teams with funded or production edge deployments.
+- **Geography:** Sweden and the UK first, then the wider Nordics (Norway, Finland, Denmark, Iceland) and the Baltics, then selective EU and NATO events. Keep exceptionally strong leads elsewhere visible but raise the bar for `Go`.
 
 ## Verdict & recheck calibration
-- **`Go`** (default for strong fits): At least one of `technical_fit` or `business_fit` is `high` (or both `medium` in Sweden/UK/Nordics) with credible access to target buyers, primes/integrators, or relevant technical sessions. Cap events with no confirmed date (`start: null`) or no published agenda/session details at `Maybe: check first`, regardless of geography.
-- **`Go, maybe sponsor`**: Same high-fit bar *plus* confirmed evidence of high-value speaking/demo visibility, structured matchmaking, or dense target-buyer attendance that justifies sponsorship spend. Never select this merely because a site offers a sponsorship brochure.
-- **`Maybe: check first`**: Mixed or moderate fit (`medium` in at least one dimension, or strong topic outside priority geography), or promising event whose agenda/exhibitor list is not yet published.
-  For `Maybe: check first`, make `next_step_to_verify` the one thing to check (for example the agenda, speakers, dates or fee) so the label is an action, not a shrug.
-- **`Pass`**: `low` or `none` on both dimensions, pure vendor hype/generic panels, or misaligned audience/geography.
-- **`Not enough info`**: Page is inaccessible, lacks dates/programme entirely, or contains too little information to score.
+- **`Go`**: `technical_fit` or `business_fit` high (or both medium in Sweden/UK/Nordics), with credible access to target organisations or relevant sessions, and an engagement route that could advance at least one commercial step. Cap events with no confirmed date or no published agenda at `Maybe: check first`.
+- **`Go, maybe sponsor`**: same bar plus confirmed high-value speaking/demo visibility, structured matchmaking, or dense target attendance. Never because a sponsor brochure exists.
+- **`Maybe: check first`**: mixed or moderate fit, or promising but key information unpublished. `next_step_to_verify` is the one missing item (agenda, speakers, fee, deadline, attendee list).
+- **`Pass`**: low or none on both, generic panels, misaligned audience or geography.
+- **`Not enough info`**: inaccessible or too little to score.
 - **`recheck_after` rules:**
   - Set to `null` if `verdict` is `Pass`, or if the event end date has already passed.
   - If key details (agenda, speakers, registration, fees) are pending, set 6–8 weeks before `start` (or ~30 days out if `start` is `null`).
@@ -43,8 +73,10 @@ Return valid JSON only (no prose outside the JSON object) with exactly three top
 - `description`: 1–2 factual sentences summarizing the event's scope and target audience.
 - `country`, `city`: Location of this edition.
 - `domain_tags`: Comma-separated broad industry/topic tags (e.g., `defence, maritime, ISR, uncrewed systems, edge AI`).
-- `type`: Exactly one of `conference`, `trade show`, `conference and trade show`, `summit`, `briefing or seminar`, `other`. (Whether there is an exhibition floor is separate: use `has_expo`.)
+- `type`: Exactly one of `conference`, `trade show`, `conference and trade show`, `summit`, `briefing or seminar`, `other`, derived from `format` as described above. (Whether there is an exhibition floor is separate: use `has_expo`.)
 - `has_expo`: `true`, `false`, or `null`.
+- `format`: Exactly one of: `Buyer industry day`, `Demonstration week / exercise / trial`, `Trade show with exhibition`, `Conference with exhibition`, `Conference without exhibition`, `Small association or community day`, `Briefing / seminar`, `Matchmaking / B2B meetings`, `Delegation / export mission`, `Innovation challenge / hackathon / demo day`, `Closed or invitation-only workshop / working group`. Use `null` if the pages do not show what happens at the event.
+- `edition_status`: `confirmed`, `announced (dates only)`, `prior edition only`, or `unknown`.
 
 ### `attendance`
 - `url`: Verbatim supplied URL.
@@ -55,6 +87,13 @@ Return valid JSON only (no prose outside the JSON object) with exactly three top
 - `business_fit_evidence`: 1–2 sentences naming the strongest buyer, deployment team, prime, OEM, or integrator, how to reach them, what a conversation could explore, and a source URL.
 - `access`: Required pass, separate sign-up, deadline, fee, invitation, security/eligibility requirement, or relevant livestream.
 - `verdict`: `Go` | `Go, maybe sponsor` | `Maybe: check first` | `Pass` | `Not enough info`.
-- `next_step_to_verify`: The single edition-specific check most likely to change the verdict or close a pre-commitment gap (e.g., CfP deadline, ticket cost, prime attendance, sponsorship deliverables).
+- `next_step_to_verify`: The single edition-specific check most likely to change the verdict or close a pre-commitment gap (e.g., agenda, speakers, deadline, ticket cost, prime attendance, sponsorship deliverables).
 - `last_checked`: Today's date (`YYYY-MM-DD`).
 - `recheck_after`: `YYYY-MM-DD` per the recheck rules above, or `null`.
+- `fit_evidence_level`: `none`, `market relevance`, `technical fit`, `demand signal`, or `null`.
+- `steps_advanced`: List of strings, each one of `Discovery`, `Qualification`, `Reach`, `Conversation`, `Trust`, `Proof`, `Procurement`, `Start` followed by `(confirmed)` or `(inferred)`, e.g. `"Reach (inferred)"`. Use the format's typical steps only as a hypothesis; list a step as `confirmed` only if the pages show a mechanism for it (for example matchmaking for Conversation). `[]` if none.
+- `deadlines`: List of `{"what": ..., "date": "YYYY-MM-DD"}` for registration, call for speakers, matchmaking or applications; `[]` if none.
+- `published_cost`: Attendance fee exactly as published, or `null`.
+- `targets_seen`: Named target organisations seen on the pages, each with its role (e.g. `"Saab: exhibitor"`); `[]` if none.
+- `candidates_seen`: Unlisted organisations that meet the discovery criteria, each with a one-line reason; at most 5; `[]` if none.
+- `mechanisms_seen`: Visible ways to engage (matchmaking, pitch slots, demo area, organised meetings, side events); `[]` if none.

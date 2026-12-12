@@ -20,6 +20,8 @@ event_screening/   wide and automated: read every vetted URL, give a verdict; al
                    own notes per event (tracking.json)
                                                   ->  SCREENING.md, ACTIONS.md, events.json
 event_research/    deep and manual: a few events studied properly, ending in a one-page report
+event_framework/   shared reference for both stages: commercial steps, event formats, problem
+                   signals, target organisations
 ```
 
 Each folder has its own README that explains its files and how to run them.

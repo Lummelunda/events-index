@@ -1,0 +1,61 @@
+"""Tidy the new framework fields in an AI answer before it is saved.
+
+The screening prompt (`criteria.md`) asks for fields such as `format`, `steps_advanced` and
+`deadlines`. The model sometimes returns a string instead of a list, or a label that is not
+on the allowed list. This keeps saved events consistent, so the pages never have to guess.
+"""
+
+FORMATS = [
+    "Buyer industry day",
+    "Demonstration week / exercise / trial",
+    "Trade show with exhibition",
+    "Conference with exhibition",
+    "Conference without exhibition",
+    "Small association or community day",
+    "Briefing / seminar",
+    "Matchmaking / B2B meetings",
+    "Delegation / export mission",
+    "Innovation challenge / hackathon / demo day",
+    "Closed or invitation-only workshop / working group",
+]
+EDITION_STATUS = ["confirmed", "announced (dates only)", "prior edition only", "unknown"]
+EVIDENCE_LEVELS = ["none", "market relevance", "technical fit", "demand signal"]
+STEPS = ["Discovery", "Qualification", "Reach", "Conversation", "Trust", "Proof", "Procurement", "Start"]
+LIST_FIELDS = ["steps_advanced", "deadlines", "targets_seen", "candidates_seen", "mechanisms_seen"]
+
+
+def _pick(value, allowed):
+    """Return the allowed label matching `value` (ignoring case), else None."""
+    v = (value or "").strip().lower() if isinstance(value, str) else ""
+    for label in allowed:
+        if label.lower() == v:
+            return label
+    return None
+
+
+def _as_list(value) -> list:
+    if value is None or value == "":
+        return []
+    return value if isinstance(value, list) else [value]
+
+
+def normalize(record: dict) -> dict:
+    """Fix the framework fields of one record in place and return it."""
+    meta = record.setdefault("metadata", {})
+    att = record.setdefault("attendance", {})
+    meta["format"] = _pick(meta.get("format"), FORMATS)
+    meta["edition_status"] = _pick(meta.get("edition_status"), EDITION_STATUS) or "unknown"
+    att["fit_evidence_level"] = _pick(att.get("fit_evidence_level"), EVIDENCE_LEVELS)
+    for key in LIST_FIELDS:
+        att[key] = _as_list(att.get(key))
+    att["steps_advanced"] = [
+        s for s in (str(x).strip() for x in att["steps_advanced"])
+        if s.split(" ")[0] in STEPS
+    ]
+    att["deadlines"] = [d for d in att["deadlines"] if isinstance(d, dict) and d.get("what")]
+    for key in ("targets_seen", "candidates_seen", "mechanisms_seen"):
+        att[key] = [str(x).strip() for x in att[key] if str(x).strip()]
+    att["candidates_seen"] = att["candidates_seen"][:5]
+    if att.get("published_cost") is not None:
+        att["published_cost"] = str(att["published_cost"]).strip() or None
+    return record

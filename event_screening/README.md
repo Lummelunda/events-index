@@ -7,7 +7,8 @@ The automated first pass: take every vetted event URL, read it, and give each ev
 | `urls.txt` | the vetted event URLs to screen (events only; where to look for events is in `../event_sources/`). The single-event run adds its URL here automatically, unless the event is already listed. |
 | `tracking.json` | **our own notes**: per event a status, dated log, to-dos, things we are waiting for (`waiting`: what, from, asked; flagged after 7 days with no reply) and the research-report link. Edit this one by hand or ask Claude. Keys are the file names in `events/` without `.json` |
 | `tracking.py` | validates `tracking.json` (`python event_screening/tracking.py`) and renders the notes used by `../SCREENING.md` and `../ACTIONS.md` |
-| `criteria.md` | what we care about; the system prompt for the evaluation |
+| `criteria.md` | the system prompt for the evaluation: a compact version of the shared framework in `../event_framework/` (steps, formats, target tiers, fit evidence levels) plus the verdict rules and the JSON the model must return. When you change the framework, update this too |
+| `framework.py` | tidies the framework fields (`format`, `steps_advanced`, `deadlines` and so on) in the AI answer before it is saved |
 | `refresh.py` | reads each URL (Firecrawl) and evaluates it (LLM); writes `events/<id>.json` |
 | `events/` | one JSON per event: metadata plus the attendance assessment and verdict |
 | `screening_web_template.html` | the layout of the filter page (edit this to change how it looks) |
