@@ -12,11 +12,9 @@
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
-**2027-01-12** · **United Kingdom**
+**2027-01-12** · **United Kingdom** · [Event website](https://www.techuk.org/events/digitalisation-and-automation-of-the-uk-border)
 
 A one-hour techUK industry briefing in London at which the Director General of UK Border Force presents on technology and automation for a secure, efficient and world-leading UK border. It targets UK government technology suppliers and public-sector technology stakeholders.
-
-[Event website](https://www.techuk.org/events/digitalisation-and-automation-of-the-uk-border)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -47,15 +45,13 @@ Free; a free techUK website account is required to book, and sign-in is needed t
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
-**2027-01-14** · **Lithuania**
+**2027-01-14** · **Lithuania** · [Event website](https://www.eurochambres.eu/event/from-frontline-to-growth-engine/)
 
 > **Your tracking: Declined**
 > - [Research notes](event_research/www-eurochambres-eu-event-from-frontline-to-growth-engine-2027/notes.md)
 > - 2026-12-11: Decided not to go: no list of B2B companies, no clear contact and thin evidence of business value.
 
 High-level policy and business conference on strategic dual-use investment, economic resilience and security, with dedicated B2B matchmaking for dual-use sectors. It is held in Vilnius during the start of Lithuania's 2027 EU Council Presidency.
-
-[Event website](https://www.eurochambres.eu/event/from-frontline-to-growth-engine/)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -86,11 +82,9 @@ Registration via the event's Microsoft Forms link; B2B matchmaking interest dead
 
 ![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-01-19** · **United Kingdom**
+**2027-01-19** · **United Kingdom** · [Event website](https://www.defenceiq.com/events-internationalarmouredvehicles)
 
 27th annual International Armoured Vehicles conference and exhibition, run in partnership with the British Army, covering armoured vehicle capability, fleet modernisation, AI/autonomy and procurement. Held at Farnborough International Exhibition Centre, UK.
-
-[Event website](https://www.defenceiq.com/events-internationalarmouredvehicles)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -121,11 +115,9 @@ Industry 3-day pass £2,299 + 20% VAT if paid by 18 Dec 2026, rising to £2,599 
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-01-26** · **United Kingdom**
+**2027-01-26** · **United Kingdom** · [Event website](https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance)
 
 Two-day London defence conference on maritime domain awareness, uncrewed systems, space-based ISR and critical subsea infrastructure protection, aimed at naval, government and industry leaders.
-
-[Event website](https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -156,11 +148,9 @@ Paid registration required; industry rate £2,498 early-bird by 18 Dec 2026 (£2
 
 ![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-01-27** · **United Kingdom**
+**2027-01-27** · **United Kingdom** · [Event website](https://www.cityforum.co.uk/event/2027-digital-policing-summit/)
 
 Cityforum's 2027 Digital Policing Summit is a one-day London summit on police reform, PoliceAI, and data foundations for modern policing. It targets senior UK policing, Home Office, NPCC, Police Digital Service and industry technology stakeholders.
-
-[Event website](https://www.cityforum.co.uk/event/2027-digital-policing-summit/)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -191,11 +181,9 @@ Public-sector places are complimentary by email to Rachel Wilson; limited indust
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-01-28** · **United Kingdom**
+**2027-01-28** · **United Kingdom** · [Event website](https://www.techuk.org/events/ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-and-specialist-operations-command)
 
 A techUK market briefing in which Air Vice-Marshal Ola Fashade, Director Strategy and Military Digitalisation within Cyber and Specialist Operations Command, outlines MOD AI adoption, Taskforce RAID and the practical challenges of scaling digital technologies across defence. The session is aimed at techUK members and industry partners supporting the department's digitalisation agenda.
-
-[Event website](https://www.techuk.org/events/ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-and-specialist-operations-command)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -226,11 +214,9 @@ techUK member-only booking; free; registration via techUK member booking. Exact 
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-01-28** · **Norway**
+**2027-01-28** · **Norway** · [Event website](https://oceanautonomy.no/dark-drones)
 
 Dark Drones is a two-day Ocean Autonomy Cluster event in Trondheim on 28–29 January 2027 examining the challenges of operating and detecting drones in demanding air, sea and underwater conditions. It combines a conference, workshop and live demonstration day.
-
-[Event website](https://oceanautonomy.no/dark-drones)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -261,11 +247,9 @@ Registration required; event is open to Ocean Autonomy Cluster members/partners 
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
-**2027-01-28** · **Belgium**
+**2027-01-28** · **Belgium** · [Event website](https://www.eda.europa.eu/news-and-events/events/2027/01/28/default-calendar/eda-annual-conference)
 
 Annual high-level conference of the European Defence Agency, held under the 2027 theme “Delivering European Defence Readiness 2030: Readiness – Cooperation – Innovation – Investment”. It convenes EU institutions, member-state defence ministers, NATO, Ukraine and defence-industry leaders.
-
-[Event website](https://www.eda.europa.eu/news-and-events/events/2027/01/28/default-calendar/eda-annual-conference)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -296,11 +280,9 @@ Registration required via b2match; in-person places reportedly close 18 December
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
-**2027-01-28** · **Sweden**
+**2027-01-28** · **Sweden** · [Event website](https://soff.se/event/forsvarsentreprenorsdagen-2027/)
 
 SOFF's one-day Stockholm seminar for defence contractors, especially SMEs, focused on procurement, cooperation and export to Swedish defence authorities. The preliminary programme includes FMV, Armed Forces and export sessions plus company pitches.
-
-[Event website](https://soff.se/event/forsvarsentreprenorsdagen-2027/)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -331,11 +313,9 @@ Registration required via InvitePeople; SEK 1,700 excl. VAT for SOFF members, SE
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
-**2027-01-29** · **United Kingdom**
+**2027-01-29** · **United Kingdom** · [Event website](https://www.techuk.org/events/home-office-digital-quarterly-session)
 
 A techUK supplier-engagement session in which Home Office Digital sets out its digital priorities and evolving supplier-innovation and market-engagement approach, with insight from recent innovation activity and AIM trials, plus Q&A and networking.
-
-[Event website](https://www.techuk.org/events/home-office-digital-quarterly-session)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -368,7 +348,7 @@ techUK member booking; public-sector attendees can request an access code. Agend
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
-**2027-02-01** · **Finland**
+**2027-02-01** · **Finland** · [Event website](https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week)
 
 > **Your tracking: Interested**
 > - [Research notes](event_research/arctic-defence-week-secd-day-2027/notes.md)
@@ -376,8 +356,6 @@ techUK member booking; public-sector attendees can request an access code. Agend
 > - ☐ Who can go? It is invite only, so register interest if someone can ([link](https://www.myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week/))
 
 Invitation-only curated programme of company visits and matchmaking in Helsinki for international defence and dual-use technology companies, built around the SecD-Day Conference & Exhibition. It targets local R&D partners and ecosystem players in space, sensing, connectivity, cybersecurity, quantum, autonomy and advanced materials.
-
-[Event website](https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -408,15 +386,13 @@ Invitation only; register interest by Monday 14 December 2026. Selection is base
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-02-02** · **Sweden**
+**2027-02-02** · **Sweden** · [Event website](https://navyleaders.com/navy-tech-seabed-defence/)
 
 > **Your tracking: Info requested**
 > - 2026-12-10: Requested exhibitor information (brochure) for exhibiting. ([link](https://navyleaders.com/exhibit-at-navy-tech-seabed-defence/))
 > - ☐ Apply for a speaking slot. Who can go? (due 2026-12-14) ([link](https://navyleaders.com/speak-at-navy-tech-seabed-defence/))
 
 Navy Tech & Seabed Defence 2027 is a naval and undersea-security event in Gothenburg focused on digital integration, multi-domain operations, subsea surveillance and protection of critical underwater infrastructure. It targets naval personnel, undersea security professionals and industry experts.
-
-[Event website](https://navyleaders.com/navy-tech-seabed-defence/)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -447,7 +423,7 @@ Registration required via the Navy Leaders event page; delegate fees and pass ty
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-02-02** · **Finland**
+**2027-02-02** · **Finland** · [Event website](https://secd-day.messukeskus.com)
 
 > **Your tracking: Interested**
 > - [Research notes](event_research/arctic-defence-week-secd-day-2027/notes.md)
@@ -455,8 +431,6 @@ Registration required via the Navy Leaders event page; delegate fees and pass ty
 > - 2026-12-11: Declined a shared stand with SOFF.
 
 SecD-Day is a Finnish defence, security, space and aviation conference and exhibition organised on behalf of Finnish Defence and Aerospace Industries (PIA). The 2027 edition, themed “Northern Flank”, combines a high-level conference with a sold-out exhibition of over 300 companies and public authorities.
-
-[Event website](https://secd-day.messukeskus.com)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -487,7 +461,7 @@ Registration required. Ticket €200 early bird until 31 Oct 2026, regular €25
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-02-03** · **Sweden**
+**2027-02-03** · **Sweden** · [Event website](https://defenceinwest.se)
 
 > **Your tracking: Interested**
 > - [Research report](https://docs.google.com/document/d/1xjReDLzicEEBJE9gYZUvvjGqRRAUevkrfTR4XSYbAhw/edit)
@@ -495,8 +469,6 @@ Registration required. Ticket €200 early bird until 31 Oct 2026, regular €25
 > - ☐ Who can go? The event has matchmaking ([link](https://defenceinwest.se/defence-inwest/matchmaking/))
 
 Defence inWest 2027 is a Swedish defence conference and exhibition in Trollhättan connecting defence, industry, academia and the public sector around production capability, advanced manufacturing, autonomous systems and operational innovation. It includes plenary sessions, Challenge Rooms, a hackathon and structured matchmaking.
-
-[Event website](https://defenceinwest.se)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -527,11 +499,9 @@ Open registration via Trippus. Conference fees: SEK 695 (1 day), SEK 1,195 (2 da
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-02-09** · **United Kingdom**
+**2027-02-09** · **United Kingdom** · [Event website](https://sdsc-uk.co.uk)
 
 SDSC-UK is a UK defence and security convention and exhibition convening senior military, government, intelligence, law-enforcement and industry leaders. The 2027 edition includes an MOD Special Projects Industry Day with CSOC/NAD Group and a two-day exhibition at the NEC Birmingham.
-
-[Event website](https://sdsc-uk.co.uk)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -562,11 +532,9 @@ Trade/industry only; advance registration required, no on-site admission. Day 2 
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
-**2027-02-12** · **Germany**
+**2027-02-12** · **Germany** · [Event website](https://securityconference.org/en/msc)
 
 The 63rd Munich Security Conference is a high-level international security policy forum assembling heads of state, ministers, international organizations, business, media, and academia. The 2027 main programme focuses on geopolitics, transatlantic relations, Europe and Germany's global security role, regional conflicts, and the security implications of technology.
-
-[Event website](https://securityconference.org/en/msc)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -597,11 +565,9 @@ Main conference attendance is invitation-based rather than open registration. Me
 
 ![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-02-16** · **United Kingdom**
+**2027-02-16** · **United Kingdom** · [Event website](https://omconf.com/future-indirect-fires)
 
 UK-based defence conference on artillery and indirect fires, covering C4ISR, survivability, precision/range, loitering munitions and mortar systems, with dedicated Strike Drones and Mortar Systems study days plus a large exhibition area. Audience includes land-systems procurement officials, senior military officers and defence industry primes.
-
-[Event website](https://omconf.com/future-indirect-fires)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -632,11 +598,9 @@ Paid registration required: industry delegate £1,650 + VAT; mil/govt free but v
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-02-23** · **United Kingdom**
+**2027-02-23** · **United Kingdom** · [Event website](https://defenceiq.com/events-militaryhelicopter)
 
 26th edition of Defence IQ's flagship rotary-wing conference, bringing senior military aviation commanders, procurement heads and industry primes together to discuss crewed-uncrewed teaming, fleet modernisation, survivability in contested environments and MRO/readiness. Aimed at air arms, MoD procurement bodies and rotorcraft OEMs/suppliers.
-
-[Event website](https://defenceiq.com/events-militaryhelicopter)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -667,11 +631,9 @@ Paid industry conference pass £2,849 (early-bird £2,449 + 20% UK VAT if paid b
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
-**2027-02-24** · **United Kingdom**
+**2027-02-24** · **United Kingdom** · [Event website](https://cdao-defence-uk.coriniumintelligence.com)
 
 A government-focused data and AI summit stage in London, co-located within the Data, AI & Security Summit UK, aimed at public-sector data/AI leaders and covering AI governance, digital sovereignty, and scaling AI in government.
-
-[Event website](https://cdao-defence-uk.coriniumintelligence.com)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -702,11 +664,9 @@ Registration required via official Register link; one registration covers four s
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-02-24** · **United Kingdom**
+**2027-02-24** · **United Kingdom** · [Event website](https://space-comm.com)
 
 Space-Comm Expo Europe is a London trade show and conference connecting commercial space companies with international government, defence, and investor audiences. The 2027 edition features four conference stages, 250+ exhibitors, and defence/national-security and space-technology tracks.
-
-[Event website](https://space-comm.com)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -739,11 +699,9 @@ Free Expo Pass (registration opens November/December); Conference Pass £399+VAT
 
 ![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-03-01** · **Germany**
+**2027-03-01** · **Germany** · [Event website](https://enforcetac.com/en)
 
 Enforce Tac is Germany's leading trade fair for security and defence, structured around firepower/target acquisition, C4ISR/critical infrastructure, and land/naval/aerospace. It is a restricted-access event for authorities, armed forces, procurement, industry and research.
-
-[Event website](https://enforcetac.com/en)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -774,11 +732,9 @@ Trade-only, restricted access; every visitor must upload their own legitimation 
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-03-09** · **Germany**
+**2027-03-09** · **Germany** · [Event website](https://dsei-germany.com)
 
 DSEI Germany is a large defence and security exhibition at Hanover Fairgrounds, organised around Bundeswehr operational domains including air/space, land, naval, cyber/information and joint support. It targets governments, armed forces, industry and research with exhibits, live demonstrations and a high-level conference.
-
-[Event website](https://dsei-germany.com)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -809,11 +765,9 @@ Paid visitor pass required; Expo Pass €220/day early bird until 14 Dec 2026 (�
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
-**2027-03-10** · **Latvia**
+**2027-03-10** · **Latvia** · [Event website](https://nato.int/en/work-with-us/business-and-project-opportunities/events/2027/03/baltdefsec-2027-baltic-defence-and-security-2027)
 
 Second edition of the Baltic defence and security industry event combining an exhibition, conference and live product/technology demonstrations at the BT1 Exhibition Centre in Riga. Organised by the Latvian, Estonian and Lithuanian defence industry associations (FSDI Latvia/DAIF Latvija, EDIA, LDSIA) to build industrial cooperation and dialogue with the three Baltic armed forces and international stakeholders.
-
-[Event website](https://nato.int/en/work-with-us/business-and-project-opportunities/events/2027/03/baltdefsec-2027-baltic-defence-and-security-2027)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -844,11 +798,9 @@ Professionals-only industry event; registration portal not yet open ('will be op
 
 ![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-03-16** · **United Kingdom**
+**2027-03-16** · **United Kingdom** · [Event website](https://securityandpolicing.co.uk)
 
 Security & Policing is the official UK Government global security event, hosted by the Home Office's Joint Security & Resilience Centre, bringing UK and international government, law enforcement, border, critical-infrastructure and industry stakeholders together at Farnborough.
-
-[Event website](https://securityandpolicing.co.uk)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -879,11 +831,9 @@ Free to register, but there is no general admittance: all visitors need Home Off
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-03-16** · **Germany**
+**2027-03-16** · **Germany** · [Event website](https://xponential-europe.com)
 
 XPONENTIAL Europe is a Düsseldorf trade fair and conference for uncrewed and autonomous systems, robotics, drones and enabling technologies across air, land, maritime and space, with a new Counter-UAS focus for 2027.
-
-[Event website](https://xponential-europe.com)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -914,11 +864,9 @@ Open ticket shop; visitor ticket required. Keynotes are open to everyone; confer
 
 ![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-03-23** · **United Kingdom**
+**2027-03-23** · **United Kingdom** · [Event website](https://dprte.co.uk)
 
 DPRTE Expo 2027 is a UK defence procurement and supply-chain marketplace at Farnborough International, connecting MOD buyers, prime contractors, suppliers and innovators through keynotes, knowledge-transfer zones and an exhibition.
-
-[Event website](https://dprte.co.uk)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -951,11 +899,9 @@ Registration open; private-sector tickets £295 + VAT (two days) or £225 + VAT 
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-04-06** · **United Kingdom**
+**2027-04-06** · **United Kingdom** · [Event website](https://smgconferences.com/defence/uk/conference/robotic-autonomous-systems)
 
 SAE Media Group conference focused on the development, procurement and integration of uncrewed systems and autonomous capabilities for future ground warfare, aimed at military, government and industry stakeholders.
-
-[Event website](https://smgconferences.com/defence/uk/conference/robotic-autonomous-systems)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -986,11 +932,9 @@ Paid registration required; early-bird £3,197 by 8 Jan 2027, standard £3,597; 
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
-**2027-04-06** · **United Kingdom**
+**2027-04-06** · **United Kingdom** · [Event website](https://oceanbusiness.com)
 
 Ocean Business 2027 is a demonstration-led ocean science and technology exhibition and training forum at the National Oceanography Centre, with 350+ suppliers, live dockside/vessel/test-tank demos, and a free conference. It targets ocean technology, marine survey, autonomy, sensors and offshore communities.
-
-[Event website](https://oceanbusiness.com)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1021,11 +965,9 @@ Free visitor registration via the online 'Register your interest' form; the two-
 
 ![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-04-06** · **United Kingdom**
+**2027-04-06** · **United Kingdom** · [Event website](https://udt-europe.com)
 
 Undersea Defence Technology (UDT) Europe is a three-day conference and exhibition covering undersea defence, naval platforms, sensors, autonomous/uncrewed systems, underwater communications and operational effectiveness. It targets navies, ministries of defence, primes, technology suppliers and researchers across the international naval community.
-
-[Event website](https://udt-europe.com)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1056,11 +998,9 @@ Register interest via the official form; 2027 delegate fees and pass types are n
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-04-07** · **Sweden**
+**2027-04-07** · **Sweden** · [Event website](https://thingstockholm.confetti.events/nordic-space-defence-summit-2027)
 
 Curated, startup-style Nordic-Baltic summit on space and defence technology, organised by THINGS with Kista Science City, covering Earth Observation, secure space communication, defence technologies and civil/military resilience. Audience is startups, primes, investors, public agencies and media, with pitches, panels, matchmaking and side events.
-
-[Event website](https://thingstockholm.confetti.events/nordic-space-defence-summit-2027)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1091,11 +1031,9 @@ Paid ticket required; early-bird registration open via Confetti signup with tier
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-04-12** · **Belgium**
+**2027-04-12** · **Belgium** · [Event website](https://bedex.brussels/en)
 
 BEDEX is a Brussels defence exhibition and conference at Brussels Expo, with professional days, conference tracks, a demo zone, recruitment area and B2B matchmaking for industry, institutions, armed forces and international delegations.
-
-[Event website](https://bedex.brussels/en)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1126,11 +1064,9 @@ Professional days 12–13 Apr require defence/security professional justificatio
 
 ![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-04-13** · **United Kingdom**
+**2027-04-13** · **United Kingdom** · [Event website](https://smgconferences.com/defence/uk/conference/counter-uas-europe)
 
 Counter UAS Technology Europe is a London conference on detecting, targeting and defeating hostile drones for NATO allies and global partners, including a focus day on mobile deployable C-UAS. It targets military, government and industry C-UAS programme, procurement and technology leaders.
-
-[Event website](https://smgconferences.com/defence/uk/conference/counter-uas-europe)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1161,11 +1097,9 @@ Paid registration; all registrations subject to SAE Media Group approval; milita
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-04-13** · **Sweden**
+**2027-04-13** · **Sweden** · [Event website](https://defenceexpo.se)
 
 A Swedish defence exhibition organised by SOFF that brings the Swedish Armed Forces, FMV and other relevant authorities together with leading defence companies across all defence domains. It is a closed, dialogue-focused meeting place rather than a public trade fair.
-
-[Event website](https://defenceexpo.se)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1196,11 +1130,9 @@ Free for representatives of defence-related government authorities; advance regi
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-04-20** · **Denmark**
+**2027-04-20** · **Denmark** · [Event website](https://windeurope.org/annual2027)
 
 WindEurope Annual Event 2027 is a large European wind-energy conference and trade show covering onshore and offshore wind technology, operations, digitalisation, grid integration and electrification. It expects 16,000+ participants and 500+ exhibitors at Copenhagen's Bella Center.
-
-[Event website](https://windeurope.org/annual2027)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1231,11 +1163,9 @@ Paid registration required; no onsite registration; Visa/MasterCard only; pre-ev
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
-**2027-04-27** · **Croatia**
+**2027-04-27** · **Croatia** · [Event website](https://adriaticseadefense.com)
 
 Biennial international tri-service defence, aerospace and security exhibition in Zagreb, with live equipment displays and official military delegations. The 2025 edition reported 230+ exhibitors from 27 countries and 8,000+ military and business visitors.
-
-[Event website](https://adriaticseadefense.com)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1266,11 +1196,9 @@ Free visitor registration via online form for a voucher or onsite from 10:00; bu
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
-**2027-04-27** · **Sweden**
+**2027-04-27** · **Sweden** · [Event website](https://gaia.fish)
 
 GAIA Conference 2027 is the annual applied-AI conference of the Gothenburg Artificial Intelligence Alliance, with a conference day and separate workshop day at Svenska Mässan. It targets AI, machine learning, data science and data engineering practitioners across industry, academia and the public sector.
-
-[Event website](https://gaia.fish)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1301,11 +1229,9 @@ Paid ticket required: early-bird 1,200 SEK excl. VAT until 25 December 2026, the
 
 ![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-04-28** · **United Kingdom**
+**2027-04-28** · **United Kingdom** · [Event website](https://chiefdisruptor.com/daic-connect-2027)
 
 A UK Defence AI conference delivered with the Ministry of Defence and Defence AI Centre, bringing together government, defence, industry and academia around operational AI adoption. The fourth edition includes keynote and MOD updates, industry-MOD panels, an exhibition/networking area, and the Defence AI Awards & Networking Dinner.
-
-[Event website](https://chiefdisruptor.com/daic-connect-2027)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1338,11 +1264,9 @@ Registration required; early-bird tickets are available via the event page. Exhi
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-05-03** · **Türkiye**
+**2027-05-03** · **Türkiye** · [Event website](https://idef.com.tr)
 
 IDEF 2027 is the 18th International Defence Industry Fair, a large Turkish defence trade show covering land, naval, aviation/aerospace, security, logistics and supply, with exhibitions, international delegations, meetings, ship visits and live demos.
-
-[Event website](https://idef.com.tr)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1373,11 +1297,9 @@ Trade-only, 18+, free entry but mandatory online visitor pre-registration and co
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-05-04** · **United Kingdom**
+**2027-05-04** · **United Kingdom** · [Event website](https://smgconferences.com/defence/uk/conference/milspace)
 
 The 22nd annual Military Space Situational Awareness conference is a London-based defence and space event focused on space domain awareness, space control, surveillance and resilience. It convenes UK Space Command, allied forces, government agencies and industry for strategic and operational dialogue.
-
-[Event website](https://smgconferences.com/defence/uk/conference/milspace)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1408,11 +1330,9 @@ Paid registration required; early-bird rate ends 29 Jan 2027 (£3,197 industry /
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
-**2027-05-11** · **United Kingdom**
+**2027-05-11** · **United Kingdom** · [Event website](https://itec.co.uk)
 
 ITEC 2027 is a defence training technology exhibition and technical conference focused on military simulation, training systems, XR, AI and readiness. It targets defence training communities, MOD/government, NATO and industry primes.
-
-[Event website](https://itec.co.uk)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1443,11 +1363,9 @@ Visitor registration required via [1](https://www.itec.co.uk/register-interest);
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-05-18** · **Greece**
+**2027-05-18** · **Greece** · [Event website](https://defea.gr)
 
 High-profile international defence and security exhibition covering land, naval, aerospace, national and cyber security systems, organised under the auspices of the Hellenic Ministry of National Defence. It targets government officials, armed forces, industry leaders and official delegations.
-
-[Event website](https://defea.gr)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1478,11 +1396,9 @@ Visitor pre-registration for 2027 is not yet open; an interest form is available
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-05-18** · **Spain**
+**2027-05-18** · **Spain** · [Event website](https://feindef.com)
 
 FEINDEF is Spain's international defence and security trade fair, held at IFEMA Madrid with exhibitors and delegations across land, naval, air, space, cyber and cognitive domains. The 2027 edition is institutionally supported by Spain's Ministry of Defence and targets industry, public administrations and international delegations.
-
-[Event website](https://feindef.com)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1513,11 +1429,9 @@ Professional trade fair at IFEMA; exhibitor space is booked via [1](https://fein
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-05-18** · **Germany**
+**2027-05-18** · **Germany** · [Event website](https://defenceiq.com/events-futureartillery)
 
 Defence iQ's premier global fires conference for senior military leaders, government decision-makers and industry, covering artillery modernisation, long-range strike, autonomous systems, targeting and sustainment. The 2027 edition relocates to Germany and adds focus on AI, digital targeting and human-machine teaming.
-
-[Event website](https://defenceiq.com/events-futureartillery)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1548,11 +1462,9 @@ Industry pass €3,199 early-bird until 29 January 2027 (standard €3,599) plus
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-05-20** · **Sweden**
+**2027-05-20** · **Sweden** · [Event website](https://soff.se/event/traffpunkt-internationell-samverkan-5)
 
 A one-day SOFF conference in Stockholm on international defence collaboration, export and the state's role in promoting Swedish capabilities, combining plenary sessions with thematic offer workshops.
-
-[Event website](https://soff.se/event/traffpunkt-internationell-samverkan-5)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1583,11 +1495,9 @@ Registration required; physical-only event in the Stockholm area, exact venue di
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-05-26** · **Czech Republic**
+**2027-05-26** · **Czech Republic** · [Event website](https://bvv.cz/en/idet)
 
 Biennial Central European defence and security technology trade fair, designed as an export platform for the Czech defence industry, with the Czech Ministry of Defence and Czech Army as major participants and an outdoor IDET Arena for dynamic equipment demonstrations.
-
-[Event website](https://bvv.cz/en/idet)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1620,11 +1530,9 @@ Trade-visitor registration required; 2027 ticket fees and opening hours are not 
 
 ![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-06-02** · **Denmark**
+**2027-06-02** · **Denmark** · [Event website](https://internationaldroneshow.com)
 
 International Drone Show 2027 is a two-day expo and conference in Odense for the global drone and unmanned-systems community, combining conference stages, an exhibition, live demo flights, and defence/security plus civil-use-case content.
-
-[Event website](https://internationaldroneshow.com)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1655,11 +1563,9 @@ Registration/ticket required via [1](https://internationaldroneshow.com/tickets/
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-06-14** · **France**
+**2027-06-14** · **France** · [Event website](https://siae.fr/en/the-show)
 
 The Paris Air Show is a biennial international aerospace and defence trade show at Paris-Le Bourget, covering civil and military aviation, space, drones and industrial innovation. It combines trade-only days with public days and attracts global manufacturers, delegations and media.
-
-[Event website](https://siae.fr/en/the-show)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1690,11 +1596,9 @@ Trade days 14–17 June 2027 are restricted to visitors aged 16+ and require tra
 
 ![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-06-16** · **Latvia**
+**2027-06-16** · **Latvia** · [Event website](https://ssdexpo.com)
 
 SSD 2027 is a Baltic defence, security and dual-use trade expo in Riga combining an exhibition, conference sessions, indoor/outdoor live demos and B2B matchmaking for government, military, procurement and industry stakeholders.
-
-[Event website](https://ssdexpo.com)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1727,11 +1631,9 @@ Invite-only visitor registration with pre-approval and personal QR code; valid I
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-08-24** · **Denmark**
+**2027-08-24** · **Denmark** · [Event website](https://daloindustrydays.com)
 
 DALO Industry Days is Denmark's MoD/DALO/FMI-hosted defence industry exhibition, covering land, maritime, air & space, cyber, IT and security. The 2027 edition expands to three days and a larger exhibition area; the 2026 baseline drew 1,244 exhibitors and 21,095 attendees.
-
-[Event website](https://daloindustrydays.com)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1764,11 +1666,9 @@ The event is unclassified and requires no security clearance. New-exhibitor regi
 
 ![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-09-07** · **United Kingdom**
+**2027-09-07** · **United Kingdom** · [Event website](https://dsei.co.uk)
 
 DSEI UK 2027 is a flagship biennial UK defence and security exhibition at ExCeL London, covering aerospace, land, naval, space, manufacturing and technology zones with strategic forums and live dockside demonstrations. It targets global defence industry, ministries of defence, prime contractors, SMEs and procurement bodies under the theme 'Delivering the Integrated Force'.
-
-[Event website](https://dsei.co.uk)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1799,11 +1699,9 @@ Registration required via the official Register Interest form; trade attendance 
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-09-20** · **United Kingdom**
+**2027-09-20** · **United Kingdom** · [Event website](https://smgconferences.com/defence/uk/conference/UAV-Technology)
 
 12th Annual UAV Technology conference covering military UAV capability, ISR, mini UAS, remotely piloted combat drones, procurement and airspace integration for military, government and industry audiences.
-
-[Event website](https://smgconferences.com/defence/uk/conference/UAV-Technology)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1834,11 +1732,9 @@ Paid registration required; industry £2,498 early bird by 11 Jun 2027 (standard
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-09-21** · **Norway**
+**2027-09-21** · **Norway** · [Event website](https://nordsec-conference.no)
 
 Annual Norwegian defence and security conference bringing Nordic defence staffs, policymakers, academia and industry together around total defence, procurement, innovation and Nordic/Baltic/NATO cooperation. The 2027 edition is scheduled at Scandic Hell, Stjørdal, with an exhibition area and side events.
-
-[Event website](https://nordsec-conference.no)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1869,11 +1765,9 @@ Open participant registration via the official Cognito form; exhibitor registrat
 
 ![Verdict: Go](https://img.shields.io/static/v1?label=Verdict&message=Go&color=1a7f37&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-09-22** · **United Kingdom**
+**2027-09-22** · **United Kingdom** · [Event website](https://smgconferences.com/defence/uk/conference/counter-uas-homeland-security-eu)
 
 Two-day London conference on strengthening European homeland-security counter-UAS capabilities across critical infrastructure, borders, events and urban environments. It targets UK, European and international government, military, police and industry stakeholders with strategic briefings and sponsor/exhibit networking.
-
-[Event website](https://smgconferences.com/defence/uk/conference/counter-uas-homeland-security-eu)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1906,11 +1800,9 @@ Paid registration required; early-bird £2198 by 25 Jun 2027, standard £2598; m
 
 ![Verdict: Go, maybe sponsor](https://img.shields.io/static/v1?label=Verdict&message=Go%2C+maybe+sponsor&color=0969da&style=flat-square) ![Tech: High](https://img.shields.io/static/v1?label=Tech&message=High&color=1a7f37&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-10-13** · **Portugal**
+**2027-10-13** · **Portugal** · [Event website](https://defenceiq.com/events-seas)
 
 Defence IQ's naval conference, delivered exclusively in association with REPMUS27, covering surface warships, enhanced maritime ISR, autonomous naval systems and seabed security for naval, NATO, government and industry audiences.
-
-[Event website](https://defenceiq.com/events-seas)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1941,11 +1833,9 @@ Industry pass €2,199 early-bird by 25 Jun 2027 or €2,599 standard, plus 23% 
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**2027-10-26** · **Sweden**
+**2027-10-26** · **Sweden** · [Event website](https://totalforsvarsmassan.se/en)
 
 Sweden's total defence trade show bringing together government agencies, the Swedish Armed Forces, municipalities, industry and civil-defence organisations to showcase military and civil defence, security, preparedness and emergency-response solutions.
-
-[Event website](https://totalforsvarsmassan.se/en)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -1978,11 +1868,9 @@ The organisers report approximately 15,000 attendees and 400 exhibitors in 2026,
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Medium](https://img.shields.io/static/v1?label=Tech&message=Medium&color=9a6700&style=flat-square) ![Biz: Medium](https://img.shields.io/static/v1?label=Biz&message=Medium&color=9a6700&style=flat-square)
 
-**2027-11-30** · **Germany**
+**2027-11-30** · **Germany** · [Event website](https://spacetechexpo-europe.com)
 
 Europe's largest B2B space event, covering launch services, satellite operations, communications and ground systems, materials, subsystems, engineering services, components and software. It combines a large exhibition with multiple conferences for space engineers, operators, suppliers, agencies and programme leads.
-
-[Event website](https://spacetechexpo-europe.com)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -2015,11 +1903,9 @@ The exhibitor list spans satellite operators/developers, ground systems, softwar
 
 ![Verdict: Maybe: check first](https://img.shields.io/static/v1?label=Verdict&message=Maybe%3A+check+first&color=9a6700&style=flat-square) ![Tech: Low](https://img.shields.io/static/v1?label=Tech&message=Low&color=cf222e&style=flat-square) ![Biz: High](https://img.shields.io/static/v1?label=Biz&message=High&color=1a7f37&style=flat-square)
 
-**TBD** · **United Kingdom**
+**TBD** · **United Kingdom** · [Event website](https://londondefenceconference.com)
 
 Invitation-only annual geopolitical defence and security conference in London bringing together allied leaders, policymakers, military, industry, academia and select media. It is a strategic policy forum rather than a technical expo, organised with King's College London and think-tank/media partners.
-
-[Event website](https://londondefenceconference.com)
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
