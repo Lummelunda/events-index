@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Event Index</title>
 <style>
-  :root { color-scheme: light dark; --bg:#fff; --fg:#1f2328; --muted:#59636e; --line:#d1d9e0; --soft:#f6f8fa; --link:#0969da; --faint:#6e7781; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#0d1117; --fg:#e6edf3; --muted:#9198a1; --line:#3d444d; --soft:#151b23; --link:#4493f8; --faint:#7d8590; } }
+  :root { color-scheme: light dark; --bg:#fff; --fg:#1f2328; --muted:#59636e; --line:#d1d9e0; --soft:#f6f8fa; --link:#0969da; --faint:#6e7781; --stripe:#f6f8fa; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0d1117; --fg:#e6edf3; --muted:#9198a1; --line:#3d444d; --soft:#151b23; --link:#4493f8; --faint:#7d8590; --stripe:#151b23; } }
   * { box-sizing: border-box; }
   body { margin:0; padding:24px; background:var(--bg); color:var(--fg); font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif; }
   h1 { margin:0 0 4px; font-size:24px; }
@@ -24,6 +24,7 @@
   th { background:var(--soft); cursor:pointer; white-space:nowrap; user-select:none; font-weight:600; }
   th[aria-sort=ascending]::after { content:" \25B2"; font-size:10px; } th[aria-sort=descending]::after { content:" \25BC"; font-size:10px; }
   tr:last-child td { border-bottom:none; }
+  tbody tr:nth-child(even) { background:var(--stripe); }
   td.date, th.date { white-space:nowrap; width:1%; }
   td.tags { min-width:180px; color:var(--muted); }
   .pill { display:inline-block; padding:1px 8px; border-radius:10px; font-size:12px; color:#fff; white-space:nowrap; }
@@ -38,7 +39,7 @@
 </head>
 <body>
 <h1>Event Index</h1>
-<p class="sub">Updated 2026-12-11 · Based on <a href="https://github.com/Lummelunda/events-index/blob/main/SCREENING.md">SCREENING.md</a></p>
+<p class="sub">Updated 2026-12-12 · Based on <a href="https://github.com/Lummelunda/events-index/blob/main/SCREENING.md">SCREENING.md</a></p>
 <div class="filters">
   <label>Search<input type="search" id="q" placeholder="name, city, tags"></label>
   <label>Verdict<select id="verdict"></select></label>
@@ -151,7 +152,7 @@
       var site = safeUrl(e.url);
       if (site) { var a = el("a", null, e.name); a.href = site; a.target = "_blank"; a.rel = "noopener"; tdName.appendChild(a); } else tdName.appendChild(el("span", null, e.name));
       var more = el("div", "small");
-      var det = el("a", null, "Details"); det.href = e.details; det.target = "_blank"; det.rel = "noopener";
+      var det = el("a", null, "Screening details"); det.href = e.details; det.target = "_blank"; det.rel = "noopener";
       more.appendChild(det);
       tdName.appendChild(more);
       tr.appendChild(tdName);
