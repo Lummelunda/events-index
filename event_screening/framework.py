@@ -55,7 +55,7 @@ def normalize(record: dict) -> dict:
     att["deadlines"] = [d for d in att["deadlines"] if isinstance(d, dict) and d.get("what")]
     for key in ("targets_seen", "candidates_seen", "mechanisms_seen"):
         att[key] = [str(x).strip() for x in att[key] if str(x).strip()]
-    att["candidates_seen"] = att["candidates_seen"][:5]
+    att["candidates_seen"] = att["candidates_seen"][:3]
     if att.get("published_cost") is not None:
         att["published_cost"] = str(att["published_cost"]).strip() or None
     return record
