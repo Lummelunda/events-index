@@ -151,7 +151,7 @@
       var site = safeUrl(e.url);
       if (site) { var a = el("a", null, e.name); a.href = site; a.target = "_blank"; a.rel = "noopener"; tdName.appendChild(a); } else tdName.appendChild(el("span", null, e.name));
       var more = el("div", "small");
-      var det = el("a", null, "Details"); det.href = e.details; det.target = "_blank"; det.rel = "noopener";
+      var det = el("a", null, "Screening details"); det.href = e.details; det.target = "_blank"; det.rel = "noopener";
       more.appendChild(det);
       tdName.appendChild(more);
       tr.appendChild(tdName);
