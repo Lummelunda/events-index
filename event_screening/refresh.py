@@ -8,6 +8,7 @@ import time
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
+import framework
 import verdicts
 from firecrawl import Firecrawl
 from openai import OpenAI
@@ -562,6 +563,7 @@ def process_url(
     matched_id = record.pop("matched_event_id", None)
     if isinstance(record.get("attendance"), dict) and record["attendance"].get("verdict"):
         record["attendance"]["verdict"] = verdicts.normalize(record["attendance"]["verdict"])
+    framework.normalize(record)
     new_meta = record.setdefault("metadata", {})
     new_start = new_meta.get("start")
 

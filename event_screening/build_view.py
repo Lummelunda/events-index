@@ -89,6 +89,30 @@ def is_past(record: dict, today: str) -> bool:
     return bool(end_or_start and end_or_start < today)
 
 
+def framework_block(m: dict, a: dict) -> str:
+    """The event-framework details (format, evidence level, steps, deadlines, targets), if any."""
+    rows = []
+    if m.get("format"):
+        rows.append(f"- **Format:** {m['format']}")
+    if m.get("edition_status") and m["edition_status"] != "unknown":
+        rows.append(f"- **Edition:** {m['edition_status']}")
+    if a.get("fit_evidence_level"):
+        rows.append(f"- **Evidence of fit:** {a['fit_evidence_level']}")
+    if a.get("steps_advanced"):
+        rows.append(f"- **Commercial steps it could advance:** {', '.join(a['steps_advanced'])}")
+    if a.get("published_cost"):
+        rows.append(f"- **Published cost:** {a['published_cost']}")
+    if a.get("deadlines"):
+        rows.append("- **Deadlines:** " + "; ".join(f"{d.get('what')} ({d.get('date') or 'date unknown'})" for d in a["deadlines"]))
+    if a.get("targets_seen"):
+        rows.append(f"- **Target organisations seen:** {'; '.join(a['targets_seen'])}")
+    if a.get("candidates_seen"):
+        rows.append(f"- **New candidates:** {'; '.join(a['candidates_seen'])}")
+    if a.get("mechanisms_seen"):
+        rows.append(f"- **Ways to engage:** {'; '.join(a['mechanisms_seen'])}")
+    return ("#### Framework\n\n" + "\n".join(rows) + "\n") if rows else ""
+
+
 GITHUB_BLOB = "https://github.com/Lummelunda/events-index/blob/main"
 
 
@@ -138,12 +162,14 @@ def write_filter_page(items: list, tracked: dict, today: str) -> None:
             "country": m.get("country") or "",
             "tags": [t.strip() for t in (m.get("domain_tags") or "").split(",") if t.strip()],
             "type": type_label(m.get("type")),
+            "format": m.get("format") or "",
+            "level": a.get("fit_evidence_level") or "",
             "verdict": verdict,
             "biz": (a.get("business_fit") or "").capitalize(),
             "tech": (a.get("technical_fit") or "").capitalize(),
             "tracked": tracking.status_label(track) if track else "",
             "search": " ".join(
-                str(x) for x in [name, place, m.get("country"), m.get("type"), m.get("domain_tags"), m.get("description")] if x
+                str(x) for x in [name, place, m.get("country"), m.get("type"), m.get("format"), m.get("domain_tags"), m.get("description")] if x
             ).lower(),
         })
     data = json.dumps(rows, ensure_ascii=False).replace("</", "<\\/")
@@ -244,6 +270,7 @@ def main():
                 f"· Exhibition: {format_expo(m.get('has_expo'))}"
             )
             next_step = linkify(a.get("next_step_to_verify"))
+            framework_md = framework_block(m, a)
 
             track = tracked.get(filename.removesuffix(".json"))
             track_md = tracking.readme_block(track) if track else None
@@ -263,6 +290,7 @@ def main():
                 f"{linkify(a.get('business_fit_evidence'))}\n",
                 "#### Access\n",
                 f"{linkify(a.get('access'))}\n",
+                *([framework_md] if framework_md else []),
                 f"> **Next step to verify:** {next_step}\n",
                 "</details>\n",
                 f"<sub>Last checked: {a.get('last_checked') or '-'} · Recheck after: {a.get('recheck_after') or '-'} · [JSON](event_screening/events/{filename})</sub>\n",

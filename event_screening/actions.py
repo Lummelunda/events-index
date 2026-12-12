@@ -101,6 +101,7 @@ def snapshot_of(events: list[dict]) -> dict:
             "city": m.get("city"), "country": m.get("country"),
             "verdict": verdicts.normalize(a.get("verdict")), "technical_fit": a.get("technical_fit"),
             "business_fit": a.get("business_fit"),
+            "fit_evidence_level": a.get("fit_evidence_level"),
         }
     return out
 
@@ -125,6 +126,9 @@ def diff_snapshots(old: dict, new: dict, today: str) -> list[dict]:
         for key, label in (("technical_fit", "Technical fit"), ("business_fit", "Business fit")):
             if o[key] != n[key]:
                 items.append({"name": name, "change": f"**{label}:** {o[key] or 'unassessed'} → {n[key] or 'unassessed'}"})
+        # Older snapshots have no evidence level; only report a change once both runs have one.
+        if o.get("fit_evidence_level") and o.get("fit_evidence_level") != n.get("fit_evidence_level"):
+            items.append({"name": name, "change": f"**Evidence level:** {o['fit_evidence_level']} → {n.get('fit_evidence_level') or 'unassessed'}"})
     for eid, o in old.items():
         if eid not in new and (o.get("end") or o.get("start") or "9999") >= today:
             items.append({"name": o.get("name") or eid, "change": "**No longer listed** (cancelled, renamed or moved to a new edition?)"})
