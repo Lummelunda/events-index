@@ -60,7 +60,7 @@ Half-day high-level policy and business conference (11:30–14:35) at the Govern
 
 #### Technical fit — Low
 
-No technical track, demo or exhibitor list is published; the programme is a policy/business framing of dual-use investment for eastern-border security and resilience, with the EU Commissioner for Defence and Space (Andrius Kubilius) confirmed as a speaker, so defence/space themes are present but no edge AI, CV or autonomy content is named ([1](https://eurochambres.eu/event/from-frontline-to-growth-engine)).
+No technical track, demo or exhibitor list is published; the programme is a policy/business framing of dual-use investment for eastern-border security and resilience, with the EU Commissioner for Defence and Space confirmed as a speaker, so defence/space themes are present but no edge AI, CV or autonomy content is named ([1](https://eurochambres.eu/event/from-frontline-to-growth-engine)).
 
 #### Business fit — Medium
 
@@ -77,7 +77,6 @@ Registration via the event's Microsoft Forms link; separate expression of intere
 - **Evidence of fit:** market relevance
 - **Commercial steps it could advance:** Discovery (inferred), Qualification (inferred), Reach (inferred), Conversation (confirmed)
 - **Deadlines:** Expression of interest for B2B matchmaking sessions (2026-12-16)
-- **New candidates:** European Commission (Commissioner for Defence and Space Andrius Kubilius): confirmed speaker — EU-level requirement owner and funder for defence and space capability, incl. border security and space ground segment.
 - **Ways to engage:** Organised B2B matchmaking sessions for dual-use sectors, brokered by national chambers (fee, subject to confirmation); Online registration form for the conference
 
 > **Next step to verify:** Whether the B2B matchmaking pool actually contains defence/space primes, Baltic uncrewed-systems or border-security integrators (and what the fee is) — must be settled before the 16 December interest deadline, three days out.
@@ -249,10 +248,10 @@ Registration via web form required; event is open to Ocean Autonomy Cluster memb
 
 - **Format:** Conference without exhibition
 - **Edition:** confirmed
-- **Evidence of fit:** demand signal
+- **Evidence of fit:** technical fit
 - **Commercial steps it could advance:** Discovery (inferred), Qualification (inferred), Reach (inferred), Conversation (inferred), Proof (confirmed)
 - **New candidates:** Skarv Technologies: AUV OEM presenting the CORAX-based SUBSCAN system in Session Four; candidate host platform for onboard inference and model assurance; Water Linked: sonar OEM supplying the 3D-15 sensor in SUBSCAN; edge sensor-processing integration route
-- **Ways to engage:** Open call to demonstrate at the Demo Day (email to frode@fi-nor.no); Live demonstration block at Nyhavna pier, 09:00-12:00 on 29 January; Available meeting rooms on the Demo Day afternoon; Curated invitation-based registration with organiser selection
+- **Ways to engage:** Open call to demonstrate at the Demo Day (by email to the organiser); Live demonstration block at Nyhavna pier, 09:00-12:00 on 29 January; Available meeting rooms on the Demo Day afternoon; Curated invitation-based registration with organiser selection
 
 > **Next step to verify:** Whether the still-TBA agenda and speaker list will include defence requirement owners (Forsvaret, FFI, Kystverket, Kongsberg-type primes) and whether a Demo Day slot or 1:1 with Skarv/Water Linked/SINTEF Ocean can be secured.
 
