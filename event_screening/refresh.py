@@ -355,7 +355,7 @@ def evaluate_event(
     today = datetime.date.today().isoformat()
     user_msg = f"Today's date: {today}\nSupplied URL: {url}\n\n"
     if existing:
-        user_msg += f"Previous JSON record:\n```json\n{json.dumps(existing, indent=2)}\n```\n\n"
+        user_msg += f"Previous JSON record:\n```json\n{json.dumps(framework.baseline(existing), indent=2)}\n```\n\n"
 
     if all_existing:
         catalog = [
