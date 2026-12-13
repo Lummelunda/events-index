@@ -25,7 +25,7 @@
     "next_step_to_verify": "Whether the still-TBA agenda and speaker list will include defence requirement owners (Forsvaret, FFI, Kystverket, Kongsberg-type primes) and whether a Demo Day slot or 1:1 with Skarv/Water Linked/SINTEF Ocean can be secured.",
     "last_checked": "2026-12-13",
     "recheck_after": "2027-01-05",
-    "fit_evidence_level": "demand signal",
+    "fit_evidence_level": "technical fit",
     "steps_advanced": [
       "Discovery (inferred)",
       "Qualification (inferred)",
@@ -41,7 +41,7 @@
       "Water Linked: sonar OEM supplying the 3D-15 sensor in SUBSCAN; edge sensor-processing integration route"
     ],
     "mechanisms_seen": [
-      "Open call to demonstrate at the Demo Day (email to frode@fi-nor.no)",
+      "Open call to demonstrate at the Demo Day (by email to the organiser)",
       "Live demonstration block at Nyhavna pier, 09:00-12:00 on 29 January",
       "Available meeting rooms on the Demo Day afternoon",
       "Curated invitation-based registration with organiser selection"

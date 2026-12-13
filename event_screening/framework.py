@@ -5,6 +5,8 @@ The screening prompt (`criteria.md`) asks for fields such as `format`, `steps_ad
 on the allowed list. This keeps saved events consistent, so the pages never have to guess.
 """
 
+import re
+
 FORMATS = [
     "Buyer industry day",
     "Demonstration week / exercise / trial",
@@ -39,6 +41,22 @@ def _as_list(value) -> list:
     return value if isinstance(value, list) else [value]
 
 
+EMAIL = re.compile(r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+")
+PHONE = re.compile(r"(?<![\w/-])(?:\+\d[\d ()-]{7,}\d|0\d{1,3}[ -]\d{2,4}[ -]\d{2,4}(?:[ -]\d{2,4})?)(?![\w/-])")
+
+
+def scrub(value):
+    """Remove email addresses and phone-number-like strings from all text in `value`."""
+    if isinstance(value, str):
+        value = EMAIL.sub("[email removed]", value)
+        return PHONE.sub("[number removed]", value)
+    if isinstance(value, list):
+        return [scrub(v) for v in value]
+    if isinstance(value, dict):
+        return {k: scrub(v) for k, v in value.items()}
+    return value
+
+
 def normalize(record: dict) -> dict:
     """Fix the framework fields of one record in place and return it."""
     meta = record.setdefault("metadata", {})
@@ -58,4 +76,6 @@ def normalize(record: dict) -> dict:
     att["candidates_seen"] = att["candidates_seen"][:3]
     if att.get("published_cost") is not None:
         att["published_cost"] = str(att["published_cost"]).strip() or None
+    record["metadata"] = scrub(meta)
+    record["attendance"] = scrub(att)
     return record
