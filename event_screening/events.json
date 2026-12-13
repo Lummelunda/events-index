@@ -37,25 +37,49 @@
         "name": "From Frontline to Growth Engine",
         "start": "2027-01-14",
         "end": "2027-01-14",
-        "description": "High-level policy and business conference on strategic dual-use investment, economic resilience and security, with dedicated B2B matchmaking for dual-use sectors. It is held in Vilnius during the start of Lithuania's 2027 EU Council Presidency.",
+        "description": "Half-day high-level policy and business conference (11:30–14:35) at the Government of the Republic of Lithuania in Vilnius, on how strategic dual-use investment can strengthen Europe's eastern border regions' security and competitiveness, timed to Lithuania's incoming 2027 EU Council Presidency. It is followed by dedicated B2B matchmaking sessions for dual-use sectors.",
         "country": "Lithuania",
         "city": "Vilnius",
-        "domain_tags": "dual-use, defence, space, security, competitiveness, EU policy, B2B matchmaking",
+        "domain_tags": "dual-use, defence, space, security, EU policy, competitiveness, B2B matchmaking, Lithuania",
         "type": "conference",
-        "has_expo": false
+        "has_expo": false,
+        "format": "Conference without exhibition",
+        "edition_status": "confirmed"
       },
       "attendance": {
         "url": "https://eurochambres.eu/event/from-frontline-to-growth-engine",
         "participation_mode": "attend",
         "technical_fit": "low",
-        "technical_fit_evidence": "No technical track or exhibitor list is published; the programme is a high-level policy/business conference, with dual-use security/competitiveness themes and a confirmed EU Commissioner for Defence and Space speaker relevant to edge AI in defence, space and border/uncrewed systems (https://eurochambres.eu/event/from-frontline-to-growth-engine).",
+        "technical_fit_evidence": "No technical track, demo or exhibitor list is published; the programme is a policy/business framing of dual-use investment for eastern-border security and resilience, with the EU Commissioner for Defence and Space (Andrius Kubilius) confirmed as a speaker, so defence/space themes are present but no edge AI, CV or autonomy content is named (https://eurochambres.eu/event/from-frontline-to-growth-engine).",
         "business_fit": "medium",
-        "business_fit_evidence": "Dedicated B2B matchmaking targets dual-use sectors and sits alongside a high-level event with the Lithuanian Prime Minister and EU Commissioner for Defence and Space, giving access to policymakers and business leaders; register interest by 16 December, with chamber confirmation and a fee for selected companies (https://eurochambres.eu/event/from-frontline-to-growth-engine). A conversation could explore edge AI for border monitoring, uncrewed systems and space ground-segment work with Lithuanian/EU dual-use integrators.",
-        "access": "Registration via the event's Microsoft Forms link; B2B matchmaking interest deadline is 16 December; B2B participation is subject to confirmation by national chambers and a fee applies to selected companies.",
+        "business_fit_evidence": "The event pairs a high-level session with the Lithuanian PM and the EU Commissioner for Defence and Space with dedicated B2B matchmaking targeting dual-use sectors, brokered by national chambers — a route to Baltic and EU dual-use firms and to EU-level defence/space policy owners; a conversation could test edge AI for border monitoring, uncrewed systems and space ground segment (https://eurochambres.eu/event/from-frontline-to-growth-engine).",
+        "access": "Registration via the event's Microsoft Forms link; separate expression of interest for the B2B matchmaking sessions with a 16 December deadline; B2B participation is subject to confirmation by the respective national chambers and a participation fee applies to selected companies (amount unpublished). Venue is the Government of the Republic of Lithuania building, Gedimino Pr. 11, Vilnius.",
         "verdict": "Maybe: check first",
-        "next_step_to_verify": "Confirm the B2B matchmaking participant profile (defence/space primes, uncrewed-systems or border-security integrators) and the fee before the 16 December deadline; if the attendee mix is only policy/general business, downgrade.",
-        "last_checked": "2026-12-10",
-        "recheck_after": "2026-12-15"
+        "next_step_to_verify": "Whether the B2B matchmaking pool actually contains defence/space primes, Baltic uncrewed-systems or border-security integrators (and what the fee is) — must be settled before the 16 December interest deadline, three days out.",
+        "last_checked": "2026-12-13",
+        "recheck_after": "2026-12-15",
+        "fit_evidence_level": "market relevance",
+        "steps_advanced": [
+          "Discovery (inferred)",
+          "Qualification (inferred)",
+          "Reach (inferred)",
+          "Conversation (confirmed)"
+        ],
+        "deadlines": [
+          {
+            "what": "Expression of interest for B2B matchmaking sessions",
+            "date": "2026-12-16"
+          }
+        ],
+        "published_cost": null,
+        "targets_seen": [],
+        "candidates_seen": [
+          "European Commission (Commissioner for Defence and Space Andrius Kubilius): confirmed speaker — EU-level requirement owner and funder for defence and space capability, incl. border security and space ground segment."
+        ],
+        "mechanisms_seen": [
+          "Organised B2B matchmaking sessions for dual-use sectors, brokered by national chambers (fee, subject to confirmation)",
+          "Online registration form for the conference"
+        ]
       }
     },
     {
