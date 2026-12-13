@@ -57,6 +57,20 @@ def scrub(value):
     return value
 
 
+REDERIVED = ["fit_evidence_level", "steps_advanced", "targets_seen", "candidates_seen", "mechanisms_seen"]
+
+
+def baseline(record: dict) -> dict:
+    """The previous record as the model should see it.
+
+    Judgement lists are left out so the model works them out again from the current pages;
+    otherwise it tends to copy earlier answers, including mistakes. Verdict, fit ratings,
+    dates and the other facts stay as the baseline.
+    """
+    out = {**record, "attendance": {k: v for k, v in record.get("attendance", {}).items() if k not in REDERIVED}}
+    return out
+
+
 def normalize(record: dict) -> dict:
     """Fix the framework fields of one record in place and return it."""
     meta = record.setdefault("metadata", {})

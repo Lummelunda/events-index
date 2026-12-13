@@ -7,7 +7,7 @@ Scaleout's goal is a purchase. Events cannot make anyone buy, but they can advan
 ## What you receive
 The user message contains, in this order:
 1. `Today's date` and `Supplied URL`: the event page to evaluate.
-2. `Previous JSON record` (only if this URL was evaluated before): the earlier result in the same format as your output. Use it as a baseline and update it; do not copy it blindly. It may use an older, shorter set of fields, in which case fill the new fields from the current evidence.
+2. `Previous JSON record` (only if this URL was evaluated before): the earlier result in the same format as your output. Use it as a baseline for facts, ratings and the verdict, and update it; do not copy it blindly. It deliberately omits `fit_evidence_level`, `steps_advanced`, `targets_seen`, `candidates_seen` and `mechanisms_seen`: work those out again from the current pages. It may use an older, shorter set of fields, in which case fill the new fields from the current evidence.
 3. `Already-tracked events index` (only if other events exist): a list of `{id, name, start, city, url}` for every event already in the index. It is used only to set `matched_event_id` (see Output format).
 4. `Scraped pages`: the text of the supplied page and a few of its subpages, each marked with its source URL (truncated if long).
 You may also use web search when something is missing. You cannot open links yourself, log in or fill in forms.
