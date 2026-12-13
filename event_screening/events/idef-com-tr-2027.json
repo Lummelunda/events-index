@@ -4,24 +4,50 @@
     "name": "IDEF 2027 – 18th International Defence Industry Fair",
     "start": "2027-05-03",
     "end": "2027-05-09",
-    "description": "IDEF 2027 is the 18th International Defence Industry Fair, a large Turkish defence trade show covering land, naval, aviation/aerospace, security, logistics and supply, with exhibitions, international delegations, meetings, ship visits and live demos.",
+    "description": "IDEF 2027 is the 18th edition of Türkiye's large international defence industry fair, covering land, naval, aviation and space, security, logistics and supply, with an exhibition plus a meetings platform, conference talks, ship visits, a live demo area and a start-up section. It is a trade-only event for defence industry professionals and official delegations.",
     "country": "Türkiye",
     "city": "Istanbul",
-    "domain_tags": "defence, land systems, naval, aerospace, security, uncrewed systems, logistics, edge AI",
+    "domain_tags": "defence, land systems, naval, aerospace, uncrewed systems, security, C2, edge AI",
     "type": "trade show",
-    "has_expo": true
+    "has_expo": true,
+    "format": "Trade show with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://idef.com.tr",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The official scope covers UAVs, satellite systems, naval platforms, communication equipment and security, and exhibitor logos include Aselsan and Turkish defence firms—relevant to onboard inference, sensor fusion and C2/edge deployment, though no edge-AI-specific track is published (https://idef.com.tr/ and https://idef.com.tr/kapsam/havacilik-ve-uzay).",
+    "technical_fit_evidence": "The published scope explicitly covers unmanned aerial vehicles, satellite systems, naval platforms and naval aviation equipment, and the site lists a live demo area for land vehicles plus a 'New Technologies' section; the exhibitor strip includes a drone/counter-drone firm and a marine robotics firm, all relevant to onboard inference and sensor-fusion deployment, though no edge-AI-specific track is published (https://idef.com.tr/kapsam/havacilik-ve-uzay and https://idef.com.tr).",
     "business_fit": "high",
-    "business_fit_evidence": "Hosted by the Turkish Ministry of National Defence and supported by the Presidency of Defence Industries, with a Meetings Platform for Turkish authorities, international delegations and companies; the 2025 edition reported 1,491 exhibitors and 967 delegation members (https://idef.com.tr/ and https://idef.com.tr/idef-etkinlik).",
-    "access": "Trade-only, 18+, free entry but mandatory online visitor pre-registration and confirmation code; visitor registration for 2027 is not yet open; ID required at entrance; exhibitor applications are open (https://idef.com.tr/sikca-sorulan-sorular and https://idef.com.tr/form).",
+    "business_fit_evidence": "The fair is hosted by the Turkish Ministry of National Defence and supported by the Presidency of Defence Industries, and its Meetings Platform is described as scheduled meetings between Turkish authorities, international delegations and participating companies; the organiser reports 1,491 exhibitors and 967 delegation members at the 2025 edition (https://idef.com.tr/idef-etkinlik and https://idef.com.tr).",
+    "access": "Trade-only, 18+, free of charge, but entry requires an online visitor pre-registration form and confirmation code in advance (no on-site registration); visitor registration for 2027 has not opened yet, while stand applications are open via the online form; visa is the visitor's own responsibility (https://idef.com.tr/sikca-sorulan-sorular and https://idef.com.tr/form).",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Check whether the IDEF 2027 fair programme/IDEF Talks agenda and visitor registration open, and confirm access to the Meetings Platform for foreign companies.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-03-08"
+    "next_step_to_verify": "Whether visitor pre-registration opens for foreign trade visitors and whether a non-Turkish company can book Meetings Platform slots with Turkish authorities and delegations.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-03-08",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (confirmed)",
+      "Reach (inferred)",
+      "Conversation (confirmed)",
+      "Proof (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": "Free of charge (visitor entry)",
+    "targets_seen": [],
+    "candidates_seen": [
+      "Ubeesky: listed in the exhibitor logo strip, labelled on the page as drone and counter-drone",
+      "Kraken Robotics: listed in the exhibitor logo strip as a marine robotics exhibitor",
+      "ASFAT: listed in the exhibitor logo strip as a state-owned defence contractor and systems integrator"
+    ],
+    "mechanisms_seen": [
+      "Meetings Platform for scheduled meetings between Turkish authorities, international delegations and companies",
+      "IDEF Talks panels and presentations",
+      "Live Demo Area with dynamic vehicle demonstrations for delegations",
+      "Ship Visits programme for international delegations",
+      "New Technologies section for emerging technology",
+      "D.O.T. – The Defenders of Tomorrow start-up and university project platform"
+    ]
   }
 }

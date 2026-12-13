@@ -4,24 +4,57 @@
     "name": "DSEI Germany 2027",
     "start": "2027-03-09",
     "end": "2027-03-12",
-    "description": "DSEI Germany is a large defence and security exhibition at Hanover Fairgrounds, organised around Bundeswehr operational domains including air/space, land, naval, cyber/information and joint support. It targets governments, armed forces, industry and research with exhibits, live demonstrations and a high-level conference.",
+    "description": "DSEI Germany is a large defence and security exhibition at Messegelände Hannover, structured around Bundeswehr operational domains (air & space, land, naval, cyber & information, joint support) with exhibits, live demonstrations and a curated high-level conference. It targets governments, armed forces, industry and research, positioning itself as a platform for Germany's defence industrial base and NATO's European pillar.",
     "country": "Germany",
     "city": "Hanover",
-    "domain_tags": "defence, security, multi-domain operations, land, naval, air & space, cyber & information, uncrewed systems, edge AI",
+    "domain_tags": "defence, security, multi-domain operations, land, naval, air & space, cyber & information, uncrewed systems, sensors, edge AI",
     "type": "trade show",
-    "has_expo": true
+    "has_expo": true,
+    "format": "Trade show with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://dsei-germany.com",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The exhibitor taxonomy includes edge computing modules, AI decision support, autonomous mission management, C5ISR, counter-UAS and uncrewed systems, with exhibitors such as Helsing, Quantum-Systems, HENSOLDT and Fraunhofer; the show is structured around Bundeswehr operational domains, creating direct use cases for offline inference and sensor fusion (https://www.dsei-germany.com/exhibit/exhibiting-companies).",
+    "technical_fit_evidence": "The exhibitor taxonomy explicitly lists 'Edge Computing Modules', 'AI Decision Support & Analytics Solutions', 'Autonomous Navigation & Perception Systems', 'Swarm & Collaborative Autonomy Solutions', 'C5ISR Systems & Integration' and 'Counter-UAS Systems', and the zones are built around Bundeswehr operational domains with live demonstrations — direct use cases for offline inference, sensor fusion and onboard autonomy (https://www.dsei-germany.com/exhibit/exhibiting-companies; https://dsei-germany.com).",
     "business_fit": "high",
-    "business_fit_evidence": "The event is backed by a quote from Federal Minister of Defence Boris Pistorius and a senior military advisory board, and exhibitors include Rheinmetall, KNDS, TKMS, Airbus, BAE Systems and HENSOLDT; the VIP Delegation Programme targets official delegations, giving access to Bundeswehr/MoD and prime integrators (https://dsei-germany.com; https://www.dsei-germany.com/exhibit/exhibiting-companies).",
-    "access": "Paid visitor pass required; Expo Pass €220/day early bird until 14 Dec 2026 (€255 standard), MeetMe €500/€570, Gateway €1,325/€1,500 excl. VAT; eligibility verification before badge issuance. Exhibitors register via EZONE.",
+    "business_fit_evidence": "The show is endorsed at ministerial level and steered by a retired general/vice-admiral advisory board, and the 2027 exhibitor list already includes Rheinmetall, HENSOLDT, Airbus, TKMS, Diehl, Kongsberg and BAE Systems plus a VIP Delegation Programme aimed at official delegations — a route to Bundeswehr/MoD requirement owners and prime integrators in one hall (https://dsei-germany.com; https://www.dsei-germany.com/exhibit/exhibiting-companies).",
+    "access": "Paid visitor pass with eligibility verification before badge issuance: Expo Pass €220/day early bird until 14 Dec 2026 (€255 standard), MeetMe €500/€570 excl. VAT, Gateway €1,325/€1,500 excl. VAT; exhibitors register via the EZONE portal.",
     "verdict": "Go",
-    "next_step_to_verify": "Before the 14 Dec 2026 early-bird deadline, confirm the published conference agenda and VIP delegation/exhibitor attendance for edge AI, autonomy and C2 buyers.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-01-19"
+    "next_step_to_verify": "Whether the published conference programme names Bundeswehr/MoD requirement owners or edge-AI, autonomy and C2 sessions — and settle the pass tier before the 14 Dec 2026 early-bird deadline.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-02-09",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (inferred)",
+      "Reach (inferred)",
+      "Conversation (confirmed)",
+      "Proof (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Early-bird ticket price deadline",
+        "date": "2026-12-14"
+      }
+    ],
+    "published_cost": "Expo Pass €220 per day excl. VAT early bird until 14 Dec 2026 (€255 standard); MeetMe €500 early bird / €570 standard excl. VAT; Gateway €1,325 early bird / €1,500 standard excl. VAT",
+    "targets_seen": [
+      "BAE Systems UK: exhibitor (stand H27-520, Naval zone)"
+    ],
+    "candidates_seen": [
+      "Quantum-Systems GmbH: listed exhibitor in the Air & Space zone (stand H27-1080), a maker of small uncrewed air systems",
+      "Rheinmetall AG: listed exhibitor in the Land zone (stand H27-440), a builder of armoured vehicles, weapons and uncrewed ground systems",
+      "HENSOLDT: listed exhibitor in the Land zone (stand H27-350), a supplier of radar, optronics and sensor systems"
+    ],
+    "mechanisms_seen": [
+      "MeetMe in-app networking and meeting booking with meeting tables in the MeetMe Zone",
+      "VIP Delegation Programme for official delegations",
+      "Live demonstrations inside the domain zones",
+      "Start-Up Zone",
+      "Conference stages with priority seating for higher pass tiers",
+      "Meet the Advisors session with the military advisory board"
+    ]
   }
 }

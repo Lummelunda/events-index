@@ -4,24 +4,54 @@
     "name": "IDET 2027 – International Defence and Security Technologies Fair",
     "start": "2027-05-26",
     "end": "2027-05-28",
-    "description": "Biennial Central European defence and security technology trade fair, designed as an export platform for the Czech defence industry, with the Czech Ministry of Defence and Czech Army as major participants and an outdoor IDET Arena for dynamic equipment demonstrations.",
+    "description": "Biennial Central European defence and security technology trade fair, designed as an export platform for the Czech defence and security industry, with an outdoor IDET Arena for dynamic military, police and fire-service demonstrations. Runs alongside the PYROS and ISET fairs at the Brno Exhibition Centre.",
     "country": "Czech Republic",
     "city": "Brno",
-    "domain_tags": "defence, security, C4I2, command and communications, observation/ISR, uncrewed systems, space technology, police/fire/rescue",
+    "domain_tags": "defence, security, C4I2, command and communications, ISR, observation equipment, uncrewed systems, space technology, police and fire rescue",
     "type": "trade show",
-    "has_expo": true
+    "has_expo": true,
+    "format": "Trade show with exhibition",
+    "edition_status": "confirmed",
+    "aliases": [
+      "http://bvv.cz/en/idet"
+    ]
   },
   "attendance": {
     "url": "https://bvv.cz/en/idet",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The 2027 agenda is not yet published; prior-edition baseline includes IDET Arena live UAV manufacturing/assembly by the University of Defence and 3DFENSE plus exhibition sectors for C4I2, command/communication, observation and space technology, giving a venue to discuss local inference for uncrewed/ISR and C2 use cases (https://www.bvv.cz/en/idet/idet-arena; https://www.bvv.cz/en/idet/for-exhibitors).",
+    "technical_fit_evidence": "The 2027 programme is unpublished, but the published sector list covers C4I2, command and communication systems, observation equipment, uncrewed systems and space technology, and the prior-edition IDET Arena ran commercial demonstration slots including a UGV and live UAV assembly by a university/industry pair — a venue to discuss onboard inference and C2 integration for ISR and uncrewed platforms (https://www.bvv.cz/en/idet/for-exhibitors; https://www.bvv.cz/en/idet/idet-arena).",
     "business_fit": "high",
-    "business_fit_evidence": "The Czech Ministry of Defence and Czech Army are the largest exhibitors, with foreign military and ministry-of-defence delegations from more than 50 countries; the prior edition also saw Lockheed Martin industrial-cooperation agreements, so attendance or exhibiting can reach national procurement and prime/integrator teams for edge ModelOps and C4I2 deployment conversations (https://www.bvv.cz/en/idet/event-profile; https://www.bvv.cz/en/idet/news/three-new-lockheed-martin-agreements-with-czech-companies-signed-at-idet).",
-    "access": "Trade-visitor registration required; 2027 ticket fees and opening hours are not yet published. Exhibitor applications have a discounted deadline of 2026-12-10 (https://www.bvv.cz/en/idet/for-visitors; https://www.bvv.cz/en/idet/for-exhibitors).",
+    "business_fit_evidence": "The fair is explicitly built as an export platform for the Czech defence industry, the Czech Armed Forces and the state security services are named participants on the arena grounds, and delegations from more than 50 countries attend; the 2025 edition saw Lockheed Martin sign three industrial-cooperation agreements with Czech companies, so attendance reaches national procurement, security-service and prime/integrator teams (https://bvv.cz/en/idet; https://www.bvv.cz/en/idet/news/three-new-lockheed-martin-agreements-with-czech-companies-signed-at-idet).",
+    "access": "Trade-visitor registration required; 2027 opening hours and visitor ticket prices are still 'to be specified'. Exhibiting is via an online application form with a published price list (covered space 7,750 CZK/sqm and 11,000 CZK registration fee after the 10 Dec 2026 discount deadline).",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Check the 2027 exhibitor catalogue and arena/conference programme for confirmed Czech MoD/Army, prime/integrator and edge-AI/C4I2/UAV exhibitors or sessions.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-04-07"
+    "next_step_to_verify": "Check the 2027 exhibitor catalogue and the IDET Arena/accompanying programme for confirmed Czech MoD/Army, prime/integrator and edge-AI, C4I2 or UAV exhibitors and demo slots.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-04-07",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (confirmed)",
+      "Reach (inferred)",
+      "Proof (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Exhibitor application at discounted rate",
+        "date": "2026-12-10"
+      }
+    ],
+    "published_cost": null,
+    "targets_seen": [],
+    "candidates_seen": [
+      "Excalibur Army: demonstrated its AM-70 EX mobile bridge vehicle in an IDET Arena commercial demonstration slot",
+      "UGV Machinery: demonstrated its UNEX unmanned ground vehicle in an IDET Arena commercial demonstration slot",
+      "Lockheed Martin: signed three industrial-cooperation agreements with Czech companies at the fair"
+    ],
+    "mechanisms_seen": [
+      "IDET Arena outdoor commercial demonstration slots",
+      "i-catalogue exhibitor listing",
+      "GOLDEN IDET exhibit award",
+      "Online exhibitor application and stand-package booking"
+    ]
   }
 }

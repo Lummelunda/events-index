@@ -4,24 +4,51 @@
     "name": "DALO Industry Days 2027",
     "start": "2027-08-24",
     "end": "2027-08-26",
-    "description": "DALO Industry Days is Denmark's MoD/DALO/FMI-hosted defence industry exhibition, covering land, maritime, air & space, cyber, IT and security. The 2027 edition expands to three days and a larger exhibition area; the 2026 baseline drew 1,244 exhibitors and 21,095 attendees.",
+    "description": "Denmark's MoD/DALO-hosted defence industry exhibition, run under the ministry's Open for Business strategy and covering land, maritime, air & space, cyber, IT and security. The 2027 edition adds a third day and a larger exhibition area; the 2026 edition reported 1,244 exhibitors and 21,095 attendees.",
     "country": "Denmark",
     "city": "Herning",
     "domain_tags": "defence, land systems, maritime, air and space, cyber, security, defence industry, edge AI",
     "type": "trade show",
-    "has_expo": true
+    "has_expo": true,
+    "format": "Trade show with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://daloindustrydays.com",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The 2027 stage programme is not yet published, but the exhibition spans land, maritime, air & space, cyber, IT and security and promises stage talks plus technology/equipment demonstrations, giving a route to test edge inference, sensor fusion and C2/TAK use cases against operational defence needs (https://www.daloindustrydays.com/exhibition/useful-info; https://daloindustrydays.com).",
+    "technical_fit_evidence": "The 2027 stage programme is unpublished, but the organisers promise talks on stage plus live demonstrations of technology and equipment across land, maritime, air & space, cyber, IT and security, which is where edge inference, sensor processing and C2/TAK integration would be shown and compared against operational use (https://www.daloindustrydays.com/exhibition/useful-info; https://daloindustrydays.com).",
     "business_fit": "high",
-    "business_fit_evidence": "DALO/FMI hosts the event and advertises direct access to DALO case officers, operational units and international delegations, with a 2026 baseline of 1,244 exhibitors and 21,095 attendees. Conversations could target Danish Armed Forces acquisition, Nordic primes and integrators for edge deployment, assurance and sovereign fleet learning (https://daloindustrydays.com).",
-    "access": "The event is unclassified and requires no security clearance. New-exhibitor registration opens 14 December 2026; visitor ticket/registration details are not yet published.",
+    "business_fit_evidence": "DALO and the Danish Ministry of Defence host the event and advertise direct access to DALO case officers, operational units and international delegations, with a 2026 baseline of 1,244 exhibitors and 21,095 attendees from 51 visitor countries. A conversation could explore Danish acquisition routes, edge deployment on fielded systems and Nordic prime/integrator partnerships (https://daloindustrydays.com).",
+    "access": "Unclassified event with no security-clearance requirement. Exhibitor stand applications open Monday 14 December 2026 at 10:00; visitor registration and ticket details are not yet published. DALO staff and other governmental participants are explicitly permitted to engage with exhibitors, subject to tender-conflict rules.",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Check whether visitor registration is open/free and whether the 2027 stage programme or exhibitor demo list names edge AI, ISR/C2, uncrewed systems or Danish/Allied operational buyers.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-06-29"
+    "next_step_to_verify": "Check whether visitor registration opens and on what terms, and whether the 2027 stage programme or exhibitor list names edge AI, ISR/C2, uncrewed systems or Danish/Allied operational buyers.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-06-29",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (inferred)",
+      "Reach (confirmed)",
+      "Conversation (inferred)",
+      "Procurement (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Exhibitor stand applications open",
+        "date": "2026-12-14"
+      }
+    ],
+    "published_cost": null,
+    "targets_seen": [],
+    "candidates_seen": [
+      "Danish Armed Forces: named as the audience the event brings together with DALO and the defence industry, with DALO advertising access to operational units"
+    ],
+    "mechanisms_seen": [
+      "Exhibitor stands across land, maritime, air & space, cyber, IT and security",
+      "Stage talks (programme to follow)",
+      "Live demonstrations of technology and equipment",
+      "Advertised direct access to DALO case officers, operational units and international delegations"
+    ]
   }
 }

@@ -4,24 +4,50 @@
     "name": "Munich Security Conference 2027 (MSC 2027)",
     "start": "2027-02-12",
     "end": "2027-02-14",
-    "description": "The 63rd Munich Security Conference is a high-level international security policy forum assembling heads of state, ministers, international organizations, business, media, and academia. The 2027 main programme focuses on geopolitics, transatlantic relations, Europe and Germany's global security role, regional conflicts, and the security implications of technology.",
+    "description": "The 63rd Munich Security Conference is a high-level international security policy forum assembling heads of state, ministers, international organisations, business and academia. The 2027 programme centres on geopolitics, transatlantic relations, Europe and Germany's global security role, regional conflicts and the security implications of technology.",
     "country": "Germany",
     "city": "Munich",
     "domain_tags": "defence, security policy, geopolitics, transatlantic relations, cyber security, dual-use technology",
     "type": "conference",
-    "has_expo": false
+    "has_expo": false,
+    "format": "Conference without exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://securityconference.org/en/msc",
     "participation_mode": "attend",
     "technical_fit": "low",
-    "technical_fit_evidence": "MSC 2027 is primarily a senior policy forum; the published outline centres on geopolitics, transatlantic relations, regional conflicts, and broad technology-security implications rather than technical tracks or edge-AI demonstrations. The full main programme is not due until February 2027, so technical depth remains unconfirmed (https://securityconference.org/en/events/msc-2027).",
+    "technical_fit_evidence": "No technical track or demo is published; the 2027 outline names only the security implications of technological developments alongside geopolitics and regional conflicts. The full main programme is not due until February 2027, so edge-AI or computer-vision content remains unconfirmed (https://securityconference.org/en/events/msc-2027).",
     "business_fit": "medium",
-    "business_fit_evidence": "The MSC assembles more than 800 senior decision-makers, including heads of state, ministers, international organisations, and business leaders, giving unusually high-level access if attendance is secured. Official side events are positioned as direct-access formats to decision-makers and experts, though access is curated rather than open (https://securityconference.org/en/msc/; https://securityconference.org/en/msc/side-events/).",
-    "access": "Main conference attendance is invitation-based rather than open registration. Media accreditation runs via the Press Portal from 2026-12-01 to 2027-01-22; selected panels are livestreamed and public side events are planned.",
+    "business_fit_evidence": "The MSC assembles more than 800 senior decision-makers, including heads of state, ministers, international organisations and business leaders, and official side events are positioned as direct access to decision-makers and experts. Access is curated rather than open, so a conversation could explore high-level defence-tech priorities but not programme-level requirements (https://securityconference.org/en/msc/; https://securityconference.org/en/msc/side-events/).",
+    "access": "Main conference attendance is invitation-based; no public ticket is published. Media accreditation runs via the Press Portal from 2026-12-01 to 2027-01-22 and requires a police background check; selected panels are livestreamed and public side events are planned. The side-event application deadline for partners was 2026-10-18.",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Check the MSC 2027 programme and side-event list when published in February 2027 for edge-AI, cyber, and defence-tech sessions, and confirm whether an invitation or partner-hosted side event is feasible.",
-    "last_checked": "2026-12-11",
-    "recheck_after": "2027-01-01"
+    "next_step_to_verify": "Confirm whether an invitation to the main conference or a partner-hosted side event is obtainable, since there is no open registration and the side-event application window has closed.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-01-01",
+    "fit_evidence_level": "market relevance",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Reach (inferred)",
+      "Conversation (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Side event application deadline",
+        "date": "2026-10-18"
+      },
+      {
+        "what": "Media accreditation deadline",
+        "date": "2027-01-22"
+      }
+    ],
+    "published_cost": null,
+    "targets_seen": [],
+    "candidates_seen": [],
+    "mechanisms_seen": [
+      "Official side events (application closed)",
+      "Public side events on the sidelines",
+      "Livestreams of selected panels"
+    ]
   }
 }

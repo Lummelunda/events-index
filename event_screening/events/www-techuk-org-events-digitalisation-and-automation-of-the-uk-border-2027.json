@@ -4,24 +4,38 @@
     "name": "Digitalisation and automation of the UK border",
     "start": "2027-01-12",
     "end": "2027-01-12",
-    "description": "A one-hour techUK industry briefing in London at which the Director General of UK Border Force presents on technology and automation for a secure, efficient and world-leading UK border. It targets UK government technology suppliers and public-sector technology stakeholders.",
+    "description": "A one-hour in-person techUK industry briefing in London at which the Director General of UK Border Force presents on technology and automation for a secure, efficient and world-leading UK border. Aimed at UK government technology suppliers and public-sector technology stakeholders.",
     "country": "United Kingdom",
     "city": "London",
-    "domain_tags": "border security, digitalisation, automation, public sector technology, government IT, edge AI",
-    "type": "industry briefing",
-    "has_expo": false
+    "domain_tags": "border security, digitalisation, automation, biometrics, public sector technology, edge AI",
+    "type": "briefing or seminar",
+    "has_expo": false,
+    "format": "Briefing / seminar",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://techuk.org/events/digitalisation-and-automation-of-the-uk-border",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The confirmed session is a presentation by the Director General of UK Border Force on technology and automation keeping the border secure, efficient and world-leading, which maps to edge AI at ports and checkpoints, but the page gives no session-level detail on local inference, model assurance or multi-site deployment. Source: https://techuk.org/events/digitalisation-and-automation-of-the-uk-border",
+    "technical_fit_evidence": "The only published session is a presentation by the Director General of UK Border Force on how technology and automation keep the border secure, efficient and world-leading; border automation is a biometric and computer-vision-heavy domain, but the page names no AI, edge-inference or model-assurance detail. Source: https://techuk.org/events/digitalisation-and-automation-of-the-uk-border",
     "business_fit": "medium",
-    "business_fit_evidence": "The event offers direct access to the Director General of UK Border Force, a senior government owner of border technology and automation; a conversation could explore operational AI assurance, local inference at border sites and integration or procurement routes. Source: https://techuk.org/events/digitalisation-and-automation-of-the-uk-border",
-    "access": "Free; a free techUK website account is required to book, and sign-in is needed to see available tickets. In-person at techUK, 10 St Bride St, London.",
+    "business_fit_evidence": "Free, direct access to the most senior official of UK Border Force, the requirement owner for a stated generational border technology transformation; a conversation could explore where inference runs at ports and checkpoints, how models are assured and updated across sites, and supplier routes. Source: https://techuk.org/events/digitalisation-and-automation-of-the-uk-border",
+    "access": "Free to attend, but a free techUK website account is required to book and sign-in is needed to see available tickets. In person at techUK, 10 St Bride St, London EC4A 4AD, 14:00-15:00 GMT.",
     "verdict": "Go",
-    "next_step_to_verify": "Confirm whether the one-hour briefing includes Q&A or technical detail and the expected attendee mix (Border Force operational/technical leads vs policy audience).",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2026-12-22"
+    "next_step_to_verify": "Confirm whether the one-hour briefing includes Q&A or networking time and whether Border Force operational/technical leads (not only policy or commercial staff) attend.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2026-12-22",
+    "fit_evidence_level": "demand signal",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (inferred)",
+      "Reach (inferred)",
+      "Conversation (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": "Free",
+    "targets_seen": [],
+    "candidates_seen": [],
+    "mechanisms_seen": []
   }
 }

@@ -4,24 +4,49 @@
     "name": "Paris Air Show 2027",
     "start": "2027-06-14",
     "end": "2027-06-20",
-    "description": "The Paris Air Show is a biennial international aerospace and defence trade show at Paris-Le Bourget, covering civil and military aviation, space, drones and industrial innovation. It combines trade-only days with public days and attracts global manufacturers, delegations and media.",
+    "description": "The 56th Paris Air Show is a biennial international aerospace and defence trade show at Paris-Le Bourget covering civil and military aviation, space, drones and industrial innovation. Four trade-only days are followed by three public days with flying and static aircraft displays.",
     "country": "France",
     "city": "Paris",
-    "domain_tags": "aerospace, defence, aviation, space, drones, uncrewed systems, edge AI",
+    "domain_tags": "aerospace, defence, aviation, space, drones, uncrewed systems, ISR, edge AI",
     "type": "trade show",
-    "has_expo": true
+    "has_expo": true,
+    "format": "Trade show with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://siae.fr/en/the-show",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The official show page positions it as the world’s leading event for civil and defence aviation and space and highlights defence, drones and future-focused sectors; the 2025 edition drew 2,400 exhibitors and 155 aircraft, giving broad exposure to airborne and space platforms that host edge inference. Source: https://siae.fr/en/the-show",
+    "technical_fit_evidence": "The official show page frames the event around civil and defence aviation, space and drones, and reports 155 aircraft and 173 flying displays at the 2025 edition, i.e. dense exposure to airborne and space platforms that carry onboard sensors and compute. Source: https://siae.fr/en/the-show",
     "business_fit": "high",
-    "business_fit_evidence": "The official page says the show brings together manufacturers, decision-makers and official/institutional delegations, with 305,000 visitors and 2,200 journalists in 2025; this provides access to aerospace/defence primes, OEMs and government delegations for conversations on onboard AI, ISR and sovereign edge deployment. Source: https://siae.fr/en/the-show",
-    "access": "Trade days 14–17 June 2027 are restricted to visitors aged 16+ and require trade visitor registration/badge; general public days 18–20 June use paid tickets (€20–€35). See https://www.siae.fr/en/useful-info/ and https://www.siae.fr/en/tickets-and-pricing/.",
+    "business_fit_evidence": "The official page states the show convenes manufacturers, decision-makers and official and institutional delegations, with trade-only days 14-17 June 2027 (https://www.siae.fr/en/useful-info/); a third-party listing reports 141,000 trade visitors and 400 official delegations in 2025, giving stand-level access to aerospace/defence primes, OEMs and government delegations for conversations on onboard AI, ISR and sovereign edge deployment. Source: https://siae.fr/en/the-show",
+    "access": "Trade days 14-17 June 2027 are restricted to visitors aged 16+ and require trade-visitor registration/badge (price not published); public days 18-20 June use paid tickets (EUR 20 general admission, EUR 35 with grandstand, under-7s free). Free admission for students on Friday 18 June and jobseekers 18-20 June by prior application, applications open March 2027. See https://www.siae.fr/en/useful-info/ and https://www.siae.fr/en/tickets-and-pricing/.",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Check whether the 2027 conference programme and exhibitor list confirm edge-AI, autonomy, ISR and onboard-compute exhibitors or sessions, and confirm trade-visitor registration cost.",
-    "last_checked": "2026-12-11",
-    "recheck_after": "2027-04-19"
+    "next_step_to_verify": "Whether the 2027 exhibitor list and conference programme confirm edge-AI, autonomy, ISR and onboard-compute exhibitors or sessions, and what a trade-visitor badge costs.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-04-19",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (confirmed)",
+      "Reach (inferred)",
+      "Qualification (inferred)",
+      "Conversation (inferred)",
+      "Proof (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Student and jobseeker free-admission applications open (March 2027, exact date unpublished)",
+        "date": null
+      }
+    ],
+    "published_cost": "General public 1-day ticket EUR 20 incl. VAT; EUR 35 incl. VAT with grandstand seat; under-7s free (grandstand EUR 15). Trade visitor badge price not published.",
+    "targets_seen": [],
+    "candidates_seen": [],
+    "mechanisms_seen": [
+      "Trade-visitor-only days 14-17 June 2027 for professional attendance",
+      "Exhibition pavilions and exhibitor stands across the Le Bourget site",
+      "Static aircraft displays and daily flying displays",
+      "Organiser-described high-level content programme (topics not yet published)"
+    ]
   }
 }

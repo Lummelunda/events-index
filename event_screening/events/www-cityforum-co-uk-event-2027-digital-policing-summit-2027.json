@@ -4,24 +4,49 @@
     "name": "2027 Digital Policing Summit",
     "start": "2027-01-27",
     "end": "2027-01-27",
-    "description": "Cityforum's 2027 Digital Policing Summit is a one-day London summit on police reform, PoliceAI, and data foundations for modern policing. It targets senior UK policing, Home Office, NPCC, Police Digital Service and industry technology stakeholders.",
+    "description": "One-day Cityforum policy summit in London on police reform, the first year of the national PoliceAI programme and the data foundations for modern policing. It convenes senior UK policing, Home Office, NPCC, Police Digital Service, APCC and police-technology supplier representatives.",
     "country": "United Kingdom",
     "city": "London",
-    "domain_tags": "policing, public safety, public sector AI, data integration, geospatial, automation, responsible AI, digital transformation, edge AI",
+    "domain_tags": "policing, public safety, PoliceAI, data integration, geospatial, automation, responsible AI, digital transformation, edge AI",
     "type": "summit",
-    "has_expo": true
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://cityforum.co.uk/event/2027-digital-policing-summit",
     "participation_mode": "sponsor/exhibit",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The 'Police AI – Year 1' track asks whether forces can adopt and scale AI tools safely, effectively and at pace and what blockers remain, while the data-foundation track covers data science, geospatial and automation projects for operational policing (https://cityforum.co.uk/event/2027-digital-policing-summit). A confirmed case study from Cambridgeshire Police on AI for harmful-behaviour detection adds a deployed-AI example, though edge/DDIL inference is not explicit.",
+    "technical_fit_evidence": "The 'Police AI – Year 1' session asks whether forces can adopt and scale AI tools safely, effectively and at pace, what blockers remain and how responsible-AI principles are being embedded, while the data-foundation session covers data science, geospatial and automation projects for operational policing (https://cityforum.co.uk/event/2027-digital-policing-summit). A confirmed force case study on AI for identifying harmful behaviours adds a deployed-AI example, though edge/DDIL inference is not explicit.",
     "business_fit": "high",
-    "business_fit_evidence": "Speakers include the NPCC DDaT Chief of Staff, CEO of the Police Digital Service, Home Office Director of Police Reform Digital, NPCC Deputy Director for Data Services, the chair of the National Police Data and Analytics Board, a force head of ICT and the APCC joint lead for AI governance (https://cityforum.co.uk/event/2027-digital-policing-summit). Sponsors can reach them via the summit, exhibitor table and invitation-only dinner; conversations could cover multi-force AI rollout, data integration and model assurance.",
-    "access": "Public-sector places are complimentary by email to Rachel Wilson; limited industry places are purchasable; sponsorship via Susannah Shaw. Sponsorship packages range from £3,500 + VAT (small enterprise) to £18,000 + VAT principal, with a £1,500 + VAT panellist add-on; sponsors get an invitation-only dinner on 26 Jan (https://www.cityforum.co.uk/wp-content/uploads/2026/07/2027-Digital-Policing-Sponsorship.pdf). Industry ticket price is not shown on the page.",
+    "business_fit_evidence": "Confirmed speakers include the Home Office Director of Police Reform Digital, the CEO of the Police Digital Service, the NPCC DDaT Chief of Staff, the NPCC Deputy Director for Data Services, the chair of the National Police Data and Analytics Board, the APCC joint lead for AI governance and force transformation/ICT heads (https://cityforum.co.uk/event/2027-digital-policing-summit). Sponsors reach them through the summit, an exhibitor table and an invitation-only dinner; conversations could cover multi-force AI rollout, model assurance and national data integration without moving raw data.",
+    "access": "Public-sector places are complimentary by email to the organiser; a limited number of industry places are purchasable and sponsorship is sold via the organiser. Sponsorship packages run from £3,500 + VAT (small enterprise) to £18,000 + VAT (principal) with a £1,500 + VAT panellist add-on, and sponsors get an invitation-only dinner on 26 January (https://www.cityforum.co.uk/wp-content/uploads/2026/07/2027-Digital-Policing-Sponsorship.pdf). The industry ticket price is not published on the page.",
     "verdict": "Go, maybe sponsor",
-    "next_step_to_verify": "Confirm whether an exhibitor/panellist package is still available and what panel or demo slot is guaranteed, plus the industry ticket price, before committing.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-01-06"
+    "next_step_to_verify": "Confirm whether an exhibitor or panellist package is still available, what visibility it guarantees, and the industry ticket price before committing.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-01-06",
+    "fit_evidence_level": "demand signal",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (confirmed)",
+      "Reach (confirmed)",
+      "Conversation (confirmed)",
+      "Trust (inferred)",
+      "Proof (inferred)",
+      "Procurement (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": null,
+    "targets_seen": [],
+    "candidates_seen": [
+      "Whitespace: UK sovereign AI company whose Chief Product Officer speaks on trusted AI for governments",
+      "Peregrine Technologies: public-safety data and analytics platform vendor with a speaker on the programme"
+    ],
+    "mechanisms_seen": [
+      "Sponsor exhibitor table",
+      "Invitation-only sponsor dinner on 26 January",
+      "Panellist add-on slot in the programme",
+      "Senior policy Q&A sessions across the three themed tracks"
+    ]
   }
 }

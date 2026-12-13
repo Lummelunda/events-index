@@ -4,24 +4,51 @@
     "name": "FEINDEF 27 (International Defence and Security Fair)",
     "start": "2027-05-18",
     "end": "2027-05-20",
-    "description": "FEINDEF is Spain's international defence and security trade fair, held at IFEMA Madrid with exhibitors and delegations across land, naval, air, space, cyber and cognitive domains. The 2027 edition is institutionally supported by Spain's Ministry of Defence and targets industry, public administrations and international delegations.",
+    "description": "FEINDEF is Spain's international defence and security trade fair at IFEMA Madrid, spanning land, naval, air, space, cyber and cognitive domains with a large exhibitor base and international delegations. It is institutionally supported by Spain's Ministry of Defence and targets industry, public administrations and foreign delegations.",
     "country": "Spain",
     "city": "Madrid",
-    "domain_tags": "defence, security, aerospace, naval, land systems, space, cyber, dual-use, C2, uncrewed systems, edge AI",
+    "domain_tags": "defence, security, aerospace, naval, land systems, space, cyber, uncrewed systems, C2, edge AI",
     "type": "trade show",
-    "has_expo": true
+    "has_expo": true,
+    "format": "Trade show with exhibition",
+    "edition_status": "confirmed",
+    "aliases": [
+      "https://feindef.com/index.php/es"
+    ]
   },
   "attendance": {
     "url": "https://feindef.com",
     "participation_mode": "sponsor/exhibit",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The exhibitor catalogue includes rugged embedded-computing supplier Abaco Systems plus defence-software/prime players GMV, Indra, Telefónica Defensa, Sener and Escribano, creating relevant edge-inference, C2 and uncrewed-system integration conversations; no conference programme is published yet (https://feindef.com/index.php/es/catalogo-expositores).",
+    "technical_fit_evidence": "The published exhibitor catalogue lists rugged embedded-computing supplier Abaco Systems alongside defence-software and systems players GMV, Indra Group, Telefónica Defensa, Sener and EM&E Group (Escribano), giving relevant edge-inference, C2 and uncrewed-system integration conversations; no conference programme is published yet (https://feindef.com/index.php/es/catalogo-expositores).",
     "business_fit": "high",
-    "business_fit_evidence": "FEINDEF is institutionally supported by Spain's Ministry of Defence and reports 43,000 professionals, 600+ exhibitors, 68 countries and 91 international delegation heads, with Airbus, Indra, Navantia, Thales, GMV, Telefónica, Sener, Oesía and Escribano as sponsors/exhibitors. This gives direct access to Spanish MoD procurement, primes and integrators for teaming or platform-integration discussions (https://feindef.com; https://feindef.com/index.php/es/patrocinadores-2027).",
-    "access": "Professional trade fair at IFEMA; exhibitor space is booked via https://feindef.com/index.php/es/reserva-tu-espacio-en-feindef-27 or comercial@feindef.com. Visitor registration/fees and the conference programme are not yet published.",
+    "business_fit_evidence": "The fair is institutionally supported by Spain's Ministry of Defence and reports 91 international delegation heads and 68 countries represented, with Airbus, Indra Group, Navantia, Thales, GMV, Sener, Grupo Oesía, Telefónica and Escribano as 2027 sponsors and 731 catalogue exhibitors; a stand or visitor pass puts a team in front of Spanish MoD procurement, primes and integrators for teaming and platform-integration talks (https://feindef.com; https://feindef.com/index.php/es/patrocinadores-2027).",
+    "access": "Professional trade fair at IFEMA Madrid; exhibitor space is booked through the 'Reserva tu espacio' page or by email to the organiser's commercial contact, with a commercial dossier PDF published. Visitor registration, ticket fees and the conference programme are not yet published.",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Check whether the 2027 conference programme, visitor registration/fees and confirmed MoD/prime delegation attendance are published; confirm exhibitor package costs and any matchmaking/B2B programme.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-03-23"
+    "next_step_to_verify": "Whether visitor registration and fees are published and whether the 2027 programme names Ministry of Defence, prime or delegation sessions (plus exhibitor package cost).",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-03-23",
+    "fit_evidence_level": null,
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Reach (inferred)",
+      "Qualification (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": null,
+    "targets_seen": [
+      "Thales: Gold sponsor (group level)"
+    ],
+    "candidates_seen": [
+      "Airbus: Global sponsor of FEINDEF 27; builds aircraft, helicopters and space platforms",
+      "Indra Group: Global sponsor of FEINDEF 27; Spanish defence electronics and mission-systems house",
+      "EM&E Group (Escribano): Global sponsor of FEINDEF 27; maker of remote weapon stations and uncrewed systems"
+    ],
+    "mechanisms_seen": [
+      "Exhibitor stand booking with published commercial dossier",
+      "Searchable exhibitor catalogue with per-exhibitor product, news and activity listings",
+      "International delegation programme (91 delegation heads reported)",
+      "Five-pavilion exhibition floor with sector filters including dual-use enabling technologies"
+    ]
   }
 }

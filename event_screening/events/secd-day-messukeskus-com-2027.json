@@ -4,24 +4,44 @@
     "name": "SecD-Day Conference & Exhibition 2027",
     "start": "2027-02-02",
     "end": "2027-02-03",
-    "description": "SecD-Day is a Finnish defence, security, space and aviation conference and exhibition organised on behalf of Finnish Defence and Aerospace Industries (PIA). The 2027 edition, themed “Northern Flank”, combines a high-level conference with a sold-out exhibition of over 300 companies and public authorities.",
+    "description": "SecD-Day is a two-day Finnish defence, security, space and aviation conference and exhibition, organised at Helsinki Expo and Convention Centre on behalf of Finnish Defence and Aerospace Industries (PIA), which also plans the programme. The 2027 edition, themed \"Northern Flank\", has a sold-out exhibition with 311 listed exhibitors and free entry for public authorities.",
     "country": "Finland",
     "city": "Helsinki",
     "domain_tags": "defence, security, space, aviation, dual-use, defence industry, public authorities, C2, uncrewed systems, edge AI",
-    "type": "conference and exhibition",
-    "has_expo": true
+    "type": "conference and trade show",
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://secd-day.messukeskus.com",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The 2027 programme is not yet published, but organisers say a Technology Stage will explore technological developments and industry solutions, and the sold-out exhibition includes 300+ exhibitors such as Advantech Europe and Aeronautics (https://secd-day.messukeskus.com/secd-day-2027-northern-flank-ticket-sales-are-now-open/; https://secd-day.messukeskus.com/exhibitors). This gives a plausible venue for edge inference, onboard analytics and ruggedised deployment, though no edge-AI session is confirmed.",
+    "technical_fit_evidence": "The 2027 programme is still unpublished, but the sold-out exhibition lists 311 exhibitors including Advantech Europe (rugged edge computing) and Aeronautics Ltd (unmanned aerial systems), and the organisers state a Technology Stage will cover technological developments and industry solutions (https://secd-day.messukeskus.com/exhibitors; https://secd-day.messukeskus.com/secd-day-2027-northern-flank-ticket-sales-are-now-open/). That gives a plausible venue for edge inference, onboard analytics and rugged deployment, though no edge-AI session is confirmed.",
     "business_fit": "high",
-    "business_fit_evidence": "Public authorities from Finland and abroad can register free, and PIA—Finnish Defence and Aerospace Industries—builds the programme; the exhibition is sold out with 300+ companies (https://secd-day.messukeskus.com/whats-on/registration/; https://secd-day.messukeskus.com/exhibitors). Conversations could target Finnish defence/security authorities and primes/integrators on sovereign edge ModelOps, TAK/C2 integration and field retraining.",
-    "access": "Registration required. Ticket €200 early bird until 31 Oct 2026, regular €250, covering both days; free for public authorities from Finland and abroad, sector students and media; invitation-code route available. ID check and security control at venue.",
+    "business_fit_evidence": "Public authorities from Finland and abroad register free of charge and PIA (Finnish Defence and Aerospace Industries) builds the programme, so Finnish defence and security authorities plus 311 exhibiting companies are reachable on the floor (https://secd-day.messukeskus.com/whats-on/registration/; https://secd-day.messukeskus.com/exhibitors). A conversation could explore sovereign on-prem edge ModelOps, TAK/C2 integration and field retraining with Finnish authorities and integrators.",
+    "access": "Registration required. Paid ticket €250 (early bird €200 until end of October 2026) covers both days; free registration route for public authorities from Finland and abroad, sector students and media; separate invitation-code route for partners. The organiser verifies registrant details and target-group eligibility.",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Check publication of the Technology Stage sessions/speakers and exhibitor list for edge AI, autonomy, C2/TAK and Finnish defence integrators.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2026-12-22"
+    "next_step_to_verify": "Check the published programme for edge AI, autonomy, C2/TAK and Finnish defence-authority sessions, and whether primes/integrators such as Patria, Bittium or Saab appear on the exhibitor list.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2026-12-22",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Reach (inferred)",
+      "Conversation (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": "€250 regular ticket (€200 early bird until end of October); free for public authorities from Finland and abroad, sector students and media",
+    "targets_seen": [],
+    "candidates_seen": [
+      "Aeronautics Ltd: exhibits; builds unmanned aerial systems",
+      "Advantech Europe: exhibits; supplies rugged edge computing hardware"
+    ],
+    "mechanisms_seen": [
+      "Exhibition with 311 listed exhibitors",
+      "Free registration route for public authorities",
+      "Partner invitation-code registration"
+    ]
   }
 }

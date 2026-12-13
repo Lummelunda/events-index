@@ -4,24 +4,63 @@
     "name": "Military Robotics & Autonomous Systems 2027",
     "start": "2027-04-06",
     "end": "2027-04-08",
-    "description": "SAE Media Group conference focused on the development, procurement and integration of uncrewed systems and autonomous capabilities for future ground warfare, aimed at military, government and industry stakeholders.",
+    "description": "SAE Media Group conference on the development, procurement and integration of uncrewed systems and autonomy for future ground warfare, aimed at military requirement owners, certification staff and industry suppliers. Runs with a separate focus day and sponsor/exhibit options.",
     "country": "United Kingdom",
     "city": "London",
-    "domain_tags": "defence, robotics, autonomous systems, uncrewed systems, land warfare, mission autonomy, C2, edge AI, assurance",
-    "type": "conference",
-    "has_expo": true
+    "domain_tags": "defence, robotics, autonomous systems, uncrewed systems, land warfare, mission autonomy, assurance, certification, C2, edge AI",
+    "type": "conference and trade show",
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://smgconferences.com/defence/uk/conference/robotic-autonomous-systems",
     "participation_mode": "attend",
     "technical_fit": "high",
-    "technical_fit_evidence": "The speaker roster includes US Army Mission Autonomy and Formation Based Mission Autonomy leads plus NATO STO explainable-AI and UK DE&S certification speakers, addressing scalable operationalisation of uncrewed systems and assurance of autonomous behaviour (https://www.smgconferences.com/defence/uk/conference/robotic-autonomous-systems).",
+    "technical_fit_evidence": "The programme includes the US Army Capability Program Executive Mission Autonomy and the project manager for Formation Based Mission Autonomy, a NATO STO member on explainable AI in defence, and DE&S's land-domain engineering assurance and certification lead, all aimed at the safe, scalable operationalisation of uncrewed ground systems (https://www.smgconferences.com/defence/uk/conference/robotic-autonomous-systems).",
     "business_fit": "high",
-    "business_fit_evidence": "UK MoD UKDI, DE&S, British Army Futures, NATO and US Army/DIU speakers create direct access to requirements and certification teams; conversations can target edge inference, model assurance and C2 integration for fielded UxS (https://www.smgconferences.com/defence/uk/conference/robotic-autonomous-systems).",
-    "access": "Paid registration required; early-bird £3,197 by 8 Jan 2027, standard £3,597; military/government rate £1,297–£1,697 and free host-nation military/government VIP tickets subject to approval with military/government email. Exact venue disclosed only after booking (https://www.smgconferences.com/defence/uk/conference/robotic-autonomous-systems/booknow).",
+    "business_fit_evidence": "UK MoD UKDI's technology-transition lead, DE&S certification, British Army Futures and Army HQ experimentation staff, NATO land autonomy/interoperability and NATO Innovation Fund speakers put requirement owners and transition bodies in one room; conversations can target onboard inference, model assurance and C2 integration for fielded UxS (https://www.smgconferences.com/defence/uk/conference/robotic-autonomous-systems).",
+    "access": "Paid registration with tiered pricing: £3,197 early bird by 8 Jan 2027, £3,397 by 29 Jan 2027, £3,497 by 26 Feb 2027, £3,597 standard; military/government rate £1,297–£1,697 and free host-nation military/government VIP tickets subject to organiser approval, with a working military/government email required. Exact venue disclosed only after booking (https://www.smgconferences.com/defence/uk/conference/robotic-autonomous-systems/booknow).",
     "verdict": "Go",
-    "next_step_to_verify": "Download the full brochure/agenda and confirm dedicated sessions on onboard autonomy, C2/TAK integration, model assurance and any sponsor demo slots.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-02-09"
+    "next_step_to_verify": "Download the full brochure/agenda to confirm sessions on onboard autonomy, model assurance and C2/TAK integration, and obtain the sponsor/exhibitor list and deliverables before the 8 Jan early-bird deadline.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-01-04",
+    "fit_evidence_level": "demand signal",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (confirmed)",
+      "Reach (inferred)",
+      "Conversation (inferred)",
+      "Trust (inferred)",
+      "Procurement (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Early-bird registration deadline (£3,197)",
+        "date": "2027-01-08"
+      },
+      {
+        "what": "Second price step (£3,397)",
+        "date": "2027-01-29"
+      },
+      {
+        "what": "Third price step (£3,497)",
+        "date": "2027-02-26"
+      }
+    ],
+    "published_cost": "£3,197 early bird by 8 Jan 2027; £3,397 by 29 Jan 2027; £3,497 by 26 Feb 2027; £3,597 standard; military/government rate £1,297–£1,697; free host-nation military/government VIP tickets subject to approval",
+    "targets_seen": [
+      "DE&S: speaker (Head of Engineering Assurance and Certification – Land Domain)",
+      "UK MoD UKDI: speaker (Deputy Director, Head Technology Transition)"
+    ],
+    "candidates_seen": [
+      "Ondas Land Systems: company speaker on the programme; supplier of uncrewed land systems"
+    ],
+    "mechanisms_seen": [
+      "Sponsor/exhibit packages (lead sponsor, exhibit, networking reception, branding, lanyards)",
+      "Separate focus day bookable with the conference",
+      "Speaker submission route",
+      "Post-event PDF presentation pack"
+    ]
   }
 }

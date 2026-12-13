@@ -4,24 +4,46 @@
     "name": "Defence Expo Sweden 2027",
     "start": "2027-04-13",
     "end": "2027-04-14",
-    "description": "A Swedish defence exhibition organised by SOFF that brings the Swedish Armed Forces, FMV and other relevant authorities together with leading defence companies across all defence domains. It is a closed, dialogue-focused meeting place rather than a public trade fair.",
+    "description": "A two-day Swedish defence exhibition organised by SOFF that brings the Armed Forces, FMV and other authorities together with defence companies for dialogue on requirements and future capability development. It is closed to the public and free for authority representatives.",
     "country": "Sweden",
     "city": "Stockholm",
-    "domain_tags": "defence, defence industry, procurement, government authorities, exhibition",
-    "type": "exhibition",
-    "has_expo": true
+    "domain_tags": "defence, defence industry, procurement, government authorities, exhibition, edge AI",
+    "type": "trade show",
+    "has_expo": true,
+    "format": "Trade show with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://defenceexpo.se",
     "participation_mode": "sponsor/exhibit",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The 2027 site says the exhibition covers products, systems, services and technologies across all defence domains, but no 2027 session agenda or exhibitor list is published, so edge-AI relevance is broad rather than confirmed. https://www.defenceexpo.se/",
+    "technical_fit_evidence": "The site links a SOFF video titled 'AI och Edge Computing – nyckelteknologier för modern försvarsförmåga' and says the exhibition covers products, systems, services and technologies across all defence domains, but no 2027 agenda or exhibitor list is published. https://www.defenceexpo.se/",
     "business_fit": "high",
-    "business_fit_evidence": "Organised by SOFF, it explicitly brings the Swedish Armed Forces, FMV and other relevant authorities together with leading defence companies for face-to-face requirements and future-capability dialogue, giving direct access to Swedish procurement and operational stakeholders. A conversation could explore DDIL edge inference, model assurance/audit and TAK/C2 integration with FMV, the Armed Forces and Swedish primes. https://www.defenceexpo.se/",
-    "access": "Free for representatives of defence-related government authorities; advance registration required; not open to the general public. Exhibitor registration is open with limited spaces and small/medium/large packages. https://www.defenceexpo.se/ ; https://www.defenceexpo.se/agenda/",
+    "business_fit_evidence": "Organised by SOFF, it explicitly brings representatives of the Swedish Armed Forces, FMV and other relevant authorities together with leading defence companies for face-to-face dialogue on requirements, challenges and future capability development. A conversation could explore DDIL edge inference, model assurance and TAK/C2 integration with FMV, the Armed Forces and Swedish primes. https://www.defenceexpo.se/",
+    "access": "Free for representatives of defence-related government authorities; advance registration required; not open to the general public. Industry participation is as exhibitor, with limited spaces and packages; visitor registration via InvitePeople. https://www.defenceexpo.se/",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Check whether the 2027 exhibitor list/programme is published and includes edge-AI, C2/TAK or autonomy integrators, and confirm whether non-exhibiting industry can register.",
-    "last_checked": "2026-12-11",
-    "recheck_after": "2027-02-16"
+    "next_step_to_verify": "Confirm the 2027 exhibitor list/programme includes edge-AI, C2/TAK or autonomy participants and that the exhibitor route is open.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-02-16",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (confirmed)",
+      "Qualification (confirmed)",
+      "Reach (confirmed)",
+      "Conversation (confirmed)"
+    ],
+    "deadlines": [],
+    "published_cost": "Free of charge for representatives of defence-related government authorities",
+    "targets_seen": [
+      "FMV: attending authority/buyer",
+      "Försvarsmakten: attending authority/buyer",
+      "SOFF: organiser"
+    ],
+    "candidates_seen": [],
+    "mechanisms_seen": [
+      "Exhibition of products, systems, services and technologies",
+      "Face-to-face meetings between authorities and industry",
+      "Advance visitor registration via InvitePeople"
+    ]
   }
 }

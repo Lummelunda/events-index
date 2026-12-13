@@ -4,24 +4,49 @@
     "name": "Future Indirect Fires Conference 2027",
     "start": "2027-02-16",
     "end": "2027-02-17",
-    "description": "UK-based defence conference on artillery and indirect fires, covering C4ISR, survivability, precision/range, loitering munitions and mortar systems, with dedicated Strike Drones and Mortar Systems study days plus a large exhibition area. Audience includes land-systems procurement officials, senior military officers and defence industry primes.",
+    "description": "UK defence conference on artillery and indirect fires covering C4ISR, survivability, range and precision, loitering munitions and mortar systems, with two optional study days (Strike Drones, Mortar Systems) and a roughly 40-stand exhibition area large enough for vehicle displays. It is run alongside the co-located Joint Military Training & Simulation Conference and draws land-systems procurement officials, senior officers and defence industry.",
     "country": "United Kingdom",
     "city": "Bristol",
-    "domain_tags": "defence, land warfare, artillery, indirect fires, C4ISR, loitering munitions, uncrewed systems, edge AI",
-    "type": "conference",
-    "has_expo": true
+    "domain_tags": "defence, land warfare, artillery, indirect fires, C4ISR, loitering munitions, uncrewed systems, counter-UAS, edge AI",
+    "type": "conference and trade show",
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "announced (dates only)"
   },
   "attendance": {
     "url": "https://omconf.com/future-indirect-fires",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The Strike Drones Study Day explicitly covers C4ISR integration and 'AI, autonomy and challenges' for integrating loitering munitions/one-way effectors into the indirect-fires kill chain, relevant to onboard inference, sensor-to-shooter C2 and local autonomy in contested environments (https://omconf.com/loitering-munitions). The Mortar Systems Study Day also addresses integration into indirect-fires C4ISR (https://omconf.com/mortar-systems-stream).",
+    "technical_fit_evidence": "The Strike Drones Study Day is built around integrating loitering munitions and one-way effectors into the indirect-fires kill chain, with explicit topics 'C4ISR Integration', 'System Safety and Training challenges' and 'AI, autonomy and challenges', plus a Ukrainian session on C-UAV warfare (https://omconf.com/loitering-munitions). The Mortar Systems Study Day covers 'Improving accuracy, responsiveness and mobility' and 'Integrating Mortars into indirect fires C4ISR' (https://omconf.com/mortar-systems-stream).",
     "business_fit": "high",
-    "business_fit_evidence": "The organiser states attendees include requirements and acquisition officials from national Land Systems procurement bodies, senior international officers and senior executives of leading contractors; 2027 sponsors include Saab, CGI, D3A and Fuchs Electronics (https://omconf.com/future-indirect-fires). ASDEvents reports 550+ attendees in 2026, free vetted mil/gov tickets and proximity to UK MOD procurement and Army HQ, making exhibition/study-day conversations useful for edge inference, model assurance and C2/TAK integration (https://www.asdevents.com/event.asp?id=26364).",
-    "access": "Paid registration required: industry delegate £1,650 + VAT; mil/govt free but vetted; study days £895/£940 + VAT; 10% discount for 3+ delegates. Use an official government or company email; exact venue is disclosed only after registration approval. The registration page currently lists 2027 delegate tickets as sold out, so check waitlist/extra allocation.",
-    "verdict": "Go, maybe sponsor",
-    "next_step_to_verify": "Confirm whether 2027 delegate registration is genuinely sold out and what sponsorship/exhibit packages include (speaking/demo slot, exhibit position, cost).",
-    "last_checked": "2026-12-11",
-    "recheck_after": "2027-01-05"
+    "business_fit_evidence": "The organiser states the event is attended by requirements and acquisition officials from Land Systems divisions of national procurement bodies plus senior international officers and senior industry management, and the 2027 sponsor block already shows Saab alongside CGI, Tekever, Fuchs Electronics and others (https://omconf.com/future-indirect-fires). A UK venue with a vetted mil/gov audience and a 40-stand exhibition gives direct access to UK and allied land-fires requirement owners for conversations on onboard inference, model assurance and C2 integration.",
+    "access": "Paid registration: industry delegate £1,650 + VAT; mil/gov delegates free but vetted; study-day-only tickets £895 + VAT; 10% discount for 3+ delegates. Venue is withheld for security reasons and released only on request or after registration approval, so an official government or company email is needed. A prior check found the 2027 registration portal listing delegate tickets as sold out - recheck availability, waitlist or sponsorship route.",
+    "verdict": "Maybe: check first",
+    "next_step_to_verify": "Confirm whether 2027 delegate registration is open, sold out or waitlisted, and whether the main-conference agenda and speaker list will be published before February.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-01-05",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (inferred)",
+      "Reach (inferred)",
+      "Conversation (inferred)",
+      "Proof (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": "Industry Delegates £1650 + VAT; Mil/Govt Delegates £0; study day only £895.00 + VAT; 10% discount for 3 or more delegates",
+    "targets_seen": [
+      "Saab: 2027 event sponsor"
+    ],
+    "candidates_seen": [
+      "Safran DSI: listed as giving an industry technology presentation at the Mortar Systems Study Day",
+      "Tekever: listed among the 2027 event sponsors"
+    ],
+    "mechanisms_seen": [
+      "Exhibition and breakout area with roughly 40 stands and room for full vehicle displays",
+      "Two separately bookable study days (Strike Drones, Mortar Systems) running in parallel with the main stream",
+      "Industry technology presentation slots inside the Mortar Systems Study Day",
+      "Co-location with the Joint Military Training & Simulation Conference, giving access to a second audience on the same ticket"
+    ]
   }
 }

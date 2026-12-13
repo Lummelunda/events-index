@@ -4,24 +4,59 @@
     "name": "Space-Comm Expo Europe 2027",
     "start": "2027-02-24",
     "end": "2027-02-25",
-    "description": "Space-Comm Expo Europe is a London trade show and conference connecting commercial space companies with international government, defence, and investor audiences. The 2027 edition features four conference stages, 250+ exhibitors, and defence/national-security and space-technology tracks.",
+    "description": "Space-Comm Expo Europe is a London commercial space trade show and four-stage conference pitched at giving space companies access to international government, defence and investor audiences. The 2027 edition combines a 250+ exhibitor floor with defence/national-security, intergovernmental and space-technology tracks and six invitation-limited roundtables.",
     "country": "United Kingdom",
     "city": "London",
-    "domain_tags": "space, defence, national security, satellite, Earth observation, ground segment, edge AI",
-    "type": "trade show and conference",
-    "has_expo": true
+    "domain_tags": "space, defence, national security, Earth observation, satellite, ground segment, edge AI",
+    "type": "conference and trade show",
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://space-comm.com",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The Defence & National Security theatre and sessions such as 'The Invisible Layer: How Space Became the Foundation of Modern Defence' and 'The Atlantic Imperative: Space, Maritime Security and the Infrastructure That Cannot Fail' address space-derived ISR/EO and defence data, but the Space Technology agenda is still 'coming soon', so onboard inference/edge ModelOps content is not yet confirmed (https://www.space-comm.com/conference-pass).",
+    "technical_fit_evidence": "The Defence & National Security theatre and sessions such as 'The Invisible Layer: How Space Became the Foundation of Modern Defence' and the 'Innovation to Operations' panel on Ukraine-driven drone and AI adaptation address space-derived ISR/EO and fast field iteration, but the Space Technology theatre agenda is still 'coming soon', so onboard inference or edge ModelOps content is not yet confirmed (https://www.space-comm.com/conference-pass).",
     "business_fit": "high",
-    "business_fit_evidence": "Organisers claim 600+ government officials and 500+ defence representatives, with MOD, UK Space Command, NATO, ESA, BAE Systems, Airbus, Lockheed Martin, Thales and Babcock listed among floor organisations; the expo floor and six roundtables provide direct access to primes and procurement stakeholders (https://www.space-comm.com/exhibit-enquiries).",
-    "access": "Free Expo Pass (registration opens November/December); Conference Pass £399+VAT early-bird until 13 January 2027, then £499+VAT; government, military and press free with verification; roundtables included with Conference Pass and limited.",
+    "business_fit_evidence": "MOD, NATO and UK Space Command appear both on the organiser's floor list and in the speaker programme (a UK Space Command deputy commander and a BAE Systems Digital Intelligence space business lead are confirmed speakers), and organisers claim 600+ government officials and 500+ defence representatives with active procurement mandates; the free Expo Pass gives direct floor access to those stands (https://www.space-comm.com/exhibit-enquiries).",
+    "access": "Free Expo Pass (floor and event app only, registration via organiser form); Conference Pass £399 + VAT early-bird until 13 January 2027, then £499 + VAT, covering all four stages, 120+ sessions and six limited-seat roundtables; government, military and press attend free but every registration is vetted.",
     "verdict": "Go",
-    "next_step_to_verify": "Review the Space Technology theatre agenda when published for confirmed onboard inference, EO analytics, or edge-compute sessions and exhibitors.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2026-12-20"
+    "next_step_to_verify": "Check the Space Technology theatre agenda and the promised 100+ further speaker announcements for confirmed onboard inference, EO analytics or edge-compute sessions and exhibitors.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-01-05",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Reach (confirmed)",
+      "Conversation (confirmed)",
+      "Qualification (inferred)",
+      "Proof (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Conference Pass early-bird price ends (rises to £499 + VAT)",
+        "date": "2027-01-13"
+      }
+    ],
+    "published_cost": "Expo Pass free; Conference Pass £399 + VAT early-bird until 13 January 2027, £499 + VAT from 14 January 2027; free for verified government, military and press",
+    "targets_seen": [
+      "BAE Systems UK: floor organisation and speaker (BAE Systems Digital Intelligence space business development)",
+      "MOD: floor organisation",
+      "NATO: floor organisation and speaker (NATO representative from D-Orbit)",
+      "UK Space Command: speaker (deputy commander) and floor organisation"
+    ],
+    "candidates_seen": [
+      "Anduril: speaker on the programme (managing director, European Space)",
+      "Airbus: speaker on the programme (VP sales, government business) and floor organisation",
+      "OHB: chief executive speaking and floor organisation; satellite and space systems manufacturer"
+    ],
+    "mechanisms_seen": [
+      "Exhibition floor with 250+ stands and stand-allocation process",
+      "Six exclusive small-table roundtables included with the Conference Pass, limited seats",
+      "Four conference stages with 120+ sessions and a call-style speaker programme",
+      "Event app for pass holders",
+      "Networking lounge and exhibitor/international-pavilion receptions during Space Week London"
+    ]
   }
 }

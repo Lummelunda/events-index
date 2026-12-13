@@ -4,24 +4,52 @@
     "name": "SDSC-UK 2027",
     "start": "2027-02-09",
     "end": "2027-02-10",
-    "description": "SDSC-UK is a UK defence and security convention and exhibition convening senior military, government, intelligence, law-enforcement and industry leaders. The 2027 edition includes an MOD Special Projects Industry Day with CSOC/NAD Group and a two-day exhibition at the NEC Birmingham.",
+    "description": "SDSC-UK is a UK defence and security convention and exhibition at the NEC Birmingham, combining a conference and exhibition with an MOD Special Projects Industry Day, MOD one-to-one procurement meetings and structured networking. It targets senior military, government, intelligence, law-enforcement and industry leaders.",
     "country": "United Kingdom",
     "city": "Birmingham",
-    "domain_tags": "defence, security, national security, cyber, autonomous systems, AI, MOD procurement, C2/ISR",
-    "type": "conference & exhibition",
-    "has_expo": true
+    "domain_tags": "defence, security, national security, cyber, AI-enabled operations, autonomous systems, MOD procurement, C2/ISR",
+    "type": "conference and trade show",
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://sdsc-uk.co.uk",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The 2027 programme includes a Day 1 MOD Special Projects Industry Day with CSOC and NAD Group Delivery Teams and an exhibition spanning AI-enabled operations, cyber, autonomous systems and multi-domain capability, though no edge-AI-specific agenda is yet published (https://www.sdsc-uk.co.uk/when--where; https://www.sdsc-uk.co.uk/welcome).",
+    "technical_fit_evidence": "The strongest technical hook is the Day 1 CSOC Capability Special Projects & NAD Group conference plus an exhibition of mission-critical capability across air, land, sea, cyber and space; the site cites AI-enabled operations but no edge-AI-specific session or exhibitor is published for 2027 (https://www.sdsc-uk.co.uk/when--where; https://www.sdsc-uk.co.uk/welcome).",
     "business_fit": "high",
-    "business_fit_evidence": "Direct access is built in: MOD procurement teams, CSOC/NAD Group team leaders at structured networking drinks, MOD one-to-one procurement meetings (SECRET, application only) and a US Dept of War 'Meet the Buyer' by invitation (https://www.sdsc-uk.co.uk/when--where; https://www.sdsc-uk.co.uk/exhibiting). A conversation could cover accredited edge inference/adaptation for DDIL and autonomous systems, with model assurance for SECRET environments.",
-    "access": "Trade/industry only; advance registration required, no on-site admission. Day 2 exhibition is £59.50 + VAT for trade/industry visitors (FOC military); Day 1 MOD Special Projects Industry Day is £425 + VAT for industry visitors or £381 + VAT for exhibitors, requires minimum SECRET clearance, UK/5EYES and NATO case-by-case. Day 1 registration closes 22 January 2027. MOD one-to-one meetings are by application; US DoW Meet the Buyer is by invitation. Sources: https://www.sdsc-uk.co.uk/admission-policy; https://www.sdsc-uk.co.uk/when--where.",
+    "business_fit_evidence": "The event is organised in collaboration with MOD CSOC and NAD Group Delivery Teams, with structured MOD networking drinks and Day 2 MOD one-to-one procurement meetings; a US Dept of War Meet the Buyer is by invitation (https://www.sdsc-uk.co.uk/when--where). A conversation could explore accredited edge inference/adaptation for DDIL and model assurance for SECRET environments.",
+    "access": "Trade/industry only; advance registration required, no on-site admission. Day 2 exhibition £59.50 + VAT for trade/industry (FOC military); Day 1 MOD Special Projects Industry Day £425 + VAT industry or £381 + VAT exhibitors, minimum SECRET clearance, UK/5EYES and NATO case-by-case. Day 1 registration closes 22 January 2027. MOD one-to-one meetings by application; US DoW Meet the Buyer by invitation. Sources: https://www.sdsc-uk.co.uk/admission-policy; https://www.sdsc-uk.co.uk/when--where.",
     "verdict": "Go",
-    "next_step_to_verify": "Confirm the published 2027 agenda/exhibitor list for edge-AI, autonomy and prime/integrator presence, plus the Day 1 clearance and MOD one-to-one application windows.",
-    "last_checked": "2026-12-11",
-    "recheck_after": "2026-12-29"
+    "next_step_to_verify": "Confirm the 2027 conference agenda and exhibitor list for edge-AI, autonomy and named prime/integrator participation.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2026-12-29",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (confirmed)",
+      "Qualification (confirmed)",
+      "Reach (confirmed)",
+      "Conversation (confirmed)",
+      "Procurement (confirmed)",
+      "Trust (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Day 1 MOD Special Projects Industry Day registration closes",
+        "date": "2027-01-22"
+      }
+    ],
+    "published_cost": "Day 1 MOD Special Projects Industry Day: £425 + VAT industry visitors or £381 + VAT exhibitors; Day 2 exhibition: £59.50 + VAT trade/industry, FOC military; MOD Networking Drinks: £44 + VAT with exhibition ticket.",
+    "targets_seen": [],
+    "candidates_seen": [
+      "Glenair UK: exhibits military/defence interconnect capability at the 2027 show (stand 13)"
+    ],
+    "mechanisms_seen": [
+      "MOD Networking Drinks",
+      "MOD one-to-one procurement meetings",
+      "US Dept of War Meet the Buyer (by invitation)",
+      "exhibition"
+    ]
   }
 }

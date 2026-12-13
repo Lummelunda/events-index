@@ -4,24 +4,51 @@
     "name": "London Defence Conference",
     "start": null,
     "end": null,
-    "description": "Invitation-only annual geopolitical defence and security conference in London bringing together allied leaders, policymakers, military, industry, academia and select media. It is a strategic policy forum rather than a technical expo, organised with King's College London and think-tank/media partners.",
+    "description": "Invitation-only annual geopolitical defence and security conference in central London, held each spring with think-tank and media partners, gathering ministers, chiefs of defence, officials, industry and academia. It is a strategic policy forum rather than a technical exhibition.",
     "country": "United Kingdom",
     "city": "London",
-    "domain_tags": "defence, security, geopolitics, policy, industry, dual-use",
+    "domain_tags": "defence, security, geopolitics, policy, industry, dual-use, emerging technology",
     "type": "conference",
-    "has_expo": false
+    "has_expo": false,
+    "format": "Conference without exhibition",
+    "edition_status": "prior edition only"
   },
   "attendance": {
     "url": "https://londondefenceconference.com",
     "participation_mode": "attend",
     "technical_fit": "low",
-    "technical_fit_evidence": "No 2027 technical programme is published; the format is keynote and panel geopolitics rather than technical workshops or demos, with prior speakers including defence secretaries and chiefs of defence (https://londondefenceconference.com). Emerging technology is discussed at the margins, but not at an edge-AI engineering level.",
+    "technical_fit_evidence": "No 2027 programme is published and the format is keynote and panel geopolitics; emerging technology appears only at the margins, e.g. the 2026 Washington Forum covered 'the increasing role of emerging technology in capabilities' without naming edge-AI or computer-vision sessions (https://londondefenceconference.com/ldc-washington-forum-2026).",
     "business_fit": "high",
-    "business_fit_evidence": "Headline sponsors include Palantir, AWS, BAE Systems, MBDA, Rolls-Royce, Shield AI and Volvo Defense, with NATO StratCom and RAND Europe in the partner network; sponsorship or the SME Network is the route into a closed audience of ministers, chiefs of defence and industry (https://londondefenceconference.com). A conversation could explore edge inference, sovereign model governance and deployment with primes/integrators and MoD innovation stakeholders.",
-    "access": "Invitation only; no public registration page or published ticket fee. Sponsorship tiers are handled via Georgie Krone, and an SME Network route exists. 2027 dates and agenda are not yet published.",
+    "business_fit_evidence": "Sponsors and supporters include Palantir, AWS, BAE Systems, MBDA, Shield AI, Saronic and Volvo Defense, and the delegate audience is ministers, chiefs of defence and industry; sponsorship tiers with guest delegation places or the SME Network are the route in (https://londondefenceconference.com). A conversation could explore edge inference, sovereign model governance and deployment with primes and MoD-level stakeholders.",
+    "access": "Invitation only; no public registration page and no published fee. Sponsorship tiers (which include guest delegation places and branding) and the SME Network are the access routes, arranged with the organiser by email. No 2027 dates or agenda are published.",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Confirm the 2027 dates, published agenda, and whether SME Network or sponsorship access includes the London conference and delegate-list visibility.",
-    "last_checked": "2026-12-11",
-    "recheck_after": "2027-01-10"
+    "next_step_to_verify": "Confirm whether 2027 dates are fixed and whether SME Network or sponsorship access for 2027 is open and includes delegate places.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-01-12",
+    "fit_evidence_level": "market relevance",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (inferred)",
+      "Reach (inferred)",
+      "Conversation (inferred)",
+      "Trust (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": null,
+    "targets_seen": [
+      "BAE Systems: supporter (2026 edition)",
+      "MBDA: supporter (2026 edition)"
+    ],
+    "candidates_seen": [
+      "ARX Robotics: listed in the SME Network; builds unmanned ground vehicles",
+      "SRT Marine Systems: listed in the SME Network; builds maritime surveillance and domain-awareness systems",
+      "Volvo Defense: listed as a supporter; builds defence vehicle platforms"
+    ],
+    "mechanisms_seen": [
+      "Sponsorship tiers with guest delegation places and visible branding",
+      "SME Network for smaller companies",
+      "Invitation-only delegate access to ministers, chiefs of defence and industry",
+      "Side sessions and networking receptions"
+    ]
   }
 }

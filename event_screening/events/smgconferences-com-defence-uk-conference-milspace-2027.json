@@ -4,24 +4,58 @@
     "name": "Military Space Situational Awareness",
     "start": "2027-05-04",
     "end": "2027-05-06",
-    "description": "The 22nd annual Military Space Situational Awareness conference is a London-based defence and space event focused on space domain awareness, space control, surveillance and resilience. It convenes UK Space Command, allied forces, government agencies and industry for strategic and operational dialogue.",
+    "description": "The 22nd annual Military Space Situational Awareness conference is a London defence and space event on space domain awareness, space surveillance and tracking, space control and resilience. It convenes UK Space Command, allied space commands, government agencies and industry for three days of strategic and operational dialogue, including a Focus Day.",
     "country": "United Kingdom",
     "city": "London",
-    "domain_tags": "defence, space, space domain awareness, SSA, SDA, space control, space surveillance and tracking, space weather, space debris, ISR, C2",
-    "type": "conference",
-    "has_expo": true
+    "domain_tags": "defence, space, space domain awareness, SSA, SDA, space surveillance and tracking, space control, space weather, space debris, ISR, C2",
+    "type": "conference and trade show",
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://smgconferences.com/defence/uk/conference/milspace",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The programme centres on space surveillance and tracking, ground-based optical space sensors, space weather, space debris and congested-space operations, with a Focus Day on space control, threats and hazards. These provide a clear operational context for local sensor-data processing, onboard or ground-segment inference and model assurance, though AI/ML is not the headline theme. Source: https://www.smgconferences.com/defence/uk/conference/milspace/event.ics",
+    "technical_fit_evidence": "The programme is built around space surveillance and tracking, ground-based optical space sensors, space weather, space debris and congested-space operations, plus a Focus Day on space control, threats and hazards. That is a concrete operational setting for local sensor-data processing, ground-segment inference and model assurance, though AI/ML is not the headline theme. Source: https://www.smgconferences.com/defence/uk/conference/milspace/event.ics",
     "business_fit": "high",
-    "business_fit_evidence": "Confirmed speakers include the Interim Commander of UK Space Command, a US Space Force Joint Commercial Operations integrator, the Commander of 3 Canadian Space Division and an Italian Air Force JAPCC C5ISR & Space Branch chief, with 250+ space professionals and 20+ nations represented. Conversations could target ground-segment analytics, sovereign model deployment and edge inference with allied space commands and government agencies. Source: https://www.smgconferences.com/defence/uk/conference/milspace",
-    "access": "Paid registration required; early-bird rate ends 29 Jan 2027 (£3,197 industry / £1,297 military-government), standard industry rate £3,597. Military/government rate requires a working military/government email and approval; host-nation military/government VIP ticket is free. Exact venue is released after booking approval.",
+    "business_fit_evidence": "Confirmed speakers include the Interim Commander of UK Space Command, the Commander of 3 Canadian Space Division, a US Space Force Joint Commercial Operations integrator and the chief of the Italian Air Force JAPCC C5ISR & Space Branch, with 250+ space professionals and 20+ nations represented. A conversation could explore ground-segment analytics, sovereign model deployment and edge inference with allied space commands and agencies. Source: https://www.smgconferences.com/defence/uk/conference/milspace",
+    "access": "Paid registration required; early-bird industry rate £3,197 until 29 Jan 2027, rising to £3,597 standard. Military/government rate £1,297 early bird (requires a working military/government email and organiser approval); free host-nation military/government VIP ticket by application. Exact venue is released after booking approval, though the calendar entry names the Royal Garden Hotel, London.",
     "verdict": "Go",
-    "next_step_to_verify": "Download the full agenda/brochure and confirm whether any sessions cover AI/ML, onboard compute, ground-segment analytics or federated data sharing, and check sponsor/exhibit deliverables before the 29 Jan 2027 early-bird deadline.",
-    "last_checked": "2026-12-11",
-    "recheck_after": "2027-01-08"
+    "next_step_to_verify": "Download the full agenda/brochure and confirm whether any session covers AI/ML, onboard or ground-segment analytics, or federated data sharing, and check sponsor/exhibit deliverables before the 29 Jan 2027 early-bird deadline.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-01-08",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (inferred)",
+      "Reach (inferred)",
+      "Conversation (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Early-bird registration deadline",
+        "date": "2027-01-29"
+      },
+      {
+        "what": "Second-tier registration deadline",
+        "date": "2027-02-26"
+      },
+      {
+        "what": "Third-tier registration deadline",
+        "date": "2027-04-02"
+      }
+    ],
+    "published_cost": "Industry: £3,197 by 29 Jan 2027, £3,397 by 26 Feb 2027, £3,497 by 2 Apr 2027, £3,597 standard. Military/government: £1,297 / £1,497 / £1,597 / £1,697. Host-nation military/government VIP ticket free by application.",
+    "targets_seen": [
+      "UK Space Command (UK StratCom): speaker, interim commander"
+    ],
+    "candidates_seen": [],
+    "mechanisms_seen": [
+      "Focus Day added to the main conference",
+      "Sponsor and exhibit packages",
+      "Networking reception sponsorship",
+      "Post-event presentation PDFs for attendees"
+    ]
   }
 }

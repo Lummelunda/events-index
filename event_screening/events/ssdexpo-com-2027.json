@@ -1,27 +1,54 @@
 {
   "metadata": {
     "url": "https://ssdexpo.com",
-    "name": "Supply Security & Defence Expo 2027",
+    "name": "Supply Security & Defence Expo 2027 (SSD 2027)",
     "start": "2027-06-16",
     "end": "2027-06-17",
-    "description": "SSD 2027 is a Baltic defence, security and dual-use trade expo in Riga combining an exhibition, conference sessions, indoor/outdoor live demos and B2B matchmaking for government, military, procurement and industry stakeholders.",
+    "description": "SSD 2027 is a Baltic defence, security and dual-use trade expo at the Kipsala International Exhibition Centre in Riga, combining a large exhibition, themed conference tracks (defence/dual-use, space & security), an outdoor demonstration area and an online B2B matchmaking platform aimed at military, government, procurement and industry stakeholders.",
     "country": "Latvia",
     "city": "Riga",
     "domain_tags": "defence, security, dual-use, drones, counter-UAS, maritime security, critical infrastructure, AI & surveillance, space, NATO eastern flank, matchmaking",
     "type": "trade show",
-    "has_expo": true
+    "has_expo": true,
+    "format": "Trade show with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://ssdexpo.com",
     "participation_mode": "sponsor/exhibit",
     "technical_fit": "high",
-    "technical_fit_evidence": "The Space & Security 'Decide: AI, Data & Decision Superiority' track covers AI-enabled decision support, sensor fusion, autonomous systems and sovereign data control, while the expo advertises live UAV/autonomous-system demos and exhibitors such as ICEYE, Quantum Systems and Maritime Robotics (https://ssdexpo.com/sector/space; https://ssdexpo.com/visitors/).",
+    "technical_fit_evidence": "The Space & Security programme's 'Decide: AI, Data & Decision Superiority' pillar explicitly covers AI-enabled decision support, sensor fusion, autonomous systems and keeping national control of data while operating together, and the exhibitor floor is dense with sensor-equipped autonomy builders such as Quantum Systems, Maritime Robotics, DeltaQuad, Eelume, Farsight Vision and DRS RADA (https://ssdexpo.com/sector/space; https://ssdexpo.com/).",
     "business_fit": "high",
-    "business_fit_evidence": "The organiser positions SSD around direct access to end-users, procurement agencies and international partners, with NATO/EU innovation engagement, Baltic ministries, primes such as BAE Systems Bofors and Nammo, and a matchmaking platform for booked meetings (https://ssdexpo.com/sector/defence; https://ssdexpo.com/).",
-    "access": "Invite-only visitor registration with pre-approval and personal QR code; valid ID/passport required at entry. Exhibitor booth booking and sponsorship/content-partner packages are separate via 2027@ssdexpo.com; no public visitor fee found.",
+    "business_fit_evidence": "The organiser states the expo connects exhibitors directly with operational-level decision-makers, end-users and procurement agencies, and runs a dedicated matchmaking platform; a national armed force (Eesti Kaitsevägi) is a confirmed Partner exhibitor alongside primes such as BAE Systems Bofors and Nammo, giving a route to both users and integrators (https://ssdexpo.com/; https://matchmaking.exponaut.me/).",
+    "access": "Invite-only visitor registration with pre-approval and QR code; exhibitor booth booking and sponsorship packages are separate (Content Partner package €15,000 including a 20-minute stage talk). No public visitor fee published.",
     "verdict": "Go, maybe sponsor",
-    "next_step_to_verify": "Confirm the sponsorship/content-partner deliverables, including stage/demo slot and matchmaking access, and whether a non-exhibiting software vendor can obtain visitor approval.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-04-21"
+    "next_step_to_verify": "Confirm whether a non-exhibiting software vendor can obtain invite-only visitor approval, and whether the AI, Data & Decision Superiority track has confirmed buyer or requirement-owner speakers rather than only exhibitor content.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-05-19",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (confirmed)",
+      "Qualification (inferred)",
+      "Reach (inferred)",
+      "Conversation (confirmed)",
+      "Proof (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": null,
+    "targets_seen": [
+      "BAE Systems Bofors: exhibitor",
+      "Nammo: exhibitor"
+    ],
+    "candidates_seen": [
+      "Quantum Systems GmbH: exhibits small uncrewed aerial systems on the expo floor",
+      "Maritime Robotics: exhibits uncrewed surface vessels for maritime survey and surveillance",
+      "Eesti Kaitsevägi: national armed force taking part as a Partner exhibitor"
+    ],
+    "mechanisms_seen": [
+      "Online matchmaking platform (matchmaking.exponaut.me) for booked meetings",
+      "Outdoor demonstration area for live demos",
+      "Themed sector tracks (Defence & Dual-use, Space & Security) with stage speaking slots",
+      "Content Partner sponsorship package with a 20-minute stage talk"
+    ]
   }
 }

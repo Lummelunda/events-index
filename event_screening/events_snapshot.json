@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-13",
  "events": {
   "www-techuk-org-events-digitalisation-and-automation-of-the-uk-border-2027": {
    "name": "Digitalisation and automation of the UK border",
@@ -9,7 +9,8 @@
    "country": "United Kingdom",
    "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "medium"
+   "business_fit": "medium",
+   "fit_evidence_level": "demand signal"
   },
   "www-eurochambres-eu-event-from-frontline-to-growth-engine-2027": {
    "name": "From Frontline to Growth Engine",
@@ -19,7 +20,8 @@
    "country": "Lithuania",
    "verdict": "Maybe: check first",
    "technical_fit": "low",
-   "business_fit": "medium"
+   "business_fit": "medium",
+   "fit_evidence_level": "market relevance"
   },
   "www-defenceiq-com-events-internationalarmouredvehicles-2027": {
    "name": "International Armoured Vehicles 2027",
@@ -29,7 +31,8 @@
    "country": "United Kingdom",
    "verdict": "Go, maybe sponsor",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "www-smgconferences-com-defence-uk-conference-maritime-reconnaissance-2027": {
    "name": "Maritime Reconnaissance and Surveillance Technology",
@@ -39,7 +42,8 @@
    "country": "United Kingdom",
    "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "www-cityforum-co-uk-event-2027-digital-policing-summit-2027": {
    "name": "2027 Digital Policing Summit",
@@ -49,7 +53,8 @@
    "country": "United Kingdom",
    "verdict": "Go, maybe sponsor",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "demand signal"
   },
   "www-techuk-org-events-ai-and-digitalisation-for-defence-avm-ola-fashade-cyber-an-2027": {
    "name": "AI and digitalisation for defence: AVM Ola Fashade, Cyber and Specialist Operations Command",
@@ -59,7 +64,8 @@
    "country": "United Kingdom",
    "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "demand signal"
   },
   "oceanautonomy-no-dark-drones-2027": {
    "name": "Dark Drones 2027",
@@ -69,7 +75,8 @@
    "country": "Norway",
    "verdict": "Go",
    "technical_fit": "high",
-   "business_fit": "high"
+   "business_fit": "medium",
+   "fit_evidence_level": "technical fit"
   },
   "www-eda-europa-eu-news-and-events-events-2027-01-28-default-calendar-eda-annual-2027": {
    "name": "EDA Annual Conference 2027",
@@ -79,7 +86,8 @@
    "country": "Belgium",
    "verdict": "Maybe: check first",
    "technical_fit": "low",
-   "business_fit": "medium"
+   "business_fit": "medium",
+   "fit_evidence_level": "market relevance"
   },
   "soff-se-event-forsvarsentreprenorsdagen-2027": {
    "name": "Försvarsentreprenörsdagen 2027",
@@ -89,7 +97,8 @@
    "country": "Sweden",
    "verdict": "Maybe: check first",
    "technical_fit": "low",
-   "business_fit": "medium"
+   "business_fit": "medium",
+   "fit_evidence_level": "market relevance"
   },
   "www-techuk-org-events-home-office-digital-quarterly-session-2027": {
    "name": "Home Office Digital quarterly session",
@@ -99,7 +108,8 @@
    "country": "United Kingdom",
    "verdict": "Maybe: check first",
    "technical_fit": "low",
-   "business_fit": "medium"
+   "business_fit": null,
+   "fit_evidence_level": "market relevance"
   },
   "myhelsinki-fi-business-key-business-sectors-dual-use-helsinki-arctic-defenc-2027": {
    "name": "Arctic Defence Week",
@@ -109,7 +119,8 @@
    "country": "Finland",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "medium"
+   "business_fit": "medium",
+   "fit_evidence_level": "market relevance"
   },
   "navyleaders-com-navy-tech-seabed-defence-2027": {
    "name": "Navy Tech & Seabed Defence 2027",
@@ -117,9 +128,10 @@
    "end": "2027-02-04",
    "city": "Gothenburg",
    "country": "Sweden",
-   "verdict": "Maybe: check first",
-   "technical_fit": "medium",
-   "business_fit": "high"
+   "verdict": "Go",
+   "technical_fit": "high",
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "secd-day-messukeskus-com-2027": {
    "name": "SecD-Day Conference & Exhibition 2027",
@@ -129,7 +141,8 @@
    "country": "Finland",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "defenceinwest-se-2027": {
    "name": "Defence inWest 2027",
@@ -139,7 +152,8 @@
    "country": "Sweden",
    "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "sdsc-uk-co-uk-2027": {
    "name": "SDSC-UK 2027",
@@ -149,7 +163,8 @@
    "country": "United Kingdom",
    "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "securityconference-org-en-msc-2027": {
    "name": "Munich Security Conference 2027 (MSC 2027)",
@@ -159,7 +174,8 @@
    "country": "Germany",
    "verdict": "Maybe: check first",
    "technical_fit": "low",
-   "business_fit": "medium"
+   "business_fit": "medium",
+   "fit_evidence_level": "market relevance"
   },
   "omconf-com-future-indirect-fires-2027": {
    "name": "Future Indirect Fires Conference 2027",
@@ -167,9 +183,10 @@
    "end": "2027-02-17",
    "city": "Bristol",
    "country": "United Kingdom",
-   "verdict": "Go, maybe sponsor",
+   "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "defenceiq-com-events-militaryhelicopter-2027": {
    "name": "International Military Helicopter 2027 (IMH 2027)",
@@ -179,7 +196,8 @@
    "country": "United Kingdom",
    "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "demand signal"
   },
   "cdao-defence-uk-coriniumintelligence-com-2027": {
    "name": "CDAO Defence UK 2027",
@@ -188,8 +206,9 @@
    "city": "London",
    "country": "United Kingdom",
    "verdict": "Maybe: check first",
-   "technical_fit": "medium",
-   "business_fit": "medium"
+   "technical_fit": "low",
+   "business_fit": "low",
+   "fit_evidence_level": "market relevance"
   },
   "space-comm-com-2027": {
    "name": "Space-Comm Expo Europe 2027",
@@ -199,7 +218,8 @@
    "country": "United Kingdom",
    "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "enforcetac-com-en-2027": {
    "name": "Enforce Tac 2027",
@@ -209,7 +229,8 @@
    "country": "Germany",
    "verdict": "Go, maybe sponsor",
    "technical_fit": "high",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "dsei-germany-com-2027": {
    "name": "DSEI Germany 2027",
@@ -219,7 +240,8 @@
    "country": "Germany",
    "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "nato-int-en-work-with-us-business-and-project-opportunities-events-2027-03-2027": {
    "name": "BALTDEFSEC 2027 (Baltic Defence and Security 2027)",
@@ -229,7 +251,8 @@
    "country": "Latvia",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "medium"
+   "business_fit": "medium",
+   "fit_evidence_level": "market relevance"
   },
   "securityandpolicing-co-uk-2027": {
    "name": "Security & Policing 2027",
@@ -239,7 +262,8 @@
    "country": "United Kingdom",
    "verdict": "Go, maybe sponsor",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "xponential-europe-com-2027": {
    "name": "XPONENTIAL Europe 2027",
@@ -249,7 +273,8 @@
    "country": "Germany",
    "verdict": "Go",
    "technical_fit": "high",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "dprte-co-uk-2027": {
    "name": "DPRTE 2027 Expo",
@@ -259,7 +284,8 @@
    "country": "United Kingdom",
    "verdict": "Go, maybe sponsor",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": null
   },
   "smgconferences-com-defence-uk-conference-robotic-autonomous-systems-2027": {
    "name": "Military Robotics & Autonomous Systems 2027",
@@ -269,7 +295,8 @@
    "country": "United Kingdom",
    "verdict": "Go",
    "technical_fit": "high",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "demand signal"
   },
   "oceanbusiness-com-2027": {
    "name": "Ocean Business 2027",
@@ -279,7 +306,8 @@
    "country": "United Kingdom",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "medium"
+   "business_fit": "medium",
+   "fit_evidence_level": "technical fit"
   },
   "udt-europe-com-2027": {
    "name": "UDT Europe 2027",
@@ -289,7 +317,8 @@
    "country": "United Kingdom",
    "verdict": "Go, maybe sponsor",
    "technical_fit": "high",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "demand signal"
   },
   "thingstockholm-confetti-events-nordic-space-defence-summit-2027": {
    "name": "Nordic Space & Defence Summit 2027 (NSDS27)",
@@ -299,7 +328,8 @@
    "country": "Sweden",
    "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "bedex-brussels-en-2027": {
    "name": "BEDEX – Brussels European Defence Exhibition & Conference 2027",
@@ -307,9 +337,10 @@
    "end": "2027-04-14",
    "city": "Brussels",
    "country": "Belgium",
-   "verdict": "Maybe: check first",
+   "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "smgconferences-com-defence-uk-conference-counter-uas-europe-2027": {
    "name": "Counter UAS Technology Europe 2027",
@@ -319,7 +350,8 @@
    "country": "United Kingdom",
    "verdict": "Go, maybe sponsor",
    "technical_fit": "high",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "defenceexpo-se-2027": {
    "name": "Defence Expo Sweden 2027",
@@ -329,7 +361,8 @@
    "country": "Sweden",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "windeurope-org-annual2027-2027": {
    "name": "WindEurope Annual Event 2027",
@@ -339,7 +372,8 @@
    "country": "Denmark",
    "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "adriaticseadefense-com-2027": {
    "name": "Adriatic Sea Defense & Aerospace (ASDA) 2027",
@@ -349,7 +383,8 @@
    "country": "Croatia",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "medium"
+   "business_fit": "medium",
+   "fit_evidence_level": "market relevance"
   },
   "gaia-fish-2027": {
    "name": "GAIA Conference 2027",
@@ -359,7 +394,8 @@
    "country": "Sweden",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "medium"
+   "business_fit": "medium",
+   "fit_evidence_level": "technical fit"
   },
   "chiefdisruptor-com-daic-connect-2027": {
    "name": "Defence AI Conference and Defence AI Awards & Networking Dinner 2027 (DAIC Connect 2027)",
@@ -369,7 +405,8 @@
    "country": "United Kingdom",
    "verdict": "Go, maybe sponsor",
    "technical_fit": "high",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "demand signal"
   },
   "idef-com-tr-2027": {
    "name": "IDEF 2027 – 18th International Defence Industry Fair",
@@ -379,7 +416,8 @@
    "country": "Türkiye",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "smgconferences-com-defence-uk-conference-milspace-2027": {
    "name": "Military Space Situational Awareness",
@@ -389,7 +427,8 @@
    "country": "United Kingdom",
    "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "itec-co-uk-2027": {
    "name": "ITEC 2027",
@@ -399,7 +438,8 @@
    "country": "United Kingdom",
    "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "medium"
+   "business_fit": "medium",
+   "fit_evidence_level": null
   },
   "defea-gr-2027": {
    "name": "DEFEA – Defence Exhibition Athens 2027",
@@ -409,7 +449,8 @@
    "country": "Greece",
    "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "feindef-com-2027": {
    "name": "FEINDEF 27 (International Defence and Security Fair)",
@@ -419,7 +460,8 @@
    "country": "Spain",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": null
   },
   "defenceiq-com-events-futureartillery-2027": {
    "name": "Future Artillery 2027",
@@ -429,7 +471,8 @@
    "country": "Germany",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "soff-se-event-traffpunkt-internationell-samverkan-5-2027": {
    "name": "Träffpunkt: Internationell samverkan 2027",
@@ -439,7 +482,8 @@
    "country": "Sweden",
    "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "bvv-cz-en-idet-2027": {
    "name": "IDET 2027 – International Defence and Security Technologies Fair",
@@ -449,7 +493,8 @@
    "country": "Czech Republic",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "internationaldroneshow-com-2027": {
    "name": "International Drone Show 2027",
@@ -457,9 +502,10 @@
    "end": "2027-06-03",
    "city": "Odense",
    "country": "Denmark",
-   "verdict": "Go, maybe sponsor",
+   "verdict": "Maybe: check first",
    "technical_fit": "high",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "siae-fr-en-the-show-2027": {
    "name": "Paris Air Show 2027",
@@ -469,17 +515,19 @@
    "country": "France",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "ssdexpo-com-2027": {
-   "name": "Supply Security & Defence Expo 2027",
+   "name": "Supply Security & Defence Expo 2027 (SSD 2027)",
    "start": "2027-06-16",
    "end": "2027-06-17",
    "city": "Riga",
    "country": "Latvia",
    "verdict": "Go, maybe sponsor",
    "technical_fit": "high",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "daloindustrydays-com-2027": {
    "name": "DALO Industry Days 2027",
@@ -489,7 +537,8 @@
    "country": "Denmark",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "dsei-co-uk-2027": {
    "name": "DSEI UK 2027",
@@ -499,7 +548,8 @@
    "country": "United Kingdom",
    "verdict": "Go, maybe sponsor",
    "technical_fit": "high",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "smgconferences-com-defence-uk-conference-uav-technology-2027": {
    "name": "UAV Technology 2027",
@@ -509,7 +559,8 @@
    "country": "United Kingdom",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "nordsec-conference-no-2027": {
    "name": "Forsvarskonferansen – Nordic Defence and Security Conference 2027",
@@ -519,7 +570,8 @@
    "country": "Norway",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "smgconferences-com-defence-uk-conference-counter-uas-homeland-security-eu-2027": {
    "name": "Counter UAS Homeland Security Europe 2027",
@@ -529,7 +581,8 @@
    "country": "United Kingdom",
    "verdict": "Go",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "defenceiq-com-events-seas-2027": {
    "name": "SEAS 2027",
@@ -539,7 +592,8 @@
    "country": "Portugal",
    "verdict": "Go, maybe sponsor",
    "technical_fit": "high",
-   "business_fit": "high"
+   "business_fit": null,
+   "fit_evidence_level": "demand signal"
   },
   "totalforsvarsmassan-se-en-2027": {
    "name": "Total Defence Expo 2027",
@@ -549,7 +603,8 @@
    "country": "Sweden",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "technical fit"
   },
   "spacetechexpo-europe-com-2027": {
    "name": "Space Tech Expo Europe 2027",
@@ -559,7 +614,8 @@
    "country": "Germany",
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
-   "business_fit": "medium"
+   "business_fit": "medium",
+   "fit_evidence_level": "technical fit"
   },
   "londondefenceconference-com-tbd": {
    "name": "London Defence Conference",
@@ -569,7 +625,8 @@
    "country": "United Kingdom",
    "verdict": "Maybe: check first",
    "technical_fit": "low",
-   "business_fit": "high"
+   "business_fit": "high",
+   "fit_evidence_level": "market relevance"
   }
  }
 }

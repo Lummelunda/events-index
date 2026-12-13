@@ -4,24 +4,59 @@
     "name": "International Military Helicopter 2027 (IMH 2027)",
     "start": "2027-02-23",
     "end": "2027-02-25",
-    "description": "26th edition of Defence IQ's flagship rotary-wing conference, bringing senior military aviation commanders, procurement heads and industry primes together to discuss crewed-uncrewed teaming, fleet modernisation, survivability in contested environments and MRO/readiness. Aimed at air arms, MoD procurement bodies and rotorcraft OEMs/suppliers.",
+    "description": "26th edition of Defence IQ's long-running rotary-wing conference, convening military aviation commanders, procurement and certification authorities and industry primes to discuss crewed-uncrewed teaming, fleet modernisation, survivability in contested environments and MRO/readiness. Aimed at air arms, MoD procurement bodies and rotorcraft OEMs and suppliers.",
     "country": "United Kingdom",
     "city": "London",
     "domain_tags": "defence, rotary-wing aviation, uncrewed systems, autonomy, crewed-uncrewed teaming, ISR, MRO, electronic warfare, edge AI",
-    "type": "conference",
-    "has_expo": true
+    "type": "conference and trade show",
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://defenceiq.com/events-militaryhelicopter",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The 2027 agenda explicitly covers 'crewed-uncrewed teaming and autonomous systems', survivability/EW in contested operations and digital-engineering/MRO sustainment, with a dedicated Day 3 Track B on 'Integrating Crewed and Uncrewed Aviation' (https://www.defenceiq.com/events-militaryhelicopter/agenda-mc; https://www.defenceiq.com/events-militaryhelicopter/agenda/day-3). Software-side relevance is signalled by SME/partner HAT.tec, a platform-independent mission-management software house for aircraft, helicopters and drones (https://www.defenceiq.com/events-militaryhelicopter/sponsors), though the programme remains airframe- and platform-centric rather than model-ops-centric.",
+    "technical_fit_evidence": "The published 2027 key topics are crewed-uncrewed teaming and autonomous systems, survivability/EW in contested operations and digital-engineering/MRO sustainment, and SME Innovation Partner HAT.tec supplies platform-independent mission-management software spanning aircraft, helicopters and drones (https://www.defenceiq.com/events-militaryhelicopter/agenda-mc; https://www.defenceiq.com/events-militaryhelicopter/sponsors). The programme remains airframe- and platform-centric, and the full agenda sits behind an email-gated download.",
     "business_fit": "high",
-    "business_fit_evidence": "Confirmed UK MoD procurement speakers include Commodore Nick Sargent (Head of Helicopters 1, National Armaments – Materiel) and Commodore Steve Jose (Head of Air Enablers Portfolio), alongside AVM Lee Turner (Commander, Joint Aviation Command) and Col Niklas Blomberg (Swedish Armed Forces), with 500+ decision-makers expected and primes Airbus, Leonardo, Lockheed Martin, Northrop Grumman, Thales, L3Harris and QinetiQ as partners (https://www.defenceiq.com/events-militaryhelicopter; https://www.defenceiq.com/events-militaryhelicopter/sponsors). Conversations could target onboard autonomy, crewed-uncrewed teaming and predictive-maintenance analytics for helicopter fleets.",
-    "access": "Paid industry conference pass £2,849 (early-bird £2,449 + 20% UK VAT if paid by 18 Dec 2026); serving military/government delegates free but pre-registration and internal approval required (contractors, ex-military and universities not eligible); SME/startup discounts on application (https://www.defenceiq.com/events-militaryhelicopter/srspricing).",
+    "business_fit_evidence": "UK MoD requirement and procurement owners speak: the National Armaments Director Group's heads of Helicopters 1 and of the Air Enablers Portfolio, the Military Aviation Authority's head of regulation and certification, the commander of Joint Aviation Command and the British Army's head of combat aviation programmes, alongside a Swedish Armed Forces helicopter wing commander and US, Italian, Turkish and Dutch naval aviation commanders; 19 partners include Airbus, Leonardo, Lockheed Martin, Northrop Grumman, Thales, L3Harris, Hensoldt and QinetiQ (https://www.defenceiq.com/events-militaryhelicopter; https://www.defenceiq.com/events-militaryhelicopter/sponsors). Conversations could target onboard autonomy, crewed-uncrewed teaming and readiness analytics for helicopter fleets.",
+    "access": "Paid industry conference pass £2,849 (early-bird £2,449 if paid by 18 Dec 2026) plus 20% UK VAT; serving military and government delegates free but subject to internal approval and pre-registration (contractors, ex-military and universities not eligible); SME/startup discounts on application (https://www.defenceiq.com/events-militaryhelicopter/srspricing).",
     "verdict": "Go",
-    "next_step_to_verify": "Download the full 2027 agenda and early attendee snapshot to confirm whether any session covers onboard autonomy/edge compute or predictive-maintenance analytics, and whether UK DE&S/Joint Aviation Command programme offices and NATO aviation bodies are on the delegate list.",
-    "last_checked": "2026-12-11",
-    "recheck_after": "2027-01-26"
+    "next_step_to_verify": "Obtain the email-gated full 2027 agenda and an early attendee snapshot to confirm whether any session covers onboard autonomy/edge compute or predictive-maintenance analytics, and whether DE&S/Joint Aviation Command programme offices and NATO aviation bodies are on the delegate list.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-01-26",
+    "fit_evidence_level": "demand signal",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (confirmed)",
+      "Reach (inferred)",
+      "Conversation (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Early-bird registration deadline (payment must be received)",
+        "date": "2026-12-18"
+      }
+    ],
+    "published_cost": "£2,849.00 industry conference pass; early-bird £2,449.00 if paid by 18 December 2026; plus 20% UK VAT. Military/government delegate pass £0.00 subject to approval.",
+    "targets_seen": [
+      "UK MoD, National Armaments Director Group: speakers (Head of Helicopters 1; Head of Air Enablers Portfolio)",
+      "UK MoD, Military Aviation Authority: speaker (Head of Regulation and Certification)",
+      "Försvarsmakten (Swedish Armed Forces): speaker (helicopter wing commander)",
+      "QinetiQ: partner",
+      "Leonardo: partner",
+      "Thales: partner"
+    ],
+    "candidates_seen": [
+      "ANAVIA: Swiss UAS maker exhibiting its rotary-wing HT-100 and HT-750 uncrewed systems for defence and security",
+      "Hensoldt: sensor and optronics house exhibiting complete sensor solutions for defence platforms",
+      "Airbus: two-star partner and helicopter OEM presenting its military rotorcraft line"
+    ],
+    "mechanisms_seen": [
+      "Partnership and exhibition packages with speaking slots, tailored by the organiser",
+      "Dedicated networking built into the conference programme",
+      "SME Innovation Partner tier for smaller companies",
+      "Email-gated agenda and market-report downloads"
+    ]
   }
 }

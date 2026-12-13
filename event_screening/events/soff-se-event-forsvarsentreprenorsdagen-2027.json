@@ -4,24 +4,47 @@
     "name": "Försvarsentreprenörsdagen 2027",
     "start": "2027-01-28",
     "end": "2027-01-28",
-    "description": "SOFF's one-day Stockholm seminar for defence contractors, especially SMEs, focused on procurement, cooperation and export to Swedish defence authorities. The preliminary programme includes FMV, Armed Forces and export sessions plus company pitches.",
+    "description": "One-day Stockholm seminar by the Swedish security and defence industry association for defence contractors, mainly SMEs, on procurement, cooperation and export to Swedish defence authorities. The preliminary programme mixes FMV and Armed Forces sessions with short company pitches and a closing mingel.",
     "country": "Sweden",
     "city": "Stockholm",
     "domain_tags": "defence, procurement, SME, export, innovation, security",
-    "type": "seminar",
-    "has_expo": false
+    "type": "briefing or seminar",
+    "has_expo": false,
+    "format": "Briefing / seminar",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://soff.se/event/forsvarsentreprenorsdagen-2027",
     "participation_mode": "attend",
     "technical_fit": "low",
-    "technical_fit_evidence": "The programme is dominated by procurement/market sessions such as FMV's 'Vad kommer faktiskt att upphandlas?' and 'Från projekt till beställning', with only generic 'Företagspitchar' for technology, so there is no dedicated edge-AI/federated-learning track (https://soff.se/app/uploads/2026/12/FED-2027.pdf).",
+    "technical_fit_evidence": "The preliminary programme is built from market and procurement sessions — FMV's 'Vad kommer faktiskt att upphandlas?' and 'Från projekt till beställning', an Armed Forces needs session and repeated generic 'Företagspitchar' — with no dedicated edge-AI, autonomy or sensor-fusion track (https://soff.se/app/uploads/2026/12/FED-2027.pdf).",
     "business_fit": "medium",
-    "business_fit_evidence": "FMV's market/procurement sessions, Armed Forces needs session and the closing mingel put defence buyers, authority decision-makers and SMEs in one room; the organiser says last year drew 150 representatives from nearly 100 SMEs, and registration/pitch interest is the route to reach them (https://soff.se/event/forsvarsentreprenorsdagen-2027/). A conversation could test demand for edge AI and model assurance in uncrewed systems, remote inspection and multi-site defence deployments.",
-    "access": "Registration required via InvitePeople; SEK 1,700 excl. VAT for SOFF members, SEK 3,400 excl. VAT for other companies; open to non-members; pitch interest indicated during registration, details to follow; no registration deadline listed.",
+    "business_fit_evidence": "FMV and the Armed Forces present procurement and needs sessions and the day closes with a mingel, putting Swedish requirement owners, authority decision-makers and roughly 100 SMEs in one room according to the organiser's own past-edition figure (https://soff.se/event/forsvarsentreprenorsdagen-2027/); a conversation could test how edge AI and model assurance would be procured and assured in uncrewed systems and multi-site deployments.",
+    "access": "Registration required via InvitePeople; SEK 1,700 excl. VAT for SOFF members, SEK 3,400 excl. VAT for other companies; open to non-members; pitch interest is flagged during registration with details to follow; no registration deadline published. Venue: Näringslivets hus, Storgatan 19, Stockholm.",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Confirm whether a company pitch slot is available and whether FMV/M&I, Armed Forces or prime integrators will attend; otherwise the value is mainly general market insight.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-01-08"
+    "next_step_to_verify": "Confirm whether a company pitch slot is still available and whether FMV, the Armed Forces or prime integrators will actually attend, since without either the value is general market insight only.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-01-08",
+    "fit_evidence_level": "market relevance",
+    "steps_advanced": [
+      "Discovery (confirmed)",
+      "Qualification (confirmed)",
+      "Reach (inferred)",
+      "Conversation (inferred)",
+      "Proof (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": "SOFF member: 1,700 SEK excl. VAT; other company: 3,400 SEK excl. VAT",
+    "targets_seen": [
+      "FMV: speaker on procurement and on turning projects into orders",
+      "Försvarsmakten: speaker on needs from innovation to usable capability",
+      "SOFF: organiser"
+    ],
+    "candidates_seen": [],
+    "mechanisms_seen": [
+      "Short company pitch slots, interest registered at sign-up",
+      "Panel discussion on what has become easier for smaller companies",
+      "Closing mingel for networking"
+    ]
   }
 }

@@ -4,24 +4,51 @@
     "name": "Total Defence Expo 2027",
     "start": "2027-10-26",
     "end": "2027-10-28",
-    "description": "Sweden's total defence trade show bringing together government agencies, the Swedish Armed Forces, municipalities, industry and civil-defence organisations to showcase military and civil defence, security, preparedness and emergency-response solutions.",
+    "description": "Swedish total defence trade show, co-located with the SKYDD security fair, where government agencies, the Armed Forces, municipalities, industry and civil-defence organisations showcase military and civil defence, preparedness, security and emergency-response solutions alongside a stage programme.",
     "country": "Sweden",
     "city": "Stockholm",
-    "domain_tags": "defence, total defence, civil defence, security, emergency preparedness, uncrewed systems, cybersecurity, logistics, C2",
+    "domain_tags": "defence, total defence, civil defence, security, emergency preparedness, uncrewed systems, C2, cybersecurity, logistics",
     "type": "trade show",
-    "has_expo": true
+    "has_expo": true,
+    "format": "Trade show with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://totalforsvarsmassan.se/en",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The 2026 edition included drone demonstrations, a Saab stand and the Swedish Armed Forces as largest exhibitor, with stated focus on security technology, communications, cybersecurity, logistics and civil protection—relevant to edge inference, C2/TAK and uncrewed systems, though not edge-AI-specific. Source: https://totalforsvarsmassan.se/en/for-visitors/highlights-of-2026 ; https://stockholmsmassan.se/en/calendar/totalforsvarsmassan-2027/.",
+    "technical_fit_evidence": "The 2026 edition ran drone demonstrations in a mesh cage on the exhibition floor, a Saab stand and the Swedish Armed Forces as largest exhibitor, with stage content on security, preparedness and civil-military collaboration — relevant to edge inference, C2/TAK and uncrewed systems, but no edge-AI-specific track is published for 2027. Source: https://totalforsvarsmassan.se/en/for-visitors/highlights-of-2026.",
     "business_fit": "high",
-    "business_fit_evidence": "The organisers report approximately 15,000 attendees and 400 exhibitors in 2026, with the Swedish Armed Forces as largest exhibitor plus Saab, government agencies, municipalities and procurement professionals; the event platform supports attendee search and meeting booking. A conversation could target Armed Forces innovation/operational units, Saab and civil-defence agencies on edge deployment, assurance and sovereign fleet learning. Source: https://totalforsvarsmassan.se/en/for-visitors/highlights-of-2026 ; https://totalforsvarsmassan.se/en/nyheter/plan-your-visit-with-the-event-platform.",
-    "access": "2027 visitor tickets are not yet released; 2026 access required a purchased ticket and a personalised event-platform link. Exhibitor expressions of interest are open, with an early-booking discount until 2026-12-31; no security clearance requirement is stated.",
+    "business_fit_evidence": "The organisers report roughly 15,000 participants and 400 exhibitors at the 2026 edition, with the Swedish Armed Forces as largest exhibitor plus Saab, agencies and municipalities, and the event platform lets visitors search attendees and book meetings in advance; a conversation could target Armed Forces operational/innovation staff and Saab on offline inference, model assurance and sovereign fleet learning. Source: https://totalforsvarsmassan.se/en/for-visitors/highlights-of-2026 ; https://totalforsvarsmassan.se/en/nyheter/plan-your-visit-with-the-event-platform.",
+    "access": "2027 visitor tickets are not yet on sale; the 2026 edition required a purchased ticket and a personalised event-platform link sent by email. Exhibitor expressions of interest for 2027 are open. No security clearance or eligibility requirement is stated.",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Check whether the 2027 stage programme and exhibitor list are published with edge-AI, autonomy, C2 or ISR content and Armed Forces/Saab participation, and confirm ticket price/access.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-09-01"
+    "next_step_to_verify": "Check whether the 2027 stage programme and exhibitor list are published with edge-AI, autonomy, ISR or C2 content and renewed Armed Forces/Saab participation, and confirm ticket price and release date.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-09-07",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Reach (inferred)",
+      "Conversation (confirmed)"
+    ],
+    "deadlines": [
+      {
+        "what": "Exhibitor early-booking discount",
+        "date": "2026-12-31"
+      }
+    ],
+    "published_cost": null,
+    "targets_seen": [
+      "Saab: exhibitor at the 2026 edition (2027 list not yet published)",
+      "Försvarsmakten (Swedish Armed Forces): largest exhibitor at the 2026 edition"
+    ],
+    "candidates_seen": [],
+    "mechanisms_seen": [
+      "Event platform with attendee search, messaging and meeting booking",
+      "Exhibitor stand activities and demonstrations on the exhibition floor",
+      "Stage programme with lectures, panels and seminars",
+      "Networking reception after the first day",
+      "Co-location with the SKYDD security trade show"
+    ]
   }
 }

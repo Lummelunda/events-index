@@ -8,20 +8,44 @@
     "country": "United Kingdom",
     "city": "London",
     "domain_tags": "maritime ISR, naval defence, uncrewed systems, C-UAS, space-based ISR, subsea infrastructure, maritime domain awareness, edge AI",
-    "type": "conference",
-    "has_expo": true
+    "type": "conference and trade show",
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://smgconferences.com/defence/uk/conference/Maritime-Reconnaissance",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The agenda features Commander Pieter Blank on the Royal Netherlands Navy’s embedded maritime UAV squad (Nederdrone) and Ferdinand Peters on integrating unmanned aerial systems into RNLN ships, plus UNOCT’s UxS/ISR/C-UAS specialist and a Royal Marines session on connecting sensors, decision-makers and effectors across the maritime kill chain—relevant to distributed maritime sensing where local inference and model assurance matter, though AI platform mechanics are not the main focus (https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance).",
+    "technical_fit_evidence": "Sessions cover the Royal Netherlands Navy's embedded maritime UAV squad (Nederdrone) and the integration of uncrewed aerial systems into RNLN ships, a Royal Marines session on connecting sensors, decision-makers and effectors across the maritime kill chain, and UNOCT work on UxS/ISR/C-UAS sensing and C2 — distributed maritime sensing where local inference and model assurance matter, though AI/ML mechanics are not a headline track (https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance).",
     "business_fit": "high",
-    "business_fit_evidence": "Senior operators are listed from the Royal Navy (including the Maritime Capability Coalition for Ukraine, Diving and Threat Exploitation Group, and Maritime Air Ops Centre), Royal Netherlands Navy, Finnish Border Guard, Royal Canadian Navy TRINITY, EUNAVFOR Atalanta and UNOCT, giving direct access to maritime ISR buyers and programme leads via Q&A and networking. Conversations could explore edge AI across ships, UAVs and coast-guard sites, plus federated learning without moving raw data (https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance).",
-    "access": "Paid registration required; industry rate £2,498 early-bird by 18 Dec 2026 (£2,598 standard), military/government rate £998/£1,098 with a working military/government email, and free host-nation military/government VIP ticket by application. Registrations are subject to SAE Media Group approval, and the exact venue is released only after booking (https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance/booknow).",
+    "business_fit_evidence": "Senior operators and requirement owners speak from the Royal Navy (Maritime Capability Coalition for Ukraine, Diving and Threat Exploitation Group, Maritime Air Ops Centre, COM FOST), the Netherlands Ministry of Defence materiel organisation, the Royal Netherlands Navy, the Finnish Border Guard, the Royal Canadian Navy's TRINITY centre and EUNAVFOR Atalanta, reachable through Q&A and networking; conversations could explore edge inference on ships, UAVs and coast-guard assets plus federated learning without moving raw data (https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance).",
+    "access": "Paid registration required and subject to organiser approval: industry rate £2,498 early bird by 18 Dec 2026 (£2,598 standard), military/government rate £998/£1,098 requiring a working military/government email (not open to industry contractors or reservists), and a free host-nation military/government VIP ticket by application. The exact venue is released only after booking; post-event presentation PDFs are included in the ticket price (https://www.smgconferences.com/defence/uk/conference/Maritime-Reconnaissance/booknow).",
     "verdict": "Go",
-    "next_step_to_verify": "Download the brochure/full agenda and sponsor-exhibitor list to confirm dedicated AI-enabled ISR or uncrewed-systems content and which RN/MoD or NATO programme leads attend; book before the 18 Dec 2026 early-bird deadline if confirmed.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2026-12-17"
+    "next_step_to_verify": "Download the brochure/full agenda and the sponsor-exhibitor list to confirm dedicated AI-enabled ISR or uncrewed-systems sessions and which RN, MoD or NATO programme leads attend; register before the 18 Dec 2026 early-bird deadline if confirmed.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2026-12-17",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (inferred)",
+      "Reach (inferred)",
+      "Conversation (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Early-bird registration deadline (save £100)",
+        "date": "2026-12-18"
+      }
+    ],
+    "published_cost": "Industry £2,498 early bird by 18 Dec 2026, £2,598 standard; military/government £998 early bird, £1,098 standard; free host-nation military/government VIP ticket by application",
+    "targets_seen": [],
+    "candidates_seen": [],
+    "mechanisms_seen": [
+      "Sponsorship and exhibition packages (lead sponsor, speaking, exhibit, branding, lanyards)",
+      "Networking reception and lunch/coffee sponsorship slots",
+      "Speaker Q&A and expert-led discussion sessions",
+      "Post-event distributable presentation PDFs for delegates"
+    ]
   }
 }

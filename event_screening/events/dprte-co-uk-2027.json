@@ -4,24 +4,55 @@
     "name": "DPRTE 2027 Expo",
     "start": "2027-03-23",
     "end": "2027-03-24",
-    "description": "DPRTE Expo 2027 is a UK defence procurement and supply-chain marketplace at Farnborough International, connecting MOD buyers, prime contractors, suppliers and innovators through keynotes, knowledge-transfer zones and an exhibition.",
+    "description": "DPRTE Expo 2027 is a UK defence procurement and supply-chain marketplace at Farnborough International, connecting MOD buyers, prime contractors, suppliers and innovators through keynotes, knowledge-transfer zones, a Live Demo Arena and an exhibition.",
     "country": "United Kingdom",
     "city": "Farnborough",
-    "domain_tags": "defence, procurement, supply chain, MOD, innovation, autonomy, AI, critical national infrastructure",
+    "domain_tags": "defence, procurement, supply chain, MOD, autonomy, AI, critical infrastructure, innovation",
     "type": "trade show",
-    "has_expo": true
+    "has_expo": true,
+    "format": "Trade show with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://dprte.co.uk",
     "participation_mode": "sponsor/exhibit",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The new Innovation & Future Capabilities zone explicitly covers AI, autonomy and emerging capability requirements, and the new Live Demo Arena provides technology demos; however, the published programme is procurement-led rather than a deep technical track (https://www.dprte.co.uk/expo).",
+    "technical_fit_evidence": "Zone 01 'Innovation & Future Capabilities' is explicitly framed around AI, autonomy and emerging capability requirements, and a new Live Demo Arena on the exhibition floor is for showcasing products and technologies; the wider programme stays procurement-led rather than a deep technical track (https://www.dprte.co.uk/expo).",
     "business_fit": "high",
-    "business_fit_evidence": "MOD buyers and prime contractors such as BAE Systems, Thales, Leidos, QinetiQ and KBR are listed among exhibitors/sponsors, with 4,000+ delegates per day and new bookable meeting hubs; conversations could target edge-AI deployment routes into platforms and supplier frameworks (https://www.dprte.co.uk/expo).",
-    "access": "Registration open; private-sector tickets £295 + VAT (two days) or £225 + VAT (one day); MOD and verified public-sector attendees complimentary, subject to verification.",
+    "business_fit_evidence": "The event is built around MOD buyers and the defence supply chain, with 'Meet the Buyer opportunities', 4,000+ delegates per day, 350+ exhibitors and prime logos including BAE Systems and QinetiQ on the 2027 expo page; a conversation there could test routes for edge-AI deployment into platforms and supplier frameworks (https://www.dprte.co.uk/expo).",
+    "access": "Registration required via online form (organisation, sector, job title); private-sector tickets £295 + VAT (two days) or £225 + VAT (one day) per prior check; MOD and verified public-sector attendees complimentary subject to verification.",
     "verdict": "Go, maybe sponsor",
-    "next_step_to_verify": "Confirm sponsor/exhibitor package pricing and Live Demo Arena or meeting-hub availability, and check the draft agenda for edge-AI/autonomy content.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-02-23"
+    "next_step_to_verify": "Review the confirmed-speaker list and agenda for edge-AI, autonomy or C2 content, and confirm whether Live Demo Arena or meeting-hub slots are bookable.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-02-23",
+    "fit_evidence_level": null,
+    "steps_advanced": [
+      "Discovery (confirmed)",
+      "Qualification (confirmed)",
+      "Reach (confirmed)",
+      "Conversation (confirmed)",
+      "Proof (confirmed)",
+      "Procurement (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": "£295 + VAT (two days) / £225 + VAT (one day) private sector; MOD and verified public sector complimentary",
+    "targets_seen": [
+      "BAE Systems: exhibitor (logo on 2027 expo page)",
+      "QinetiQ: exhibitor (logo on 2027 expo page)",
+      "Thales: exhibitor (logo on event site)"
+    ],
+    "candidates_seen": [
+      "KBR: logo on the 2027 expo page; defence engineering and mission-support contractor",
+      "Leidos: banner on the event site; defence ISR and systems integrator",
+      "ISS Aerospace: banner on the event site; builds unmanned aerial systems"
+    ],
+    "mechanisms_seen": [
+      "Meet the Buyer sessions",
+      "Bookable meeting hubs",
+      "Live Demo Arena",
+      "Knowledge transfer zones",
+      "Networking lounges",
+      "Exhibitor showcases"
+    ]
   }
 }

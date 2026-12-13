@@ -4,24 +4,50 @@
     "name": "Ocean Business 2027",
     "start": "2027-04-06",
     "end": "2027-04-08",
-    "description": "Ocean Business 2027 is a demonstration-led ocean science and technology exhibition and training forum at the National Oceanography Centre, with 350+ suppliers, live dockside/vessel/test-tank demos, and a free conference. It targets ocean technology, marine survey, autonomy, sensors and offshore communities.",
+    "description": "Ocean Business 2027 is the 20th-anniversary, demonstration-led ocean science and technology exhibition and training forum at the National Oceanography Centre, Southampton, with 350+ suppliers, live dockside/vessel/test-tank demos and a free two-day conference. It targets ocean technology, marine survey, autonomy, sensors and offshore communities.",
     "country": "United Kingdom",
     "city": "Southampton",
     "domain_tags": "ocean technology, marine autonomy, maritime survey, sensors, ROV/USV, offshore energy, edge AI",
     "type": "trade show",
-    "has_expo": true
+    "has_expo": true,
+    "format": "Trade show with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://oceanbusiness.com",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "Prior-edition (2025) programme included a Royal Navy session on autonomous systems for maritime GEOINT and machine learning for real-time analysis, while exhibitors such as Kongsberg, L3Harris and Sonardyne point to onboard autonomy and sensor-fusion use cases; the 2027 programme is not yet published. Source: https://oceanbusiness.com/conference-programme-25 and https://oceanbusiness.com.",
+    "technical_fit_evidence": "The 2025 conference preview includes a Royal Navy session on autonomous systems for maritime GEOINT, MAS certification, data standardisation and machine learning for real-time analysis, while supplier logos include Kongsberg, Sonardyne and L3Harris; the 2027 programme is not yet published. Source: https://oceanbusiness.com/conference-programme-25 and https://oceanbusiness.com.",
     "business_fit": "medium",
-    "business_fit_evidence": "Hosted by the National Oceanography Centre and partnered with SMI, the show claims 350+ ocean technology suppliers including Kongsberg, L3Harris, Teledyne and Sonardyne, giving exhibit-floor access to marine-autonomy OEMs, survey operators and offshore integrators. A conversation could explore local inference on uncrewed vessels/ROVs, remote inspection, and governed model updates across fleets. Source: https://oceanbusiness.com and https://oceanbusiness.com/our-supporters.",
-    "access": "Free visitor registration via the online 'Register your interest' form; the two-day conference is free to attend. No fee or security clearance stated; the 2027 exhibitor list is not yet published.",
+    "business_fit_evidence": "The 2027 homepage claims 350+ ocean technology suppliers and the show is hosted by the National Oceanography Centre with SMI as partner; the 2025 edition drew 10,500 visitors from 65 countries. Exhibit-floor conversations could explore local inference on uncrewed vessels/ROVs, remote inspection and governed model updates across fleets. Source: https://oceanbusiness.com and https://www.hydro-international.com/news/20th-anniversary-edition-of-ocean-business-to-be-its-biggest-show-yet.",
+    "access": "Free visitor registration via the online form; exhibition, live demonstrations and the two-day conference are free. No fee or security clearance stated; the 2027 exhibitor list is not yet published.",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Check publication of the 2027 conference programme and exhibitor list for confirmed Royal Navy/defence-autonomy sessions and edge-AI-relevant primes or integrators.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-02-09"
+    "next_step_to_verify": "Check publication of the 2027 conference programme and exhibitor list for confirmed Royal Navy/DE&S sessions and edge-AI-relevant marine-autonomy OEMs.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-02-09",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (confirmed)",
+      "Reach (inferred)",
+      "Conversation (confirmed)",
+      "Proof (inferred)",
+      "Qualification (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": "Free to attend",
+    "targets_seen": [],
+    "candidates_seen": [
+      "Kongsberg: supplier logo on the 2027 homepage; supplies marine autonomy and survey systems.",
+      "Sonardyne: supplier logo on the 2027 homepage; makes underwater acoustic sensors and positioning systems.",
+      "L3Harris: supplier logo on the 2027 homepage; supplies maritime ISR, communications and sensor systems."
+    ],
+    "mechanisms_seen": [
+      "Live dockside, vessel and test-tank demonstrations",
+      "Training & Demonstration Programme",
+      "Free two-day conference",
+      "Co-hosted meetings",
+      "Social and networking events",
+      "Ocean Careers programme"
+    ]
   }
 }

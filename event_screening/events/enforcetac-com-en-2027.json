@@ -4,24 +4,47 @@
     "name": "Enforce Tac 2027",
     "start": "2027-03-01",
     "end": "2027-03-03",
-    "description": "Enforce Tac is Germany's leading trade fair for security and defence, structured around firepower/target acquisition, C4ISR/critical infrastructure, and land/naval/aerospace. It is a restricted-access event for authorities, armed forces, procurement, industry and research.",
+    "description": "Enforce Tac is Germany's leading trade fair for security and defence, structured around three topic clusters: firepower/target acquisition, personal equipment/C4ISR/critical infrastructure, and land/naval/aerospace including unmanned systems. It is a strictly access-controlled, trade-only event for authorities, armed forces, procurement and budget holders, industry and research.",
     "country": "Germany",
     "city": "Nuremberg",
-    "domain_tags": "defence, security, C4ISR, sensors, uncrewed systems, critical infrastructure, edge AI",
-    "type": "trade fair",
-    "has_expo": true
+    "domain_tags": "defence, security, C4ISR, sensors, optronics, uncrewed systems, critical infrastructure, edge AI",
+    "type": "trade show",
+    "has_expo": true,
+    "format": "Trade show with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://enforcetac.com/en",
     "participation_mode": "sponsor/exhibit",
     "technical_fit": "high",
-    "technical_fit_evidence": "The 2027 topic clusters explicitly cover C4ISR, cyber/EW, critical infrastructure, sensors/optronics and unmanned systems, while the conference programme includes an AI round table and PNT/resilience sessions (https://www.enforcetac.com/en; https://www.enforcetac.com/en/programme/find-sessions). This maps directly to offline edge inference, sensor fusion and model assurance for DDIL/ISR deployments.",
+    "technical_fit_evidence": "The 2027 cluster structure explicitly covers C4ISR, cyber/EW, sensors and optronics, critical-infrastructure protection and unmanned systems, and the supporting programme is built from expert forums, panels and live demonstrations (https://www.enforcetac.com/en; https://www.enforcetac.com/en/programme). That maps onto offline edge inference, sensor fusion and model assurance for DDIL/ISR deployments.",
     "business_fit": "high",
-    "business_fit_evidence": "The event is access-controlled for armed forces, police/military authorities, ministries, procurement/budget holders and industry, with 26,500 professional visitors and 1,400 exhibitors reported for the 2026 edition (https://www.enforcetac.com/en/visit; https://www.enforcetac.com/en). Conversations can target German/NATO primes and integrators plus operational buyers on edge AI for C4ISR, uncrewed systems and critical-infrastructure protection.",
-    "access": "Trade-only, restricted access; every visitor must upload their own legitimation document and be approved, with review taking up to 10 days. Ticket required; primarily NATO/EU/EEA audiences, no under-18/private visitors; separate conference ticket; photography/filming ban.",
+    "business_fit_evidence": "Admission is restricted to armed forces, police/military authorities, ministries, security-policy decision-makers and budget holders plus industry, with international delegations and 1,400 exhibitors / 26,500 trade visitors reported for the 2026 edition (https://www.enforcetac.com/en/visit; https://www.enforcetac.com/en). Stand conversations can target German and NATO primes, integrators and platform builders plus operational requirement owners on edge AI for C4ISR, uncrewed systems and critical-infrastructure protection.",
+    "access": "Trade-only, restricted access: every visitor must upload their own legitimation document (service ID, authority confirmation or company letter plus business licence/register excerpt) and be individually approved, with review taking up to 10 days. Ticket required via the online ticket shop; separate conference ticket; primarily NATO/EU/EEA audiences, no under-18 or private visitors; photography and filming banned.",
     "verdict": "Go, maybe sponsor",
     "next_step_to_verify": "Confirm 2027 stand availability, cost and sponsorship deliverables, since the organiser is currently waitlisting new exhibitors due to high demand.",
-    "last_checked": "2026-12-11",
-    "recheck_after": "2027-02-01"
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-02-01",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (inferred)",
+      "Reach (inferred)",
+      "Conversation (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": null,
+    "targets_seen": [],
+    "candidates_seen": [
+      "Rheinmetall: the event's Armored Forces Area is presented with a Rheinmetall armoured vehicle carrying sensor and defence systems",
+      "Quantum Systems: drone models on its stand are shown in the event's impressions gallery"
+    ],
+    "mechanisms_seen": [
+      "Exhibitor stands in three topic clusters",
+      "Conference and supporting programme with expert forums, panels and daily focus topics",
+      "Exclusive special areas for live demonstrations and product presentations",
+      "startups@Enforce Tac international start-up area",
+      "International delegations and official trade visitors"
+    ]
   }
 }

@@ -4,24 +4,49 @@
     "name": "International Drone Show 2027",
     "start": "2027-06-02",
     "end": "2027-06-03",
-    "description": "International Drone Show 2027 is a two-day expo and conference in Odense for the global drone and unmanned-systems community, combining conference stages, an exhibition, live demo flights, and defence/security plus civil-use-case content.",
+    "description": "International Drone Show 2027 is a two-day expo and conference in Odense, Denmark, for the global drone and unmanned-systems community, combining conference stages, an exhibition, live demo flights and defence/security plus civil-use-case content.",
     "country": "Denmark",
     "city": "Odense",
     "domain_tags": "drones, uncrewed systems, defence, security, CUAS, autonomous systems, edge AI, civil use cases",
-    "type": "expo & conference",
-    "has_expo": true
+    "type": "conference and trade show",
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://internationaldroneshow.com",
     "participation_mode": "sponsor/exhibit",
     "technical_fit": "high",
-    "technical_fit_evidence": "IDS 2027 has a Main Stage, Civil Use Case Track and live demo flights at HCA Airport, with defence/security, CUAS, software and autonomous systems central; this supports conversations on onboard inference, sensor fusion and fielded autonomy (https://internationaldroneshow.com/idsprogramme/; https://internationaldroneshow.com/).",
+    "technical_fit_evidence": "The 2027 programme includes live demo flights and an exhibition covering drones, CUAS, software, autonomous systems and defence/security, giving direct exposure to onboard autonomy and sensor-fusion use cases (https://internationaldroneshow.com/; https://internationaldroneshow.com/showcase-your-solutions-in-action-and-increase-your-visibility-at-ids-2027/).",
     "business_fit": "high",
-    "business_fit_evidence": "2026 baseline: 1,500 participants from 41 countries, 170 exhibitors and 227 B2B matchmaking meetings; speakers included the Commander of the Danish Defence Drone Centre and DOVZHIK, and 2027 targets authorities, defence stakeholders and investors. Use matchmaking/exhibition to discuss sovereign model updates and CUAS/ISR deployment (https://internationaldroneshow.com/).",
-    "access": "Registration/ticket required via https://internationaldroneshow.com/tickets/; exhibitor early-bird pricing until 31 Dec 2026; demo-flight applications via https://internationaldroneshow.com/demo-flight-at-ids/; speaker proposals to lrh@Odenserobotics.dk. No security clearance mentioned.",
-    "verdict": "Go, maybe sponsor",
-    "next_step_to_verify": "Confirm 2027 stand/demo-flight pricing and whether Danish Defence/DDDC, primes or integrators are confirmed, before the 31 Dec 2026 early-bird deadline.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2026-12-17"
+    "business_fit_evidence": "2026 baseline: 1,500 participants from 41 countries, 170 exhibitors and 227 official B2B meetings, with defence and security central and the Danish Defence Drone Centre speaking; 2027 targets authorities, defence stakeholders and investors. The exhibition and matchmaking route could explore sovereign model updates and CUAS/ISR deployment with Nordic drone OEMs and defence users (https://internationaldroneshow.com/).",
+    "access": "Registration/ticket required via https://internationaldroneshow.com/tickets/; exhibitor early-bird pricing until 31 Dec 2026; demo-flight applications via https://internationaldroneshow.com/demo-flight-at-ids/; speaker proposals by email to the organiser. No security clearance mentioned.",
+    "verdict": "Maybe: check first",
+    "next_step_to_verify": "Confirm the 2027 agenda/speaker list and named defence buyers or primes, plus stand/demo-flight pricing, before the 31 Dec 2026 early-bird deadline.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2026-12-20",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (confirmed)",
+      "Qualification (inferred)",
+      "Reach (inferred)",
+      "Conversation (inferred)",
+      "Proof (confirmed)"
+    ],
+    "deadlines": [
+      {
+        "what": "Exhibitor early-bird rate deadline",
+        "date": "2026-12-31"
+      }
+    ],
+    "published_cost": null,
+    "targets_seen": [],
+    "candidates_seen": [],
+    "mechanisms_seen": [
+      "Exhibition stand booking",
+      "Demo flight programme",
+      "Speaker/presenter call",
+      "B2B matchmaking (2026 baseline)"
+    ]
   }
 }

@@ -4,12 +4,14 @@
     "name": "UDT Europe 2027",
     "start": "2027-04-06",
     "end": "2027-04-08",
-    "description": "Undersea Defence Technology (UDT) Europe is a three-day conference and exhibition covering undersea defence, naval platforms, sensors, autonomous/uncrewed systems, underwater communications and operational effectiveness. It targets navies, ministries of defence, primes, technology suppliers and researchers across the international naval community.",
+    "description": "A three-day conference and exhibition on undersea defence technology, covering sonar, autonomous and uncrewed systems, underwater communications, sensors and operational effectiveness for navies, ministries of defence, primes and technology suppliers.",
     "country": "United Kingdom",
     "city": "Glasgow",
     "domain_tags": "defence, maritime, undersea warfare, naval, autonomous systems, sensors, edge AI, ISR",
-    "type": "conference and exhibition",
+    "type": "conference and trade show",
     "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed",
     "aliases": [
       "https://www.udt-global.com/"
     ]
@@ -18,13 +20,43 @@
     "url": "https://udt-europe.com",
     "participation_mode": "sponsor/exhibit",
     "technical_fit": "high",
-    "technical_fit_evidence": "The 2027 agenda includes 'Quiet Contacts in a Congested Domain: Cooperative Edge Intelligence Across Towed Arrays and Sonobuoy Fields' plus 'Seeing Is Believing: Perception-Driven Adaptive Underwater Autonomy', directly addressing distributed onboard inference, sensor fusion and autonomous undersea operations (https://www.udt-europe.com/conference/agenda).",
+    "technical_fit_evidence": "The 2027 preliminary agenda includes 'Quiet Contacts in a Congested Domain: Cooperative Edge Intelligence Across Towed Arrays and Sonobuoy Fields' (TKMS Sonartech Atlas), addressing single-platform sensing limits with cooperative edge intelligence, and 'Mines don't move, until they do: multi-pass change detection in SAS surveys' on MCM ATR pipelines (https://www.udt-europe.com/conference/agenda).",
     "business_fit": "high",
-    "business_fit_evidence": "The event claims over 1,500 naval professionals and its exhibitor/speaker base includes BAE Systems, Babcock, Thales UK, Saab, KONGSBERG, HENSOLDT, TKMS/Atlas, Naval Group and UK MoD/Dstl, giving access to primes, integrators and defence buyers for undersea ISR and edge-AI deployment conversations (https://www.udt-europe.com/exhibit/udt-exhibitors; https://www.udt-europe.com/).",
-    "access": "Register interest via the official form; 2027 delegate fees and pass types are not yet published. Exhibition stand and sponsorship enquiries are open. Event venue is SEC Glasgow.",
+    "business_fit_evidence": "The 2027 agenda has Thales UK and Babcock speakers, while the event site's speaker list shows DE&S UK MoD (mine-hunting capability), Dstl, BAE Systems, Saab and Leonardo UK; the Glasgow exhibition adds stand-based access to primes and integrators (https://www.udt-europe.com/conference/agenda; https://www.udt-europe.com/).",
+    "access": "Register interest via the official form; 2027 delegate fees and pass types are not yet published. Exhibition stand and sponsorship enquiries are open. Venue is SEC Glasgow.",
     "verdict": "Go, maybe sponsor",
-    "next_step_to_verify": "Confirm 2027 delegate fees, exhibition visitor access and sponsorship packages, including whether sponsorship includes speaking, demo or matchmaking visibility.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-03-09"
+    "next_step_to_verify": "Confirm 2027 delegate fees, visitor access and the 2027 exhibitor list (currently only 2026 is shown).",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-02-09",
+    "fit_evidence_level": "demand signal",
+    "steps_advanced": [
+      "Discovery (confirmed)",
+      "Qualification (confirmed)",
+      "Reach (confirmed)",
+      "Conversation (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": null,
+    "targets_seen": [
+      "DE&S (UK Ministry of Defence): speaker on mine-hunting capability",
+      "Dstl: speaker",
+      "BAE Systems: speaker",
+      "Saab: speaker",
+      "Thales UK: speaker",
+      "Babcock: speaker",
+      "Leonardo UK: speaker"
+    ],
+    "candidates_seen": [
+      "Naval Group: naval prime; presents research on sonar and underwater autonomy",
+      "TKMS Sonartech Atlas: sonar systems supplier; presents cooperative edge intelligence across towed arrays and sonobuoy fields",
+      "Sefine (SİSAM): shipyard with a naval unmanned systems team; presents multi-pass change detection for SAS mine-countermeasure ATR"
+    ],
+    "mechanisms_seen": [
+      "Exhibition stand enquiry",
+      "Sponsorship enquiry",
+      "Speaker interest via register-interest form",
+      "Keynote and technical theatre sessions",
+      "Exhibition area"
+    ]
   }
 }

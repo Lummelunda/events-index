@@ -4,24 +4,62 @@
     "name": "Counter UAS Homeland Security Europe 2027",
     "start": "2027-09-22",
     "end": "2027-09-23",
-    "description": "Two-day London conference on strengthening European homeland-security counter-UAS capabilities across critical infrastructure, borders, events and urban environments. It targets UK, European and international government, military, police and industry stakeholders with strategic briefings and sponsor/exhibit networking.",
+    "description": "Two-day London conference on strengthening European homeland-security counter-UAS capabilities across critical infrastructure, borders, events and urban environments. It targets UK, European and international government, military, police and industry stakeholders with strategic briefings plus sponsor and exhibitor networking.",
     "country": "United Kingdom",
     "city": "London",
     "domain_tags": "defence, homeland security, counter-UAS, critical infrastructure, airspace security, sensor fusion, edge AI",
-    "type": "conference",
-    "has_expo": true
+    "type": "conference and trade show",
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://smgconferences.com/defence/uk/conference/counter-uas-homeland-security-eu",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "Sessions on Data & Aviation, testing and evaluation, and C-UAS systems, plus sponsor examples such as Fortem's 'AI at the Edge, deep sensor integration' and Robin Radar's DNN-based classification, map to local inference and sensor fusion for counter-drone operations. Source: https://smgconferences.com/defence/uk/conference/counter-uas-homeland-security-eu",
+    "technical_fit_evidence": "Sponsor descriptions centre on onboard detection and classification: Fortem presents 'AI at the Edge, deep sensor integration' for distributed radar and autonomous drone capture, and Robin Radar's IRIS radar uses micro-Doppler classification and deep neural networks on a 29 kg deployable unit. The conference tracks themselves (Data & Aviation, Lessons From Testing & Evaluation) are strategic rather than technical. Source: https://smgconferences.com/defence/uk/conference/counter-uas-homeland-security-eu",
     "business_fit": "high",
-    "business_fit_evidence": "The programme targets UK/European senior leadership and programme managers from government, military, police and critical-infrastructure security, with sponsor/exhibit access to C-UAS radar and sensor vendors such as Robin Radar, Echodyne, D-Fend and Fortem; conversations could explore onboard sensor-fusion inference, local model assurance and federated learning across fixed sites. Source: https://smgconferences.com/defence/uk/conference/counter-uas-homeland-security-eu",
-    "access": "Paid registration required; early-bird £2198 by 25 Jun 2027, standard £2598; military/government rate £698–£1098 with a working government email; free host-nation military/government VIP ticket by application; all registrations subject to SAE Media Group approval; venue TBC and disclosed after registration.",
+    "business_fit_evidence": "The event is built around UK, European and international senior leadership and programme managers from government, military, police and critical-infrastructure security, with a sponsor/exhibit route to ten C-UAS vendors including Terma, Robin Radar, Echodyne, D-Fend and Fortem; a conversation could explore onboard sensor-fusion inference, local model assurance and cross-site learning for fixed C-UAS estates. Source: https://smgconferences.com/defence/uk/conference/counter-uas-homeland-security-eu",
+    "access": "Paid registration, all bookings subject to SAE Media Group approval; early-bird £2198 by 25 Jun 2027, £2498 by 16 Jul and 13 Aug, standard £2598; military/government rate £698–£1098 requiring a working government email (not open to industry contractors or reservists); free host-nation military/government VIP ticket by application; venue in London still to be confirmed and disclosed after registration.",
     "verdict": "Go",
-    "next_step_to_verify": "Obtain the full agenda/speaker list and confirm whether UK Home Office, police or MoD programme leads and sponsor demo/speaking slots are confirmed before the 25 Jun 2027 early-bird deadline.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-06-04"
+    "next_step_to_verify": "Get the named speaker list and session agenda (the page only says 'Confirmed Speakers Include' with no names) to confirm which UK Home Office, police, MoD or critical-infrastructure requirement owners actually present, before the 25 Jun 2027 early-bird deadline.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-05-28",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (confirmed)",
+      "Reach (inferred)",
+      "Conversation (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Early-bird registration deadline (£2198)",
+        "date": "2027-06-25"
+      },
+      {
+        "what": "Second price tier deadline (£2498)",
+        "date": "2027-07-16"
+      },
+      {
+        "what": "Third price tier deadline (£2498)",
+        "date": "2027-08-13"
+      }
+    ],
+    "published_cost": "Early bird £2198 (by 25 Jun 2027); £2498 (by 16 Jul and 13 Aug 2027); standard £2598; military/government rate £698–£1098; free host-nation military/government VIP ticket by application",
+    "targets_seen": [
+      "NATO: named in the organiser's calendar entry among the audience organisations"
+    ],
+    "candidates_seen": [
+      "Terma: gold sponsor; builds C2 systems, radar and multi-domain system integration and presents its SCANTER Sphera 3D C-UAS radar with AI-based classification",
+      "Robin Radar Systems: gold sponsor; manufactures deployable drone radars with onboard micro-Doppler classification and deep neural networks",
+      "Fortem Technologies: gold sponsor; supplies distributed radar, edge AI and autonomous drone-capture airspace-defence systems"
+    ],
+    "mechanisms_seen": [
+      "Sponsor/exhibit packages with speaking, networking-reception and branding options",
+      "Online speaker application form",
+      "Stated networking with decision makers and solution providers",
+      "Post-event distributable PDF presentations included in the ticket"
+    ]
   }
 }

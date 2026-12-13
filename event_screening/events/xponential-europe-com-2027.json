@@ -4,24 +4,59 @@
     "name": "XPONENTIAL Europe 2027",
     "start": "2027-03-16",
     "end": "2027-03-18",
-    "description": "XPONENTIAL Europe is a Düsseldorf trade fair and conference for uncrewed and autonomous systems, robotics, drones and enabling technologies across air, land, maritime and space, with a new Counter-UAS focus for 2027.",
+    "description": "Düsseldorf trade fair and conference for uncrewed and autonomous systems, robotics, drones and enabling technologies across air, ground, maritime and space, with a new Counter-UAS focus area and an added exhibition hall for the 2027 edition. Aimed at manufacturers, integrators, end users, armed forces, procurement and policymakers.",
     "country": "Germany",
     "city": "Düsseldorf",
-    "domain_tags": "defence, security, uncrewed systems, robotics, autonomy, counter-UAS, edge AI, maritime, space",
-    "type": "trade show and conference",
-    "has_expo": true
+    "domain_tags": "defence, security, uncrewed systems, robotics, autonomy, counter-UAS, edge AI, sensors, maritime, space",
+    "type": "trade show",
+    "has_expo": true,
+    "format": "Trade show with exhibition",
+    "edition_status": "confirmed",
+    "aliases": [
+      "https://xponential-europe.de"
+    ]
   },
   "attendance": {
     "url": "https://xponential-europe.com",
     "participation_mode": "attend",
     "technical_fit": "high",
-    "technical_fit_evidence": "The 2027 programme adds a Counter-UAS focus and runs Defence & Security, Technical Research and Enabling Technologies tracks alongside live demonstrations, covering AI-based software, sensor integration and autonomous platforms relevant to onboard inference, sensor fusion and cUAS (https://www.xponential-europe.com/en/supporting_Program; https://www.xponential-europe.com/).",
+    "technical_fit_evidence": "The 2027 edition adds Counter-UAS as a dedicated focus area and runs a Defence and National Security track plus Technical Research/Platform Development and Enabling Technologies tracks, with live demonstrations of autonomous systems and AI-based software and sensors — directly relevant to onboard inference, sensor fusion and cUAS processing (https://www.xponential-europe.com/en/target_groups/Defence; https://www.xponential-europe.com/en/supporting_Program).",
+    "business_fit_evidence": "The live 2027 exhibitor database already lists Rheinmetall, Airbus Helicopters and Hensoldt among 280 entries (21 tagged Defense, 13 targeting National Security), and the Bundeswehr Innovation Center runs a Drone-Defence & Innovation Forum powered by Diehl Defence that brings together procurement, digitalisation and capability development — a route to German primes and requirement owners on edge deployment and sovereign model operations (https://www.xponential-europe.com/vis/v1/en/search?ticket=g_u_e_s_t&_query=&f_type=profile; https://www.xponential-europe.com/en/supporting_Program).",
     "business_fit": "high",
-    "business_fit_evidence": "The live 2027 exhibitor database lists Rheinmetall, Airbus and Hensoldt, while the Bundeswehr Innovation Center/Diehl Defence forum connects procurement, digitalisation and capability development; this gives direct access to primes and German defence stakeholders for discussions on edge deployment and sovereign model operations (https://www.xponential-europe.com/; https://www.xponential-europe.com/en/partner).",
-    "access": "Open ticket shop; visitor ticket required. Keynotes are open to everyone; conference session access details are not yet fully published.",
+    "access": "Open ticket shop; trade visitor ticket required. Daily keynotes (9:00–10:00, CCD South Room 1) are open to all ticket holders; ticket price and access terms for conference tracks and partner forums are not published.",
     "verdict": "Go",
-    "next_step_to_verify": "Confirm ticket price and whether Defence & Security/Counter-UAS conference sessions require separate registration or invitation.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-02-16"
+    "next_step_to_verify": "Confirm access terms and cost: whether the Defence & Security track and the Bundeswehr Innovation Center Drone-Defence & Innovation Forum are open to a standard visitor ticket or need separate registration/invitation, and what the ticket costs.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-02-16",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Reach (inferred)",
+      "Conversation (inferred)",
+      "Qualification (confirmed)",
+      "Proof (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Call for Presentation (conference papers) submission deadline",
+        "date": "2026-08-21"
+      }
+    ],
+    "published_cost": null,
+    "targets_seen": [],
+    "candidates_seen": [
+      "Rheinmetall: exhibitor in the live 2027 exhibitor database",
+      "Airbus Helicopters SA: exhibitor in the live 2027 exhibitor database",
+      "Hensoldt: exhibitor in the live 2027 exhibitor database"
+    ],
+    "mechanisms_seen": [
+      "Live Demonstrations area with autonomous systems and expert explanations",
+      "Innovation Theater demo/pitch stage",
+      "XPO+ Launcher start-up award",
+      "Bundeswehr Innovation Center Drone-Defence & Innovation Forum (powered by Diehl Defence)",
+      "European Drone Forum side conference on 15 March 2027",
+      "Cybersecurity Forum and Standards Forum partner conferences",
+      "Exhibitor and product database with hall plan"
+    ]
   }
 }

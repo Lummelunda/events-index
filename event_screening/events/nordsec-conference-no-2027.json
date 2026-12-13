@@ -4,24 +4,60 @@
     "name": "Forsvarskonferansen – Nordic Defence and Security Conference 2027",
     "start": "2027-09-21",
     "end": "2027-09-22",
-    "description": "Annual Norwegian defence and security conference bringing Nordic defence staffs, policymakers, academia and industry together around total defence, procurement, innovation and Nordic/Baltic/NATO cooperation. The 2027 edition is scheduled at Scandic Hell, Stjørdal, with an exhibition area and side events.",
+    "description": "Annual Norwegian defence and total-defence conference gathering Nordic defence staffs, policymakers, academia and industry around Nordic/Baltic/NATO cooperation, acquisition tempo, innovation, supply-chain resilience and Ukraine lessons. The 2027 edition runs over two days at Scandic Hell, Stjørdal, with an exhibition area, side events and follow-on events.",
     "country": "Norway",
     "city": "Stjørdal",
-    "domain_tags": "defence, security, total defence, defence industry, procurement, innovation, space, SMEs, Ukraine",
+    "domain_tags": "defence, security, total defence, defence industry, procurement, innovation, SMEs, Ukraine, space, Nordic cooperation",
     "type": "conference",
-    "has_expo": true
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "announced (dates only)"
   },
   "attendance": {
     "url": "https://nordsec-conference.no",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "Prior-edition (2026) baseline includes a research/innovation session with FFI, NTNU and NFC plus exhibitors such as Kongsberg Discovery, Ubiq Aerospace and Frontline Robotics, giving exposure to defence autonomy and innovation but not explicit edge-inference or ModelOps content (https://www.nordsec-conference.no/program; https://www.nordsec-conference.no/exhibitor-list).",
+    "technical_fit_evidence": "The most recent (2026) programme includes a research and innovation session with the Norwegian Defence Research Establishment, NTNU and the National Defence Technology Centre, and an SME/Ukraine session with Ubiq Aerospace and Frontline Robotics, while the exhibition is positioned around suppliers and technology providers — defence autonomy and innovation exposure, but no explicit edge-inference, ModelOps or federated-learning content (https://www.nordsec-conference.no/program; https://www.nordsec-conference.no/exhibitor-list).",
     "business_fit": "high",
-    "business_fit_evidence": "The prior-edition (2026) programme shows direct access to Norwegian Home Guard commanders, FMA, FSI, FFI and Kongsberg Discovery, plus SME/Ukraine robotics firms; conference networking and the exhibition could support conversations on edge deployment, sovereign model governance and integrator partnerships (https://www.nordsec-conference.no/program).",
-    "access": "Open participant registration via the official Cognito form; exhibitor registration is separate. The 2027 participant fee is not shown on the scraped pages. The German-Norwegian Defence Dialogue and other side/follow-on events require separate registration.",
+    "business_fit_evidence": "The 2026 programme put a Norwegian Defence Materiel Agency deputy director general and the defence industry association's CEO in an acquisition-tempo session, three Nordic Home Guard commanders in a requirements session, and the Minister of Defence in a keynote, with the exhibition area open before the programme and during breaks for supplier meetings — direct access to Norwegian requirement owners and Nordic officers for conversations on edge deployment and sovereign model governance (https://www.nordsec-conference.no/program).",
+    "access": "Open participant registration through the organiser's online form; registration is binding, participant replacement allowed until 6 September 2027, cancellations refundable only until 1 June 2027, and a NOK 500 admin fee applies to changes from 7 September 2027. Exhibitor registration is a separate form. The 2027 participant fee is not published on the scraped pages. Side events and the follow-on German-Norwegian Defence Dialogue and Nyhavna dual-use demo day need separate registration.",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Check the 2027 programme/speaker release for edge-AI, autonomy/C2 and named prime/agency participation, plus the participant fee.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-08-10"
+    "next_step_to_verify": "Whether the 2027 programme and speaker list repeat the agency/requirement-owner sessions (FMA, Home Guard commanders, FFI) and add edge-AI, autonomy or C2 content, plus the participant fee.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-08-10",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (confirmed)",
+      "Qualification (inferred)",
+      "Reach (inferred)",
+      "Conversation (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Cancellation deadline for refund",
+        "date": "2027-06-01"
+      },
+      {
+        "what": "Deadline to update or replace a registered participant",
+        "date": "2027-09-06"
+      }
+    ],
+    "published_cost": null,
+    "targets_seen": [
+      "Försvarsmakten: speaker in the 2026 programme (Commander of the Swedish Home Guard, requirements session)"
+    ],
+    "candidates_seen": [
+      "Kongsberg Discovery: a vice president speaks in the acquisition-tempo and supply-chain session",
+      "Ubiq Aerospace: speaks in the SME session on new solutions, readiness and Ukraine takeaways",
+      "Frontline Robotics: a business-development officer speaks in the SME/Ukraine session"
+    ],
+    "mechanisms_seen": [
+      "Exhibition area open before the programme and during breaks",
+      "Networking dinner and bar",
+      "Organiser side events (space as a defence enabler; defence financing; total defence and business resilience)",
+      "Follow-on German-Norwegian Defence Dialogue (separate registration)",
+      "Follow-on Nyhavna Ocean Tech for Dual-Use Demo Day",
+      "Conference app"
+    ]
   }
 }

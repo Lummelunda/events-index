@@ -4,24 +4,42 @@
     "name": "Träffpunkt: Internationell samverkan 2027",
     "start": "2027-05-20",
     "end": "2027-05-20",
-    "description": "A one-day SOFF conference in Stockholm on international defence collaboration, export and the state's role in promoting Swedish capabilities, combining plenary sessions with thematic offer workshops.",
+    "description": "A one-day SOFF conference in the Stockholm area on international defence collaboration, export and the state's role in promoting Swedish capabilities, combining plenary sessions with thematic 'offer workshops' where member companies pitch needs, contributions and sought partners.",
     "country": "Sweden",
     "city": "Stockholm",
-    "domain_tags": "defence, export promotion, international collaboration, system integration, counter-UAS, autonomous systems, AI decision support, digital platforms",
+    "domain_tags": "defence, export collaboration, system integration, counter-UAS, autonomous systems, edge AI, decision support, digital platforms, Sweden",
     "type": "conference",
-    "has_expo": false
+    "has_expo": false,
+    "format": "Conference without exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://soff.se/event/traffpunkt-internationell-samverkan-5",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The preliminary programme includes an 'Autonoma system i störd miljö' workshop on enabling uncrewed/autonomous systems when navigation, communications and data links are contested, plus an 'AI, beslutsstöd och digitala plattformar' track for secure AI/data/software for platforms and operational decisions (https://soff.se/event/traffpunkt-internationell-samverkan-5).",
+    "technical_fit_evidence": "The preliminary programme runs an 'Autonoma system i störd miljö' workshop on what is needed for uncrewed and autonomous systems to complete tasks when navigation, communications and data links are contested, plus an 'AI, beslutsstöd och digitala plattformar' track on secure AI, data, geoinformation and software for platforms, units and operational decisions (https://soff.se/event/traffpunkt-internationell-samverkan-5).",
     "business_fit": "high",
-    "business_fit_evidence": "SOFF is convening Swedish defence companies, authorities and public actors, with structured 'erbjudandeverkstäder' where members present needs, contributions, sought partners and target markets; this is a direct route to Swedish primes/integrators and export-support bodies for teaming around edge AI in international bids (https://soff.se/event/traffpunkt-internationell-samverkan-5).",
-    "access": "Registration required; physical-only event in the Stockholm area, exact venue disclosed to registered participants; SOFF member companies can pitch in workshops; fee/eligibility not published.",
+    "business_fit_evidence": "SOFF gathers Swedish defence companies, authorities and other public actors, and the offer workshops are a structured slot where companies state the need they address, the part they contribute and the partners they seek, with public actors presenting their export-promotion, export-control and financing tools; this is a direct route to Swedish primes and integrators for teaming around edge AI in international bids (https://soff.se/event/traffpunkt-internationell-samverkan-5).",
+    "access": "Registration required; physical-only event in the Stockholm area with the exact venue disclosed to registered participants; fee and eligibility not published. Pitching in the offer workshops is framed for SOFF member companies.",
     "verdict": "Go",
-    "next_step_to_verify": "Confirm registration fee/eligibility and whether non-member edge AI firms can join the AI/digital platforms or contested-autonomy workshops, and check the attendee mix of primes/integrators and public buyers.",
-    "last_checked": "2026-12-11",
-    "recheck_after": "2027-04-08"
+    "next_step_to_verify": "Confirm the registration fee and whether a non-SOFF-member edge AI firm can attend and pitch in the AI/digital platforms or contested-autonomy workshops, and check the attendee mix of primes, integrators and public buyers.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-04-22",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (inferred)",
+      "Reach (inferred)",
+      "Conversation (confirmed)"
+    ],
+    "deadlines": [],
+    "published_cost": null,
+    "targets_seen": [],
+    "candidates_seen": [],
+    "mechanisms_seen": [
+      "Thematic offer workshops where member companies pitch needs, contributions and sought partners",
+      "Lunch networking meeting places",
+      "Closing mingle and continued matchmaking across thematic tracks"
+    ]
   }
 }

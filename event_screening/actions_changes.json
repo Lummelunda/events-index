@@ -1,46 +1,46 @@
 {
   "since": "2026-12-11",
-  "ran": "2026-12-11",
+  "ran": "2026-12-13",
   "items": [
     {
+      "name": "Dark Drones 2027",
+      "change": "**Business fit:** high → medium"
+    },
+    {
+      "name": "Home Office Digital quarterly session",
+      "change": "**Business fit:** medium → unassessed"
+    },
+    {
       "name": "Navy Tech & Seabed Defence 2027",
+      "change": "**Verdict:** Maybe: check first → Go"
+    },
+    {
+      "name": "Navy Tech & Seabed Defence 2027",
+      "change": "**Technical fit:** medium → high"
+    },
+    {
+      "name": "Future Indirect Fires Conference 2027",
       "change": "**Verdict:** Go, maybe sponsor → Maybe: check first"
     },
     {
-      "name": "Navy Tech & Seabed Defence 2027",
-      "change": "**Technical fit:** high → medium"
+      "name": "CDAO Defence UK 2027",
+      "change": "**Technical fit:** medium → low"
     },
     {
-      "name": "International Military Helicopter 2027 (IMH 2027)",
-      "change": "**New:** 23–25 Feb · London, United Kingdom · Go"
+      "name": "CDAO Defence UK 2027",
+      "change": "**Business fit:** medium → low"
     },
     {
-      "name": "GAIA Conference 2027",
-      "change": "**New:** 27–28 Apr · Gothenburg, Sweden · Maybe: check first"
+      "name": "BEDEX – Brussels European Defence Exhibition & Conference 2027",
+      "change": "**Verdict:** Maybe: check first → Go"
     },
     {
-      "name": "Military Space Situational Awareness",
-      "change": "**New:** 4–6 May · London, United Kingdom · Go"
+      "name": "International Drone Show 2027",
+      "change": "**Verdict:** Go, maybe sponsor → Maybe: check first"
     },
     {
-      "name": "ITEC 2027",
-      "change": "**New:** 11–13 May · London, United Kingdom · Go"
-    },
-    {
-      "name": "Future Artillery 2027",
-      "change": "**New:** 18–20 May · Germany · Maybe: check first"
-    },
-    {
-      "name": "Träffpunkt: Internationell samverkan 2027",
-      "change": "**New:** 20 May · Stockholm, Sweden · Go"
-    },
-    {
-      "name": "Paris Air Show 2027",
-      "change": "**New:** 14–20 Jun · Paris, France · Maybe: check first"
-    },
-    {
-      "name": "Space Tech Expo Europe 2027",
-      "change": "**New:** 30 Nov – 2 Dec · Frankfurt, Germany · Maybe: check first"
+      "name": "SEAS 2027",
+      "change": "**Business fit:** high → unassessed"
     }
   ]
 }

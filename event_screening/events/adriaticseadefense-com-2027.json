@@ -4,24 +4,42 @@
     "name": "Adriatic Sea Defense & Aerospace (ASDA) 2027",
     "start": "2027-04-27",
     "end": "2027-04-29",
-    "description": "Biennial international tri-service defence, aerospace and security exhibition in Zagreb, with live equipment displays and official military delegations. The 2025 edition reported 230+ exhibitors from 27 countries and 8,000+ military and business visitors.",
+    "description": "Biennial international tri-service defence, aerospace and security exhibition at Zagreb Arena, with live and outdoor equipment displays, conference and workshop presentation slots, and official foreign military delegations. The 2025 edition was organiser-reported at 230+ exhibitors from 27 countries and 8,000+ military and business visitors.",
     "country": "Croatia",
     "city": "Zagreb",
-    "domain_tags": "defence, aerospace, security, maritime, C4ISR, uncrewed systems, homeland security, edge AI",
+    "domain_tags": "defence, aerospace, security, maritime, land, C4ISR, uncrewed systems, homeland security",
     "type": "trade show",
-    "has_expo": true
+    "has_expo": true,
+    "format": "Trade show with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://adriaticseadefense.com",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The official concept page says ASDA includes live equipment demos plus conference and workshop presentations across defence, aerospace and security; a listing tags C4ISR/homeland security, but no 2027 session agenda is published (https://adriaticseadefense.com/; https://warsight.com/calendar/asda/).",
+    "technical_fit_evidence": "The official concept page describes a tri-service defence, aerospace and security exhibition with live, life-size equipment demos plus conference and workshop presentations, but no 2027 agenda, track list or exhibitor list is published, so no named computer-vision or edge-AI content can be confirmed (https://adriaticseadefense.com/).",
     "business_fit": "medium",
-    "business_fit_evidence": "The Croatian Ministry of Defence (MORH) is listed as a partner, and the organizer pitches access to decision makers from Croatia and neighbouring countries plus 100+ foreign military delegates at the 2025 edition (prior-edition baseline) (https://adriaticseadefense.com/exhibit-register).",
-    "access": "Free visitor registration via online form for a voucher or onsite from 10:00; business/government visitor days 27–28 April, general public 29 April.",
+    "business_fit_evidence": "The Croatian Ministry of Defence is shown as a partner and the organiser pitches meetings with decision makers from Croatia and neighbouring countries plus high-ranking foreign delegations; the 2025 edition was reported at 100+ foreign military delegates from 20 countries (prior-edition baseline) (https://adriaticseadefense.com/; https://adriaticseadefense.com/exhibit-register).",
+    "access": "Free visitor access: online form for a registration link and voucher, or free onsite registration from 10:00. Business and government visitor days 27–28 April (27 April from 12:00), general public 29 April; outdoor exhibits open all three days.",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Check the 2027 exhibitor list and conference/workshop agenda for edge-AI/C4ISR primes and confirmed Croatian MoD or regional procurement delegations.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-03-02"
+    "next_step_to_verify": "Check the 2027 exhibitor list and conference/workshop agenda for edge-AI, C4ISR and uncrewed-systems primes and for confirmed Croatian MoD or regional procurement delegation attendance.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-03-08",
+    "fit_evidence_level": "market relevance",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Reach (inferred)",
+      "Qualification (inferred)",
+      "Proof (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": "Free visitor registration (online voucher or onsite from 10:00)",
+    "targets_seen": [],
+    "candidates_seen": [],
+    "mechanisms_seen": [
+      "Live and outdoor equipment displays",
+      "Conference and workshop presentation slots for exhibitors",
+      "Organiser business-development services for exhibitors and visitors"
+    ]
   }
 }

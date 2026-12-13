@@ -4,24 +4,66 @@
     "name": "Counter UAS Technology Europe 2027",
     "start": "2027-04-13",
     "end": "2027-04-15",
-    "description": "Counter UAS Technology Europe is a London conference on detecting, targeting and defeating hostile drones for NATO allies and global partners, including a focus day on mobile deployable C-UAS. It targets military, government and industry C-UAS programme, procurement and technology leaders.",
+    "description": "Counter UAS Technology Europe is a London conference on detecting, targeting and defeating hostile drones for NATO allies and global partners, including a dedicated Focus Day on mobile deployable C-UAS for contested environments. It targets military, government and industry C-UAS requirement owners, programme staff and technology suppliers.",
     "country": "United Kingdom",
     "city": "London",
-    "domain_tags": "defence, counter-UAS, ISR, autonomous systems, edge AI, C2",
-    "type": "conference",
-    "has_expo": true
+    "domain_tags": "defence, counter-UAS, ISR, autonomous systems, edge AI, C2, electronic warfare",
+    "type": "conference and trade show",
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://smgconferences.com/defence/uk/conference/counter-uas-europe",
     "participation_mode": "sponsor/exhibit",
     "technical_fit": "high",
-    "technical_fit_evidence": "The 2027 programme adds a SMART C-UAS main conference built around intelligent sensing, AI and autonomy, plus a Focus Day on mobile deployable C-UAS for contested environments; the overview explicitly covers AI in the kill chain, autonomous effectors and counter-swarm (https://smgconferences.com/defence/uk/conference/counter-uas-europe).",
+    "technical_fit_evidence": "The programme is built around intelligent sensing, AI in the kill chain, autonomous effectors and counter-swarm, plus a Focus Day on mobile deployable C-UAS for forces in contested environments; a speaker from the French ministerial defence AI agency covers AI use cases for electronic warfare, drones and robotics (https://www.smgconferences.com/defence/uk/conference/counter-uas-europe). That maps directly onto on-device inference, model assurance and C2 integration on deployed C-UAS nodes.",
     "business_fit": "high",
-    "business_fit_evidence": "Confirmed speakers include the UK MoD Joint C-UAS Office, UK MoD DG Commercial and Industry, EDA, NATO NSATU, Belgian MoD innovation/Task Force Drones and Ukrainian unmanned-systems commanders; the event claims 450+ delegates from 45+ nations and 35+ sponsors/exhibitors, giving direct access to requirements and programme owners (https://smgconferences.com/defence/uk/conference/counter-uas-europe). A conversation could explore on-device inference, model assurance and federated learning for C-UAS sensor/effector fusion.",
-    "access": "Paid registration; all registrations subject to SAE Media Group approval; military/government rate requires a working military/government email; exact venue disclosed only after booking approval. Commercial early-bird £3,197 until 8 Jan 2027 (standard £3,597); military/government £1,297 early (standard £1,697) (https://www.smgconferences.com/defence/uk/conference/counter-uas-europe/booknow).",
+    "business_fit_evidence": "Confirmed speakers include the UK MoD Joint C-UAS Office (futures/requirements) and UK MoD Director General Commercial and Industry, the European Defence Agency's land domain head, the NATO NSATU deputy commander and several national MoD C-UAS and innovation leads; the organiser claims 450+ delegates from 45+ nations and 35+ sponsors/exhibitors (https://www.smgconferences.com/defence/uk/conference/counter-uas-europe). A conversation could explore human-approved model updates and federated learning across C-UAS sensor and effector networks.",
+    "access": "Paid registration, all bookings subject to SAE Media Group approval; the military/government rate requires a working military/government email and does not apply to industry contractors or reservists. Commercial rate £3,197 early bird until 8 Jan 2027, rising to £3,597 standard; military/government £1,297 early bird, £1,697 standard (https://www.smgconferences.com/defence/uk/conference/counter-uas-europe/booknow). Venue is the Leonardo Royal Hotel London Tower Bridge, disclosed in full only after booking approval (https://www.smgconferences.com/defence/uk/conference/counter-uas-europe/event.ics).",
     "verdict": "Go, maybe sponsor",
-    "next_step_to_verify": "Confirm sponsorship package deliverables (speaking/demo slot, exhibitor placement, delegate-list access) and the full agenda's edge-AI/on-device inference content before committing.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2026-12-18"
+    "next_step_to_verify": "Obtain the full agenda to confirm how much of the programme covers on-device inference, model assurance or field-update loops, and what a sponsor speaking or demo slot actually delivers, before the 8 Jan 2027 early-bird deadline.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2026-12-18",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (confirmed)",
+      "Reach (confirmed)",
+      "Conversation (inferred)",
+      "Trust (inferred)",
+      "Proof (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Early-bird registration deadline (£400 saving)",
+        "date": "2027-01-08"
+      },
+      {
+        "what": "Second price tier ends",
+        "date": "2027-02-05"
+      },
+      {
+        "what": "Third price tier ends",
+        "date": "2027-03-05"
+      }
+    ],
+    "published_cost": "Commercial: £3,197 by 8 Jan 2027, £3,397 by 5 Feb 2027, £3,497 by 5 Mar 2027, £3,597 standard. Military/government: £1,297 / £1,497 / £1,597 / £1,697. Non-attendee presentation licences £699 single user, £1,497 site licence.",
+    "targets_seen": [
+      "UK Ministry of Defence (Joint C-UAS Office; Director General Commercial and Industry): speakers",
+      "NATO NSATU: speaker"
+    ],
+    "candidates_seen": [
+      "LiveLink Aerospace: airspace surveillance and counter-UAS firm whose business director speaks on C-UAS standards and BVLOS work",
+      "armasuisse: Swiss federal defence procurement agency, sending its head of defence procurement cooperation to speak",
+      "412th Separate Unmanned Systems Brigade (Ukrainian Unmanned Systems Forces): operational unit running interceptor drones, UAVs and unmanned ground and naval systems, represented by its commander"
+    ],
+    "mechanisms_seen": [
+      "Sponsorship packages including a speaking slot, exhibition stand, lead sponsorship and branding",
+      "Networking reception and lunch/coffee sponsorship",
+      "Dedicated Focus Day on mobile deployable C-UAS",
+      "Post-event distributable presentation PDFs for attendees",
+      "Brochure and speaker/sponsorship information requests"
+    ]
   }
 }

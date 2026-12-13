@@ -4,24 +4,59 @@
     "name": "UAV Technology 2027",
     "start": "2027-09-20",
     "end": "2027-09-21",
-    "description": "12th Annual UAV Technology conference covering military UAV capability, ISR, mini UAS, remotely piloted combat drones, procurement and airspace integration for military, government and industry audiences.",
+    "description": "12th Annual UAV Technology conference on military uncrewed aerial systems, covering ISR, soldier-borne battlefield-awareness mini UAS, remotely piloted combat drones, procurement and airspace integration for military, government and industry audiences.",
     "country": "United Kingdom",
     "city": "London",
     "domain_tags": "defence, UAV, uncrewed aerial systems, ISR, airspace integration, military procurement, edge AI",
-    "type": "conference",
-    "has_expo": true
+    "type": "conference and trade show",
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://smgconferences.com/defence/uk/conference/UAV-Technology",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The 2027 scope covers ISR, soldier-borne battlefield-awareness mini UAS, remotely piloted combat drones and airspace integration—operational contexts requiring onboard inference, sensor fusion and local model assurance—with sponsors such as Leonardo and uAvionix (https://smgconferences.com/defence/uk/conference/UAV-Technology).",
+    "technical_fit_evidence": "The 2027 scope is built around ISR for long-range reconnaissance, soldier-borne battlefield-awareness mini UAS, remotely piloted combat drones and airspace integration, with sponsors such as uAvionix (low-SWaP IFF/ADS-B avionics for Group 1/2 sUAS) and Basecam Electronics (payload stabilisation for LiDAR/IR) (https://smgconferences.com/defence/uk/conference/UAV-Technology).",
     "business_fit": "high",
-    "business_fit_evidence": "Prior-edition baseline: attendees included British Army, RAF, Royal Australian Air Force, Ukrainian Armed Forces and USAF plus Viasat, Insitu and uAvionix; 2027 sponsors include Leonardo, uAvionix and GoGo Special Missions, so networking/exhibit access reaches military UAV programme staff and primes/integrators. A conversation could explore edge deployment on UAV payloads, sovereign fleet learning and accreditation evidence (https://smgconferences.com/defence/uk/conference/UAV-Technology).",
-    "access": "Paid registration required; industry £2,498 early bird by 11 Jun 2027 (standard £2,598), military/government £998–£1,098, free host-nation military/government VIP tickets; all registrations subject to SAE Media Group approval and military rate requires a working military/government email. Venue TBC in London.",
+    "business_fit_evidence": "Prior-edition baseline: the organiser lists British Army, Royal Air Force, Royal Australian Air Force, Ukrainian Armed Forces and USAF alongside Viasat, Insitu and uAvionix as participants, and the 2027 sponsor set already includes Leonardo, uAvionix and GoGo Special Missions, so the room reaches military UAV programme staff and prime/integrator engineers; a conversation could explore onboard inference on UAV payloads, sovereign fleet learning and accreditation evidence (https://smgconferences.com/defence/uk/conference/UAV-Technology).",
+    "access": "Paid registration, all registrations subject to SAE Media Group approval; industry £2,498 early bird by 11 Jun 2027 (then £2,398 by 9 Jul, £2,198 by 6 Aug, £2,598 standard), military/government £998–£1,098, free host-nation military/government VIP ticket; military rate requires a working military/government email. Venue TBC in London.",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Check whether the 2027 agenda/speaker list is published with explicit onboard AI/autonomy or edge-processing sessions and named military/prime buyers; confirm venue.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-08-02"
+    "next_step_to_verify": "Whether the 2027 agenda and speaker list are published, naming military UAV programme staff and any onboard autonomy/edge-processing sessions, and confirm the venue.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-08-02",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Reach (inferred)",
+      "Conversation (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Early bird registration deadline (£100 saving)",
+        "date": "2027-06-11"
+      },
+      {
+        "what": "Second early bird price step",
+        "date": "2027-07-09"
+      },
+      {
+        "what": "Third early bird price step",
+        "date": "2027-08-06"
+      }
+    ],
+    "published_cost": "Industry £2,498 early bird by 11 Jun 2027, £2,398 by 9 Jul 2027, £2,198 by 6 Aug 2027, £2,598 standard; military/government £998/£898/£698/£1,098; free host-nation military/government VIP ticket",
+    "targets_seen": [
+      "Leonardo: sponsor"
+    ],
+    "candidates_seen": [
+      "uAvionix: sponsor; develops low-SWaP IFF and ADS-B avionics for military Group 1/2 UAS",
+      "Basecam Electronics: sponsor; builds gimbal controllers and stabilisation systems for UAV and LiDAR/IR payloads"
+    ],
+    "mechanisms_seen": [
+      "Sponsor or exhibit packages",
+      "Speaking slot application form",
+      "Networking receptions (sponsorable)"
+    ]
   }
 }

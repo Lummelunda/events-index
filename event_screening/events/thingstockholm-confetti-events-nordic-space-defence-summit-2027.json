@@ -4,24 +4,50 @@
     "name": "Nordic Space & Defence Summit 2027 (NSDS27)",
     "start": "2027-04-07",
     "end": "2027-04-08",
-    "description": "Curated, startup-style Nordic-Baltic summit on space and defence technology, organised by THINGS with Kista Science City, covering Earth Observation, secure space communication, defence technologies and civil/military resilience. Audience is startups, primes, investors, public agencies and media, with pitches, panels, matchmaking and side events.",
+    "description": "Curated, startup-style Nordic-Baltic summit on space and defence technology, organised by THINGS with Kista Science City, spanning Earth Observation, secure space communication, defence technologies and civil/military resilience. Audience is startups, corporates, investors, public agencies and media, with pitches, panels, matchmaking, side events and exhibitions.",
     "country": "Sweden",
     "city": "Stockholm",
     "domain_tags": "space, defence, dual-use, Earth observation, secure communications, resilience, uncrewed systems, edge AI",
     "type": "summit",
-    "has_expo": true
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://thingstockholm.confetti.events/nordic-space-defence-summit-2027",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The programme is built around three regional collaboration domains — Earth Observation, Secure Space Communication and Defence Technologies — with confirmed 2027 speaker Tobias Menne (VP Global Sales, constellr) and prior-edition speakers from Unibap Space Solutions (space onboard compute) and Six Robotics (autonomous systems), mapping to onboard inference and EO analytics needs (https://thingstockholm.confetti.events/nordic-space-defence-summit-2027). Format is short pitches, keynotes and fireside panels rather than deep technical tracks, so DDIL/ModelOps specifics would need to be raised in conversations.",
+    "technical_fit_evidence": "The 2027 programme is organised around Earth Observation, Secure Space Communication and Defence Technologies but runs on short pitches, keynotes and fireside panels rather than technical tracks; prior-edition speakers from Unibap Space Solutions (space onboard compute), Six Robotics (autonomous systems) and Scaleout itself show the participant mix touches onboard inference and EO analytics, so DDIL/ModelOps specifics would have to be raised in conversations (https://thingstockholm.confetti.events/nordic-space-defence-summit-2027).",
     "business_fit": "high",
-    "business_fit_evidence": "Confirmed 2027 speaker Manuel Kliese, VP Head of Business Development, International Division Digital Systems at Rheinmetall, alongside Nordic Air Defence's Tobias Billström and investors PSV Hafnium and Expansion Ventures; the organiser runs curated rendez-vous/matchmaking and explicitly invites partnership, exhibiting and workshop contacts via magnus@thingstockholm.com (https://thingstockholm.confetti.events/nordic-space-defence-summit-2027). Prior edition drew 277 guests from 23 countries and ~100 companies, with 350 targeted for 2027 (https://www.clavister.com/event/nordic-space-defence-summit-2027/).",
-    "access": "Paid ticket required; early-bird registration open via Confetti signup with tiered tickets (fees not published on the page) and capacity intentionally limited — 2026 sold out. On-site only at Kista Science Tower, Stockholm; no livestream mentioned. Side events (Kista Space & Defence tour, 6 April dinner) are separate/optional.",
+    "business_fit_evidence": "A VP and head of business development for Rheinmetall's international digital systems division is a confirmed 2027 panellist and Nordic Air Defence gives a keynote, while the organiser runs curated rendez-vous/matchmaking and explicitly invites partnership, exhibiting and workshop contacts, so a conversation could explore embedding local inference in digital systems and air-defence sensors (https://thingstockholm.confetti.events/nordic-space-defence-summit-2027). Prior editions drew 277 guests from 23 countries and featured Swedish Armed Forces officers, HENSOLDT, ICEYE and the NATO Innovation Fund; 2027 targets a larger crowd.",
+    "access": "Paid ticket required; early-bird registration open via the Confetti signup with tiered tickets (fees not published on the page) and capacity intentionally limited — 2026 sold out. On-site only at Kista Science Tower, Stockholm; no livestream mentioned, no refunds, and a ticket bought for the wrong tier must be upgraded or is voided. Side events (Kista Space & Defence tour, 6 April dinner) are separate/optional.",
     "verdict": "Go",
-    "next_step_to_verify": "Confirm ticket price/tier eligibility and whether Rheinmetall, Nordic Air Defence and Swedish Armed Forces representatives are actually attending the 2027 edition (several named speakers are 2025/2026 alumni), plus sponsorship/demo package cost and deliverables from the organiser.",
-    "last_checked": "2026-12-11",
-    "recheck_after": "2027-03-10"
+    "next_step_to_verify": "Get the attendee/exhibitor list or confirmation that Swedish defence buyers (FMV, Försvarsmakten, Saab) actually attend the 2027 edition — the confirmed 2027 names are mostly startups, investors and one prime — together with ticket price and tier eligibility.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-03-10",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (inferred)",
+      "Reach (inferred)",
+      "Conversation (confirmed)",
+      "Trust (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": null,
+    "targets_seen": [],
+    "candidates_seen": [
+      "Rheinmetall: European defence prime; a VP and head of business development for its international digital systems division speaks on the 2027 panel about speeding up collaborations and partnerships.",
+      "Nordic Air Defence: Swedish air-defence systems company; its head of government relations and compliance gives a 2027 keynote on resilience and total defence.",
+      "constellr: thermal Earth-observation satellite operator; its VP global sales speaks on the 2027 panel about speeding up collaborations and partnerships."
+    ],
+    "mechanisms_seen": [
+      "Curated rendez-vous / matchmaking sessions",
+      "Northern Star 2027 startup pitch slots (12 slots across two days)",
+      "Exhibition and showcasing of selected Northern Star companies",
+      "Organiser-supported side events: workshops, tours, launch events, board meetings",
+      "Business mingle, buffet dinner and farewell drinks",
+      "Nordic Space and Defence Tech Awards 2027"
+    ]
   }
 }

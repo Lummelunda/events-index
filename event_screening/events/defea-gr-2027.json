@@ -4,24 +4,44 @@
     "name": "DEFEA – Defence Exhibition Athens 2027",
     "start": "2027-05-18",
     "end": "2027-05-20",
-    "description": "High-profile international defence and security exhibition covering land, naval, aerospace, national and cyber security systems, organised under the auspices of the Hellenic Ministry of National Defence. It targets government officials, armed forces, industry leaders and official delegations.",
+    "description": "International defence and security exhibition at which companies present land, naval, aerospace, cyber and national security systems, held under the auspices of the Hellenic Ministry of National Defence and aimed at government officials, armed forces, procurement authorities and official delegations.",
     "country": "Greece",
     "city": "Athens",
-    "domain_tags": "defence, naval, aerospace, cyber security, national security, land systems, defence exhibition",
+    "domain_tags": "defence, naval, aerospace, uncrewed systems, C4ISR, cyber security, border security, dual-use AI, defence exhibition",
     "type": "trade show",
-    "has_expo": true
+    "has_expo": true,
+    "format": "Trade show with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://defea.gr",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "DEFEA's programme includes high-level conferences, VIP roundtables and DEFEA Academy workshops/product pitches, while the exhibition covers land, naval, aerospace and cyber systems; this maps to onboard ISR analytics, uncrewed systems and C2, though no edge-AI-specific track or named edge-AI exhibitor is published (https://defea.gr/events-programme/; https://defea.gr/).",
+    "technical_fit_evidence": "The published exhibitor profile explicitly covers uncrewed systems and robotics, C4ISR and secure communications, space/surveillance/border sensors and 'dual-use technologies & AI', and the DEFEA Academy runs thematic workshops and product pitches — mapping to onboard ISR analytics, autonomy and C2, though no edge-AI-specific track or named edge-AI exhibitor is published (https://defea.gr/exhibitors-profile/; https://defea.gr/events-programme/).",
     "business_fit": "high",
-    "business_fit_evidence": "The 2027 edition already has more than 400 exhibitors from over 35 countries confirmed, and the 2025 baseline drew 106 official delegations from 48 countries; the event is under Hellenic Ministry of National Defence auspices and offers free B2B/G2B matchmaking for registered participants, giving access to Greek MoD/armed forces, primes and international delegations (https://defea.gr/defea-2027-on-track-to-become-the-largest-edition-in-its-history-3/; https://defea.gr/matchmaking-event/).",
-    "access": "Visitor pre-registration for 2027 is not yet open; an interest form is available at https://defea.gr/pre-registration/. Stand booking is via https://defea.gr/kratisi-chorou/. Matchmaking is free of charge to registered exhibitors and visitors, with registration/scheduling details TBA (https://defea.gr/matchmaking-event/). Professional defence/security audience; accreditation likely required.",
+    "business_fit_evidence": "The event is held under the auspices of the Hellenic Ministry of National Defence with procurement organisations, armed forces and official delegations attending (106 delegations from 48 countries in the 2025 baseline; 400+ exhibitors from 35+ countries already confirmed for 2027), and it runs a free B2B/G2B matchmaking platform with PRAXI Network/EEN that gives a route to those buyers (https://defea.gr/; https://defea.gr/matchmaking-event/; https://defea.gr/defea-2027-on-track-to-become-the-largest-edition-in-its-history-3/).",
+    "access": "Visitor pre-registration for 2027 is not yet open; an interest form is available at https://defea.gr/pre-registration/. Stand space is booked via https://defea.gr/kratisi-chorou/. Matchmaking is free of charge to registered exhibitors and visitors, with registration and scheduling details still to be announced (https://defea.gr/matchmaking-event/). Professional defence/security audience; accreditation expected.",
     "verdict": "Go",
-    "next_step_to_verify": "Check the published 2027 conference/Academy agenda and named exhibitors in ISR, uncrewed systems, naval C2 or edge AI; confirm visitor accreditation and any fee.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2027-03-23"
+    "next_step_to_verify": "Check the published 2027 exhibitor list and conference/Academy agenda for named ISR, uncrewed-systems, naval C2 or edge-AI companies and buyer sessions; confirm visitor accreditation requirements and any fee.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-04-20",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (inferred)",
+      "Qualification (inferred)",
+      "Reach (inferred)",
+      "Conversation (confirmed)"
+    ],
+    "deadlines": [],
+    "published_cost": null,
+    "targets_seen": [],
+    "candidates_seen": [],
+    "mechanisms_seen": [
+      "Free B2B/G2B matchmaking platform run with PRAXI Network / Enterprise Europe Network (on-site meetings)",
+      "DEFEA Academy open stage with thematic workshops and product pitches",
+      "VIP roundtables, country presentations and procurement-roadmap briefings",
+      "High-level international conferences with European institutions and defence bodies",
+      "National pavilions"
+    ]
   }
 }

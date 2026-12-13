@@ -4,24 +4,41 @@
     "name": "Home Office Digital quarterly session",
     "start": "2027-01-29",
     "end": "2027-01-29",
-    "description": "A techUK supplier-engagement session in which Home Office Digital sets out its digital priorities and evolving supplier-innovation and market-engagement approach, with insight from recent innovation activity and AIM trials, plus Q&A and networking.",
+    "description": "A half-day, member-only techUK session in which Home Office Digital briefs technology suppliers on its digital priorities and on how its supplier-innovation and market-engagement approach will evolve over the next three to five years, with insight from recent innovation activity and AIM trials, plus Q&A and networking.",
     "country": "United Kingdom",
     "city": "London",
-    "domain_tags": "government digital, public sector, supplier engagement, AI trials, digital transformation, Home Office",
-    "type": "supplier engagement event",
-    "has_expo": false
+    "domain_tags": "government digital, public sector, supplier engagement, Home Office, border and immigration, policing, AI trials",
+    "type": "other",
+    "has_expo": false,
+    "format": "Buyer industry day",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://techuk.org/events/home-office-digital-quarterly-session",
     "participation_mode": "attend",
     "technical_fit": "low",
-    "technical_fit_evidence": "No technical agenda is published; the strongest hook is the promised practical insight from recent innovation activity and AIM trials, framed around Home Office digital priorities and supplier innovation rather than edge, offline or federated AI. Source: https://techuk.org/events/home-office-digital-quarterly-session",
-    "business_fit": "medium",
-    "business_fit_evidence": "Home Office Digital is explicitly convening technology companies of all sizes for an open conversation on challenges, ideas and partnerships, with Q&A and networking; this is a direct route to Home Office digital/innovation and supplier-engagement leads to discuss edge AI for border, immigration or policing operations. Source: https://techuk.org/events/home-office-digital-quarterly-session",
-    "access": "techUK member booking; public-sector attendees can request an access code. Agenda and speakers are TBC.",
+    "technical_fit_evidence": "No technical agenda is published; the only technical hook is 'practical insight from recent innovation activity and AIM trials, including what we have learnt from testing new approaches', framed around Home Office digital priorities rather than edge, offline or federated AI. Source: https://techuk.org/events/home-office-digital-quarterly-session",
+    "business_fit_evidence": "Home Office Digital itself convenes technology companies of all sizes to set out its digital priorities and how supplier innovation and market engagement will change over three to five years, with Q&A and networking; a conversation could probe edge AI for border, immigration and policing operations and how a supplier gets onto that engagement path. Source: https://techuk.org/events/home-office-digital-quarterly-session",
+    "access": "techUK member-only booking, free of charge; a website account and sign-in are required to book. Public-sector attendees (government, local authority, NHS or other publicly funded service) can request an access code by contacting the organiser. Agenda and speakers are TBC.",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Confirm whether the agenda/speakers include Home Office Digital AI, innovation or AIM-trial owners rather than only policy/comms staff, and whether edge/offline AI use cases will be discussed.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2026-12-18"
+    "next_step_to_verify": "Whether the published agenda and speakers name Home Office Digital AI, innovation or AIM-trial owners (rather than policy/comms staff) and whether edge, offline or field-AI use cases appear.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2026-12-18",
+    "fit_evidence_level": "market relevance",
+    "steps_advanced": [
+      "Discovery (confirmed)",
+      "Qualification (confirmed)",
+      "Reach (inferred)",
+      "Conversation (inferred)",
+      "Procurement (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": "Free (techUK members only)",
+    "targets_seen": [],
+    "candidates_seen": [],
+    "mechanisms_seen": [
+      "Q&A session",
+      "Networking time"
+    ]
   }
 }

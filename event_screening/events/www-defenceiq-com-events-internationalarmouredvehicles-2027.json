@@ -4,24 +4,63 @@
     "name": "International Armoured Vehicles 2027",
     "start": "2027-01-19",
     "end": "2027-01-21",
-    "description": "27th annual International Armoured Vehicles conference and exhibition, run in partnership with the British Army, covering armoured vehicle capability, fleet modernisation, AI/autonomy and procurement. Held at Farnborough International Exhibition Centre, UK.",
+    "description": "27th annual International Armoured Vehicles conference and exhibition, run in partnership with the British Army, covering armoured vehicle capability, fleet modernisation, protection, logistics, procurement and expanded AI/autonomy sessions. Held at Farnborough International Exhibition Centre for senior military, government and industry audiences.",
     "country": "United Kingdom",
     "city": "Farnborough",
     "domain_tags": "defence, armoured vehicles, land systems, AI, autonomy, fleet modernisation, procurement, exhibition",
-    "type": "conference & exhibition",
-    "has_expo": true
+    "type": "conference and trade show",
+    "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed"
   },
   "attendance": {
     "url": "https://defenceiq.com/events-internationalarmouredvehicles",
     "participation_mode": "sponsor/exhibit",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The 2027 programme explicitly adds expanded AI and autonomy sessions alongside fleet modernisation and sustainment, and exhibitors include radar/sensor and vehicle-electronics firms such as Echodyne, Leonardo DRS and MilDef (https://www.defenceiq.com/events-internationalarmouredvehicles; https://www.defenceiq.com/events-internationalarmouredvehicles/sponsors). This maps to onboard inference, model assurance and multi-vehicle fleet learning, though the event is vehicle-programme-led rather than an AI platform show.",
+    "technical_fit_evidence": "The 2027 programme adds expanded AI and autonomy sessions alongside fleet modernisation and sustainment, and the exhibition includes sensor and vehicle-electronics firms such as Echodyne (MESA radar), Leonardo DRS and MilDef (https://www.defenceiq.com/events-internationalarmouredvehicles/sponsors; https://www.defenceiq.com/events-internationalarmouredvehicles). This maps to onboard inference, model assurance and multi-vehicle fleet learning, though the event is vehicle-programme-led rather than an AI platform show.",
     "business_fit": "high",
-    "business_fit_evidence": "The event is run with the British Army and lists 1,600+ attendees from 60+ nations, with procurement officials and OEMs/integrators including GDLS, KNDS, Rheinmetall, Thales, BAE Systems, Babcock, NSPA and the US Army (https://www.defenceiq.com/events-internationalarmouredvehicles; https://www.defenceiq.com/events-internationalarmouredvehicles/sponsors). The exhibition hall and structured networking groups give a route to discuss distributed edge AI, model assurance and federated learning across vehicle fleets.",
-    "access": "Industry 3-day pass £2,299 + 20% VAT if paid by 18 Dec 2026, rising to £2,599 + VAT; military/government delegate pass free subject to approval; SME rate on enquiry to enquire@defenceiq.com (https://www.defenceiq.com/events-internationalarmouredvehicles/srspricing).",
+    "business_fit_evidence": "The event is run in partnership with the British Army and its 2027 attendee list names NSPA, the US Army, Bundeswehr, Spanish Army, GDLS, KNDS, Rheinmetall, Thales and BAE Systems, with an interactive exhibition hall and hosted receptions giving direct contact (https://www.defenceiq.com/events-internationalarmouredvehicles; https://www.defenceiq.com/events-internationalarmouredvehicles/sponsors). A conversation could explore distributed edge inference, human-approved model updates and federated learning across vehicle fleets.",
+    "access": "Paid registration: industry 3-day pass £2,299 + 20% UK VAT by 18 Dec 2026, £2,599 + VAT thereafter; military/government rate £499 + VAT early (£599 standard); free military/government delegate pass subject to internal approval; SME rate on enquiry to the organiser (https://www.defenceiq.com/events-internationalarmouredvehicles/srspricing).",
     "verdict": "Go, maybe sponsor",
-    "next_step_to_verify": "Request the 2027 sponsorship prospectus with pricing and confirm whether a package includes a speaking/demo slot or exhibition presence plus access to the AI/autonomy track; if cost is disproportionate to the medium technical fit, revert to attend-only.",
-    "last_checked": "2026-12-10",
-    "recheck_after": "2026-12-16"
+    "next_step_to_verify": "Request the 2027 sponsorship prospectus with pricing and the SME rate, and confirm whether a package includes a speaking or demo slot in the AI/autonomy track or exhibition presence; if cost is disproportionate to the medium technical fit, revert to attend-only.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2026-12-18",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (confirmed)",
+      "Reach (confirmed)",
+      "Conversation (confirmed)",
+      "Qualification (inferred)",
+      "Trust (inferred)",
+      "Proof (inferred)",
+      "Procurement (inferred)"
+    ],
+    "deadlines": [
+      {
+        "what": "Early-bird registration deadline (industry and military/government rates)",
+        "date": "2026-12-18"
+      }
+    ],
+    "published_cost": "Industry 3-day pass £2,299 + 20% UK VAT by 18 Dec 2026 (£2,599 + VAT after); military/government 3-day pass £499 + VAT early (£599 + VAT after); free military/government delegate pass subject to approval; SME rate on enquiry",
+    "targets_seen": [
+      "British Army: partner and speaker",
+      "BAE Systems: two-star partner",
+      "Babcock: two-star partner",
+      "Nammo: partner",
+      "Thales: listed 2027 attendee"
+    ],
+    "candidates_seen": [
+      "General Dynamics Land Systems: four-star lead partner, designs and builds combat vehicles and robotics",
+      "Rheinmetall: listed 2027 attendee, builds armoured vehicles and active protection systems",
+      "Patria: three-star partner, builds protected mobility vehicles"
+    ],
+    "mechanisms_seen": [
+      "Interactive exhibition hall with technical experts on stands",
+      "Structured networking groups by professional profile",
+      "Hosted evening receptions including Welcome Drinks Reception, networking social, invitation-only Defence Attaché Reception and SME Networking Drinks",
+      "Interactive wargaming exercise in small groups hosted by Sirius Analysis",
+      "Downloadable 2027 attendee list",
+      "Sponsorship and exhibition packages"
+    ]
   }
 }

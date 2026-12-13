@@ -4,27 +4,59 @@
     "name": "Navy Tech & Seabed Defence 2027",
     "start": "2027-02-02",
     "end": "2027-02-04",
-    "description": "Navy Tech & Seabed Defence 2027 is a naval and undersea-security event in Gothenburg focused on digital integration, multi-domain operations, subsea surveillance and protection of critical underwater infrastructure. It targets naval personnel, undersea security professionals and industry experts.",
+    "description": "Fourth edition of a naval and undersea-security conference and exhibition in Gothenburg, combining strategic briefings, panels and technical sessions on maritime domain awareness, autonomous systems, AI and protection of critical underwater infrastructure, with a 178-organisation exhibition. Audience is naval personnel, programme decision-makers, undersea-security specialists and defence industry.",
     "country": "Sweden",
     "city": "Gothenburg",
-    "domain_tags": "defence, naval, maritime, seabed defence, subsea surveillance, critical infrastructure, multi-domain operations, edge AI",
-    "type": "conference & exhibition",
+    "domain_tags": "defence, naval, maritime, seabed defence, undersea infrastructure, maritime domain awareness, autonomous and uncrewed systems, edge AI",
+    "type": "conference and trade show",
     "has_expo": true,
+    "format": "Conference with exhibition",
+    "edition_status": "confirmed",
     "aliases": [
       "https://navyleaders.com/"
     ]
   },
   "attendance": {
-    "url": "https://navyleaders.com",
+    "url": "https://navyleaders.com/navy-tech-seabed-defence",
     "participation_mode": "attend",
-    "technical_fit": "medium",
-    "technical_fit_evidence": "The homepage says Navy Tech & Seabed Defence 2027 explores digital integration, multi-domain operations, subsea surveillance and protection of critical underwater infrastructure, which maps to edge inference and local model assurance for undersea sensors and UUVs in DDIL settings (https://navyleaders.com).",
+    "technical_fit": "high",
+    "technical_fit_evidence": "The 2027 programme is built around AI, autonomous and uncrewed systems, maritime domain awareness and protection of critical underwater infrastructure, and the exhibitor list is dense with UUV/ROV/USV and underwater-sensor builders (Kraken Robotics, Maritime Robotics, Cellula Robotics, VideoRay, ELAC Sonar) whose vehicles must run perception and classification in comms-denied water (https://navyleaders.com/navy-tech-seabed-defence/).",
     "business_fit": "high",
-    "business_fit_evidence": "The homepage says the Gothenburg event unites naval personnel, undersea security professionals and industry experts, giving access to Swedish/Nordic naval and seabed-security stakeholders; conversations could explore sovereign federated learning and staged model deployment across undersea sensor fleets (https://navyleaders.com).",
-    "access": "Registration required via the Navy Leaders event page; delegate fees and pass types are not published on the homepage.",
-    "verdict": "Maybe: check first",
-    "next_step_to_verify": "Confirm the published 2027 agenda and named Swedish/Nordic naval or undersea-ISR speakers, plus delegate fees.",
-    "last_checked": "2026-12-11",
-    "recheck_after": "2026-12-22"
+    "business_fit_evidence": "Requirement owners are on stage: the Chief of the Swedish Navy and its Deputy Chief of Staff Operations speak alongside NATO ACT's Chief of Staff to SACEUR Transformation and NATO SOFCOM's head of maritime test and evaluation, and the attend page states industry delegates get direct access to key end-user decision-makers through the networking app and scheduled networking functions (https://navyleaders.com/attend-ntsd/).",
+    "access": "Industry delegate pass £2,950 + VAT; free for full-time serving military, non-commercial government representatives and other validated end users (e.g. emergency services, utilities, submarine cable operators), with limited academic places by application; registration through the organiser's Cvent form; media by application only. Venue: Swedish Exhibition & Congress Centre, Gothenburg.",
+    "verdict": "Go",
+    "next_step_to_verify": "Request the sales/sponsorship brochure to confirm whether a private workshop or demo slot is available and at what cost, since a workshop slot would turn attendance into Proof and Conversation with the Swedish and NATO requirement owners speaking.",
+    "last_checked": "2026-12-13",
+    "recheck_after": "2027-01-08",
+    "fit_evidence_level": "technical fit",
+    "steps_advanced": [
+      "Discovery (confirmed)",
+      "Qualification (inferred)",
+      "Reach (confirmed)",
+      "Conversation (confirmed)",
+      "Proof (inferred)",
+      "Trust (inferred)"
+    ],
+    "deadlines": [],
+    "published_cost": "Industry delegate pass £2,950 + VAT; free for serving military, government representatives and validated end users",
+    "targets_seen": [
+      "Saab: exhibitor and private workshop sponsor",
+      "BAE Systems: lead event partner and exhibitor",
+      "Försvarsmakten (Swedish Navy): Chief of Navy and Deputy Chief of Staff Operations speaking",
+      "Helsing: exhibitor and private workshop sponsor",
+      "Leonardo S.p.A: exhibitor and private workshop sponsor"
+    ],
+    "candidates_seen": [
+      "Helsing: exhibits and sponsors a private workshop; builds AI software for autonomous systems",
+      "Shield AI: event partner and exhibitor; builds autonomy software for uncrewed aircraft",
+      "Maritime Robotics: stream sponsor and exhibitor; builds uncrewed surface vessels"
+    ],
+    "mechanisms_seen": [
+      "Exhibition with 178 exhibiting organisations and floor plan",
+      "Private workshop sponsorship slots",
+      "Networking app giving access to end-user decision-makers",
+      "Scheduled networking functions",
+      "Speaker application route"
+    ]
   }
 }
