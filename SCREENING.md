@@ -64,7 +64,7 @@ No technical track, demo or exhibitor list is published; the programme is a poli
 
 #### Business fit — Medium
 
-The event pairs a high-level session with the Lithuanian Prime Minister and the EU Commissioner for Defence and Space with dedicated B2B matchmaking targeting dual-use sectors, brokered by national chambers — a route to Baltic and EU dual-use firms and to EU-level defence/space policy owners; a conversation could test edge AI for border monitoring, uncrewed systems and space ground segment ([1](https://eurochambres.eu/event/from-frontline-to-growth-engine)).
+The event pairs a high-level session with the Lithuanian Prime Minister and the EU Commissioner for Defence and Space with dedicated B2B matchmaking targeting dual-use sectors, brokered by national chambers — a route to Baltic and EU dual-use firms and to EU-level defence/space policy owners, though no individual company or prime is named yet; a conversation could test edge AI for border monitoring, uncrewed systems and space ground segment ([1](https://eurochambres.eu/event/from-frontline-to-growth-engine)).
 
 #### Access
 
@@ -75,9 +75,10 @@ Registration via the event's Microsoft Forms link; separate expression of intere
 - **Format:** Conference without exhibition
 - **Edition:** confirmed
 - **Evidence of fit:** market relevance
-- **Commercial steps it could advance:** Discovery (inferred), Qualification (inferred), Reach (inferred), Conversation (confirmed)
+- **Commercial steps it could advance:** Discovery (inferred), Reach (inferred), Conversation (confirmed)
 - **Deadlines:** Expression of interest for B2B matchmaking sessions (2026-12-16)
-- **Ways to engage:** Organised B2B matchmaking sessions for dual-use sectors, brokered by national chambers (fee, subject to confirmation); Online registration form for the conference
+- **New candidates:** Government of the Republic of Lithuania: hosts the event in its building and its Prime Minister is a confirmed speaker
+- **Ways to engage:** B2B matchmaking sessions targeting dual-use sectors, brokered by national chambers of commerce and subject to confirmation and a fee
 
 > **Next step to verify:** Whether the B2B matchmaking pool actually contains defence/space primes, Baltic uncrewed-systems or border-security integrators (and what the fee is) — must be settled before the 16 December interest deadline, three days out.
 
