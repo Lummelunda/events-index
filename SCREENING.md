@@ -60,11 +60,11 @@ Half-day high-level policy and business conference (11:30–14:35) at the Govern
 
 #### Technical fit — Low
 
-No technical track, demo or exhibitor list is published; the programme is a policy/business framing of dual-use investment for eastern-border security and resilience, with the EU Commissioner for Defence and Space confirmed as a speaker, so defence/space themes are present but no edge AI, CV or autonomy content is named ([1](https://eurochambres.eu/event/from-frontline-to-growth-engine)).
+No technical track, demo or exhibitor list is published; the programme is a policy/business framing of dual-use investment for eastern-border security and resilience, with the EU Commissioner for Defence and Space confirmed as a speaker, so defence and space themes are present but no edge AI, CV or autonomy content is named ([1](https://eurochambres.eu/event/from-frontline-to-growth-engine)).
 
 #### Business fit — Medium
 
-The event pairs a high-level session with the Lithuanian PM and the EU Commissioner for Defence and Space with dedicated B2B matchmaking targeting dual-use sectors, brokered by national chambers — a route to Baltic and EU dual-use firms and to EU-level defence/space policy owners; a conversation could test edge AI for border monitoring, uncrewed systems and space ground segment ([1](https://eurochambres.eu/event/from-frontline-to-growth-engine)).
+The event pairs a high-level session with the Lithuanian Prime Minister and the EU Commissioner for Defence and Space with dedicated B2B matchmaking targeting dual-use sectors, brokered by national chambers — a route to Baltic and EU dual-use firms and to EU-level defence/space policy owners; a conversation could test edge AI for border monitoring, uncrewed systems and space ground segment ([1](https://eurochambres.eu/event/from-frontline-to-growth-engine)).
 
 #### Access
 
