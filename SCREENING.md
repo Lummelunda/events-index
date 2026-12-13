@@ -226,7 +226,7 @@ techUK member-only booking; free; registration via techUK member booking. Exact 
 
 **2027-01-28** · **Norway** · [Event website](https://oceanautonomy.no/dark-drones)
 
-Two-day Ocean Autonomy Cluster event in Trondheim combining a conference on operating and detecting drones in harsh air, sea and underwater conditions with a workshop element and a live demonstration day at Nyhavna. Audience is cluster members, researchers, industry and end-users, with defence and counter-UAS as explicit themes.
+Two-day Ocean Autonomy Cluster event in Trondheim: a conference on operating and detecting drones in harsh air, sea and underwater conditions, plus a live demonstration morning at Nyhavna. Audience is cluster members, researchers, industry and end-users, with defence and counter-UAS as explicit themes.
 
 <details>
 <summary><strong>Full event details &amp; attendance assessment</strong></summary>
@@ -235,26 +235,26 @@ Two-day Ocean Autonomy Cluster event in Trondheim combining a conference on oper
 
 #### Technical fit — High
 
-Session Four presents SUBSCAN, an autonomous underwater inspection and anomaly-detection system built on the Skarv CORAX AUV, Water Linked 3D-15 sonar and SINTEF Ocean navigation/motion planning, detecting changes between repeated harbour surveys ([1](https://oceanautonomy.no/dark-drones)). Sessions One to Four also cover operating and detecting drones across air, sea and underwater domains, including counter-UAS detection under poor visibility and cold conditions.
+Session Four presents SUBSCAN, an autonomous underwater inspection and anomaly-detection system on the Skarv CORAX AUV with Water Linked 3D-15 sonar and SINTEF Ocean navigation/motion planning, detecting changes between repeated harbour surveys ([1](https://oceanautonomy.no/dark-drones)). Sessions One to Four frame the operational problem of running and detecting drones when visibility drops and temperatures plummet, including counter-UAS detection.
 
 #### Business fit — Medium
 
-The strongest access is to platform builders rather than named defence buyers: Skarv Technologies (AUV OEM) and Water Linked (sonar OEM) present SUBSCAN, and the curated Ocean Autonomy Cluster audience plus the Nyhavna demo day add end-users and integrators ([1](https://oceanautonomy.no/dark-drones)). A conversation could explore onboard inference, human-approved model updates and assurance across repeated surveys; no Forsvaret, FFI or prime is named on the page.
+Access is to platform builders rather than named defence buyers: Skarv Technologies (AUV OEM) and Water Linked (sonar OEM) present SUBSCAN, and the curated, invitation-screened Ocean Autonomy Cluster audience plus the Nyhavna demo day bring end-users and integrators ([1](https://oceanautonomy.no/dark-drones)). A conversation could explore onboard inference, human-approved model updates and assurance across repeated surveys; no Forsvaret, FFI or prime is named on the page.
 
 #### Access
 
-Registration via web form required; event is open to Ocean Autonomy Cluster members/partners and special invitees, others may request an invitation and be selected by the organiser. Demo Day needs separate registration and photo ID for pier access. No participation list, names or contacts are shared before, during or after. No fee stated.
+Registration via web form required; the event is open to Ocean Autonomy Cluster members/partners and special invitees, others may request an invitation and be selected by the organiser. Demo Day needs separate registration and photo ID for pier access. No participation list, names or contacts are shared before, during or after. No fee stated.
 
 #### Framework
 
 - **Format:** Conference without exhibition
 - **Edition:** confirmed
 - **Evidence of fit:** technical fit
-- **Commercial steps it could advance:** Discovery (inferred), Qualification (inferred), Reach (inferred), Conversation (inferred), Proof (confirmed)
-- **New candidates:** Skarv Technologies: AUV OEM presenting the CORAX-based SUBSCAN system in Session Four; candidate host platform for onboard inference and model assurance; Water Linked: sonar OEM supplying the 3D-15 sensor in SUBSCAN; edge sensor-processing integration route
-- **Ways to engage:** Open call to demonstrate at the Demo Day (by email to the organiser); Live demonstration block at Nyhavna pier, 09:00-12:00 on 29 January; Available meeting rooms on the Demo Day afternoon; Curated invitation-based registration with organiser selection
+- **Commercial steps it could advance:** Discovery (inferred), Qualification (inferred), Reach (inferred), Conversation (inferred), Trust (inferred), Proof (confirmed)
+- **New candidates:** Skarv Technologies: AUV OEM, co-presents the SUBSCAN autonomous underwater inspection system; Water Linked: sonar OEM, co-presents SUBSCAN with its 3D-15 sonar; SINTEF Ocean: research institute supplying navigation and motion planning for SUBSCAN
+- **Ways to engage:** Live demonstration morning at the Nyhavna pier (09:00-12:00 on 29 January); Demo slot application by email to the organiser; Meeting rooms available on Demo Day afternoon; Invitation-screened registration for a curated cluster audience
 
-> **Next step to verify:** Whether the still-TBA agenda and speaker list will include defence requirement owners (Forsvaret, FFI, Kystverket, Kongsberg-type primes) and whether a Demo Day slot or 1:1 with Skarv/Water Linked/SINTEF Ocean can be secured.
+> **Next step to verify:** Whether the still-TBA sessions and speaker list will include defence requirement owners (Forsvaret, FFI, Kystverket, Kongsberg-type primes) and whether a Demo Day demo slot or a meeting room on 29 January can be secured.
 
 </details>
 
