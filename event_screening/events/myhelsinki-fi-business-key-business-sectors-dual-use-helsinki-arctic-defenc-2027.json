@@ -17,18 +17,17 @@
     "url": "https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week",
     "participation_mode": "attend",
     "technical_fit": "medium",
-    "technical_fit_evidence": "The programme is built around visits and meetings with companies in a region of 200+ dual-use firms working in sensing, autonomy, space and satellites, connectivity and advanced materials, and includes a ticket to SecD-Day, Finland's largest defence, aviation, space and security technology gathering; no technical agenda or AI/computer-vision session is published (https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week).",
+    "technical_fit_evidence": "The programme is built around visits and meetings with companies in a Helsinki region of 200+ dual-use firms working in sensing, autonomy, space and satellites, connectivity and advanced materials, and includes a ticket to SecD-Day, described as Finland's largest defence, aviation, space and security technology gathering; no AI or computer-vision session is published (https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week).",
     "business_fit": "medium",
-    "business_fit_evidence": "Helsinki Partners arranges curated meetings matched to the participant's technology and goals with local companies, potential R&D partners and ecosystem players, and covers a SecD-Day ticket plus up to four nights' accommodation for one person per company; no named buyer, prime or target organisation is listed (https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week).",
-    "access": "Invitation only: register interest through the online form by Monday 14 December 2026; submissions are reviewed on strategic fit and capacity is limited. Selected participants get a SecD-Day ticket and up to four nights' accommodation for one person per company; travel is arranged and paid by the participant.",
+    "business_fit_evidence": "Helsinki Partners builds the visit and meeting programme around the participant's technology and goals and covers a SecD-Day ticket plus up to four nights' accommodation for one person per company, giving a structured route to local dual-use firms and ecosystem players; no buyer, prime or target organisation is named (https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week).",
+    "access": "Invitation only: register interest through the online form by Monday 14 December 2026 (now passed); submissions are reviewed on strategic fit and capacity is limited. Selected participants get a SecD-Day ticket and up to four nights' accommodation for one person per company; travel is arranged and paid by the participant.",
     "verdict": "Maybe: check first",
-    "next_step_to_verify": "Before the 14 December 2026 deadline, obtain the curated visit/company list and the SecD-Day 2027 programme and exhibitor list to confirm named autonomy or sensing OEMs, Finnish defence buyers or primes.",
-    "last_checked": "2026-12-13",
-    "recheck_after": "2026-12-14",
-    "fit_evidence_level": "market relevance",
+    "next_step_to_verify": "Whether late applications are still accepted after the 14 December 2026 deadline, and if so the curated visit/company list and the SecD-Day 2027 programme and exhibitor list to confirm named autonomy or sensing OEMs and Finnish defence buyers.",
+    "last_checked": "2026-12-15",
+    "recheck_after": "2026-12-21",
+    "fit_evidence_level": "technical fit",
     "steps_advanced": [
       "Discovery (inferred)",
-      "Qualification (inferred)",
       "Reach (inferred)",
       "Conversation (confirmed)"
     ],
@@ -42,9 +41,9 @@
     "targets_seen": [],
     "candidates_seen": [],
     "mechanisms_seen": [
-      "Curated company visits in the Helsinki region",
-      "Arranged meetings matched to the participant's technology and goals",
-      "SecD-Day Conference & Exhibition ticket included"
+      "Curated company visits in the Helsinki region before and after SecD-Day",
+      "Curated meetings matched to the participant's technology and goals",
+      "SecD-Day Conference & Exhibition ticket included for selected participants"
     ]
   }
 }

@@ -1,46 +1,10 @@
 {
-  "since": "2026-12-11",
-  "ran": "2026-12-13",
+  "since": "2026-12-13",
+  "ran": "2026-12-15",
   "items": [
     {
-      "name": "Dark Drones 2027",
-      "change": "**Business fit:** high → medium"
-    },
-    {
-      "name": "Home Office Digital quarterly session",
-      "change": "**Business fit:** medium → unassessed"
-    },
-    {
-      "name": "Navy Tech & Seabed Defence 2027",
-      "change": "**Verdict:** Maybe: check first → Go"
-    },
-    {
-      "name": "Navy Tech & Seabed Defence 2027",
-      "change": "**Technical fit:** medium → high"
-    },
-    {
-      "name": "Future Indirect Fires Conference 2027",
-      "change": "**Verdict:** Go, maybe sponsor → Maybe: check first"
-    },
-    {
-      "name": "CDAO Defence UK 2027",
-      "change": "**Technical fit:** medium → low"
-    },
-    {
-      "name": "CDAO Defence UK 2027",
-      "change": "**Business fit:** medium → low"
-    },
-    {
-      "name": "BEDEX – Brussels European Defence Exhibition & Conference 2027",
-      "change": "**Verdict:** Maybe: check first → Go"
-    },
-    {
-      "name": "International Drone Show 2027",
-      "change": "**Verdict:** Go, maybe sponsor → Maybe: check first"
-    },
-    {
-      "name": "SEAS 2027",
-      "change": "**Business fit:** high → unassessed"
+      "name": "Arctic Defence Week",
+      "change": "**Evidence level:** market relevance → technical fit"
     }
   ]
 }

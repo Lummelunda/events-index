@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-15",
  "events": {
   "www-techuk-org-events-digitalisation-and-automation-of-the-uk-border-2027": {
    "name": "Digitalisation and automation of the UK border",
@@ -120,7 +120,7 @@
    "verdict": "Maybe: check first",
    "technical_fit": "medium",
    "business_fit": "medium",
-   "fit_evidence_level": "market relevance"
+   "fit_evidence_level": "technical fit"
   },
   "navyleaders-com-navy-tech-seabed-defence-2027": {
    "name": "Navy Tech & Seabed Defence 2027",

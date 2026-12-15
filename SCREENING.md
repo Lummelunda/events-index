@@ -68,11 +68,11 @@ Half-day high-level policy and business conference (11:30–14:35) at the Govern
 
 #### Technical fit — Low
 
-No technical track, demo or exhibitor list is published; the programme is a policy/business framing of dual-use investment for eastern-border security and resilience, with the EU Commissioner for Defence and Space confirmed as a speaker, so defence and space themes are present but no edge AI, CV or autonomy content is named ([1](https://eurochambres.eu/event/from-frontline-to-growth-engine)).
+No technical track, demo or exhibitor list is published; the programme is a policy/business framing of dual-use investment for eastern-border security and resilience, with the Lithuanian Prime Minister and the EU Commissioner for Defence and Space confirmed as speakers, so defence and space themes are present but no edge AI, CV or autonomy content is named ([1](https://eurochambres.eu/event/from-frontline-to-growth-engine)).
 
 #### Business fit — Medium
 
-The event pairs a high-level session with the Lithuanian Prime Minister and the EU Commissioner for Defence and Space with dedicated B2B matchmaking targeting dual-use sectors, brokered by national chambers — a route to Baltic and EU dual-use firms and to EU-level defence/space policy owners, though no individual company or prime is named yet; a conversation could test edge AI for border monitoring, uncrewed systems and space ground segment ([1](https://eurochambres.eu/event/from-frontline-to-growth-engine)).
+The event pairs a high-level session with the Lithuanian Prime Minister and the EU Commissioner for Defence and Space with dedicated B2B matchmaking targeting dual-use sectors, brokered by national chambers of commerce — a route to Baltic and EU dual-use firms and to EU-level defence/space policy owners, though no individual company or prime is named yet; a conversation could test edge AI for border monitoring, uncrewed systems and space ground segment ([1](https://eurochambres.eu/event/from-frontline-to-growth-engine)).
 
 #### Access
 
@@ -85,13 +85,13 @@ Registration via the event's Microsoft Forms link; separate expression of intere
 - **Evidence of fit:** market relevance
 - **Commercial steps it could advance:** Discovery (inferred), Reach (inferred), Conversation (confirmed)
 - **Deadlines:** Expression of interest for B2B matchmaking sessions (2026-12-16)
-- **Ways to engage:** B2B matchmaking sessions for dual-use sectors, by expression of interest and subject to national chamber confirmation, fee for selected companies
+- **Ways to engage:** Organised B2B matchmaking sessions for dual-use sectors, brokered by national chambers of commerce and subject to confirmation plus a participation fee
 
-> **Next step to verify:** Whether the B2B matchmaking pool actually contains defence/space primes, Baltic uncrewed-systems or border-security integrators (and what the fee is) — must be settled before the 16 December interest deadline, three days out.
+> **Next step to verify:** Whether the B2B matchmaking pool actually contains defence/space primes, Baltic uncrewed-systems or border-security integrators (and what the fee is) — must be settled before the 16 December interest deadline, one day out.
 
 </details>
 
-<sub>Last checked: 2026-12-13 · Recheck after: 2026-12-15 · [JSON](event_screening/events/www-eurochambres-eu-event-from-frontline-to-growth-engine-2027.json)</sub>
+<sub>Last checked: 2026-12-15 · Recheck after: 2026-12-16 · [JSON](event_screening/events/www-eurochambres-eu-event-from-frontline-to-growth-engine-2027.json)</sub>
 
 ---
 
@@ -459,30 +459,30 @@ Invitation-only curated programme of company visits and arranged meetings in the
 
 #### Technical fit — Medium
 
-The programme is built around visits and meetings with companies in a region of 200+ dual-use firms working in sensing, autonomy, space and satellites, connectivity and advanced materials, and includes a ticket to SecD-Day, Finland's largest defence, aviation, space and security technology gathering; no technical agenda or AI/computer-vision session is published ([1](https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week)).
+The programme is built around visits and meetings with companies in a Helsinki region of 200+ dual-use firms working in sensing, autonomy, space and satellites, connectivity and advanced materials, and includes a ticket to SecD-Day, described as Finland's largest defence, aviation, space and security technology gathering; no AI or computer-vision session is published ([1](https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week)).
 
 #### Business fit — Medium
 
-Helsinki Partners arranges curated meetings matched to the participant's technology and goals with local companies, potential R&D partners and ecosystem players, and covers a SecD-Day ticket plus up to four nights' accommodation for one person per company; no named buyer, prime or target organisation is listed ([1](https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week)).
+Helsinki Partners builds the visit and meeting programme around the participant's technology and goals and covers a SecD-Day ticket plus up to four nights' accommodation for one person per company, giving a structured route to local dual-use firms and ecosystem players; no buyer, prime or target organisation is named ([1](https://myhelsinki.fi/business/key-business-sectors/dual-use-helsinki/arctic-defence-week)).
 
 #### Access
 
-Invitation only: register interest through the online form by Monday 14 December 2026; submissions are reviewed on strategic fit and capacity is limited. Selected participants get a SecD-Day ticket and up to four nights' accommodation for one person per company; travel is arranged and paid by the participant.
+Invitation only: register interest through the online form by Monday 14 December 2026 (now passed); submissions are reviewed on strategic fit and capacity is limited. Selected participants get a SecD-Day ticket and up to four nights' accommodation for one person per company; travel is arranged and paid by the participant.
 
 #### Framework
 
 - **Format:** Delegation / export mission
 - **Edition:** confirmed
-- **Evidence of fit:** market relevance
-- **Commercial steps it could advance:** Discovery (inferred), Qualification (inferred), Reach (inferred), Conversation (confirmed)
+- **Evidence of fit:** technical fit
+- **Commercial steps it could advance:** Discovery (inferred), Reach (inferred), Conversation (confirmed)
 - **Deadlines:** Application deadline (register interest) (2026-12-14)
-- **Ways to engage:** Curated company visits in the Helsinki region; Arranged meetings matched to the participant's technology and goals; SecD-Day Conference & Exhibition ticket included
+- **Ways to engage:** Curated company visits in the Helsinki region before and after SecD-Day; Curated meetings matched to the participant's technology and goals; SecD-Day Conference & Exhibition ticket included for selected participants
 
-> **Next step to verify:** Before the 14 December 2026 deadline, obtain the curated visit/company list and the SecD-Day 2027 programme and exhibitor list to confirm named autonomy or sensing OEMs, Finnish defence buyers or primes.
+> **Next step to verify:** Whether late applications are still accepted after the 14 December 2026 deadline, and if so the curated visit/company list and the SecD-Day 2027 programme and exhibitor list to confirm named autonomy or sensing OEMs and Finnish defence buyers.
 
 </details>
 
-<sub>Last checked: 2026-12-13 · Recheck after: 2026-12-14 · [JSON](event_screening/events/myhelsinki-fi-business-key-business-sectors-dual-use-helsinki-arctic-defenc-2027.json)</sub>
+<sub>Last checked: 2026-12-15 · Recheck after: 2026-12-21 · [JSON](event_screening/events/myhelsinki-fi-business-key-business-sectors-dual-use-helsinki-arctic-defenc-2027.json)</sub>
 
 ---
 
